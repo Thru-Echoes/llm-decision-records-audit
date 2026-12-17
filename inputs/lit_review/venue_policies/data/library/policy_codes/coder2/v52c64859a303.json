@@ -1,0 +1,171 @@
+{
+ "form": {
+  "version_id": "v52c64859a303",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Detailed disclosure requirements with practical examples show researchers exactly when and how to disclose AI use\u2014covering drafting and editing, study design, data collection, literature review, data analysis, and visuals.",
+      "operative_phrase": "disclosure requirements",
+      "phrase_form": "other",
+      "scope_quote": "covering drafting and editing, study design, data collection, literature review, data analysis, and visuals",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Comprehensive advice as to which AI uses require disclosure, helping researchers understand when transparency is necessary for scientific evaluation.",
+      "operative_phrase": "require disclosure",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Explicit prohibition of AI-edited photographs in journals, with clear distinctions between permitted conceptual illustrations and factual/evidential images that require verifiable accuracy, providing clarity on AI use for image generation in various contexts.",
+      "operative_phrase": "Explicit prohibition",
+      "phrase_form": "other",
+      "scope_quote": "AI-edited photographs in journals",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "They emphasize that AI use should not result in automatic manuscript rejection. Instead, editorial evaluation should focus on research quality, integrity, and transparency, using disclosure as a routine, intentional practice."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Clear prohibitions on uploading unpublished manuscripts to AI tools, while providing guidance on responsible AI applications for reviewers and editors."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Instead, editorial evaluation should focus on research quality, integrity, and transparency, using disclosure as a routine, intentional practice."
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "\u2014 Wiley (NYSE: WLY), a global leader in authoritative content and research intelligence, has set new standards for responsible and intentional AI use, delivering comprehensive guidelines specifically designed with and for research authors, journal editors, and peer reviewers."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a press release summarizing linked guidelines, not the guidelines themselves. Disclosure requirements and image restrictions are coded where the summary states their substance; no missing details are inferred. The reproducibility sentence signals disclosure requirements but does not identify which uses require disclosure. The listed disclosure use categories do not themselves require authors to report purpose or sections affected. The confidentiality prohibition appears under Peer Review Confidentiality Protections and is treated as reviewer/editor-facing, not author-facing. The image sentence distinguishes permitted conceptual illustrations from factual/evidential images but does not provide detailed permission conditions. References to practical examples do not supply actual disclosure wording. The statement against automatic rejection is not a consequence for noncompliance. The linked comprehensive guidelines are treated as a referral to another policy page."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.9,
+ "usage": {
+  "input": 4121,
+  "cached_input": 4118,
+  "output": 1523,
+  "reasoning": 215
+ }
+}

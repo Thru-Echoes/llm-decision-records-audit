@@ -1,0 +1,156 @@
+key,section,what,lower,upper,report,ci,ci_method,ci99,v15
+screen_check_sample,2.2,"5% screening check: records checked, of those the AI screened",167 of 3340,167 of 3340,167 of 3340,,,,
+screen_check_agree,2.2,5% screening check: agreement on passed against excluded,165 of 167 (98.8%),165 of 167 (98.8%),165 of 167 (98.8%),,,,
+screen_check_kappa,2.2,5% screening check: Cohen's kappa,0.93,0.93,0.93,,,,
+screen_check_ai_excluded_human_passed,2.2,5% screening check: AI exclusions the human would have passed,0 of 150,0 of 150,0 of 150,,,,
+screen_check_ai_passed_human_excluded,2.2,5% screening check: AI passes the human would have excluded,2 of 17,2 of 17,2 of 17,,,,
+screen_check_disagreements,2.2,5% screening check: each disagreement,"record 3529: human exclude, AI include, not in the 92; record 2541: human exclude, AI maybe, not in the 92","record 3529: human exclude, AI include, not in the 92; record 2541: human exclude, AI maybe, not in the 92","record 3529: human exclude, AI include, not in the 92; record 2541: human exclude, AI maybe, not in the 92",,,,
+survey_Q2_chatgpt,"3.1, Table A1",Survey Q2: ChatGPT,34 of 44 (77%),34 of 44 (77%),34 of 44 (77%),,,,
+survey_Q2_github_copilot,"3.1, Table A1",Survey Q2: GitHub Copilot,7 of 44 (16%),7 of 44 (16%),7 of 44 (16%),,,,
+survey_Q2_claude,"3.1, Table A1",Survey Q2: Claude,27 of 44 (61%),27 of 44 (61%),27 of 44 (61%),,,,
+survey_Q2_gemini,"3.1, Table A1",Survey Q2: Gemini,26 of 44 (59%),26 of 44 (59%),26 of 44 (59%),,,,
+survey_Q2_perplexity,"3.1, Table A1",Survey Q2: Perplexity,3 of 44 (7%),3 of 44 (7%),3 of 44 (7%),,,,
+survey_Q2_cursor__windsurf_or_other_ai_code_editors,"3.1, Table A1","Survey Q2: Cursor, Windsurf or other AI code editors",1 of 44 (2%),1 of 44 (2%),1 of 44 (2%),,,,
+survey_Q2_custom_or_api_access,"3.1, Table A1",Survey Q2: custom or API access,3 of 44 (7%),3 of 44 (7%),3 of 44 (7%),,,,
+survey_Q2_other,"3.1, Table A1",Survey Q2: other,6 of 44 (14%),6 of 44 (14%),6 of 44 (14%),,,,
+survey_Q3_writing_or_fixing_analysis_code,"3.1, Table A1",Survey Q3: writing or fixing analysis code,37 of 44 (84%),37 of 44 (84%),37 of 44 (84%),,,,
+survey_Q3_writing_or_editing_text,"3.1, Table A1",Survey Q3: writing or editing text,20 of 44 (45%),20 of 44 (45%),20 of 44 (45%),,,,
+survey_Q3_data_analysis_or_interpretation,"3.1, Table A1",Survey Q3: data analysis or interpretation,21 of 44 (48%),21 of 44 (48%),21 of 44 (48%),,,,
+survey_Q3_literature_search__screening_or_synthesis,"3.1, Table A1","Survey Q3: literature search, screening or synthesis",28 of 44 (64%),28 of 44 (64%),28 of 44 (64%),,,,
+survey_Q3_study_design_decisions,"3.1, Table A1",Survey Q3: study design decisions,12 of 44 (27%),12 of 44 (27%),12 of 44 (27%),,,,
+survey_Q3_data_extraction_or_transformation,"3.1, Table A1",Survey Q3: data extraction or transformation,12 of 44 (27%),12 of 44 (27%),12 of 44 (27%),,,,
+survey_Q3_visualizations,"3.1, Table A1",Survey Q3: visualizations,15 of 44 (34%),15 of 44 (34%),15 of 44 (34%),,,,
+survey_Q3_brainstorming_questions_or_hypotheses,"3.1, Table A1",Survey Q3: brainstorming questions or hypotheses,15 of 44 (34%),15 of 44 (34%),15 of 44 (34%),,,,
+survey_Q3_other,"3.1, Table A1",Survey Q3: other,6 of 44 (14%),6 of 44 (14%),6 of 44 (14%),,,,
+survey_Q4_selected_or_compared_tools,"3.1, Table A1",Survey Q4: selected or compared tools,14 of 44 (32%),14 of 44 (32%),14 of 44 (32%),,,,
+survey_Q4_designed_prompts,"3.1, Table A1",Survey Q4: designed prompts,16 of 44 (36%),16 of 44 (36%),16 of 44 (36%),,,,
+survey_Q4_used_ai_to_inform_analytical_choices,"3.1, Table A1",Survey Q4: used AI to inform analytical choices,19 of 44 (43%),19 of 44 (43%),19 of 44 (43%),,,,
+survey_Q4_ran_several_prompts_and_selected_among_results,"3.1, Table A1",Survey Q4: ran several prompts and selected among results,16 of 44 (36%),16 of 44 (36%),16 of 44 (36%),,,,
+survey_Q4_checked_ai_outputs_systematically,"3.1, Table A1",Survey Q4: checked AI outputs systematically,27 of 44 (61%),27 of 44 (61%),27 of 44 (61%),,,,
+survey_Q4_put_ai_results_into_conclusions_or_claims,"3.1, Table A1",Survey Q4: put AI results into conclusions or claims,5 of 44 (11%),5 of 44 (11%),5 of 44 (11%),,,,
+survey_Q4_documented_or_shared_prompts__code_or_logs,"3.1, Table A1","Survey Q4: documented or shared prompts, code or logs",8 of 44 (18%),8 of 44 (18%),8 of 44 (18%),,,,
+survey_Q4_none_of_the_above,"3.1, Table A1",Survey Q4: none of the above,0 of 44 (0%),0 of 44 (0%),0 of 44 (0%),,,,
+survey_Q9_too_minor,"3.1, Table A1",Survey Q9: too minor,11 of 44 (25%),11 of 44 (25%),11 of 44 (25%),,,,
+survey_Q9_unsure_how_to_describe_it,"3.1, Table A1",Survey Q9: unsure how to describe it,6 of 44 (14%),6 of 44 (14%),6 of 44 (14%),,,,
+survey_Q9_venue_did_not_require_it,"3.1, Table A1",Survey Q9: venue did not require it,1 of 44 (2%),1 of 44 (2%),1 of 44 (2%),,,,
+survey_Q9_reviewer_or_editor_skepticism,"3.1, Table A1",Survey Q9: reviewer or editor skepticism,5 of 44 (11%),5 of 44 (11%),5 of 44 (11%),,,,
+survey_Q9_co_authors_or_colleagues,"3.1, Table A1",Survey Q9: co-authors or colleagues,8 of 44 (18%),8 of 44 (18%),8 of 44 (18%),,,,
+survey_Q9_did_not_occur_to_me,"3.1, Table A1",Survey Q9: did not occur to me,3 of 44 (7%),3 of 44 (7%),3 of 44 (7%),,,,
+survey_Q9_always_disclosed__n_a,"3.1, Table A1",Survey Q9: always disclosed (N/A),18 of 44 (41%),18 of 44 (41%),18 of 44 (41%),,,,
+survey_Q9_other,"3.1, Table A1",Survey Q9: other,3 of 44 (7%),3 of 44 (7%),3 of 44 (7%),,,,
+type_APPLIED,3.2,APPLIED papers (coders' paper type),24 of 92 (26%),24 of 92 (26%),24 of 92 (26%),,,,
+type_MODEL,3.2,MODEL papers (coders' paper type),27 of 92 (29%),27 of 92 (29%),27 of 92 (29%),,,,
+type_SYSTEM,3.2,SYSTEM papers (coders' paper type),24 of 92 (26%),24 of 92 (26%),24 of 92 (26%),,,,
+type_APP,3.2,APP papers (coders' paper type),17 of 92 (18%),17 of 92 (18%),17 of 92 (18%),,,,
+mean_A,"3.3, Table 4, Figure 2",Mean A on 0 to 1 (n = 92),0.44,0.46,0.44,0.39 to 0.49,bootstrap over papers,0.38 to 0.51,0.45
+mean_B,"3.3, Table 4, Figure 2",Mean B on 0 to 1 (n = 92),0.77,0.77,0.77,0.72 to 0.81,bootstrap over papers,0.71 to 0.82,0.77
+mean_C,"3.3, Table 4, Figure 2",Mean C on 0 to 1 (n = 92),0.47,0.49,0.47,0.40 to 0.54,bootstrap over papers,0.38 to 0.56,0.49 to 0.50
+mean_D,"3.3, Table 4, Figure 2",Mean D on 0 to 1 (n = 92),0.33,0.34,0.33,0.28 to 0.37,bootstrap over papers,0.27 to 0.39,0.33
+mean_E,"3.3, Table 4, Figure 2",Mean E on 0 to 1 (n = 92),0.61,0.63,0.61,0.55 to 0.66,bootstrap over papers,0.53 to 0.68,0.63
+mean_F,"3.3, Table 4, Figure 2",Mean F on 0 to 1 (n = 92),0.56,0.57,0.56,0.51 to 0.62,bootstrap over papers,0.49 to 0.64,0.57
+mean_G,"3.3, Table 4, Figure 2",Mean G on 0 to 1 (n = 92),0.39,0.41,0.39,0.33 to 0.46,bootstrap over papers,0.31 to 0.48,0.40 to 0.41
+gap_G_minus_D,3.3,"Gap: mean G minus mean D (paired, n = 92)",0.06,0.07,0.06,0.01 to 0.12,paired bootstrap over papers,−0.01 to 0.13,interval does not include zero
+gap_A_minus_D,3.3,"Gap: mean A minus mean D (paired, n = 92)",0.11,0.12,0.11,0.06 to 0.17,paired bootstrap over papers,0.04 to 0.18,
+lowest_all,3.3,"Lowest dimension, all 92",D,D,D,,,,D
+sens_upper_mean_D,supplement (sensitivity),Mean D if the higher score were kept in each of the 47 tied cells (n = 92),0.34,0.34,0.34,,,,
+sens_upper_lowest_all,supplement (sensitivity),Lowest dimension if the higher score were kept in each of the 47 tied cells,D,D,D,,,,
+mean_D_APPLIED,3.3 (supplement),"Mean D, APPLIED papers (n = 24)",0.36,0.36,0.36,0.26 to 0.47,bootstrap over papers,0.23 to 0.50,
+lowest_APPLIED,3.3,"Lowest dimension, APPLIED papers (n = 24)",C,D,C,,,,D
+mean_D_MODEL,3.3 (supplement),"Mean D, MODEL papers (n = 27)",0.38,0.38,0.38,0.30 to 0.44,bootstrap over papers,0.28 to 0.48,
+lowest_MODEL,3.3,"Lowest dimension, MODEL papers (n = 27)",D,D,D,,,,D
+mean_D_SYSTEM,3.3 (supplement),"Mean D, SYSTEM papers (n = 24)",0.31,0.32,0.31,0.23 to 0.38,bootstrap over papers,0.20 to 0.40,
+lowest_SYSTEM,3.3,"Lowest dimension, SYSTEM papers (n = 24)",D,D,D,,,,D
+mean_D_APP,3.3 (supplement),"Mean D, APP papers (n = 17)",0.25,0.26,0.25,0.16 to 0.33,bootstrap over papers,0.13 to 0.36,
+lowest_APP,3.3,"Lowest dimension, APP papers (n = 17)",D,D,D,,,,D
+mean_A_APPLIED,3.3,"Mean A, APPLIED papers (n = 24)",0.46,0.47,0.46,0.35 to 0.57,bootstrap over papers,0.33 to 0.60,
+mean_B_APPLIED,3.3,"Mean B, APPLIED papers (n = 24)",0.80,0.80,0.80,0.72 to 0.89,bootstrap over papers,0.69 to 0.91,
+mean_C_APPLIED,3.3,"Mean C, APPLIED papers (n = 24)",0.34,0.38,0.34,0.23 to 0.47,bootstrap over papers,0.19 to 0.52,
+mean_E_APPLIED,3.3,"Mean E, APPLIED papers (n = 24)",0.51,0.55,0.51,0.39 to 0.64,bootstrap over papers,0.33 to 0.67,
+mean_F_APPLIED,3.3,"Mean F, APPLIED papers (n = 24)",0.52,0.53,0.52,0.40 to 0.65,bootstrap over papers,0.36 to 0.69,
+mean_G_APPLIED,3.3,"Mean G, APPLIED papers (n = 24)",0.44,0.44,0.44,0.31 to 0.58,bootstrap over papers,0.27 to 0.62,
+lowest_without_finetuned,3.3,"Lowest dimension, without_finetuned (n = 75)",D,D,D,,,,D
+lowest_without_weights_changed,3.3,"Lowest dimension, without_weights_changed (n = 71)",D,D,D,,,,D
+lowest_journal_only,3.3,"Lowest dimension, journal_only (n = 63)",D,D,D,,,,D
+lowest_without_APPLIED,3.3,"Lowest dimension, without_APPLIED (n = 68)",D,D,D,,,,D
+lowest_without_MODEL,3.3,"Lowest dimension, without_MODEL (n = 65)",D,D,D,,,,D
+lowest_without_SYSTEM,3.3,"Lowest dimension, without_SYSTEM (n = 68)",D,D,D,,,,D
+lowest_without_APP,3.3,"Lowest dimension, without_APP (n = 75)",D,D,D,,,,D
+B1_full,"3.3, Table 6",B1 tasks fully described,70 of 92 (76%),71 of 92 (77%),70 of 92 (76%),66% to 84%,Wilson,63% to 86%,77% of 91
+B2_full,3.3,"B2 who did which step, full",34 of 92 (37%),35 of 92 (38%),34 of 92 (37%),28% to 47%,Wilson,25% to 50%,37% of 91
+D1_full,"3.3, Table 6, 4",D1 fully documented,14 of 92 (15%),14 of 92 (15%),14 of 92 (15%),9% to 24%,Wilson,8% to 27%,14 of 92 (15%)
+D1_atleast_partial,3.3,D1 at least partly documented,74 of 92 (80%),74 of 92 (80%),74 of 92 (80%),71% to 87%,Wilson,68% to 89%,80%
+D2_absent,"3.3, Table 6",D2 nothing reported,51 of 92 (55%),48 of 92 (52%),51 of 92 (55%),45% to 65%,Wilson,42% to 68%,49 of 92 (53%)
+D3_absent,3.3,D3 not reported,47 of 92 (51%),45 of 92 (49%),47 of 92 (51%),41% to 61%,Wilson,38% to 64%,50% of 90
+A2_absent,"3.3, Table 6",A2 version or date absent,72 of 92 (78%),71 of 92 (77%),72 of 92 (78%),69% to 85%,Wilson,65% to 87%,78% of 91
+G3_absent,"3.3, 3.5",G3 code absent,55 of 92 (60%),54 of 92 (59%),55 of 92 (60%),50% to 69%,Wilson,46% to 72%,59% of 92
+G2_absent,3.3,G2 outputs absent,41 of 92 (45%),36 of 92 (39%),41 of 92 (45%),35% to 55%,Wilson,32% to 58%,41% of 91
+E1_full,3.3,"E1 checking method, full",53 of 92 (58%),56 of 92 (61%),53 of 92 (58%),47% to 67%,Wilson,44% to 70%,61% of 90
+E2_full,3.3,"E2 errors described, full",16 of 92 (17%),16 of 92 (17%),16 of 92 (17%),11% to 26%,Wilson,10% to 30%,18% of 91
+G1_full,3.5,G1 prompts fully shared,29 of 92 (32%),31 of 92 (34%),29 of 92 (32%),23% to 42%,Wilson,21% to 45%,33% of 91
+G2_full,3.5,G2 outputs fully shared,15 of 92 (16%),15 of 92 (16%),15 of 92 (16%),10% to 25%,Wilson,9% to 28%,16% of 91
+E1_full_E2_not_full,3.3,Papers with E1 full and E2 less than full,39,42,39,,,,41
+P011_A_points,3.4,P011 points on A of 6,3,3,3,,,,
+P011_B_points,3.4,P011 points on B of 4,4,4,4,,,,
+P011_C_points,3.4,P011 points on C of 4,3,3,3,,,,
+P011_D_points,3.4,P011 points on D of 6,5,5,5,,,,
+P011_E_points,3.4,P011 points on E of 4,4,4,4,,,,
+P011_F_points,3.4,P011 points on F of 4,4,4,4,,,,
+P011_G_points,3.4,P011 points on G of 6,6,6,6,,,,
+supp_A1_full,supplement,A1 full,29 of 92 (32%),29 of 92 (32%),29 of 92 (32%),23% to 42%,Wilson,21% to 45%,
+supp_A1_absent,supplement,A1 absent,10 of 92 (11%),7 of 92 (8%),10 of 92 (11%),6% to 19%,Wilson,5% to 22%,
+supp_A2_full,supplement,A2 full,8 of 92 (9%),8 of 92 (9%),8 of 92 (9%),4% to 16%,Wilson,4% to 19%,
+supp_A2_absent,supplement,A2 absent,72 of 92 (78%),71 of 92 (77%),72 of 92 (78%),69% to 85%,Wilson,65% to 87%,
+supp_A3_full,supplement,A3 full,31 of 92 (34%),34 of 92 (37%),31 of 92 (34%),25% to 44%,Wilson,22% to 47%,
+supp_A3_absent,supplement,A3 absent,19 of 92 (21%),17 of 92 (18%),19 of 92 (21%),14% to 30%,Wilson,12% to 33%,
+supp_B1_full,supplement,B1 full,70 of 92 (76%),71 of 92 (77%),70 of 92 (76%),66% to 84%,Wilson,63% to 86%,
+supp_B1_absent,supplement,B1 absent,1 of 92 (1%),1 of 92 (1%),1 of 92 (1%),0% to 6%,Wilson,0% to 9%,
+supp_B2_full,supplement,B2 full,34 of 92 (37%),35 of 92 (38%),34 of 92 (37%),28% to 47%,Wilson,25% to 50%,
+supp_B2_absent,supplement,B2 absent,5 of 92 (5%),5 of 92 (5%),5 of 92 (5%),2% to 12%,Wilson,2% to 15%,
+supp_C1_full,supplement,C1 full,18 of 92 (20%),18 of 92 (20%),18 of 92 (20%),13% to 29%,Wilson,11% to 32%,
+supp_C1_absent,supplement,C1 absent,24 of 92 (26%),21 of 92 (23%),24 of 92 (26%),18% to 36%,Wilson,16% to 39%,
+supp_C2_full,supplement,C2 full,31 of 92 (34%),33 of 92 (36%),31 of 92 (34%),25% to 44%,Wilson,22% to 47%,
+supp_C2_absent,supplement,C2 absent,35 of 92 (38%),32 of 92 (35%),35 of 92 (38%),29% to 48%,Wilson,26% to 51%,
+supp_D1_full,supplement,D1 full,14 of 92 (15%),14 of 92 (15%),14 of 92 (15%),9% to 24%,Wilson,8% to 27%,
+supp_D1_absent,supplement,D1 absent,18 of 92 (20%),18 of 92 (20%),18 of 92 (20%),13% to 29%,Wilson,11% to 32%,
+supp_D2_full,supplement,D2 full,4 of 92 (4%),4 of 92 (4%),4 of 92 (4%),2% to 11%,Wilson,1% to 14%,
+supp_D2_absent,supplement,D2 absent,51 of 92 (55%),48 of 92 (52%),51 of 92 (55%),45% to 65%,Wilson,42% to 68%,
+supp_D3_full,supplement,D3 full,4 of 92 (4%),4 of 92 (4%),4 of 92 (4%),2% to 11%,Wilson,1% to 14%,
+supp_D3_absent,supplement,D3 absent,47 of 92 (51%),45 of 92 (49%),47 of 92 (51%),41% to 61%,Wilson,38% to 64%,
+supp_E1_full,supplement,E1 full,53 of 92 (58%),56 of 92 (61%),53 of 92 (58%),47% to 67%,Wilson,44% to 70%,
+supp_E1_absent,supplement,E1 absent,11 of 92 (12%),10 of 92 (11%),11 of 92 (12%),7% to 20%,Wilson,6% to 23%,
+supp_E2_full,supplement,E2 full,16 of 92 (17%),16 of 92 (17%),16 of 92 (17%),11% to 26%,Wilson,10% to 30%,
+supp_E2_absent,supplement,E2 absent,19 of 92 (21%),15 of 92 (16%),19 of 92 (21%),14% to 30%,Wilson,12% to 33%,
+supp_F1_full,supplement,F1 full,20 of 92 (22%),22 of 92 (24%),20 of 92 (22%),15% to 31%,Wilson,13% to 35%,
+supp_F1_absent,supplement,F1 absent,12 of 92 (13%),12 of 92 (13%),12 of 92 (13%),8% to 21%,Wilson,6% to 25%,
+supp_F2_full,supplement,F2 full,31 of 92 (34%),32 of 92 (35%),31 of 92 (34%),25% to 44%,Wilson,22% to 47%,
+supp_F2_absent,supplement,F2 absent,16 of 92 (17%),15 of 92 (16%),16 of 92 (17%),11% to 26%,Wilson,10% to 30%,
+supp_G1_full,supplement,G1 full,29 of 92 (32%),31 of 92 (34%),29 of 92 (32%),23% to 42%,Wilson,21% to 45%,
+supp_G1_absent,supplement,G1 absent,26 of 92 (28%),23 of 92 (25%),26 of 92 (28%),20% to 38%,Wilson,18% to 41%,
+supp_G2_full,supplement,G2 full,15 of 92 (16%),15 of 92 (16%),15 of 92 (16%),10% to 25%,Wilson,9% to 28%,
+supp_G2_absent,supplement,G2 absent,41 of 92 (45%),36 of 92 (39%),41 of 92 (45%),35% to 55%,Wilson,32% to 58%,
+supp_G3_full,supplement,G3 full,18 of 92 (20%),19 of 92 (21%),18 of 92 (20%),13% to 29%,Wilson,11% to 32%,
+supp_G3_absent,supplement,G3 absent,55 of 92 (60%),54 of 92 (59%),55 of 92 (60%),50% to 69%,Wilson,46% to 72%,
+D_points_max,3.4,Highest D points (of 6) and the papers with it,"5: P011, B2-053",,"5: P011, B2-053",,,,"5 of 6, P011 and one other"
+submission_only_misses,3.6,Papers missing an obligation whose missed item was asked only at submission,0 of 7,0 of 7,0 of 7,,,,
+B2_full_policy,Table 6,"B2 full, papers with policy text",33 of 86 (38%),34 of 86 (40%),33 of 86 (38%),29% to 49%,Wilson,26% to 52%,33 of 85 (39%)
+E2_full_policy,Table 6,"E2 full, papers with policy text",15 of 86 (17%),15 of 86 (17%),15 of 86 (17%),11% to 27%,Wilson,9% to 30%,15 of 85 (18%)
+compliance_liberal,"3.6, 4","Papers facing a disclosure rule, liberal reading","meets everything asked: 59 of 78 (76%); meets obligations, misses softer requests: 12 of 78 (15%); misses an obligation: 7 of 78 (9%)","meets everything asked: 59 of 78 (76%); meets obligations, misses softer requests: 12 of 78 (15%); misses an obligation: 7 of 78 (9%)","meets everything asked: 59 of 78 (76%); meets obligations, misses softer requests: 12 of 78 (15%); misses an obligation: 7 of 78 (9%)",,,,"59 (76%), 12 (15%), 7 (9%) of 78"
+compliance_strict,"3.6, 4","Papers facing a disclosure rule, strict reading","meets everything asked: 23 of 78 (29%); meets obligations, misses softer requests: 20 of 78 (26%); misses an obligation: 35 of 78 (45%)","meets everything asked: 23 of 78 (29%); meets obligations, misses softer requests: 20 of 78 (26%); misses an obligation: 35 of 78 (45%)","meets everything asked: 23 of 78 (29%); meets obligations, misses softer requests: 20 of 78 (26%); misses an obligation: 35 of 78 (45%)",,,,"23 (29%) met, 35 (45%) missed of 78"
+D1_full_compliant,3.6,D1 full among papers that met everything asked,11 of 59 (19%),11 of 59 (19%),11 of 59 (19%),11% to 30%,Wilson,9% to 35%,11 of 59 (19%)
+mean_D_compliant,3.6,"Mean D, papers that met everything asked (n = 59)",0.36,0.37,0.36,0.31 to 0.42,bootstrap over papers,0.29 to 0.44,0.37
+mean_D_not_compliant,3.6,"Mean D, other papers facing a rule (n = 19)",0.33,0.34,0.33,0.25 to 0.42,bootstrap over papers,0.22 to 0.44,0.34
+diff_D_compliant,3.6,"Mean D, met everything minus the others facing a rule (n = 59 and 19)",0.03,0.03,0.03,−0.07 to 0.13,"bootstrap over papers, each group resampled",−0.10 to 0.17,0.03 (−0.07 to 0.13)
+mean_D_consequence_yes,3.6,"Mean D, venue consequence yes (n = 15)",0.32,0.32,0.32,0.21 to 0.43,bootstrap over papers,0.18 to 0.47,0.32
+mean_D_consequence_no,3.6,"Mean D, venue consequence no (n = 71)",0.33,0.34,0.33,0.28 to 0.38,bootstrap over papers,0.27 to 0.40,0.34
+diff_D_consequence,3.6,"Mean D, consequence yes minus no (n = 15 and 71)",−0.01,−0.02,−0.01,−0.13 to 0.11,"bootstrap over papers, each group resampled",−0.17 to 0.15,
+mean_D_venue_checks_yes,3.6,"Mean D, venue venue_checks yes (n = 45)",0.34,0.36,0.34,0.28 to 0.41,bootstrap over papers,0.26 to 0.43,0.36
+mean_D_venue_checks_no,3.6,"Mean D, venue venue_checks no (n = 41)",0.31,0.31,0.31,0.24 to 0.38,bootstrap over papers,0.22 to 0.40,0.31
+diff_D_venue_checks,3.6,"Mean D, venue_checks yes minus no (n = 45 and 41)",0.03,0.05,0.03,−0.06 to 0.12,"bootstrap over papers, each group resampled",−0.09 to 0.15,
+acm_D2_absent_asked,3.6,"fate_of_outputs (research scope), D2 score_0, asked",7 of 8 (88%),7 of 8 (88%),7 of 8 (88%),,,,7 of 8
+acm_D2_absent_not_asked,3.6,"fate_of_outputs (research scope), D2 score_0, not asked",41 of 78 (53%),38 of 78 (49%),41 of 78 (53%),,,,38 of 76 (50%)
+specific_D1_full_asked,3.6,"which_outputs (specific outputs, beyond image-only rules), D1 score_2, asked",0 of 4 (0%),0 of 4 (0%),0 of 4 (0%),,,,0 of 4
+specific_D1_full_not_asked,3.6,"which_outputs (specific outputs, beyond image-only rules), D1 score_2, not asked",13 of 82 (16%),13 of 82 (16%),13 of 82 (16%),,,,13 of 82 (16%)
+records_G1_full_asked,3.6,"records (research scope), G1 score_2, asked",9 of 25 (36%),10 of 25 (40%),9 of 25 (36%),,,,10 of 25 (40%)
+records_G1_full_not_asked,3.6,"records (research scope), G1 score_2, not asked",18 of 61 (30%),19 of 61 (31%),18 of 61 (30%),,,,18 of 60 (30%)
+records_G2_full_asked,3.6,"records (research scope), G2 score_2, asked",3 of 25 (12%),3 of 25 (12%),3 of 25 (12%),,,,3 of 25 (12%)
+records_G2_full_not_asked,3.6,"records (research scope), G2 score_2, not asked",11 of 61 (18%),11 of 61 (18%),11 of 61 (18%),,,,11 of 60 (18%)

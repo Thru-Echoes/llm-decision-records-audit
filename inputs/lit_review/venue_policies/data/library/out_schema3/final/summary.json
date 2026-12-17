@@ -1,0 +1,62 @@
+{
+ "source": "final",
+ "venues": 14,
+ "papers": 23,
+ "paper_category": {
+  "misses an obligation": 16,
+  "unclear": 1,
+  "no disclosure requirement at any strength": 3,
+  "meets everything asked": 3
+ },
+ "paper_category_with_platform": {
+  "misses an obligation": 16,
+  "unclear": 2,
+  "no disclosure requirement at any strength": 3,
+  "meets everything asked": 2
+ },
+ "paper_category_wide_scope": {
+  "misses an obligation": 19,
+  "unclear": 1,
+  "meets everything asked": 3
+ },
+ "g4b_strict": {
+  "0": 16,
+  "unknown": 1,
+  "2": 5,
+  "1": 1
+ },
+ "g4b_broad": {
+  "0": 16,
+  "unknown": 1,
+  "2": 5,
+  "1": 1
+ },
+ "R2025_venues_policy_status": {
+  "policy text found": 14
+ },
+ "R2025_disclosure_clause_wording": {
+  "obligation": 154,
+  "expectation": 6
+ },
+ "R2025_venues_with_pages_disagreeing": 1,
+ "R2025_venues_consequence_stated": 13,
+ "R2025_venues_defines_ai": 0,
+ "R2025_disclose_use_strength": {
+  "obligation": 14
+ },
+ "R2025_disclosure_location_strength": {
+  "obligation": 14
+ },
+ "review_items": {
+  "unclassified wording": 4,
+  "exemption in a disclosure topic": 1,
+  "unclear status": 1
+ },
+ "conduct_topics": [
+  "no_ai_author",
+  "no_ai_images",
+  "no_confidential_upload",
+  "no_ai_as_cited_source",
+  "other_instruction"
+ ]
+}

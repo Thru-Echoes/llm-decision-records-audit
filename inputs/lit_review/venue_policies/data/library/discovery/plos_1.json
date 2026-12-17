@@ -1,0 +1,90 @@
+{
+ "form": {
+  "setter": "PLOS",
+  "pages": [
+   {
+    "url": "https://plos.org/open-science-policies/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide editorial policy overview addressed to authors, with an entry for Artificial Intelligence Tools and Technologies and links to the full policies. ([plos.org](https://plos.org/open-science-policies/?utm_source=openai))"
+   },
+   {
+    "url": "https://plos.org/research-integrity-and-ethics/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide research-integrity guidance for contributors, including authors, with a Use of AI section and an announcement of an AI-policy update. ([plos.org](https://plos.org/research-integrity-and-ethics/?utm_source=openai))"
+   },
+   {
+    "url": "https://theplosblog.plos.org/2024/09/policy-based-approaches-to-combat-large-scale-integrity-threats/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official PLOS announcement discussing its AI Tools & Technology policy and its application to authors' AI use. ([theplosblog.plos.org](https://theplosblog.plos.org/2024/09/policy-based-approaches-to-combat-large-scale-integrity-threats/))"
+   },
+   {
+    "url": "https://theplosblog.plos.org/2025/09/the-promise-and-perils-of-ai-use-in-peer-review/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official PLOS policy discussion that explicitly addresses authors' use of generative AI in preparing submissions, alongside discussion of editor and reviewer use. ([theplosblog.plos.org](https://theplosblog.plos.org/2025/09/the-promise-and-perils-of-ai-use-in-peer-review/))"
+   },
+   {
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003274",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editorial, A scientific future shared with AI, explaining PLOS-wide AI policies to researchers and authors, including a figure summarizing PLOS's policies on AI use. Although published in PLOS Biology, the policy discussion expressly concerns PLOS policies generally. ([journals.plos.org](https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3003274))"
+   },
+   {
+    "url": "https://journals.plos.org/ploscompbiol/s/ethical-publishing-practice",
+    "level": "journal",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "PLOS Computational Biology's copy of Ethical Publishing Practice explicitly states that the policies apply to all PLOS journals. It contains the Artificial Intelligence Tools and Technologies policy, including author guidance; editor and reviewer guidance forms part of the same document. ([journals.plos.org](https://journals.plos.org/ploscompbiol/s/ethical-publishing-practice))"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/s/ethical-publishing-practice",
+    "level": "journal",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "PLOS ONE's copy of Ethical Publishing Practice explicitly states that the policies apply to all PLOS journals. It contains the Artificial Intelligence Tools and Technologies policy, including author guidance; editor and reviewer guidance forms part of the same document. ([journals.plos.org](https://journals.plos.org/plosone/s/ethical-publishing-practice))"
+   },
+   {
+    "url": "https://journals.plos.org/ploscompbiol/s/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "plos-computational-biology"
+    ],
+    "reason": "Venue-specific Submission Guidelines page, included as the requested author-instructions address for archival examination. No explicit AI wording was found in the current text. ([journals.plos.org](https://journals.plos.org/ploscompbiol/s/submission-guidelines))"
+   },
+   {
+    "url": "https://journals.plos.org/plosone/s/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "plos-one"
+    ],
+    "reason": "Venue-specific Submission Guidelines page, included as the requested author-instructions address for archival examination. No explicit AI wording was found in the current text. ([journals.plos.org](https://journals.plos.org/plosone/s/submission-guidelines))"
+   }
+  ],
+  "notes": "Searched PLOS's main website, official blog, and both journals' policy and author-instruction pages using AI, artificial intelligence, generative AI, LLM, authorship, and submission-guideline terms. Checked both journals' authorship and figure-guidance pages but found no explicit AI wording in their current text. The substantive AI policy is a section of Ethical Publishing Practice rather than a separate page; both venue-specific copies are retained. The publisher's research-integrity page reports a 2026 policy update, so current wording should not be assumed to represent the requested 2025 period. No external hosting or co-publishing company's applicable author AI policy was found. Editor-only resources and general AI research articles were excluded."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 57.9,
+ "usage": {
+  "input": 53593,
+  "cached_input": 5044,
+  "output": 1924,
+  "reasoning": 854
+ }
+}

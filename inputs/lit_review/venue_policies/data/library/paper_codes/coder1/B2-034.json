@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-034",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The catchment area was divided into a grid system of 50 \u00d7 50 meters, which served as the spatial unit for interpretation and comparison. Rather than relying on traditional random sampling for ground truth labeling, a visual consistency approach was adopted, where each grid cell was interpreted independently for both 2018 and 2025 imagery using ChatGPT-4o\u2019s multimodal capabilities."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Specifically, the study investigates how effectively ChatGPT-4o can interpret UAV-based orthomosaics in a watershed context, the consistency and interpretability of its outputs compared to expert interpretation, and the potential benefits and limitations of integrating LLMs into real-world watershed monitoring scenarios."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ChatGPT-4o",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "This study utilized ChatGPT with multimodal capabilities, specifically the latest ChatGPT-4o model as the artificial intelligence system to detect and analyze features from processed UAV imagery of the Tamansari Catchment."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "This study utilized ChatGPT with multimodal capabilities, specifically the latest ChatGPT-4o model as the artificial intelligence system to detect and analyze features from processed UAV imagery of the Tamansari Catchment."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "This study utilized ChatGPT with multimodal capabilities, specifically the latest ChatGPT-4o model as the artificial intelligence system to detect and analyze features from processed UAV imagery of the Tamansari Catchment."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "This study utilized ChatGPT with multimodal capabilities, specifically the latest ChatGPT-4o model as the artificial intelligence system to detect and analyze features from processed UAV imagery of the Tamansari Catchment."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The results were then cross-checked across adjacent grid cells and time series to ensure spatial and temporal plausibility, particularly focusing on transitions that appeared abrupt, inconsistent, or unlikely given the surrounding landscape context. To complement this internal validation, external reference points were derived from publicly accessible Google Street View imagery."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The orthomosaic images from the years 2018 and 2025, previously exported in JPEG format, were input into the ChatGPT system for visual interpretation and comparative analysis."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.4 AI Model Architecture",
+   "quote": "This study utilized ChatGPT with multimodal capabilities, specifically the latest ChatGPT-4o model as the artificial intelligence system to detect and analyze features from processed UAV imagery of the Tamansari Catchment."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "[4] Osco L, De Lemos E.L, Gon\u00e7alves W, Ramos A, M. J. The Potential of Visual ChatGPT For Remote Sensing. Remote Sens. 15, 3232 (2023)."
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1 Introduction",
+   "quote": "Building upon this gap, this study explores the use of ChatGPT for detecting and classifying land use types from UAV imagery in the Tamansari Catchment, Indonesia."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The imagery dates (2018 and 2025) describe UAV data collection, not dates of AI use. Prompts are mentioned but no actual prompt text is supplied. Visual ChatGPT and RS-LLaVA appear as background or cited research, not as tools used in this study. Figures are referenced, but their images and captions are absent from the supplied text; no image generation or alteration by AI is explicitly reported."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 23.6,
+ "usage": {
+  "input": 7902,
+  "cached_input": 1977,
+  "output": 1462,
+  "reasoning": 143
+ }
+}

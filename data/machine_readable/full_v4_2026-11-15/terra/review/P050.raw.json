@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-EkgnzMt9YQJ3R8ctXfthy4rkfdjut",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\n  \"settled\": {\n    \"paper_key\": \"P050\",\n    \"items\": [\n      {\n        \"part\": \"prompt\",\n        \"source\": \"main\",\n        \"where\": \"main p. 2, Table 1\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"Table 1. Prompts used for NER and RE tasks\",\n        \"evidence_note\": \"The table gives NER and RE instructions, output-format templates, and a placeholder for NER results in the RE prompt.\",\n        \"coverage\": \"likely_complete\",\n        \"coverage_reason\": \"The table presents the prompts for both primary extraction tasks, including their instructions and expected formats.\"\n      },\n      {\n        \"part\": \"output\",\n        \"source\": \"main\",\n        \"where\": \"main p. 3, section 2.3\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"“USE_IN”, “USED”, and “USED_FOR”\",\n        \"evidence_note\": \"The paper gives examples of relationship and node tags in its discussion of merging variations in ChatGPT-generated tags.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"Only a few tags are given verbatim; the underlying extracted entities, properties, and relationships are not provided in full.\"\n      },\n      {\n        \"part\": \"settings\",\n        \"source\": \"main\",\n        \"where\": \"main p. 2\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"ChatGPT (gpt-3.5-turbo)\",\n        \"evidence_note\": \"The paper names the model used for information extraction.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The model identifier is provided, but generation parameters and system configuration are not reported.\"\n      }\n    ],\n    \"links\": [],\n    \"images_viewed\": [\n      \"Picture: main p. 1 (whole page rendered)\",\n      \"Picture: main p. 2 (whole page rendered)\",\n      \"Picture: main p. 3 (whole page rendered)\",\n      \"Picture: main p. 4 (whole page rendered)\"\n    ],\n    \"packet_read\": \"all\",\n    \"notes\": \"The links found section has no entries. The workflow figure and prose are not runnable code. The word cloud and graph summarize or visualize derived results rather than supplying raw model outputs.\",\n    \"parts\": [\n      {\n        \"part\": \"prompt\",\n        \"coverage\": \"likely_complete\",\n        \"reason\": \"Table 1 supplies templates for both primary tasks, NER and RE, including the NER-output placeholder and expected formats.\",\n        \"form\": \"text\"\n      },\n      {\n        \"part\": \"output\",\n        \"coverage\": \"partial\",\n        \"reason\": \"A few generated tag variants are quoted, but the complete extracted entities, properties, and relationships underlying the graph are not supplied.\",\n        \"form\": \"text\"\n      },\n      {\n        \"part\": \"code\",\n        \"coverage\": \"none\",\n        \"reason\": \"The paper describes and diagrams the workflow but does not mention or provide runnable AI-step code.\",\n        \"form\": \"not_given\"\n      },\n      {\n        \"part\": \"settings\",\n        \"coverage\": \"partial\",\n        \"reason\": \"The model is identified as gpt-3.5-turbo, but generation parameters and system configuration are not given.\",\n        \"form\": \"text\"\n      }\n    ]\n  },\n  \"changes\": []\n}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794796339,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 1349,
+  "prompt_tokens": 12387,
+  "total_tokens": 13736,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 585,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "paper_key": "P042",
+ "task": "review",
+ "model": "claude-opus-5-5",
+ "started": "2026-11-16T02:38:12Z",
+ "finished": "2026-11-16T02:41:36Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 232175,
+ "subagent_tokens": 153004,
+ "tool_uses": 28,
+ "notice_matches_file": true
+}

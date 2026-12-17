@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vd4647632fd44",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt describes an optional AI-based copy-editing service and explicitly says authors need not acknowledge its use. Statements about manuscript storage describe the service, not author recordkeeping requirements. Collecting data to evaluate the pilot is not a check for authors\u2019 AI use. The linked ACS author guidelines are the publisher\u2019s own guidance, and Writefull is named as a service provider, not an outside source of AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.5,
+ "usage": {
+  "input": 3114,
+  "cached_input": 2270,
+  "output": 358,
+  "reasoning": 48
+ }
+}

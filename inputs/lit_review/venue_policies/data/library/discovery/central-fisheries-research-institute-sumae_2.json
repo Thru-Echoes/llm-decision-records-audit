@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "Central Fisheries Research Institute (SUMAE)",
+  "pages": [
+   {
+    "url": "https://www.trjfas.org/static.php?id=4",
+    "level": "journal",
+    "applies_to": [
+     "turkish-journal-of-fisheries-and-aquatic-sciences"
+    ],
+    "reason": "The journal's Author Instructions page applies directly to submitting authors. Its graphical-abstract instructions contain an ambiguous reference to third-party copyrights 'including IA'; retained as a candidate for archived-text review without assuming that IA means AI. ([trjfas.org](https://www.trjfas.org/static.php?id=4))"
+   },
+   {
+    "url": "https://www.trjfas.org/static.php?id=5",
+    "level": "journal",
+    "applies_to": [
+     "turkish-journal-of-fisheries-and-aquatic-sciences"
+    ],
+    "reason": "The journal's Publication Ethics and Malpractice Statement includes ethical responsibilities of authors alongside editor and reviewer responsibilities. Retained as the principal author-policy candidate for archived-text review; no explicit AI provision was confirmed in the currently indexed text. ([trjfas.org](https://www.trjfas.org/static.php?id=5&utm_source=openai))"
+   }
+  ],
+  "notes": "Searched for SUMAE-wide publication and AI policies, the journal's author instructions and publication ethics, and combinations of its name/domain with artificial intelligence, AI, generative AI, ChatGPT, and authorship. No unambiguous author-facing AI policy, AI-policy announcement, or applicable external platform AI policy was found. The two listed pages are archival-review candidates rather than confirmed explicit AI-policy documents. Direct retrieval of the ethics page repeatedly timed out, although search indexing exposed its text. The Author Instructions page links a 'For Authors' document, but that link could not be retrieved. The ethics page identifies SUMAE as owner and manager and JICA as a supporting organization. ([trjfas.org](https://www.trjfas.org/static.php?id=4))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 43.7,
+ "usage": {
+  "input": 59299,
+  "cached_input": 5147,
+  "output": 1344,
+  "reasoning": 909
+ }
+}

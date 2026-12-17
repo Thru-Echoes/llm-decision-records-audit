@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v92f0db1f0e60",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt advises authors to review AI edits and makes them responsible for AI-contributed content, but does not ask them to report their review, human contribution, or treatment of outputs. It discusses AI limitations without requiring authors to discuss them. No AI-linked enforcement action or venue check is named. The reference to MDPI\u2019s own publication ethics policies is not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.6,
+ "usage": {
+  "input": 3637,
+  "cached_input": 2270,
+  "output": 303,
+  "reasoning": 0
+ }
+}

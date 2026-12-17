@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v0f35ba974d2c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must disclose AI tools and ensure accuracy and attribution, but are not asked to identify particular AI outputs or describe their handling, human roles, records, or limitations. The reference to steps PLOS will take over AI concerns names no action. General integrity checks, post-publication actions, and COPE guidance are not explicitly linked to author AI use. PLOS using AI for integrity checks does not establish checks for AI-generated content."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.6,
+ "usage": {
+  "input": 2919,
+  "cached_input": 2270,
+  "output": 412,
+  "reasoning": 95
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "settled": {
+  "paper_key": "P016",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 13, Figure 5",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshot of the ACQUIRE Response Plan AI Assistant: the assistant's opening question and one example user input (Cryptosporidium incident, faulty valve, 40,000 residents). Text is not in the packet text for p. 13.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative user input to the application; the system prompt and prompts used in the study or by the RAG pipeline are not shown."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 12, section 4.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "carefully constructed prompts,",
+    "evidence_note": "The text says the RAG assistant uses carefully constructed prompts but gives no wording.",
+    "coverage": "description_only",
+    "coverage_reason": "Prompts are mentioned only in general terms; no prompt text or template is given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 13, Figure 5",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshot of the start of a generated response plan (item 1, Immediate Incident Response, a few bullets), cut off at the bottom of the chat window. Text not in the packet text.",
+    "coverage": "example_only",
+    "coverage_reason": "A single truncated sample response; text says a sixteen-phase plan is produced, only the start is shown."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, section 4.4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The ACQUIRE tool was used to immediately put high-level initial actions on",
+    "evidence_note": "Section 4.4 describes outputs of the deployed tool (initial actions, response plan updates) in prose, without their content.",
+    "coverage": "description_only",
+    "coverage_reason": "Feedback and uses of the outputs are summarised; the generated outputs themselves are not reproduced."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 12, section 4.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI",
+    "evidence_note": "Section 4.3 lists example commercial and open models generically and says platforms and LLMs were used, without naming the model, version or parameters of the ACQUIRE assistant. Figure 4 is recorded as its own item.",
+    "coverage": "description_only",
+    "coverage_reason": "No specific model version, temperature or configuration is stated for the case-study tool."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 12, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "RAG workflow diagram: generic LLM names (GPT-3, ChatGPT, BERT, RoBERTa, XLNet, T5), User Query > Retrieval > Augmented Prompt > LLM > Generated Response, and an OpenAI logo and a llama-head logo under 'Infrastructure and platforms'. Only the caption is in the packet text.",
+    "coverage": "description_only",
+    "coverage_reason": "Shows platform logos and generic model names only; which model, version, temperature or other parameters the deployed assistant used is not stated."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 16 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The packet's 'links found in the paper' section is empty, so links is empty. No repository snapshots or supplements. Mostly a review; the ACQUIRE case study is described briefly. No code is given or described as runnable; Figure 4 is a generic RAG workflow diagram, not code or a prompt. Prompts are also mentioned only in general terms on p. 12 ('carefully prompted') and p. 14 ('focused prompts'). The data availability statement says contributions are in the article.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "example_only",
+    "reason": "Only one example user input in a screenshot (Figure 5) and a mention of carefully constructed prompts; no system prompt or template given.",
+    "form": "image"
+   },
+   {
+    "part": "output",
+    "coverage": "example_only",
+    "reason": "One truncated sample response plan in a screenshot (Figure 5); other outputs described in prose only.",
+    "form": "image"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "No code or scripts for the AI step are given or mentioned; Figure 4 is a workflow diagram only.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "description_only",
+    "reason": "Section 4.3 lists example models and Figure 4 shows generic model names with OpenAI and llama-head platform logos; the model, version and parameters actually used are not stated.",
+    "form": "not_given"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "settings, main, main p. 12, section 4.3",
+   "reason": "Evidence note said Figure 4 shows an OpenAI logo only; the p. 12 picture shows generic model names (GPT-3, ChatGPT, BERT, RoBERTa, XLNet, T5) and both an OpenAI and a llama-head logo. Note rewritten and Figure 4 recorded as its own item."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 12, Figure 4",
+   "reason": "Figure 4 on p. 12 shows the system setup (platform logos, generic model names, RAG flow) only inside the image; the packet text for p. 12 has just the caption. Separate place and form, description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "settings, part verdict",
+   "reason": "Reason now names Figure 4's generic model names and platform logos alongside the section 4.3 list; coverage description_only and form not_given unchanged."
+  }
+ ]
+}

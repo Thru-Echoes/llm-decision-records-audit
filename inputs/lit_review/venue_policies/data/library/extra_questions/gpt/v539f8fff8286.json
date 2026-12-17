@@ -1,0 +1,72 @@
+{
+ "form": {
+  "version_id": "v539f8fff8286",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "AI Tools & Technology policy\n\u2013 explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "retract"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "PLOS and other publishers are taking multi-pronged approaches to detect and address large-scale integrity issues. This work includes cross-industry efforts such as the ongoing\nUnited2Act\nand\nSTM Integrity Hub\nprojects, as well as internal publisher-level efforts to improve detection and pre-publication resolution of large-scale issues. At a practical level, policies can be powerful tools in supporting these efforts and enabling editors to take decisive action in response to integrity concerns, particularly for cases involving concerns about paper mill involvement, peer review integrity, authorship manipulation, and AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires transparent disclosure but gives no requirements about specific outputs, human roles, records, or reporting limitations. Its discussion of AI risks describes policy development, not an author reporting requirement. Detection is described broadly for integrity issues including AI-generated content. United2Act and STM Integrity Hub are named as collaborative projects, not as sources or bases of the AI rules. 'Take other action' does not name an additional consequence."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 12.7,
+ "usage": {
+  "input": 3141,
+  "cached_input": 2270,
+  "output": 787,
+  "reasoning": 234
+ }
+}

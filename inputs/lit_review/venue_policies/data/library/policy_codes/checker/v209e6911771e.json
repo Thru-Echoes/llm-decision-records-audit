@@ -1,0 +1,226 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v209e6911771e",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "if a Methods section is not available"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "if a Methods section is not available"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Large Language Models (LLMs), such as ChatGPT, do not currently satisfy our authorship criteria.",
+       "operative_phrase": "do not currently satisfy",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs.",
+       "operative_phrase": "cannot be effectively applied",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Please check Springer\u2019s policy on generative AI images and make sure your work adheres to the principles described therein.",
+       "operative_phrase": "Please check",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "generative AI images",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Please check Springer\u2019s policy on generative AI images and make sure your work adheres to the principles described therein."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The identical instruction referring authors to the generative-AI-images policy appears twice and is recorded once. It is coded as other_instruction, not no_ai_images, because no specific image restriction is stated here. The accountability sentence is retained as a separate explanation of LLMs\u2019 inability to qualify for authorship; it does not explicitly assign authors responsibility for AI output. Naming LLMs and ChatGPT is not treated as a definition of AI. The alternative disclosure location is conditional on the absence of a Methods section. In the disclosure sentence, 'of the manuscript' identifies the location of documentation rather than the scope of AI use, so scope_quote is empty. The excerpt ends mid-sentence in the general ethics section."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no scope wording",
+    "final": "no scope wording",
+    "status": "coder2 correct",
+    "reason": "The words 'of the manuscript' modify the Methods section or suitable alternative part where documentation belongs; they do not delimit the uses of AI covered. 'Use of an LLM' names no particular use, so scope_quote is empty."
+   },
+   {
+    "slot": "disclosure_location.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no scope wording",
+    "final": "no scope wording",
+    "status": "coder2 correct",
+    "reason": "The sentence specifies a documentation location through 'in the Methods section' and the conditional alternative, but supplies no wording defining the scope of AI use. 'Of the manuscript' belongs to that location description, not to the use being disclosed."
+   }
+  ],
+  "notes": "Started from coder 1\u2019s form and changed scope_quote to an empty string and scope_names_uses to 'no scope wording' in both disclosure clauses. The forms also differ outside the listed differences on inclusion of the accountability sentence: coder 1\u2019s separate no_ai_author clause is retained because it states that accountability associated with authorship cannot be applied to LLMs. No agreed substantive coding was changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 52.0,
+ "usage": {
+  "input": 6570,
+  "cached_input": 3672,
+  "output": 2599,
+  "reasoning": 884
+ }
+}

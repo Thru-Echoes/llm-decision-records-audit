@@ -1,0 +1,82 @@
+{
+ "form": {
+  "version_id": "v429e4108d01a",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "inputs"
+   ],
+   "records_how": [
+    "on request"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Requests for the tool, reason for use, and an explanation of the image-creation process do not ask authors to identify particular AI outputs. Human oversight and review are required, but authors are not instructed to describe their human role or report how outputs were retained or changed; review and editing appear in the sample declaration only. AI errors and biases are mentioned as reasons for review, not as matters authors must discuss. Requested pre-AI images count as input records. References to Elsevier\u2019s own policies and unnamed AI software usage policies do not identify an outside named basis."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.2,
+ "usage": {
+  "input": 3867,
+  "cached_input": 2270,
+  "output": 701,
+  "reasoning": 156
+ }
+}

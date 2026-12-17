@@ -1,0 +1,146 @@
+{
+ "form": {
+  "setter": "Taylor & Francis",
+  "pages": [
+   {
+    "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide AI policy with a section addressing journal authors; the same document also addresses editors and reviewers. ([taylorandfrancis.com](https://taylorandfrancis.com/our-policies/ai-policy/))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editorial policies for Taylor & Francis journals include guidance addressed to authors on AI use in research. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Authorship policy explicitly applies to all Taylor & Francis Group journals and contains author-facing guidance on AI-based tools and content generation. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Dedicated editorial guidance for authors using AI in research and manuscript preparation. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Image and figure policy applies to all Taylor & Francis Group journals and includes author-facing guidance on AI-generated or AI-modified visual material. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/misconduct/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editorial misconduct policy addresses authors' AI use, disclosure, and AI prompts included in manuscripts; reviewer conduct also appears in the same document. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/misconduct/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "General journal-author writing guide includes a section titled 'Using AI when writing your paper.' ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/ethics-for-journal-authors/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Ethics guidance for journal authors includes a dedicated discussion of AI in research, writing, authorship, copyright, and images. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/ethics-for-journal-authors/))"
+   },
+   {
+    "url": "https://newsroom.taylorandfrancisgroup.com/taylor-francis-clarifies-the-responsible-use-of-ai-tools-in-academic-content-creation/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher announcement states AI guidance for authors and links to the publisher's AI policy. ([newsroom.taylorandfrancisgroup.com](https://newsroom.taylorandfrancisgroup.com/taylor-francis-clarifies-the-responsible-use-of-ai-tools-in-academic-content-creation/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+   },
+   {
+    "url": "https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Announcement of expanded AI guidance for authors, editors, and reviewers, identified through references to the publisher's announcement; direct retrieval timed out. ([copyrightsociety.org](https://copyrightsociety.org/wp-content/uploads/2026/04/73-J.-Copyright-Socy-301-2026.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://insights.taylorandfrancis.com/uncategorized/manuscripts/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher's research-integrity toolkit chapter on developing and submitting manuscripts includes AI guidance addressed to authors. ([insights.taylorandfrancis.com](https://insights.taylorandfrancis.com/uncategorized/manuscripts/?utm_source=openai))"
+   },
+   {
+    "url": "https://files.taylorandfrancis.com/research-integrity-toolkit-for-early-career-researchers.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Downloadable publisher research-integrity toolkit includes author-facing AI guidance in its manuscript-development and publication-ethics material. ([files.taylorandfrancis.com](https://files.taylorandfrancis.com/research-integrity-toolkit-for-early-career-researchers.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://www.routledge.com/rsc/downloads/publishing-ethics-india-jan23.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-hosted publication-ethics document reproduces Taylor & Francis guidance addressing authors' use of AI in research and writing. ([routledge.com](https://www.routledge.com/rsc/downloads/publishing-ethics-india-jan23.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?journalCode=tgsi20&show=instructions",
+    "level": "journal",
+    "applies_to": [
+     "geo-spatial-information-science"
+    ],
+    "reason": "Journal-specific Instructions for Authors address for Geo-spatial Information Science, retained for archive inspection; current retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?journalCode=tgis20&show=instructions",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geographical-information-science"
+    ],
+    "reason": "Journal-specific Instructions for Authors address for International Journal of Geographical Information Science, retained for archive inspection; current retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://www.sciopen.com/home/services_show?tab=1950395939518246913",
+    "level": "platform",
+    "applies_to": [
+     "geo-spatial-information-science"
+    ],
+    "reason": "SciOpen hosts Geo-Spatial Information Science and identifies Taylor & Francis as its publisher. This platform-wide author-services page contains AI guidance for manuscript preparation. ([sciopen.com](https://www.sciopen.com/journal/join_journal/publisher?id=1866036125462376450&issn=1009-5020))"
+   }
+  ],
+  "notes": "Searched Taylor & Francis corporate policies, Author Services editorial policies and writing/ethics guides, newsroom announcements, publisher-hosted toolkits, both journals' Instructions for Authors addresses, and SciOpen hosting/policy pages. Both Taylor & Francis journal instruction pages returned HTTP 403, so their current AI wording could not be verified; they are included as requested for later archive inspection. The expanded-guidance announcement was identified through references, but direct retrieval timed out. SciOpen also hosts a Geo-Spatial Information Science submission-guidelines page, but its retrieved body exposed only the heading and no AI guidance, so it was not listed separately. SciOpen's publisher page confirms Taylor & Francis, so this hosting relationship does not establish a policy-setter mismatch. No separate partner-platform AI policy was found for International Journal of Geographical Information Science."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 92.3,
+ "usage": {
+  "input": 64755,
+  "cached_input": 5183,
+  "output": 2769,
+  "reasoning": 1113
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "form": {
+  "version_id": "v825e39da3a0e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences , as noted in the ACM Penalties for Publication Violations Policy. Level III violations (i.e., when an action violates ACM Policy in a way that a reasonable person would have known that the conduct was inappropriate) result in a publication ban for one year and a letter to each author\u2019s Dean, chair, or supervisor.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "bar or sanction",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Full disclosure of AI use is required, but the excerpt does not specify identifying particular outputs or sections, reporting output handling or human involvement, retaining records, or discussing limitations. Warnings about fabricated references do not request a limitations discussion. Consequences include a publication ban and letters to authors\u2019 institutional leaders. ACM policies are treated as the publisher\u2019s own policies for ACM SIGCHI, rather than outside guidance. Unrelated recommendation snippets at the end add no author-policy requirements."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 16.2,
+ "usage": {
+  "input": 4120,
+  "cached_input": 2270,
+  "output": 934,
+  "reasoning": 325
+ }
+}

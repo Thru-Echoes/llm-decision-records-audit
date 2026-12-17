@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vd97713bd494b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must disclose how AI was used in Materials and Methods, but no specific outputs, handling of outputs, human roles, records, or limitations are requested. General desk-rejection and technical-evaluation rules are not explicitly linked to AI. The named AI-related consequences concern reviewers, not authors. Suspected AI-generated reviews are discussed, but no AI screening, checking procedure, or request for evidence is stated. CRediT is not named as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.2,
+ "usage": {
+  "input": 4437,
+  "cached_input": 2270,
+  "output": 454,
+  "reasoning": 130
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "P026": {
+  "github:acodercat/AirGPTunder": {
+   "to": "github:acodercat/AirGPT",
+   "reason": "The PDF text runs the repository name into the next word: 'https://github.com/acodercat/AirGPTunder the commit ID bc871d1'; the sentence reads '... AirGPT under the commit ID bc871d1'."
+  }
+ },
+ "B2-060": {
+  "github:18756619952/Pollut": {
+   "to": "github:18756619952/Pollution-prevention-and-control-technology",
+   "reason": "The PDF breaks the repository name across a line with no hyphen: 'https://github.com/18756619952/Pollut' then 'ion-prevention-and-control-technology.' The owner's repository list (GitHub API, 2026-11-16) holds Pollution-prevention-and-control-technology."
+  }
+ },
+ "B2-067": {
+  "huggingface:datasets/SustcZhangYX": {
+   "to": "huggingface:datasets/SustcZhangYX/EnvBench",
+   "reason": "The EnvBench link is cut at a line break on main p. 5, leaving only the owner's datasets page; the Hugging Face API (2026-11-16) has the dataset SustcZhangYX/EnvBench (EnvBench.json, README.md, envbench_example.ipynb)."
+  }
+ }
+}

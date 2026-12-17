@@ -1,0 +1,170 @@
+{
+ "form": {
+  "paper_key": "P008",
+  "received_date": "2025-11-17",
+  "revised_date": "2025-12-23",
+  "accepted_date": "2025-12-26",
+  "published_date": "2025-12-31",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Finally, the generative LLM produces the answer, any residual prompt tokens are removed, and a citation (\u201cSource: NIBR Bioinformatics\u201d or \u201cSource: Generative AI Result\u201d) is appended according to the selected path."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Meta-Llama-3.1-8B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Meta-Llama-3.1-8B-Instruct (Meta Platforms, Inc., Menlo Park, CA, USA)"
+   },
+   {
+    "name": "Qwen2.5-7B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-7B-Instruct (Alibaba Cloud, Hangzhou, Zhejiang, China)"
+   },
+   {
+    "name": "Gemma-2-9B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemma-2-9B-Instruct (Google DeepMind, London, UK)"
+   },
+   {
+    "name": "EXAONE-3.5-7.8B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "EXAONE-3.5-7.8B-Instruct (LG AI Research, Seoul, Republic of Korea)"
+   },
+   {
+    "name": "Mistral-7B-Instruct-v0.3",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Mistral-7B-Instruct-v0.3 (Mistral AI, Paris, France)"
+   },
+   {
+    "name": "KoAlpaca-Polyglot-12.8B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "KoAlpaca-Polyglot-12.8B (Kakao Brain, Seongnam-si, Gyeonggi-do, Republic of Korea)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To evaluate the robustness of the proposed biodiversity-oriented RAG pipeline, six state-of-the-art open-source Large Language Models (LLMs) were compared as shown in Table 3: Meta-Llama-3.1-8B-Instruct (Meta Platforms, Inc., Menlo Park, CA, USA), Qwen2.5-7B-Instruct (Alibaba Cloud, Hangzhou, Zhejiang, China), Gemma-2-9B-Instruct (Google DeepMind, London, UK), EXAONE-3.5-7.8B-Instruct (LG AI Research, Seoul, Republic of Korea), Mistral-7B-Instruct-v0.3 (Mistral AI, Paris, France), and KoAlpaca-Polyglot-12.8B (Kakao Brain, Seongnam-si, Gyeonggi-do, Republic of Korea)."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "To evaluate the robustness of the proposed biodiversity-oriented RAG pipeline, six state-of-the-art open-source Large Language Models (LLMs) were compared as shown in Table 3: Meta-Llama-3.1-8B-Instruct (Meta Platforms, Inc., Menlo Park, CA, USA), Qwen2.5-7B-Instruct (Alibaba Cloud, Hangzhou, Zhejiang, China), Gemma-2-9B-Instruct (Google DeepMind, London, UK), EXAONE-3.5-7.8B-Instruct (LG AI Research, Seoul, Republic of Korea), Mistral-7B-Instruct-v0.3 (Mistral AI, Paris, France), and KoAlpaca-Polyglot-12.8B (Kakao Brain, Seongnam-si, Gyeonggi-do, Republic of Korea)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "To evaluate the robustness of the proposed biodiversity-oriented RAG pipeline, six state-of-the-art open-source Large Language Models (LLMs) were compared as shown in Table 3: Meta-Llama-3.1-8B-Instruct (Meta Platforms, Inc., Menlo Park, CA, USA), Qwen2.5-7B-Instruct (Alibaba Cloud, Hangzhou, Zhejiang, China), Gemma-2-9B-Instruct (Google DeepMind, London, UK), EXAONE-3.5-7.8B-Instruct (LG AI Research, Seoul, Republic of Korea), Mistral-7B-Instruct-v0.3 (Mistral AI, Paris, France), and KoAlpaca-Polyglot-12.8B (Kakao Brain, Seongnam-si, Gyeonggi-do, Republic of Korea)."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "All models were executed locally under identical conditions to ensure fair comparison. Each model was run locally using 4-bit bitsandbytes (BnB) quantization [20] to ensure consistent inference speed and memory efficiency under a 32-GB VRAM environment."
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "Type A template (RAG): System: \u201cYou are a biodiversity expert AI assistant using verified NIBR data.\u201d User: \u201c{{question}}\u201d Type B template (Fallback): System: \u201cYou are a general-purpose assistant.\u201d User: \u201c{{question}}\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Two biodiversity experts annotated all model-generated answers using a standardized guideline. Each response was assessed by two binary metrics:"
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2.3. Selection of Generative Language Models",
+   "quote": "All models were executed locally under identical conditions to ensure fair comparison. Each model was run locally using 4-bit bitsandbytes (BnB) quantization [20] to ensure consistent inference speed and memory efficiency under a 32-GB VRAM environment."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Gemma 2: Improving Open Language Models at a Practical Size. arXiv 2024, arXiv:2408.00118."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 7",
+   "quote": "Table 7. LLM comparison on final answer accuracy and hallucination rate."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.3. Experiment 3: LLM Model Comparison",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "AI use is the research method and object of evaluation, not reported manuscript assistance. Non-generative embedding models and the cross-encoder reranker are excluded from the tool list. Qwen is inconsistently identified as Qwen2.5-7B-Instruct, Qwen-2.5-7B-Instruct and Qwen2-7B-Instruct; these are treated as one reported tool. KoAlpaca's developer is Kakao Brain in the methods prose but Eleuther in Table 3. Quantization and shared pipeline settings are reported, but decoding settings such as temperature are not. Appendix A supplies both prompt templates, although its short RAG template does not show the retrieved-context insertion or explicit context-only constraint described in the methods. The paper promises a project repository URL upon acceptance but supplies no URL; Appendix B says the full annotation dataset is omitted and available on request."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54.4,
+ "usage": {
+  "input": 14996,
+  "cached_input": 14993,
+  "output": 2830,
+  "reasoning": 448
+ }
+}

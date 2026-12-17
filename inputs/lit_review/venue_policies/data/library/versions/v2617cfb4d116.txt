@@ -1,0 +1,30 @@
+IOP Publishing reserves the right to refuse requests if there is reason to doubt the legitimacy of the request.
+Deceased authors
+In cases where an author has sadly passed away before a paper has been submitted, or during peer review, we require consent from a familial or legal proxy of the deceased for the paper to be reviewed for potential publication. Deceased authors are still eligible for co-authorship if they made a significant intellectual contribution to the article (see above).
+Generative AI Tools
+IOP Publishing follows the
+Committee on Publication Ethics (COPE)
+position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work. As non-legal entities, they cannot assert the presence or absence of conflicts of interest nor manage copyright and license agreements.
+There are many responsible and appropriate uses for generative AI within scholarly research and we support authors using it in this manner. If generative AI technology has been used during research, a full description of its use should be included in the Methods section of the manuscript. This explanation must list the name, version, model, and source of the generative AI technology.
+Authors are responsible for ensuring that any written or visual content produced by or edited using a generative AI technology meets all IOP Publishing’s guidelines and policies. All AI-generated content must be checked to ensure it is accurate and free from plagiarism. Generative AI tools cannot be used to create, alter or manipulate original research data and results such as blots or measurements. Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.
+We encourage authors to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.
+In cases where text in a manuscript has been generated, authors must ensure that they have critically revised this work for important intellectual content in order to meet the
+authorship criteria
+followed by IOP Publishing and set out by the International Council of Medical Journal Editors (ICMJE).
+Identity fraud and impersonation
+IOP Publishing considers any attempt to impersonate another person as a serious breach of ethics. IOP Publishing has the right to request proof of identity in cases where identity fraud or impersonation is alleged or suspected.
+[...]
+Reviewers should judge objectively the quality of the research reported, give fair, frank and constructive criticism and refrain from personal criticism of the authors. Reviewers’ judgements should be explained and supported so that authors can understand the basis of the comments and judgements.
+Timeliness
+Reviewers should inform the journal if they are unable to review a paper or can only do so with some delay. Reviewers should not delay the peer review process unnecessarily, either deliberately or inadvertently.
+Citations
+Reviewers are expected to point out relevant work that has not been cited, and use citations to explain where elements of the work have been previously reported. When writing a report, reviewers should justify any literature references suggested for inclusion in the work.
+Citations should add value, and should not be unfairly biased towards an individual, group or organisation. Please note that the Editor reserves the right to challenge excessive citation suggestions, especially to the reviewer’s own work. The practice of including superfluous references, including to the reviewer’s own work, to promote and inflate citation scores is unethical. The Editor reserves the right to exclude citation suggestions from reports if these are considered to be potential acts of citation manipulation, and/or to protect reviewers’ anonymity.
+Generative AI (including ChatGPT)
+IOP Publishing does not accept or condone the use of generative AI, including large language models and AI chatbots such as ChatGPT, to write peer review reports, either fully or partially. By accepting a review invitation, a reviewer agrees to adhere to the ethical standards of IOP Publishing, including reporting any conflicts of interest, ensuring the manuscript under review remains confidential, and retaining their anonymity as a reviewer. Generative AI models are not subject experts as they lack the ability or comprehension to assume responsibility for work they have helped create and are therefore unable to adhere to the ethical standards set out by IOP Publishing. Furthermore, generative AI models do not have the legal personality to sign publishing agreements or licences. Please note that uploading any part of a submitted manuscript to a generative AI model may breach the authors’ rights to confidentiality. If a manuscript contains personally identifiable information, it may also breach data protection rights.
+Suspected author misconduct
+Reviewers should report any suspicions of misconduct to the
+journal staff
+for investigation. This includes, but is not limited to, suspicions of:
+Plagiarism
+Duplicate publication

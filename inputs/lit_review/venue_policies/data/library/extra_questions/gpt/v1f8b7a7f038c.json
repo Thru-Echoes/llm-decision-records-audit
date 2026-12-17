@@ -1,0 +1,80 @@
+{
+ "form": {
+  "version_id": "v1f8b7a7f038c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The presentations focused on the various MDPI-developed and industry tools that enable automatic ethics checks. Detecting AI-generated submissions was identified as a major challenge and Chief Editors shared their experiences and tips in identifying these manuscripts.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Unfortunately, there is an increase in unethical use of AI to manipulate or create seemingly authentic images of actual scientific data. However, this same technology could also be part of the solution to detecting fraudulent content. Following the success of a pilot study, MDPI has partnered with Proofig AI, an AI-powered automated image proofing tool that will help screen manuscripts and flag individual instances of image duplication, manipulation or plagiarism.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The Directory of Open Access Journals (DOAJ) announced upcoming changes to their guides for journals applying for inclusion. These guidelines are aligned with COPE as well as STM policies.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "The Directory of Open Access Journals (DOAJ)",
+    "COPE",
+    "STM policies"
+   ]
+  },
+  "notes": "This is an industry-update blog post, including prospective DOAJ requirements, rather than a standalone author policy. General disclosure beyond grammar or spellcheck does not identify specific outputs. Confirmation of output validation does not expressly ask authors to describe who reviewed outputs, the extent of human input, or what was retained or changed. Guidance is yes for the explicit alignment of the reported DOAJ guidelines with COPE and STM policies; the excerpt does not expressly say MDPI adopted those particular guidelines. Mentioned retractions concern image manipulation generally, not a stated consequence for violating AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.4,
+ "usage": {
+  "input": 3622,
+  "cached_input": 2270,
+  "output": 1412,
+  "reasoning": 788
+ }
+}

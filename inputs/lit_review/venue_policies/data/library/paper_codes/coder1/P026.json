@@ -1,0 +1,163 @@
+{
+ "form": {
+  "paper_key": "P026",
+  "received_date": "2024-05-23",
+  "revised_date": "",
+  "accepted_date": "2025-04-16",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The processed data and results were then synthesized and presented by the LLM."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Responses from both AirGPT and GPT-4o were evaluated based on three key indicators\u2014Quality, Speci\ufb01cation, and Accuracy\u2014along with overall satisfaction, using a 1\u20135 Likert scale."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Responses from both AirGPT and GPT-4o were evaluated based on three key indicators\u2014Quality, Speci\ufb01cation, and Accuracy\u2014along with overall satisfaction, using a 1\u20135 Likert scale."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "By integrating the LLaMA 2 architecture with a curated repository of peer-reviewed literature, AirGPT addresses key challenges related to domain expertise gaps and information accuracy in environmental analysis."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "These \ufb01ndings underscore AirGPT\u2019s ability to synthesize specialized knowledge from peer-reviewed literature, offering insights that extend beyond generic urban pollution patterns."
+  },
+  "use_other": "GPT-4o evaluates generated responses automatically; GPT is also reported as refining responses within the framework.",
+  "tools": [
+   {
+    "name": "AirGPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The results indicate that AirGPT outperformed in Speci\ufb01cation and Accuracy across most question categories."
+   },
+   {
+    "name": "LLaMA 2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "By integrating the LLaMA 2 architecture with a curated repository of peer-reviewed literature, AirGPT addresses key challenges related to domain expertise gaps and information accuracy in environmental analysis."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Responses from both AirGPT and GPT-4o were evaluated based on three key indicators\u2014Quality, Speci\ufb01cation, and Accuracy\u2014along with overall satisfaction, using a 1\u20135 Likert scale."
+   },
+   {
+    "name": "OpenAI\u2019s text embedding model",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We utilize OpenAI\u2019s text embedding model to optimize these data clusters."
+   },
+   {
+    "name": "GPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "An iterative feedback loop is employed where the generated responses r are evaluated and re\ufb01ned through GPT until they align with the user requirements."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "We utilize OpenAI\u2019s text embedding model to optimize these data clusters."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "By integrating the LLaMA 2 architecture with a curated repository of peer-reviewed literature, AirGPT addresses key challenges related to domain expertise gaps and information accuracy in environmental analysis."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "We utilize OpenAI\u2019s text embedding model to optimize these data clusters."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Based on our experiments, we standardized the similarity hyperparameter to k = 15, as it provided the optimal trade-off between response detail and relevance."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "As an environmental scientist, you are equipped with the knowledge to address a variety of environmental issues. Please review the provided context information and respond concisely to the question that follows: {context_str} Based on the above context, please address the following question with your expert insight: {query_str} Your response should be direct and succinct, avoiding unnecessary elaboration."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "An iterative feedback loop is employed where the generated responses r are evaluated and re\ufb01ned through GPT until they align with the user requirements."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "The manual evaluation phase involved human judges, including some of our co-authors specializing in atmospheric and environmental sciences, who assessed the retrieved answers. Responses from both AirGPT and GPT-4o were evaluated based on three key indicators\u2014Quality, Speci\ufb01cation, and Accuracy\u2014along with overall satisfaction, using a 1\u20135 Likert scale."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "To establish a comparative baseline, we deployed GPT-4o in its standard con\ufb01guration, which relied solely on its internal semantic processing capabilities without external knowledge augmentation."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "Methods",
+   "quote": "We utilize OpenAI\u2019s text embedding model to optimize these data clusters."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Anthropic. Long Context Prompting for Claude 2.1 https://www.anthropic.com/news/claude-2-1-prompting (2023)."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 1",
+   "quote": "Demonstration of AirGPT\u2019s reference sources in response to air pollution trends in Beijing, showcasing the model\u2019s capability to cite sources from its training data."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Results",
+   "quote": "Responses from both AirGPT and GPT-4o were evaluated based on three key indicators\u2014Quality, Speci\ufb01cation, and Accuracy\u2014along with overall satisfaction, using a 1\u20135 Likert scale."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The supplied supplement contains AirGPT prompts and outputs. An external GitHub repository provides implementation code and deployment instructions whose contents are not supplied. GPT used for iterative refinement is not explicitly identified as GPT-4o, so it is recorded separately. The embedding model has no specific model identifier. AlphaAir is described as an analytical agent with data-processing modules, not explicitly as a generative model. Literature use refers to the built system's retrieval and synthesis, not manuscript literature-review assistance. Dates within generated pollution analyses describe data, not dates of AI use. Verification is partial because human checking is described for answer outputs, but not explicitly for GPT-4o's automatic evaluation outputs. References to Gemini and Claude do not establish their use. Table 3 and the supplement differ in attribution/content of the first answer, and the main text says Prompt 2 was adopted while also reporting hallucination benefits from Prompt 1."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 3,
+ "seconds": 94.8,
+ "usage": {
+  "input": 94259,
+  "cached_input": 62770,
+  "output": 5780,
+  "reasoning": 982
+ }
+}

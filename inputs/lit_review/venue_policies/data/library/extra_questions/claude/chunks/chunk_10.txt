@@ -1,0 +1,4 @@
+[s08060] screen=records versions=1
+  before: Supplementary material
+  >>> We encourage the use of supplementary materials such as applications, images and sound clips to enhance research.
+  after: Some guidelines:

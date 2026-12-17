@@ -1,0 +1,311 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vd4929244ab6d",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript:",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "If you have used Generative AI or AI assisted technology",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      },
+      {
+       "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "used",
+       "phrase_form": "declarative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "used",
+       "phrase_form": "declarative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "used",
+       "phrase_form": "declarative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+       "operative_phrase": "reviewed and edited",
+       "phrase_form": "declarative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "as needed"
+      }
+     ]
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript:",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "If you have used Generative AI or AI assisted technology",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript:",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "If you have used Generative AI or AI assisted technology",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+       "operative_phrase": "take(s) full responsibility",
+       "phrase_form": "declarative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "yes",
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication."
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Be sure that your manuscript is in compliance with the journal-specific submission requirements. These are found in the Guide for Authors on the journal's homepage."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "Started from coder 1 and retained sentence-by-sentence coding of the introductory directive and template. The template supplies disclosure content through declarative wording; its introduction separately says to include it. Responsibility is both an author-facing instruction within that template and a page-level marker. The placeholders identify the tool/service and purpose, but do not request a version or provider. The position directly before the references is coded as other, not references_citation or an explicitly named declaration section. No particular kinds of AI use are named. The Guide for Authors referral concerns submission requirements generally, not an expressly identified AI policy. The copyright reservation concerning AI training is not an instruction about authors' use of AI."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_purpose.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "Not coded; operative_phrase is used, with phrase_form declarative.",
+    "status": "unresolved",
+    "reason": "The template states that the tool was used \u201cin order to [REASON]\u201d, following the introductory command \u201cinclude\u201d. The supplied rules require recording operative wording rather than assigning strength, and provide no strength_max scale for deciding between these values."
+   },
+   {
+    "slot": "disclose_tool_name.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "Not coded; operative_phrase is used, with phrase_form declarative.",
+    "status": "unresolved",
+    "reason": "The template identifies the requested content through \u201c[NAME TOOL / SERVICE]\u201d, while its introduction says \u201cinclude\u201d. Neither a strength_max field nor a rule mapping those words to the proposed strength values is supplied."
+   },
+   {
+    "slot": "disclose_verification.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "Not coded; operative_phrase is reviewed and edited, with phrase_form declarative.",
+    "status": "unresolved",
+    "reason": "The template says the authors \u201creviewed and edited the content as needed\u201d, and the preceding directive says to include the statement. These words are retained without assigning a strength value, as required by the coding instructions."
+   },
+   {
+    "slot": "other_instruction.addressed",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The statement authors are told to include says they \u201ctake(s) full responsibility for the content of the publication\u201d. This responsibility instruction belongs in other_instruction as well as the authors_responsible marker."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "unspecified",
+    "coder2": "",
+    "final": "unspecified",
+    "status": "coder1 correct",
+    "reason": "The responsibility sentence refers to \u201cthis tool/service\u201d without identifying writing, research, images, or another particular use. Its application is therefore unspecified rather than absent."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no",
+    "coder2": "",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The preceding scope wording, \u201cDuring the preparation of this work\u201d, refers to the work generally and names no kind of AI use. The responsibility sentence refers back to that tool use."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "unclassified",
+    "coder2": "none",
+    "final": "Not coded; operative_phrase is take(s) full responsibility, with phrase_form declarative.",
+    "status": "unresolved",
+    "reason": "The responsibility wording \u201ctake(s) full responsibility\u201d is present and is retained as a declarative operative phrase. The supplied schema does not contain strength_max, and the instructions prohibit independently judging binding strength."
+   }
+  ],
+  "notes": "No agreed substantive slots were changed. The four strength_max differences cannot be assigned strength labels under the supplied rules: strength_max is absent from the form schema, no classification scale is given, and strength is expressly reserved for later computation from operative wording. Those differences are therefore marked unresolved, while the complete final form records the source wording and grammatical forms."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 92.8,
+ "usage": {
+  "input": 7709,
+  "cached_input": 3672,
+  "output": 4509,
+  "reasoning": 1789
+ }
+}

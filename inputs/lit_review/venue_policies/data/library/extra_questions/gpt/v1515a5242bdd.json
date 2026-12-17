@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v1515a5242bdd",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must disclose how the AI tool was used and its product details, but the excerpt does not request identification of particular outputs or sections, reporting of output handling or human roles, or AI-use records. Discussion of AI risks does not require authors to discuss those risks. Advice to educators about spotting AI-generated student work is not a venue check, and university disciplinary action for plagiarism is not a named venue consequence. The linked MDPI policies are the publisher's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.1,
+ "usage": {
+  "input": 4355,
+  "cached_input": 2270,
+  "output": 415,
+  "reasoning": 90
+ }
+}

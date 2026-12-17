@@ -1,0 +1,157 @@
+{
+ "form": {
+  "version_id": "v44185b9413b8",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text.",
+      "operative_phrase": "must be clearly marked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Text generated from a large-scale language model (LLM) such as ChatGPT",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where such tools are used for purposes beyond editing the author\u2019s own text"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "We recommend that authors read the following two policies before submitting: The April 2023 ACM Policy on Authorship and use of large language models (LLMs), and the SIGCHI blog post about it. The 2021 ACM Publications policy on research involving humans .",
+      "operative_phrase": "recommend",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "before submitting"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked."
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "We recommend that authors read the following two policies before submitting: The April 2023 ACM Policy on Authorship and use of large language models (LLMs), and the SIGCHI blog post about it."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The writing exclusion is limited to editing the author\u2019s own text, not writing generally; the available category combines writing and editing. Requiring generated text to be clearly marked is coded as disclosure of use, without inferring a separate request to list affected sections or a named disclosure location. ChatGPT is an example, not a requested tool-name disclosure or a definition of AI. The investigation and desk-rejection sentence is recorded as a consequence rather than a separate author instruction. The recommendation to read external policies is included, but their contents are not inferred."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 29.4,
+ "usage": {
+  "input": 3514,
+  "cached_input": 3511,
+  "output": 1596,
+  "reasoning": 417
+ }
+}

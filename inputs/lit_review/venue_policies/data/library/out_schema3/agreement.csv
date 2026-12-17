@@ -1,0 +1,43 @@
+kind,comparison,family,n,agree,percent
+policy,coder1 vs coder2,addressed,944,930,98.5
+policy,coder1 vs coder2,markers,531,524,98.7
+policy,coder1 vs coder2,places,59,52,88.1
+policy,coder1 vs coder2,strength,944,928,98.3
+policy,coder1 vs coder2,text found,59,58,98.3
+policy,coder1 vs coder2,uses,1888,1850,98.0
+policy,coder1 vs coder2,ALL,4425,4342,98.1
+policy,coder1 vs final,addressed,944,940,99.6
+policy,coder1 vs final,markers,531,526,99.1
+policy,coder1 vs final,places,59,56,94.9
+policy,coder1 vs final,strength,944,939,99.5
+policy,coder1 vs final,text found,59,59,100.0
+policy,coder1 vs final,uses,1888,1875,99.3
+policy,coder1 vs final,ALL,4425,4395,99.3
+policy,coder2 vs final,addressed,944,934,98.9
+policy,coder2 vs final,markers,531,529,99.6
+policy,coder2 vs final,places,59,54,91.5
+policy,coder2 vs final,strength,944,933,98.8
+policy,coder2 vs final,text found,59,58,98.3
+policy,coder2 vs final,uses,1888,1863,98.7
+policy,coder2 vs final,ALL,4425,4371,98.8
+paper,coder1 vs coder2,dates,92,91,98.9
+paper,coder1 vs coder2,locations,138,134,97.1
+paper,coder1 vs coder2,other,69,66,95.7
+paper,coder1 vs coder2,reporting items,207,201,97.1
+paper,coder1 vs coder2,tools,23,17,73.9
+paper,coder1 vs coder2,uses,207,202,97.6
+paper,coder1 vs coder2,ALL,736,711,96.6
+paper,coder1 vs final,dates,92,91,98.9
+paper,coder1 vs final,locations,138,136,98.6
+paper,coder1 vs final,other,69,69,100.0
+paper,coder1 vs final,reporting items,207,204,98.6
+paper,coder1 vs final,tools,23,20,87.0
+paper,coder1 vs final,uses,207,206,99.5
+paper,coder1 vs final,ALL,736,726,98.6
+paper,coder2 vs final,dates,92,92,100.0
+paper,coder2 vs final,locations,138,136,98.6
+paper,coder2 vs final,other,69,66,95.7
+paper,coder2 vs final,reporting items,207,202,97.6
+paper,coder2 vs final,tools,23,20,87.0
+paper,coder2 vs final,uses,207,203,98.1
+paper,coder2 vs final,ALL,736,719,97.7

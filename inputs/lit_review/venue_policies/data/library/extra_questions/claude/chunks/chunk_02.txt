@@ -1,0 +1,519 @@
+[s01075] screen=venue_checks versions=6
+  before: RELX Responsible AI Principles
+  >>> , such as those used during the screening process to conduct completeness and plagiarism checks and identify suitable reviewers.
+  after: These in-house or licensed technologies respect author confidentiality.
+
+[s01078] screen=human_role versions=5
+  before: However, these tools must never be used as a substitute for human critical thinking, expertise and evaluation.
+  >>> AI Tools should always be applied with human oversight and control.
+  after: Ultimately, authors are responsible and accountable for the contents of their work.
+
+[s01085] screen=fate_of_outputs versions=19
+  before: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].
+  >>> After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+  after: Can authors use AI-assisted tools to create or alter images that they publish in their work?
+
+[s01091] screen=venue_checks versions=2
+  before: Increasingly, these tools, including AI agents and deep research tools, are helping researchers to synthesize complex literature, provide an overview of a field or research question, identify research gaps, generate ideas and provide tailored support for tasks such as content organization and improv
+  >>> Authors preparing a manuscript for an Elsevier journal can use AI Tools to support them.
+  after: However, these tools must never be used as a substitute for human critical thinking, expertise and evaluation.
+
+[s01092] screen=which_outputs,consequence,venue_checks versions=13
+  before: This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.
+  >>> Authors should adhere to the AI software’s specific usage policies and ensure correct content attribution.
+  after: Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.
+
+[s01093] screen=limitations versions=2
+  before: Authors should check for factual errors and for any potential bias.
+  >>> Authors should also check the terms and conditions of any AI Tool they wish to use to ensure that, they only grant to the AI Tool the right to use their materials to provide the service to them and that they do not grant to the AI Tool any other rights to the materials that they input into the AI Tool (including without limitation the right to train the AI Tool on those materials).
+  after: They must also ensure that the AI Tool does not impose constraints on the use of outputs from the AI Tool in a way that could restrict the subsequent publication of the relevant article.
+
+[s01094] screen=limitations versions=5
+  before: Images that duplicate or refer to existing copyrighted images, real people, or others’ identifiable products or brands must not be generated, nor any likeness of an individual’s voice.
+  >>> Authors should check for factual errors and for any potential bias.
+  after: Authors should also check the terms and conditions of any AI Tool they wish to use to ensure that, they only grant to the AI Tool the right to use their materials to provide the service to them and that they do not grant to the AI Tool any other rights to the materials that they input into the AI To
+
+[s01096] screen=which_outputs,human_role versions=5
+  before: Authors should disclose the use of AI Tools for manuscript preparation in a separate AI declaration statement in their manuscript upon submission and a statement will appear in the published work.
+  >>> Authors should document their use of AI, including the name of the AI Tool used, the purpose of the use, and the extent of their oversight.
+  after: Declaring the use of AI Tools supports transparency and trust between authors, readers, reviewers, editors and contributors and facilitates compliance with the terms of use of the relevant AI Tool.
+
+[s01103] screen=consequence versions=5
+  before: This includes accountability for:
+  >>> Carefully reviewing and verifying the accuracy, comprehensiveness, and impartiality of all AI-generated output (including checking the sources, as AI-generated references can be incorrect or fabricated).
+  after: Editing and adapting all material thoroughly to ensure the manuscript represents the author’s authentic and original contribution and reflects their own analysis, interpretation, insights and ideas.
+
+[s01107] screen=which_outputs versions=2
+  before: Does Elsevier allow the use of AI and AI-assisted technologies (“AI Tools”) tools, including AI agents and deep research, in the peer review and editorial decision-making process?
+  >>> Currently, Elsevier does not permit or enable the use of AI technologies in the peer review process, nor do we allow AI Tools to make editorial decisions.
+  after: Human oversight remains at the core of our decision-making, and editors are ultimately responsible for all editorial outcomes.
+
+[s01110] screen=which_outputs versions=2
+  before: Researchers should carefully check all AI-generated output for factual accuracy, comprehensiveness, and impartiality, and verify all sources.
+  >>> Does Elsevier allow the use of AI and AI-assisted technologies (“AI Tools”) tools, including AI agents and deep research, in the peer review and editorial decision-making process?
+  after: Currently, Elsevier does not permit or enable the use of AI technologies in the peer review process, nor do we allow AI Tools to make editorial decisions.
+
+[s01114] screen=consequence versions=10
+  before: Authorship implies responsibilities and tasks that can only be attributed to and performed by humans.
+  >>> Each (co-) author is accountable for ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved and authorship requires the ability to approve the final version of the work and agree to its submission.
+  after: Authors are also responsible for ensuring that the work is original and has not been previously published, that the stated authors qualify for authorship, and the work does not infringe third party rights, and should familiarize themselves with Elsevier’s
+
+[s01117] screen=consequence versions=6
+  before: A submitted manuscript must be treated as a confidential document.
+  >>> Editors should not upload a submitted manuscript or any part of it into a generative AI tool as this may violate the authors’ confidentiality and proprietary rights and, where the paper contains personally identifiable information, may breach data privacy rights.
+  after: This confidentiality requirement extends to all communication about the manuscript including any notification or decision letters as they may contain confidential information about the manuscript and/or the authors.
+
+[s01121] screen=venue_checks versions=5
+  before: These policies aim to provide greater transparency and guidance to authors, reviewers, editors, readers and contributors.
+  >>> Elsevier will continue to monitor developments in this area and will adjust or refine policies as appropriate.
+  after: For authors
+
+[s01122] screen=venue_checks versions=13
+  before: Authors are also responsible for ensuring that the work is original, that the stated authors qualify for authorship, and the work does not infringe third party rights.
+  >>> Elsevier will monitor developments around generative AI and AI-assisted technologies and will adjust or refine this policy should it be appropriate.
+  after: Does this policy cover tools that are used to check grammar and spelling, and reference managers that enable authors to collect and organize references to scholarly articles?
+
+[s01125] screen=human_role versions=2
+  before: The reviewer is responsible and accountable for the content of the review report.
+  >>> Elsevier’s AI author policy states that authors are allowed to use generative AI and AI-assisted technologies in the manuscript preparation process before submission, but only with appropriate oversight and disclosure, as per our instructions in Elsevier’s
+  after: Guide for Authors
+
+[s01134] screen=which_outputs,limitations,consequence versions=6
+  before: Managing the editorial evaluation of a scientific manuscript implies responsibilities that can only be attributed to humans.
+  >>> Generative AI or AI-assisted technologies should not be used by editors to assist in the evaluation or decision-making process of a manuscript as the critical thinking and original assessment needed for this work is outside of the scope of this technology and there is a risk that the technology will generate incorrect, incomplete or biased conclusions about the manuscript.
+  after: The editor is responsible and accountable for the editorial process, the final decision and the communication thereof to the authors.
+
+[s01135] screen=limitations,consequence versions=6
+  before: Reviewing a scientific manuscript implies responsibilities that can only be attributed to humans.
+  >>> Generative AI or AI-assisted technologies should not be used by reviewers to assist in the scientific review of a paper as the critical thinking and original assessment needed for peer review is outside of the scope of this technology and there is a risk that the technology will generate incorrect, incomplete or biased conclusions about the manuscript.
+  after: The reviewer is responsible and accountable for the content of the review report.
+
+[s01142] screen=venue_checks versions=2
+  before: Human oversight remains at the core of our decision-making, and editors are ultimately responsible for all editorial outcomes.
+  >>> However, we are actively exploring how AI can support our in-house editors in tasks such as manuscript screening.
+  after: We remain open to the potential benefits that AI technology may offer in enhancing the peer review process in the future.
+
+[s01143] screen=which_outputs,human_role versions=2
+  before: Currently, Elsevier does not permit or enable the use of AI technologies in the peer review process, nor do we allow AI Tools to make editorial decisions.
+  >>> Human oversight remains at the core of our decision-making, and editors are ultimately responsible for all editorial outcomes.
+  after: However, we are actively exploring how AI can support our in-house editors in tasks such as manuscript screening.
+
+[s01144] screen=consequence versions=6
+  before: Editors can find such disclosure at the bottom of the paper in a separate section before the list of references.
+  >>> If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.
+  after: Please note that Elsevier owns identity protected AI-assisted technologies which conform to the
+
+[s01146] screen=fate_of_outputs versions=6
+  before: The only exception is if the use of AI or AI-assisted tools in the creation or alteration of images is part of the research design or research methods.
+  >>> If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.
+  after: How does Elsevier handle copyright if the authors credit an AI or AI-assisted tool in their article?
+
+[s01149] screen=venue_checks versions=13
+  before: Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original.
+  >>> Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.
+  after: The only exception is if the use of AI or AI-assisted tools is part of the research design or research methods (such as in AI-assisted imaging approaches to generate or interpret the underlying research data, for example in the field of biomedical imaging).
+
+[s01150] screen=which_outputs versions=5
+  before: Particular care should be taken with any personally identifiable data.
+  >>> Images that duplicate or refer to existing copyrighted images, real people, or others’ identifiable products or brands must not be generated, nor any likeness of an individual’s voice.
+  after: Authors should check for factual errors and for any potential bias.
+
+[s01151] screen=human_role versions=2
+  before: We remain open to the potential benefits that AI technology may offer in enhancing the peer review process in the future.
+  >>> Importantly, we believe that technology should serve as an aid to reviewers and editors, never as a substitute for human expertise and oversight.
+  after: Our commitment is to ensure that editorial integrity and quality are maintained through responsible use of emerging technologies.
+
+[s01155] screen=which_outputs versions=6
+  before: Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section.
+  >>> In which section of the manuscript should authors disclose the use of AI-assisted technologies, and where will this statement appear in the article if it is accepted for publication?
+  after: We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript, immediately above the references, entitled ‘Declaration of Generative AI and AI-assisted technologies in the writing process’.
+
+[s01157] screen=consequence versions=6
+  before: Can authors use AI-assisted tools to create or alter images that they publish in their work?
+  >>> It is not acceptable to enhance, obscure, move, remove, or introduce a specific feature within an image.
+  after: Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original.
+
+[s01166] screen=which_outputs versions=2
+  before: .
+  >>> Our AI tools serve as a valuable support mechanism which empowers our experts to make informed decisions.
+  after: *Please note that the range of AI use varies depending on the journal.
+
+[s01169] screen=limitations versions=6
+  before: These in-house or licensed technologies respect author confidentiality.
+  >>> Our programs are subject to rigorous evaluation of bias and are compliant with data privacy and data security requirements.
+  after: Elsevier embraces new AI-driven technologies that support reviewers and editors in the editorial process, and we continue to develop and adopt in-house or licensed technologies that respect authors’, reviewers’ and editors’ confidentiality and data privacy rights.
+
+[s01182] screen=consequence versions=6
+  before: When a researcher is invited to review another researcher’s paper, the manuscript must be treated as a confidential document.
+  >>> Reviewers should not upload a submitted manuscript or any part of it into a generative AI tool as this may violate the authors’ confidentiality and proprietary rights and, where the paper contains personally identifiable information, may breach data privacy rights.
+  after: This confidentiality requirement extends to the peer review report, as it may contain confidential information about the manuscript and/or the authors.
+
+[s01188] screen=which_outputs versions=6
+  before: Generative AI or AI-assisted technologies should not be used by editors to assist in the evaluation or decision-making process of a manuscript as the critical thinking and original assessment needed for this work is outside of the scope of this technology and there is a risk that the technology will
+  >>> The editor is responsible and accountable for the editorial process, the final decision and the communication thereof to the authors.
+  after: Elsevier’s AI author policy
+
+[s01191] screen=records versions=6
+  before: Authors who use AI or AI-assisted tools during the manuscript writing process are asked to disclose their use in a separate section of the manuscript.
+  >>> The publishing agreement process works as usual, with the author transferring copyright to Elsevier or the society partner for subscription articles, and retaining copyright, granting a license to Elsevier and selecting an end user Creative Commons license for open access articles.
+  after: Can you use output from AI agents or deep research directly as the text of your manuscript?
+
+[s01197] screen=consequence versions=7
+  before: The use of generative AI or AI-assisted tools in the production of artwork such as for graphical abstracts is not permitted.
+  >>> The use of generative AI in the production of cover art may in some cases be allowed, if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution.
+  after: View Elsevier’s generative AI author policies for books
+
+[s01204] screen=which_outputs versions=7
+  before: Editors should not upload a submitted manuscript or any part of it into a generative AI tool as this may violate the authors’ confidentiality and proprietary rights and, where the paper contains personally identifiable information, may breach data privacy rights.
+  >>> This confidentiality requirement extends to all communication about the manuscript including any notification or decision letters as they may contain confidential information about the manuscript and/or the authors.
+  after: For this reason, editors should not upload their letters into an AI tool, even if it is just for the purpose of improving language and readability.
+
+[s01207] screen=consequence versions=13
+  before: We do not permit the use of Generative AI or AI-assisted tools to create or alter images in submitted manuscripts.
+  >>> This may include enhancing, obscuring, moving, removing, or introducing a specific feature within an image or figure.
+  after: Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original.
+
+[s01209] screen=which_outputs versions=6
+  before: These tools can be used by authors without disclosure.
+  >>> This policy is specific to AI and AI-assisted tools, such as Large Language Models, which can generate output that may be used to create a scientific work.
+  after: Does this policy refer to AI and AI-assisted tools that are used in the research process, for example to process data?
+
+[s01210] screen=fate_of_outputs versions=7
+  before: If this is done, such use must be described in a reproducible manner in the methods section.
+  >>> This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.
+  after: Authors should adhere to the AI software’s specific usage policies and ensure correct content attribution.
+
+[s01228] screen=which_outputs,human_role versions=2
+  before: We are committed to
+  >>> ensuring that human oversight remains at the core of decision-making
+  after: .
+
+[s01232] screen=human_role versions=2
+  before: Elsevier’s AI author policy
+  >>> states that authors are allowed to use generative AI and AI-assisted technologies in the manuscript preparation process before submission, but only with appropriate oversight and disclosure, as per our instructions in Elsevier’s
+  after: Guide for Authors
+
+[s01236] screen=which_outputs versions=3
+  before: (2)
+  >>> ), as well as ChatGPT’s preset rules to avoid responding to user-induced conspiracy theories, the extent to which it can filter out harmful information from the corpus employed for training remains unclear.
+  after: Opportunity Cost of Relying on ChatGPT
+
+[s01237] screen=consequence versions=3
+  before: example S3
+  >>> ), it incorrectly provided the chemical formula for PFOA when asked about the chemical structure of PFAS (
+  after: example S6
+
+[s01246] screen=limitations versions=3
+  before: Perhaps one of the most significant concerns is that it provides made-up references or sources of specific text, such as fabricated DOI or URL links.
+  >>> Additionally, ChatGPT’s training data extend to only 2021, and as it generates responses without access to the Internet, its limitations are magnified in areas where data are limited, such as the academic literature.
+  after: As a result, ChatGPT often fails to provide state-of-the-art information in science and engineering.
+
+[s01251] screen=limitations versions=3
+  before: ).
+  >>> Another valuable feature is that it can assist in adjusting and reducing writing content to meet word limitation requirements.
+  after: Sequential Information Retrieval
+
+[s01254] screen=consequence versions=3
+  before: Additionally, ChatGPT’s training data extend to only 2021, and as it generates responses without access to the Internet, its limitations are magnified in areas where data are limited, such as the academic literature.
+  >>> As a result, ChatGPT often fails to provide state-of-the-art information in science and engineering.
+  after: We illustrated the aforementioned issues through an example in which we posed a series of questions about PFAS to ChatGPT.
+
+[s01257] screen=which_outputs versions=3
+  before: raising doubts about relying on AI to solve environmental issues.
+  >>> As an added level of complexity, AI cannot be held accountable for their decisions, at least not yet.
+  after: Therefore, caution must be exercised when inviting AI into decision-making processes, especially for environmental problems that are closely tied to public welfare.
+
+[s01259] screen=limitations versions=3
+  before: Any use of AI tools for text or image generation should be disclosed in the manuscript.
+  >>> As newer LLMs (like GPT-4) are introduced, they will become more reliable and capable of handling more complex tasks, which could alleviate some of the current issues.
+  after: However, our approach to using ChatGPT and other AI tools should remain consistent.
+
+[s01263] screen=records versions=3
+  before: We asked ChatGPT to play different roles (e.g., presenter, family member, researcher, and professor) and offer different formats or styles of text (e.g., bullet points, short conversation, seminar speech, and reading material with mark-down style).
+  >>> By varying the prompts, we were able to obtain a range of responses that were tailored to different audiences and purposes.
+  after: This approach enables the generation of high-quality responses that are both informative and engaging, making it a valuable tool for tasks such as content creation and knowledge sharing.
+
+[s01266] screen=human_role,records versions=3
+  before: (2)
+  >>> ChatGPT is a fine-tuned application based on the GPT-3.5 engine at its initial release that uses supervised fine-tuning modeling (learning based on labeled prompt data), reward model construction (ranking the model responses), and proximal policy optimization (a class of reinforcement learning to optimize the reward policy).
+  after: Two techniques used in ChatGPT are in-context learning and prompt engineering.
+
+[s01267] screen=consequence versions=3
+  before: (3,4)
+  >>> ChatGPT successfully explained all concepts correctly on a general level (
+  after: example S3
+
+[s01278] screen=records versions=3
+  before: Jump To
+  >>> Engineering Prompts to Obtain High-Quality Responses
+  after: We can and should improve the quality of responses from ChatGPT by using prompt engineering to design better questions.
+
+[s01280] screen=which_outputs versions=3
+  before: Lack of Accountability in Decision Making
+  >>> Environmental research involves a multitude of decision-making processes.
+  after: Despite the constant updates and improvements made to ChatGPT, it is nearly impossible to completely eliminate false or fake information.
+
+[s01286] screen=which_outputs,records versions=3
+  before: Moreover, ChatGPT can be used to translate text with more customized requests, and it can be utilized to summarize critical information from lengthy material.
+  >>> For example, by asking ChatGPT to identify key points, synopses, and main themes of a lengthy text, researchers can save time and gain a good understanding of all of the material to facilitate better comprehension (
+  after: example S1
+
+[s01302] screen=limitations versions=3
+  before: Moreover, the decision-making process still heavily relies on human wisdom and judgment, and the involvement of AI remains controversial.
+  >>> In fact, researchers have discovered that ChatGPT generates responses with social bias,
+  after: (7)
+
+[s01304] screen=records versions=3
+  before: Typical guides include role-play, text format, style or tone, word limit, and other personalized requirements.
+  >>> In this example, we asked ChatGPT to explain “anaerobic digestion” with different engineered prompts (
+  after: example S9
+
+[s01309] screen=which_outputs versions=3
+  before: As a result, researchers are advised to exercise caution when relying on information from ChatGPT and to always fact-check responses.
+  >>> Lack of Accountability in Decision Making
+  after: Environmental research involves a multitude of decision-making processes.
+
+[s01314] screen=which_outputs versions=3
+  before: Despite the constant updates and improvements made to ChatGPT, it is nearly impossible to completely eliminate false or fake information.
+  >>> Moreover, the decision-making process still heavily relies on human wisdom and judgment, and the involvement of AI remains controversial.
+  after: In fact, researchers have discovered that ChatGPT generates responses with social bias,
+
+[s01316] screen=records versions=3
+  before: ).
+  >>> One great feature of LLMs (compared to Google or Baidu) is that they can “memorize” previous conversations (≲3000 words for ChatGPT),
+  after: (5)
+
+[s01321] screen=which_outputs versions=3
+  before: The working mechanisms of a LLM determine that it could generate false or fabricated information.
+  >>> Perhaps one of the most significant concerns is that it provides made-up references or sources of specific text, such as fabricated DOI or URL links.
+  after: Additionally, ChatGPT’s training data extend to only 2021, and as it generates responses without access to the Internet, its limitations are magnified in areas where data are limited, such as the academic literature.
+
+[s01323] screen=records versions=3
+  before: While ChatGPT can respond to a question with no additional hints (zero-shot prompts), its response quality improves by providing additional examples before asking questions (few-shot prompts).
+  >>> Prompt engineering involves designing model inputs, such as questions and statements, to obtain better outputs (i.e., responses).
+  after: The popularity of ChatGPT stems from its rapid, informative, and seemingly “intelligent” responses to any questions.
+
+[s01340] screen=records versions=3
+  before: Google Scholar
+  >>> There is no corresponding record for this reference.
+  after: 5
+
+[s01342] screen=which_outputs versions=3
+  before: As an added level of complexity, AI cannot be held accountable for their decisions, at least not yet.
+  >>> Therefore, caution must be exercised when inviting AI into decision-making processes, especially for environmental problems that are closely tied to public welfare.
+  after: Another area of concern in LLM pertains to the training materials used.
+
+[s01348] screen=consequence versions=3
+  before: For example, if a trainee relies on the tool to generate programming code, the person may miss learning opportunities and failed to gain skills of their own.
+  >>> This issue is reflected in many schools’ policies that ban or restrict the use of ChatGPT in learning settings.
+  after: (9,10)
+
+[s01351] screen=which_outputs versions=3
+  before: (9,10)
+  >>> To what extent ChatGPT should be involved in various tasks is at one’s own discretion, but we recommend using it as an assistant rather than a substitute.
+  after: Advanced Uses of ChatGPT
+
+[s01352] screen=consequence versions=3
+  before: 9
+  >>> Top French university bans use of ChatGPT to prevent plagiarism
+  after: .
+
+[s01354] screen=records versions=3
+  before: ChatGPT is a fine-tuned application based on the GPT-3.5 engine at its initial release that uses supervised fine-tuning modeling (learning based on labeled prompt data), reward model construction (ranking the model responses), and proximal policy optimization (a class of reinforcement learning to op
+  >>> Two techniques used in ChatGPT are in-context learning and prompt engineering.
+  after: In-context learning enables the agent to learn and adapt in real time, making it more versatile and capable of handling a wider range of situations.
+
+[s01355] screen=human_role versions=3
+  before: We can and should improve the quality of responses from ChatGPT by using prompt engineering to design better questions.
+  >>> Typical guides include role-play, text format, style or tone, word limit, and other personalized requirements.
+  after: In this example, we asked ChatGPT to explain “anaerobic digestion” with different engineered prompts (
+
+[s01357] screen=consequence versions=3
+  before: 10
+  >>> University of Hong Kong issues interim ban
+  after: on ChatGPT, AI-based tools
+
+[s01358] screen=records versions=3
+  before: ).
+  >>> We asked ChatGPT to play different roles (e.g., presenter, family member, researcher, and professor) and offer different formats or styles of text (e.g., bullet points, short conversation, seminar speech, and reading material with mark-down style).
+  after: By varying the prompts, we were able to obtain a range of responses that were tailored to different audiences and purposes.
+
+[s01359] screen=records versions=3
+  before: Engineering Prompts to Obtain High-Quality Responses
+  >>> We can and should improve the quality of responses from ChatGPT by using prompt engineering to design better questions.
+  after: Typical guides include role-play, text format, style or tone, word limit, and other personalized requirements.
+
+[s01362] screen=limitations versions=3
+  before: There is no doubt that ChatGPT will transform the world and make research and other work more automated or streamlined.
+  >>> We should embrace and take advantage of such changes to advance our missions, but we should also exercise caution to avoid pitfalls and recognize the limitations.
+  after: It is worth noting that many publishers, including the American Chemical Society, have explicitly stated that AI tools like ChatGPT do not qualify for authorship.
+
+[s01367] screen=consequence versions=3
+  before: As a large language model (LLM), ChatGPT is good at basic information retrieval and concept explanation.
+  >>> When a concept is well-defined and appears in multiple sources during data collection, ChatGPT has a higher probability of explaining it correctly.
+  after: This makes it particularly valuable for junior researchers who need help understanding complex concepts, such as terminologies, methods, and policies.
+
+[s01371] screen=records versions=3
+  before: In-context learning enables the agent to learn and adapt in real time, making it more versatile and capable of handling a wider range of situations.
+  >>> While ChatGPT can respond to a question with no additional hints (zero-shot prompts), its response quality improves by providing additional examples before asking questions (few-shot prompts).
+  after: Prompt engineering involves designing model inputs, such as questions and statements, to obtain better outputs (i.e., responses).
+
+[s01382] screen=consequence versions=3
+  before: .
+  >>> https://news.cgtn.com/news/2023-02-19/University-of-Hong-Kong-issues-interim-ban-on-ChatGPT-AI-based-tools-1hxWzqgcMxy/index.html
+  after: .
+
+[s01393] screen=records versions=5
+  before: Moreover, AI editors lack the subject expertise and critical judgment that human editors provide, which is essential for maintaining the accuracy of academic research.
+  >>> Additionally, the time saved by using AI is often offset by the need to go back over and check the changes are accurate.
+  after: At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI’s publication ethics policies.
+
+[s01394] screen=which_outputs,guidance versions=5
+  before: This can greatly improve the readability of a paper and ensure authors’ arguments are expressed clearly.
+  >>> Also, it can suggest ways to formalise the language of a paper, ensuring that an author’s word choice and expression are in line with academic standards.
+  after: By identifying and replacing informal or vague words and expressions, AI editors can ensure your prose is objective and academic.
+
+[s01396] screen=consequence versions=5
+  before: Chatbots like ChatGPT are trained on vast quantities of data and have thus learned the rules and norms of English grammar.
+  >>> Any glaring errors that do not follow these rules will be found and corrected by such technology, which is a huge advantage to multilingual authors whose first language isn’t English.
+  after: Improving writing style
+
+[s01399] screen=limitations versions=5
+  before: Additionally, the time saved by using AI is often offset by the need to go back over and check the changes are accurate.
+  >>> At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI’s publication ethics policies.
+  after: Read more
+
+[s01401] screen=which_outputs versions=5
+  before: Also, it can suggest ways to formalise the language of a paper, ensuring that an author’s word choice and expression are in line with academic standards.
+  >>> By identifying and replacing informal or vague words and expressions, AI editors can ensure your prose is objective and academic.
+  after: What are the limitations of using AI editors to edit your paper?
+
+[s01406] screen=limitations versions=5
+  before: They are also much better able to explain their choices to the author, so any misunderstandings can be cleared up.
+  >>> Consistency and reliability
+  after: Whilst it’s true that AI editors can be helpful with regard to assessing grammar and writing style, there are many instances in which they are unreliable.
+
+[s01410] screen=fate_of_outputs,limitations,venue_checks versions=5
+  before: However, attitudes and restrictions have since relaxed, and many now agree that AI can be used to assist researchers during many parts of the research process.
+  >>> Here, we’ll look at how AI can be used to aid authors in the editing process, as well as the limitations of this technology.
+  after: Which parts of the editing process are AI editors ideal for?
+
+[s01413] screen=consequence versions=5
+  before: This can cause great problems for multilingual authors, whose word choice, sentence structure, etc., may not be fully accurate.
+  >>> If, for example, they use a word incorrectly, or sentence components are ordered in an uncommon way, then AI is not capable of deducing the author’s meaning to make a sophisticated change in the same way an experienced human editor can.
+  after: This is another major problem for multilingual authors, who may not notice the change in meaning.
+
+[s01420] screen=which_outputs versions=5
+  before: This is particularly problematic for multilingual authors who may be less able to spot errors and unnecessary changes, risking changes that distort meaning or compromise the author’s voice.
+  >>> Moreover, AI editors lack the subject expertise and critical judgment that human editors provide, which is essential for maintaining the accuracy of academic research.
+  after: Additionally, the time saved by using AI is often offset by the need to go back over and check the changes are accurate.
+
+[s01426] screen=fate_of_outputs versions=5
+  before: Improving writing style
+  >>> Similarly, because of the amount of data they’re trained on, AI editors can also make relatively sophisticated suggestions to improve clarity, conciseness, and sentence structure.
+  after: This can greatly improve the readability of a paper and ensure authors’ arguments are expressed clearly.
+
+[s01432] screen=which_outputs versions=5
+  before: This detracts heavily from the author’s voice—professional academic editors are trained to be judicious in the choices they make, not to indiscriminately change words and phrases.
+  >>> They are also much better able to explain their choices to the author, so any misunderstandings can be cleared up.
+  after: Consistency and reliability
+
+[s01435] screen=consequence versions=5
+  before: Artificial intelligence editors are adept at picking up on simple grammatical mistakes and fixing them appropriately.
+  >>> They will identify any major mistakes like subject–verb errors, comma splices, incorrect punctuation, etc.
+  after: Chatbots like ChatGPT are trained on vast quantities of data and have thus learned the rules and norms of English grammar.
+
+[s01436] screen=which_outputs versions=5
+  before: This means that it is making changes without an understanding of the context; it calculates probability and makes its suggestions based on likelihood.
+  >>> This can cause great problems for multilingual authors, whose word choice, sentence structure, etc., may not be fully accurate.
+  after: If, for example, they use a word incorrectly, or sentence components are ordered in an uncommon way, then AI is not capable of deducing the author’s meaning to make a sophisticated change in the same way an experienced human editor can.
+
+[s01439] screen=which_outputs versions=3
+  before: This leads to a vast number of redundant changes (for example, changing words that are already correctly used to synonyms that do not enhance the text).
+  >>> This detracts heavily from the author’s voice—professional academic editors are trained to be judicious in the choices they make, not to indiscriminately change words and phrases.
+  after: They are also much better able to explain their choices to the author, so any misunderstandings can be cleared up.
+
+[s01443] screen=consequence versions=5
+  before: Additionally, it appears that many AI editors always, or at least most of the time, make a change to a sentence it’s provided.
+  >>> This leads to a vast number of redundant changes (for example, changing words that are already correctly used to synonyms that do not enhance the text).
+  after: This detracts heavily from the author’s voice—professional academic editors are trained to be judicious in the choices they make, not to indiscriminately change words and phrases.
+
+[s01447] screen=limitations versions=5
+  before: This is unlike human academic editors, who are specialised in the author’s field and can provide expert feedback and make changes based upon their experience.
+  >>> Through their reliable, intelligent input, the integrity of the research is not compromised.
+  after: Should I use an AI editor?
+
+[s01451] screen=limitations versions=5
+  before: By identifying and replacing informal or vague words and expressions, AI editors can ensure your prose is objective and academic.
+  >>> What are the limitations of using AI editors to edit your paper?
+  after: Though there is clear value and uses for AI in the editing process, there are many things authors need to be wary of.
+
+[s01452] screen=which_outputs versions=5
+  before: Here, we’ll look at how AI can be used to aid authors in the editing process, as well as the limitations of this technology.
+  >>> Which parts of the editing process are AI editors ideal for?
+  after: There are a couple of areas in which it can be beneficial to use AI to edit your paper.
+
+[s01454] screen=limitations versions=5
+  before: Consistency and reliability
+  >>> Whilst it’s true that AI editors can be helpful with regard to assessing grammar and writing style, there are many instances in which they are unreliable.
+  after: Because changes are made at the sentence level, many chatbots have been shown to repeat information such as acronyms and definitions.
+
+[s01472] screen=fate_of_outputs,human_role,limitations,consequence versions=4
+  before: Where authors use generative artificial intelligence (AI) and AI-assisted technologies in the writing process, authors should only use these technologies to improve readability and language.
+  >>> Applying the technology should be done with human oversight and control, and authors should carefully review and edit the result, as AI can generate authoritative-sounding output that can be incorrect, incomplete or biased.
+  after: AI and AI-assisted technologies should not be listed as an author or co-author, or be cited as an author.
+
+[s01543] screen=which_outputs versions=2
+  before: Responsibility of Editors
+  >>> Editors in Pensoft’s journals carry the main responsibility for the scientific quality of the published papers and base their decisions solely on the papers' importance, originality, clarity and relevance to publication's scope.
+  after: The Subject Editor takes the final decision on a manuscript’s acceptance or rejection and his/her name is listed as "Academic Editor" in the header of each article.
+
+[s01544] screen=which_outputs versions=2
+  before: Editors must not upload unpublished manuscripts to generative AI tools.
+  >>> Editors must not upload any confidential correspondence - including editorial decision letters and review reports - to generative AI tools.
+  after: Editors must not use AI for editorial evaluation and decision making.
+
+[s01546] screen=which_outputs versions=2
+  before: Editors must not upload any confidential correspondence - including editorial decision letters and review reports - to generative AI tools.
+  >>> Editors must not use AI for editorial evaluation and decision making.
+  after: Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.
+
+[s01553] screen=consequence versions=2
+  before: Editors should act if they suspect misconduct and make all reasonable attempts to obtain a resolution to the problem.
+  >>> Editors should not reject papers based on suspicions, they should have proof of misconduct.
+  after: Editors should not allow any conflicts of interest between Authors, Reviewers and Board Members.
+
+[s01558] screen=consequence,guidance versions=2
+  before: Artificial Intelligence (AI) use
+  >>> In line with COPE’s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.
+  after: AI tools cannot assert the presence or absence of conflicts of interest, nor can they manage copyright or license agreements.
+
+[s01573] screen=which_outputs versions=2
+  before: Reviewers must not upload unpublished manuscripts to generative AI tools.
+  >>> Reviewers must not upload any confidential correspondence - including editorial decision letters and review reports - to generative AI tools.
+  after: Reviewers must not use AI tools to create review content.
+
+[s01593] screen=which_outputs versions=2
+  before: Pensoft and ARPHA require editors and reviewers to take full responsibility for their assessment.
+  >>> They must not use AI to evaluate and suggest/make decisions.
+  after: Submission, peer review and editorial process
+
+[s01610] screen=guidance versions=2
+  before: International Association of Scientific, Technical & Medical Publishers
+  >>> (STM) released a white paper that includes ethical and practical guidelines for the use of GenAI.
+  after: According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.
+
+[s01611] screen=guidance versions=2
+  before: (STM) released a white paper that includes ethical and practical guidelines for the use of GenAI.
+  >>> According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.
+  after: Learn more about how to use AI tools for editing your paper in our article
+
+[s01617] screen=consequence,guidance versions=2
+  before: stressing the need for transparent reporting on the use of GenAI tools.
+  >>> Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI.
+  after: This is largely because GenAI tools can introduce ethical issues into papers,
+
+[s01618] screen=consequence,guidance versions=2
+  before: Creating, altering or manipulating original data using GenAI tools is not permitted.
+  >>> COPE has also published a
+  after: position statement

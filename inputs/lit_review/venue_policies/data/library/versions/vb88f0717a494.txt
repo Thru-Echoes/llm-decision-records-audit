@@ -1,0 +1,46 @@
+Publishing tips, direct to your inbox
+Expert tips and guidance on getting published and maximizing the impact of your research. Register now for monthly insights direct to your inbox.
+Sign up to Research Insights today
+Similarity check service
+Avoid accidental plagiarism by checking you have properly cited all references in your manuscript.
+Get your report in 2 days
+Inappropriate use of Artificial Intelligence
+Artificial intelligence (AI) provides a host of exciting opportunities for researchers to enhance their work. However, you should be aware of the limits of its permitted use.
+AI is still relatively new and additional applications for research are continually being developed. This means that guidelines for the use of AI in research are still evolving too. Please bookmark our
+AI policy
+to keep up to date.
+You should not submit manuscripts where generative AI tools have been used in ways that replace core researcher and author responsibilities, for example:
+Text or code generation without rigorous revision.
+Synthetic data generation to substitute missing data without robust methodology.
+Generation of any types of content which is inaccurate including abstracts or supplemental materials.
+Please note that Taylor & Francis does not permit the use of Generative AI in the creation and manipulation of images and figures. Please see our
+guidance on images and figures
+for more details.
+Authorship
+Authors are required to give an honest account of authorship, where each listed author meets the authorship criteria in order to provide transparency and credit to those who have substantially contributed to the work.
+However, where authors deliberately don’t comply this is considered to be a form of misconduct.
+Of particular concern are:
+[...]
+.
+Breaches in copyright/use of third-party material without appropriate permissions
+Where authors have included material, which is under copyright and have not obtained the appropriate permissions as instructed by the copyright holders.
+Read
+our guide to using third-party material in your article
+for more information on requesting permission to reproduce work(s) under copyright.
+How Taylor & Francis is using AI to improve research integrity
+Taylor & Francis is actively employing artificial intelligence to help maintain the integrity of published research. We employ a range of AI tools, combined with the expertise of our experienced teams, to detect potential cases of fraud and misconduct, including plagiarism, image manipulation and papermills.
+Articles submitted to Taylor & Francis journals are subject to automated integrity screening by AI, to identify potentially compromised manuscripts. Our Publishing Ethics & Integrity team has access to additional tools to assess papers in more detail when concerns are raised. These include ImageTwin, an AI-based tool that helps spot cases of image duplication or manipulation.
+We are also alert to misuse of AI in the research and
+writing process
+. Despite its many benefits for enhancing the quality, efficiency and accessibility of scholarly research, the growth of AI use also presents new challenges to research integrity and legitimacy. If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.
+Taylor & Francis is an active supporter of the
+STM Integrity Hub
+, a publishing industry initiative to safeguard research integrity. The suite of solutions developed by this initiative includes a
+Paper Mill Detection Tool
+, which uses AI technology, combined with shared intelligence and data, to spot paper mill signals and identify submissions that require further investigation.
+Return to Taylor & Francis Editorial Policies
+Contact us
+Contact us
+Cookie Policy
+Accessibility Statement
+Privacy Policy

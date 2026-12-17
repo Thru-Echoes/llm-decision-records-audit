@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v794b27eecd62",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "AI appears only in the conference theme and submission tracks, not as rules about authors' AI use. IEEE scope and quality requirements are mentioned, but not as a basis for AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.6,
+ "usage": {
+  "input": 2560,
+  "cached_input": 2270,
+  "output": 295,
+  "reasoning": 29
+ }
+}

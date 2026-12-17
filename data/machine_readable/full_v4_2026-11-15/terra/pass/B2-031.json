@@ -1,0 +1,84 @@
+{
+ "paper_key": "B2-031",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "post processing takes care of the promoting based on information such as image captions, geolocations,",
+   "evidence_note": "The paper describes the inputs used to construct the causality prompt, but does not give its wording.",
+   "coverage": "description_only",
+   "coverage_reason": "The prompt construction and input types are described; no actual prompt or template is provided."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Figure 5",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows an example LLM causality response about a fire, smoke and oil released into the ocean. Its text is absent from the packet extraction.",
+   "coverage": "example_only",
+   "coverage_reason": "The figure labels the causality response as an example; it does not provide the other sample responses."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "We chose Mistral, a state-of-the-art LLM,",
+   "evidence_note": "The methodology names Mistral for causality analysis and BLIP for image captioning.",
+   "coverage": "partial",
+   "coverage_reason": "Model families are named, but specific versions and generation parameters are not given."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "featuring CUDA Cores, Tensor Cores, and 80 GB memory.",
+   "evidence_note": "The experimental setup specifies GPU hardware used for the experiments, including open-source LLM use.",
+   "coverage": "partial",
+   "coverage_reason": "The hardware description gives some system details but not the full LLM configuration."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section is empty. Figure 4 is described as an expected BLIP output, not an observed model response. Figure 5 shows a prompt-generation box but not the prompt wording. The workflow diagram and prose are not runnable code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "The paper describes postprocessing inputs for the causality prompt but gives no prompt or template wording.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Figure 5 shows one example causality response; the other sample responses are not provided.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable code or script for the generative AI steps is mentioned or supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Mistral and BLIP are named and GPU hardware is described, but model versions and generation parameters are missing.",
+   "form": "text"
+  }
+ ]
+}

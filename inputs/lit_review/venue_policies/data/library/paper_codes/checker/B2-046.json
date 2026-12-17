@@ -1,0 +1,180 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "B2-046",
+   "received_date": "",
+   "revised_date": "",
+   "accepted_date": "",
+   "published_date": "",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "Initially, the document content is passed to a large language model (LLM) that, based on a system-defined prompt, extracts the desired data (e.g., value and unit) and returns it in JSON format."
+   },
+   "use_content_generation_as_data": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_code_generation": {
+    "value": "yes",
+    "quote": "Additionally, the implemented GraphRAG pipeline enables an LLM to access the structured information stored in the knowledge graph, translating human-formulated queries into machine-readable Cypher queries, retrieving relevant information, and presenting it in clear language."
+   },
+   "use_images_figures": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "GPT-4o-mini",
+     "version_given": "yes",
+     "provider_given": "yes",
+     "date_of_use_given": "yes",
+     "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+    }
+   ],
+   "all_tools_named": {
+    "value": "partial",
+    "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+   },
+   "versions_given": {
+    "value": "partial",
+    "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+   },
+   "provider_given": {
+    "value": "partial",
+    "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+   },
+   "date_of_use_given": {
+    "value": "partial",
+    "quote": "OpenAI (2025). GPT-4o-mini. Available online at https://platform.openai.com/docs/models#gpt-4o-mini (accessed 1/7/2025)."
+   },
+   "parameters_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "prompts_disclosed": {
+    "value": "partial",
+    "quote": "Question: Which dispersion insulation adhesive (product type) meets DGNB Quality Level 3 (social \u2013 due to its VOC content) and has the lowest material costs per unit (economic)? (Note: A separate material price list is available.)"
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "The combination of LLM-supported data extraction, validation-based error mitigation, and integration into a knowledge graph enables data-driven, AI-supported decision-making. The GraphRAG pipeline translates complex, human-formulated queries into Cypher queries, retrieves relevant information, and presents it in clear language \u2013 a method that supports complex multi-hop queries across technical, ecological, and sociocultural criteria."
+   },
+   "verification_described": {
+    "value": "partial",
+    "quote": "This loop formulates a validation prompt in which the LLM is asked to check the original text to confirm whether the extracted value and unit are correct. If the LLM simply returns \u201cOK,\u201d the information is deemed correct; if a response in the format \u201cvalue|unit\u201d is provided, it is interpreted as a correction. The validation iteratively repeats this process until the same result is obtained twice in succession."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "The combination of LLM-supported data extraction, validation-based error mitigation, and integration into a knowledge graph enables data-driven, AI-supported decision-making. The GraphRAG pipeline translates complex, human-formulated queries into Cypher queries, retrieves relevant information, and presents it in clear language \u2013 a method that supports complex multi-hop queries across technical, ecological, and sociocultural criteria."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "Information Acquisition and Processing of Building Product Information",
+    "quote": "In this step, OpenAI\u2019s GPT-4o-mini model (OpenAI 2025) is employed as an LLM via API, integrated into the existing Python application using the LangChain library."
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "yes",
+    "section_heading": "References",
+    "quote": "OpenAI (2025). GPT-4o-mini. Available online at https://platform.openai.com/docs/models#gpt-4o-mini (accessed 1/7/2025)."
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Figure 4: Chain-of-Thought Prompt for the Classification of Building Product Types",
+    "quote": "Figure 4: Chain-of-Thought Prompt for the Classification of Building Product Types"
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "Results",
+    "quote": "Additionally, the implemented GraphRAG pipeline enables an LLM to access the structured information stored in the knowledge graph, translating human-formulated queries into machine-readable Cypher queries, retrieving relevant information, and presenting it in clear language."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "no",
+   "supplement_referenced_not_in_text": "no",
+   "notes": "GPT-4o-mini is explicitly identified for product classification; extraction, validation, and GraphRAG use generic LLM descriptions without explicitly identifying their models. The model documentation access date is reported, but execution dates are not. Figure 4 is described as containing a classification prompt, but its contents are absent from the supplied text; example GraphRAG questions are provided. Validation is detailed for extracted data, not clearly for generated Cypher queries or answers. Confidence scores reflect repeated LLM agreement rather than an independent accuracy measurement. The maximum of 10 validation iterations is a workflow setting rather than a disclosed model-generation parameter. The conference dates July 14-17, 2025 are printed, but no publication date is explicitly identified. ChatGPT is mentioned only as a comparison, not as a tool used."
+  },
+  "resolutions": [
+   {
+    "slot": "all_tools_named",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "The classification subsection identifies \u201cOpenAI\u2019s GPT-4o-mini model\u201d specifically \u201cIn this step.\u201d Extraction uses \u201ca large language model (LLM)\u201d and GraphRAG uses \u201can LLM,\u201d without explicitly identifying those models or linking them to GPT-4o-mini."
+   },
+   {
+    "slot": "date_of_use_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "The GPT-4o-mini reference supplies an access date, \u201caccessed 1/7/2025,\u201d which counts under the access-date rule. No corresponding use or access dates are supplied for the generically described extraction, validation, or GraphRAG LLM uses."
+   },
+   {
+    "slot": "provider_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "\u201cOpenAI\u2019s GPT-4o-mini model\u201d names the provider for classification. The extraction, validation, and GraphRAG descriptions do not identify their LLM providers."
+   },
+   {
+    "slot": "verification_described",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "The paper details a validation loop checking extracted values and units until \u201cthe same result is obtained twice in succession.\u201d It does not comparably describe checking generated Cypher queries or answers; the conclusion describes a means for manual review rather than reporting comprehensive checks."
+   },
+   {
+    "slot": "versions_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "GPT-4o-mini supplies a model release for product classification. The other LLM uses are described generically without model versions or an explicit statement that they use that same release."
+   }
+  ],
+  "notes": "Used coder 2 as the base form. No agreed substantive coding values were changed. The reported date remains an access date for the cited model documentation, not an inferred execution date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 53.3,
+ "usage": {
+  "input": 14010,
+  "cached_input": 2473,
+  "output": 3446,
+  "reasoning": 1246
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v27231c5ab9db",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The author-facing AI section directs authors to a separate policy page but states none of the requirements assessed here. The linked page's contents are not included. ICMJE is mentioned for conflicts of interest and authorship, not as a basis for AI rules. General misconduct provisions and requests to change maps are not linked to AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.7,
+ "usage": {
+  "input": 3791,
+  "cached_input": 2270,
+  "output": 321,
+  "reasoning": 26
+ }
+}

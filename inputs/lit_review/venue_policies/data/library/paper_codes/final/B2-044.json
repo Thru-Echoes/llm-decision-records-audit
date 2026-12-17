@@ -1,0 +1,130 @@
+{
+ "paper_key": "B2-044",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025-09-07",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "At each level, the grammar restricts LLM\u2019s choices to valid child nodes or a special stop node, which signals that the ingredient is non-edible (if selected at the first step), e.g., cocktail umbrella, or that the model lacks confidence to proceed to a lower level."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "We call the output of the second technique the boot- strap description, as the generated ingredient summary provides contextual \u201cfuel\u201d for the LLM\u2019s in-context learning, enabling more informed label selection."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "We then evaluated each model\u2019s ability to traverse the four taxonomy levels: Group Match (GM), Typology Match (TM), Sub-typology Match (SM), and Item Match (IM)."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "With a maximum depth of four in our revised taxonomy, each ingredient incurs one call for the bootstrap description and up to four calls for each granularity level."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "NexusFlow Athene-V2-Chat",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+  },
+  {
+   "name": "Nvidia Llama-3.1-Nemotron-Instruct",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "At each level, the grammar restricts LLM\u2019s choices to valid child nodes or a special stop node, which signals that the ingredient is non-edible (if selected at the first step), e.g., cocktail umbrella, or that the model lacks confidence to proceed to a lower level."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Few-shot examples show the model the desired output format, while generated knowl- edge provides extra context about the ingredient to improve label accuracy8."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "We randomly split our 3,496 human- labeled ingredients into equal validation and test sets (1,748 each). No approach was used to balance the taxonomy levels, as uniformly sampling all categories is impractical. Nevertheless, we expected the categories to be roughly evenly distributed across the splits, enabling prompt refinement by evaluating labeling outcomes solely on the validation set. We then evaluated each model\u2019s ability to traverse the four taxonomy levels: Group Match (GM), Typology Match (TM), Sub-typology Match (SM), and Item Match (IM)."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "With a maximum depth of four in our revised taxonomy, each ingredient incurs one call for the bootstrap description and up to four calls for each granularity level."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3.4 Labeling through Constrained Generation",
+  "quote": "We opted for LLMs, which learn novel tasks thanks to their in-context learning capability."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "HelpSteer2-Preference: Comple- menting Ratings with Preferences. arXiv:2410.01257 [cs.LG] https://arxiv.org/ abs/2410.01257"
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 1",
+  "quote": "Figure 1: GreenFoodLens labeling pipeline, from human annotations review (left) to LLM automated labeling (right)."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.1 LLM-Labeling Quality Assessment",
+  "quote": "These criteria led us to NexusFlow Athene-V2-Chat with 72B parame- ters (Athene)9 and Nvidia Llama-3.1-Nemotron-Instruct with 70B parameters (Llama-3.1) [50]."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Generated bootstrap descriptions supply context for automated ingredient classification; they are not manuscript summaries. Label accuracy is evaluated against human annotations for both models, but separate verification of bootstrap descriptions is not reported. The conclusions explicitly identify unconstrained bootstrap descriptions as a possible source of inconsistent information and inaccurate labels. Grammar-based decoding constraints are described, but sampling settings and actual prompts are absent. Reference [50] is the research citation attached to the Nvidia model rather than a reference explicitly titled with the model name. The public repository is offered with source code to recreate the data and results, but its contents are not supplied. ChatGPT appears only in discussion of prior work and is not counted as a tool used by these authors."
+}

@@ -1,0 +1,173 @@
+{
+ "form": {
+  "version_id": "vd514f8dda941",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications.",
+      "operative_phrase": "does not permit",
+      "phrase_form": "declarative",
+      "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images",
+       "research",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications.",
+      "operative_phrase": "does not permit",
+      "phrase_form": "declarative",
+      "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images",
+       "research",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For more information, read this guide on Taylor & Francis AI policy .",
+      "operative_phrase": "read",
+      "phrase_form": "imperative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "For more information, read this guide on Taylor & Francis AI policy ."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The prohibition is also coded under other_instruction because it covers original research data and expressly includes computer code within the subsequent definition of images and figures. That definition supports including code in applies_to. The definitions of images and figures and manipulation clarify the prohibition but are not separate instructions or definitions of AI. The instruction to read the AI policy guide is coded under other_instruction. The excerpt says publications, not explicitly every publisher journal. The AIATSIS reference concerns indigenous research and publishing, not AI use; the excerpt ends mid-sentence."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 30.8,
+ "usage": {
+  "input": 3507,
+  "cached_input": 3504,
+  "output": 1470,
+  "reasoning": 308
+ }
+}

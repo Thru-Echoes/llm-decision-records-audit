@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "PW08",
+  "received_date": "2024-06-20",
+  "revised_date": "2025-01-04",
+  "accepted_date": "2025-01-27",
+  "published_date": "2025-02-01",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The simulation results from the EFDC model were fed back to GPT-4 in real-time, enabling it to analyze the outcomes and adjust the gate flow rates for the next iteration."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "GPT-4 then generated gate flow rate parameters within these boundaries, which were input into the EFDC model."
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "Prior to this, we had no experience with this algorithm or the library, but with GPT-4\u2019s efficient code generation, we quickly completed the function code, the entire optimization code, and the code annotations."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Therefore, this study tested the performance of both frameworks in two single-objective optimization scenarios, in addition to the final bi-objective optimization experiment."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "To automate this interaction, we wrote a new function to facilitate information exchange with ChatGPT within the code, effectively simulating the use of an Application Programming Interface (API)."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "Based on this, LLMs integrate researcher-provided literature with their knowledge base to recommend potentially applicable optimization algorithms."
+  },
+  "use_other": "Recommending optimization algorithms and directly optimizing environmental management decisions through iterative generation of gate flow rates.",
+  "tools": [
+   {
+    "name": "GPT-4-based ChatGPT",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "In this instance, we chose the widely used GPT-4-based ChatGPT product to implement the two pathways."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In this instance, we chose the widely used GPT-4-based ChatGPT product to implement the two pathways."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "In this instance, we chose the widely used GPT-4-based ChatGPT product to implement the two pathways."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "ChatGPT by OpenAI also implicitly occupies about 1k of information within this window."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "We set the number of parameters sets per communication at 30, analogous to a population size of 30 in the NSGA-II algorithm."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "It leverages LLMs\u2019 capabilities in text comprehension, knowledge retrieval, and code generation to assist researchers in algorithm selection, algorithm implementation, and results analysis."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Throughout this process, researchers are responsible for code review, testing, and final function integration."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Specifically, the framework comprises three human-led, LLMs-assisted modules: algorithm selection, algorithm implementation, and results analysis."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2. LLMs frameworks to optimize environmental decision-making",
+   "quote": "Researchers employ a dual verification strategy, utilizing two independent LLM sessions (one inheriting context from the selection phase) to assist in implementing and debugging various functionalities."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 5.",
+   "quote": "Bi-objective optimization iterations. (Code displays the Pareto front for each generation, while GPT-4 shows all individuals from all evolutionary iterations.)"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.1. Instantiation of LLMs frameworks",
+   "quote": "For the LLMs-assisted framework, we completed the process directly within the ChatGPT interface."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Prompts and interaction code are explicitly referred to Supporting Information, which was not supplied. GPT-4\u2019s code interpreter is described as a ChatGPT feature rather than a separate model. Generated gate-flow parameters are coded as content used as data because they are inputs to environmental simulations and evaluated experimentally. Literature use involves researcher-supplied articles, not reported autonomous searching. The 32k-token context window is reported, but no precise GPT-4 snapshot, temperature, or date of use is supplied. References discuss AI models but do not constitute direct tool citations."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.4,
+ "usage": {
+  "input": 21200,
+  "cached_input": 21197,
+  "output": 1570,
+  "reasoning": 222
+ }
+}

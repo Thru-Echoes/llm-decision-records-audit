@@ -1,0 +1,11 @@
+University of British Columbia
+Vancouver
+Canada
++1 604 822 0436
+Rap@cs.ubc.ca
+ACM has recently released its new policy on authorship, which covers a range of key topics, including the
+use of generative AI tools. It is available at https://www.acm.org/publications/policies/new-acm-policy-onauthorship . Please familiarize yourself with the new policy and the associated list of Frequently Asked
+Questions at https://www.acm.org/publications/policies/frequently-asked-questions .
+Please reach out to Sara Kate of ACM (heukerott@hq.acm.org) for further questions.
+SIGMOD Record, September 2023 (Vol. 52, No. 3)
+57

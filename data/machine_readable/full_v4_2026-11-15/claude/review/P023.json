@@ -1,0 +1,96 @@
+{
+  "settled": {
+    "paper_key": "P023",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 5, section 3.2 (ChatGPT-3.5-turbo)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "The model was prompted with relevant context and questions to generate insights",
+        "evidence_note": "Prompting is described in one sentence; no prompt wording, template or example is given.",
+        "coverage": "description_only",
+        "coverage_reason": "Says the model was prompted with context and questions; gives no wording."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 6, Section 4 and Table 2",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "The GPT-3.5-turbo-instruct model has the best R2 score (0.9829)",
+        "evidence_note": "Only aggregate metrics (cross-validation score, R2, MSE) of the model's predictions are reported; no predictions or generated text.",
+        "coverage": "description_only",
+        "coverage_reason": "Metrics summarise the outputs; the model's predictions themselves are not shown anywhere."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 1, Abstract",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "GPT-3.5-turbo-instruct, is fine-tuned on historical AQI data",
+        "evidence_note": "Names the model and says it was fine-tuned; no fine-tuning parameters, temperature or setup. Text also calls it ChatGPT-3.5-turbo on p. 5.",
+        "coverage": "partial",
+        "coverage_reason": "Model name and fine-tuning stated; no hyperparameters, sampling settings or training format; model naming is inconsistent."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 5, section 3.2 Methods (ChatGPT-3.5-turbo)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Linear regression, and the ChatGPT-3.5-turbo language model",
+        "evidence_note": "Methods name the model used as ChatGPT-3.5-turbo, not the GPT-3.5-turbo-instruct named in the abstract, p. 2 and Table 2; no version date, parameters or fine-tuning setup is given.",
+        "coverage": "partial",
+        "coverage_reason": "A model name is given verbatim, but no version, temperature, fine-tuning hyperparameters or training format; the name conflicts with the abstract, so which model was used is unclear."
+      }
+    ],
+    "links": [],
+    "images_viewed": [
+      "main p. 5 (whole page rendered)",
+      "main p. 7 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "Packet lists no links. Page 5 picture is Figure 1, a flow diagram (dataset, cleaning, feature engineering, train, score, evaluate); page 7 is Figure 2, bar charts of k-fold score, R2 and MSE; neither shows prompts, outputs or code. No code or repository is mentioned. Conclusion p. 8 gives other LLM figures (R2 0.9876, MSE 11.5997) than Table 2 (0.9829, 11.5930). The abstract's model name recurs on p. 2 and in Table 2.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "description_only",
+        "reason": "One sentence says the model was prompted with context and questions; no prompt wording given.",
+        "form": "not_given"
+      },
+      {
+        "part": "output",
+        "coverage": "description_only",
+        "reason": "Only aggregate metrics (R2, MSE, cross-validation) are reported; no predictions or generated text given.",
+        "form": "not_given"
+      },
+      {
+        "part": "code",
+        "coverage": "none",
+        "reason": "No code, script or repository is mentioned or linked.",
+        "form": "not_given"
+      },
+      {
+        "part": "settings",
+        "coverage": "partial",
+        "reason": "Model named verbatim (GPT-3.5-turbo-instruct in abstract and Table 2, ChatGPT-3.5-turbo in Methods p. 5) and fine-tuning on AQI data stated; no version date, parameters, temperature or training setup.",
+        "form": "text"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "added",
+      "item": "settings, main, main p. 5, section 3.2 Methods (ChatGPT-3.5-turbo)",
+      "reason": "Methods p. 5 call the model 'the ChatGPT-3.5-turbo language model', a different model from the abstract's GPT-3.5-turbo-instruct; this place states the model used and was not recorded as its own item."
+    },
+    {
+      "action": "corrected",
+      "item": "parts verdict: settings",
+      "reason": "Reason now names both conflicting model names (GPT-3.5-turbo-instruct; ChatGPT-3.5-turbo in Methods p. 5); coverage partial and form text unchanged."
+    }
+  ]
+}

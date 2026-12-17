@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vcbf2ac14ee5c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt says AI tools cannot qualify for authorship and that use for text or image generation should be disclosed, but does not ask authors to identify particular outputs or manuscript parts. Recommendations to check text for plagiarism and verify citations do not require reporting the human role or the fate of outputs. Discussion of AI limitations does not ask authors to report them. GPT detectors are mentioned for educators, not venue screening. The cited articles and reference to other publishers do not name an outside guideline or body as the basis of ACS's AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.3,
+ "usage": {
+  "input": 4001,
+  "cached_input": 2270,
+  "output": 333,
+  "reasoning": 0
+ }
+}

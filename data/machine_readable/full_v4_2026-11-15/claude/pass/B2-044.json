@@ -1,0 +1,164 @@
+{
+  "paper_key": "B2-044",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/src/prompt_templates_guidance.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are an expert in categorizing ingredients based on a structured list of predefined paths.",
+      "evidence_note": "Python dict with the system prompt, few-shot examples, bootstrap-description prompt, labeling notes, partial-path instruction and candidate-selection instruction templates with placeholders.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Every prompt component the labeling script formats is present with placeholders; the script's calls use only these keys. Earlier prompt-tuning iterations are not shown."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 3, Figure 1",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Pipeline diagram on page 3 shows a snippet of the system prompt (You are an expert in labeling food...) and the knowledge-generation prompt (Write a brief description of the ingredient and its properties) in small print.",
+      "coverage": "partial",
+      "coverage_reason": "Only abbreviated opening lines of two prompts appear inside the figure; the full wording is not in the paper text."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/src/llama_cpp_grammar_ingredient_labeling.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "bootstrap_llm_output = llm.create_chat_completion(",
+      "evidence_note": "Script that loads a GGUF model with llama-cpp, generates the bootstrap description, then walks the taxonomy level by level with a grammar-constrained choice and writes labeled ingredients to CSV.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole runnable script for the LLM labeling step, from argument parsing to output writing; it imports utils.py and the prompt templates, both also present."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/src/utils.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def gbnf_grammar_choice(choices, split_chars=False, as_string=True):",
+      "evidence_note": "Helper code that builds the taxonomy tree and the GBNF grammar used to constrain the model's choices at each level, plus a pydantic schema builder.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Complete helper module used by the labeling script (tree building and grammar construction)."
+    },
+    {
+      "part": "settings",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/src/llama_cpp_grammar_ingredient_labeling.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "\"--temperature\", type=float, default=0, help=\"Temperature for the LLM\"",
+      "evidence_note": "Script defaults: temperature 0, top_p 1, top_k 1, n_gpu_layers -1, flash_attn True, bootstrap max_tokens 200; context length defaults to 0 and the GGUF path is a command-line argument.",
+      "coverage": "partial",
+      "coverage_reason": "Defaults are visible but the actual run commands (GGUF files, context length, version tag) are not given; quantization appears only in a notebook file name (Q4_K_M)."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 5, Section 4.1",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "criteria led us to NexusFlow Athene-V2-Chat with 72B parame-",
+      "evidence_note": "Names the two open-source models (Athene-V2-Chat 72B, Llama-3.1-Nemotron-Instruct 70B), local inference and grammar-based constrained decoding (GBNF), without sampling parameters or quantization.",
+      "coverage": "partial",
+      "coverage_reason": "Model names and sizes and the constrained-decoding setup are stated; temperature, quantization and other parameters are not in the paper text."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/src/labeling_analysis.ipynb",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "sun - dried cherries",
+      "evidence_note": "Notebook cell output shows a truncated table of ingredients with LLM answer paths (about 10 of 17,312 rows) and first-level group counts.",
+      "coverage": "partial",
+      "coverage_reason": "Only a handful of rows of labeled ingredients are displayed in the stored notebook output."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:tail-unica/GreenFoodLens file tree/zenodo_data (labeled_ingredients_Athene-V2-Chat-Q4_K_M.csv)",
+      "form": "not_retrievable",
+      "own_material": true,
+      "evidence_quote": "../zenodo_data/labeled_ingredients_Athene-V2-Chat-Q4_K_M.csv",
+      "evidence_note": "Notebook reads the full LLM label file from zenodo_data, but the snapshot lists only zenodo_data/README.md (100 bytes) and the CSV files are not in it.",
+      "coverage": "likely_complete",
+      "coverage_reason": "The notebook joins this file to build a table of 17,312 ingredients, so it likely holds all labels, but the file itself is not in the retrieved snapshot."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 5, Section 3.4",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "the generated ingredient summary provides",
+      "evidence_note": "The LLM-generated bootstrap descriptions of each ingredient are described but no description is quoted, and the script does not save them.",
+      "coverage": "description_only",
+      "coverage_reason": "The paper describes the generated knowledge text without giving any instance or the full set."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:ggml-org/llama.cpp",
+      "own_material": false,
+      "reason": "Cited as documentation of GBNF grammars used for constrained generation; a public third-party library."
+    },
+    {
+      "link": "github:tail-unica/GreenFoodLens",
+      "own_material": true,
+      "reason": "The paper's own resource and source code: 'The resource is available at' this repository; holds prompts, labeling code and data pointers."
+    },
+    {
+      "link": "huggingface:Nexusflow/Athene-V2-Chat",
+      "own_material": false,
+      "reason": "Third-party model page for Athene-V2-Chat, one of the two open-source models the paper uses."
+    },
+    {
+      "link": "huggingface:sentence-transformers/all-MiniLM-L6-v2",
+      "own_material": false,
+      "reason": "Third-party sentence encoder used to reproduce the semantic matching of a prior work."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 2 (whole page rendered)",
+    "main p. 3 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 9 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The llama.cpp snapshot is a third-party library listing; its text files were cut at the packet limit and the GreenFoodLens taxonomy JSON and later files were cut at 80000 characters. Charts and tables of accuracy (Tables 1-3, Figures 3-7) are aggregates, not outputs. MTurk human labels and the semantic-matching script are not generative AI record.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "likely_complete",
+      "reason": "Repository file gives the system prompt, few-shot examples, bootstrap prompt, labeling notes and instruction templates in full; earlier tuning versions and any per-model differences are not shown.",
+      "form": "text"
+    },
+    {
+      "part": "output",
+      "coverage": "partial",
+      "reason": "A few labeled rows appear in notebook output; the full label CSV is referenced in zenodo_data but absent from the snapshot, and the bootstrap descriptions are only described.",
+      "form": "text"
+    },
+    {
+      "part": "code",
+      "coverage": "likely_complete",
+      "reason": "The full labeling script, grammar helper and evaluation script are in the repository as text.",
+      "form": "text"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Model names and sizes in the paper; sampling defaults and token limit in the script; actual run arguments, quantization and Llama-3.1 file details are not given.",
+      "form": "text"
+    }
+  ]
+}

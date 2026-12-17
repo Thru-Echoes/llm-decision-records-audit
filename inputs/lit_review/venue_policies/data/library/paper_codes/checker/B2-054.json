@@ -1,0 +1,177 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "B2-054",
+   "received_date": "2025-07-16",
+   "revised_date": "2025-12-29",
+   "accepted_date": "2026-01-02",
+   "published_date": "2026-01-08",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "Using the trained TyphoonKGent, we construct a TyphoonKG considering both evolution and disaster impacts."
+   },
+   "use_content_generation_as_data": {
+    "value": "yes",
+    "quote": "For each original text segment, paired with its corresponding annotated triples (formatted as < input, output>), we instruct Deepseek-R1 to generate a CoT. This process results in a production of 541 CoTs, each providing a logical reasoning sequence linking the input text and its triples."
+   },
+   "use_code_generation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_images_figures": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "yes",
+    "quote": "Even the full-scale DeepSeek-R1 only slightly outperformed LLaMA and Qwen in extracting information from the evolution and impact texts."
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "On this basis, a specialized agent called TyphoonKGent is developed by customizing CoTs and fine-tuning LLMs."
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "DeepSeek-R1",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "Even the full-scale DeepSeek-R1 only slightly outperformed LLaMA and Qwen in extracting information from the evolution and impact texts."
+    },
+    {
+     "name": "Deepseek-R1-distill-LLaMA",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "Thus, the Deepseek-R1-\ndistill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-\nQwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/\nDeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/model\ns/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+    },
+    {
+     "name": "Deepseek-R1-distill-Qwen",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "Thus, the Deepseek-R1-\ndistill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-\nQwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/\nDeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/model\ns/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+    },
+    {
+     "name": "TyphoonKGent",
+     "version_given": "no",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "Next, the processed data is used for fine-tuning LLMs, and the outcome is the generation of two TyphoonKG-oriented models, namely TyphoonKGent."
+    }
+   ],
+   "all_tools_named": {
+    "value": "full",
+    "quote": "In this experiment, in addition to comparing LLaMA/Qwen models to analyze their relative performance, we also select the full-scale Deep\u00ad\nSeek-R1 (671B parameters) for comparison to investigate whether fine-\ntuning smaller LLMs could achieve similar performance to that of larger LLMs."
+   },
+   "versions_given": {
+    "value": "partial",
+    "quote": "Thus, the Deepseek-R1-\ndistill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-\nQwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/\nDeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/model\ns/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+   },
+   "provider_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "date_of_use_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "parameters_given": {
+    "value": "partial",
+    "quote": "The hyperparameters are set as follows: LoRA rank = 8, LoRA alpha = 16, and LoRA dropout = 0.1."
+   },
+   "prompts_disclosed": {
+    "value": "none",
+    "quote": ""
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "Following the manual annotation, we employ the API of the full-scale Deepseek-R1 model to further enhance the training set, adhering to the CoT generation approach detailed in Section 3.2. For each original text segment, paired with its corresponding annotated triples (formatted as < input, output>), we instruct Deepseek-R1 to generate a CoT."
+   },
+   "verification_described": {
+    "value": "partial",
+    "quote": "Thus, the expert evaluation is employed, where the content in the knowledge graph is compared against the original data source."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "For the training set, we utilize a combination of manual annotation and model-\nbased generation, with the annotation process carried out in two distinct phases."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "3. Method",
+    "quote": "To verify whether LLMs are capable of directly extracting triplets without breaking the process into independent steps, we conduct pre\u00ad\nliminary experiments with full-scale Deepseek-R1 (Fig. 4)."
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Fig. 8.",
+    "quote": "The lower right shows the extraction results of the full-scale DeepSeek-R1 with 3-shot context prompts. The lower left displays the results of zero-shot extraction by the trained TyphoonKGent."
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "4.1. Data collection",
+    "quote": "For each original text segment, paired with its corresponding annotated triples (formatted as < input, output>), we instruct Deepseek-R1 to generate a CoT."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "no",
+   "supplement_referenced_not_in_text": "yes",
+   "notes": "TyphoonKGent denotes two fine-tuned models derived from the named LLaMA and Qwen bases, represented by one entry under their shared name. Base-model releases and sizes are identified, but no separate TyphoonKGent version or release is given. Provider organizations are not explicitly identified; model names and repository namespaces are not treated as provider statements. The software's first-availability date is not a date of model use. Table 1 provides example reasoning content rather than explicit prompt text. Generated training CoTs are not explicitly reported as checked, although extracted knowledge graphs undergo expert and data-based evaluation. Supplementary CoT examples and repository data/code are referenced but not included in the supplied text. Section 4.2 specifies 10 training epochs, whereas Section 4.4.3 describes token usage with epoch = 8. Visualizations use Neo4j, Cartopy, Folium and Leaflet and are not described as generatively produced images."
+  },
+  "resolutions": [
+   {
+    "slot": "tools",
+    "coder1": "deepseekr1,deepseekr1distillllama,deepseekr1distillqwen",
+    "coder2": "deepseekr1,deepseekr1distillllama,deepseekr1distillqwen,typhoonkgent",
+    "final": "deepseekr1,deepseekr1distillllama,deepseekr1distillqwen,typhoonkgent",
+    "status": "coder2 correct",
+    "reason": "Section 4.3 identifies TyphoonKGent as the two models produced by fine-tuning, and Section 4.4.2 explicitly reports using the trained TyphoonKGent to construct the graph. The tool inventory includes named models developed and used by the authors, not only external models."
+   },
+   {
+    "slot": "versions_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "The paper identifies the R1 release and the distilled-model releases, including the 7B and 8B model URLs, but gives no separate version or release for TyphoonKGent. Version reporting is therefore partial across the reported tools and models."
+   }
+  ],
+  "notes": "Coder 2 was used as the starting form. No agreed categorical values were changed; some evidence excerpts were replaced or adjusted to match the supplied text exactly, retaining source line-wrap hyphens where necessary."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 102.3,
+ "usage": {
+  "input": 21608,
+  "cached_input": 2473,
+  "output": 6422,
+  "reasoning": 4142
+ }
+}

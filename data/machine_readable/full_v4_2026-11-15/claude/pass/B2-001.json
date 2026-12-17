@@ -1,0 +1,118 @@
+{
+  "paper_key": "B2-001",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "supplement",
+      "where": "supplement record_2426_supp_info_2_of_2.docx, Table S1 (exam generation row)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Generate 3-4 difficult multi-form exam questions based on the provided conservation action information.",
+      "evidence_note": "Full prompt given to Claude 3.5 Sonnet to generate all unfiltered exam questions, with numbered guidelines and the JSON output format.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Table S1 says 'See example for prompt used to generate all unfiltered questions'; the whole template with placeholder {action_number} and every instruction is printed."
+    },
+    {
+      "part": "prompt",
+      "source": "supplement",
+      "where": "supplement record_2426_supp_info_2_of_2.docx, Table S1 (closed book, oracle, hybrid/sparse/dense, confused rows)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are given a multiple choice question with 4 options. You are given retrieved context from the Conservation Evidence database.",
+      "evidence_note": "Answering prompts for the exam conditions, each shown with an example question and document slots.",
+      "coverage": "likely_complete",
+      "coverage_reason": "One instruction text per exam condition with its structure shown; the main text points to this table for 'the prompt structure used'. The legacy GPT-3.5 test prompt is not separately stated."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository zenodo:14049626 file alecchristie888/CE_LLM_Eval-v1.0.2__unpacked/alecchristie888-CE_LLM_Eval-bf45291/Data/Original JSONs/survey45_geminiflash_detailed_results.json (and nine sibling survey45_*_detailed_results.json files)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "\"llm_response\": \"C\"",
+      "evidence_note": "Per-question model answer letters with correct flag for the 45 filtered questions per exam condition (closed_book, oracle, ...), one file per model.",
+      "coverage": "partial",
+      "coverage_reason": "Covers only the 45 filtered questions; the 1867-question unfiltered answers are not visible as per-answer records in the packet. Packet shows only part of four files before the cut."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository zenodo:14049626 files Data/llmresponses.csv, Data/llm_survey_retrieval_info.csv, Data/llm_synopses_retrieval_info.csv, Data/synopsesdata.csv",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "llmresponses <- fread(\"Data/llmresponses.csv\")",
+      "evidence_note": "CSV tables of LLM responses and retrieval results read by the R analysis scripts; their contents are not shown in the packet (cut), only names, sizes and how the scripts use them.",
+      "coverage": "partial",
+      "coverage_reason": "llmresponses.csv is used for the 45 filtered questions; synopsesdata.csv appears to hold per-model correct/total counts for the unfiltered set, so per-answer outputs for 1867 questions are not evidenced."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 7, LLM evaluation (also p. 6-7 Retrieval strategies, p. 7 exam conditions)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "set the temperature hyperparameter to the minimum value of 0",
+      "evidence_note": "Model list with versions (exact IDs for Gemini, Claude, GPT; size and precision for open models), providers, temperature 0, retrieval models and top-k settings.",
+      "coverage": "partial",
+      "coverage_reason": "Temperature and model versions are given, but no other API parameters (max tokens, top_p, system prompt use); open models lack exact version strings."
+    }
+  ],
+  "links": [
+    {
+      "link": "zenodo:14049626",
+      "own_material": true,
+      "reason": "Data availability statement: 'Data and code associated with this paper can be found at' this record; it holds the paper's R analysis scripts, response data and result JSONs."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 2 (whole page rendered)",
+    "main p. 3 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 5 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 9 (whole page rendered)",
+    "main p. 10 (whole page rendered)",
+    "main p. 11 (whole page rendered)",
+    "main p. 12 (whole page rendered)",
+    "main p. 13 (whole page rendered)",
+    "main p. 14 (whole page rendered)",
+    "main p. 15 (whole page rendered)",
+    "main p. 16 (whole page rendered)",
+    "main p. 17 (whole page rendered)",
+    "main p. 18 (whole page rendered)",
+    "main p. 19 (whole page rendered)",
+    "supplement record_2426_supp_info_2_of_2.docx, embedded image media/image1.png",
+    "supplement record_2426_supp_info_2_of_2.docx, embedded image media/image2.png"
+  ],
+  "packet_read": "all",
+  "notes": "Packet repository text was cut at 80000 chars mid-file in survey45_*_detailed_results.json; later files unseen. Repository has two R analysis scripts (statistics only, not AI-step code); no code for question generation, retrieval or LLM calls is listed. Figs 1-3 and S3 are plots/diagrams, not records.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "likely_complete",
+      "reason": "Exam-generation prompt and answering prompt templates for closed book, oracle, confused and the three retrieval conditions are printed in Table S1. Legacy GPT-3.5 prompt not separately given.",
+      "form": "text"
+    },
+    {
+      "part": "output",
+      "coverage": "partial",
+      "reason": "Per-question answers for the 45 filtered questions per model are in repository JSON/CSV; the 1867 generated questions and per-answer unfiltered results are not shown (aggregates only in tables and counts).",
+      "form": "text"
+    },
+    {
+      "part": "code",
+      "coverage": "description_only",
+      "reason": "Pipeline (question generation, dense/BM25/hybrid retrieval, LLM querying) is described in prose; repository lists only R statistics scripts, which are not the AI step.",
+      "form": "not_given"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Model IDs/sizes, providers, temperature 0 and retrieval models and top-k given; other API parameters not stated and open models lack exact version strings.",
+      "form": "text"
+    }
+  ]
+}

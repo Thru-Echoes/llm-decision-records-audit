@@ -1,0 +1,46 @@
+Then you should visit our
+formatting and templates page to find the downloadable template files and their instructions
+.
+Publishing tips, direct to your inbox
+Need some help and tips for publishing your research? Hear from expert voices, sharing top tips and advice.
+Sign up to Research Insights today
+Using AI when writing your paper
+Taylor & Francis supports the responsible use of Artificial Intelligence tools in the process of writing your article. Examples of their use include:
+Language improvement
+: There is a range of tools that will suggest options for improving the clarity or accuracy of your writing, as well as adapting your language so that it is more suitable for a research journal.
+Plain language summaries
+: If the journal you are submitting to provides the opportunity to provide an abstract for lay readers, AI tools can be useful for helping to synthesize your article into a more accessible form.
+Formatting
+: Many journals require you to use a set format for citations, sections and language (e.g. British or American English). AI can help to reformat your draft manuscript to meet those requirements.
+You should also be aware of the limitations of AI tools for writing. They can introduce inaccuracies, falsities (aka hallucinations), and do not always precisely attribute ideas, quotes, or citations. Therefore, if you do decide to use AI tools to support your writing, it will need rigorous revision before it can be submitted for publication.
+Please note that if you use AI when writing your paper, this will need to be acknowledged. Read our
+authorship guidance
+for more details.
+Key principles to be aware of when using AI in any part of the research process include:
+AI technologies should always be used with
+human oversight and transparency
+.
+You must make sure any tools you intend to use respect
+high standards of data security, confidentiality, and copyright protection
+.
+You must make sure that your
+input and output data is not retained for AI training
+when you use third-party AI tools during manuscript writing.
+You must receive
+permission from copyright holders prior to using copyrighted material
+in input to an AI tool. This applies, for example, to literature reviews and summaries.
+Some potential uses of AI in research are considered unethical
+. For example, generative AI tools should not be used in ways that replace core researcher and author responsibilities. See our
+guidance on misconduct
+.
+You must also acknowledge the use of AI
+in any papers you write based on that research. Read our
+authorship guidance
+for more details.
+Above all, however you use AI, it remains your responsibility to make sure that your work meets the highest standards in your field of research. If you use AI tools to support your writing, it will need thorough review before it can be submitted for publication.
+Before you submit
+Play an audio reading of this section:
+Your browser does not support the audio tag.
+Once you have the first complete draft of your paper, make sure it is in the best possible shape before submitting, by editing your manuscript properly. You need to know
+how to improve your research paper
+by taking a critical look at your manuscript.

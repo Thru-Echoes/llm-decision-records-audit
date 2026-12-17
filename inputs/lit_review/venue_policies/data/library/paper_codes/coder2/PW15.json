@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "PW15",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The core concept is to leverage LLMs for both understanding (i.e., classification) and information extraction - supported by domain-specific knowledge."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "For each category, a user query is processed by the LLM using the structured knowledge graph and integrated PDF viewer, with external documents (e.g., price lists) uploaded for economic information."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "OpenAI embedding model",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Product documents are first projected into a vector space via an OpenAI embedding model."
+   },
+   {
+    "name": "GPT 4o-mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Then, OpenAI\u2019s GPT-4-based model (internal \u2018GPT 4o-mini\u2019) validates this suggestion using a Chain-of-Thought (CoT) prompt (Wei et al. 2022) by analyzing the document\u2019s content and establishing broader product groups (e.g., masonry units) and trades (e.g. masonry work)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "Product documents are first projected into a vector space via an OpenAI embedding model."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Then, OpenAI\u2019s GPT-4-based model (internal \u2018GPT 4o-mini\u2019) validates this suggestion using a Chain-of-Thought (CoT) prompt (Wei et al. 2022) by analyzing the document\u2019s content and establishing broader product groups (e.g., masonry units) and trades (e.g. masonry work)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "Product documents are first projected into a vector space via an OpenAI embedding model. The resulting vectors are compared with reference embeddings from the eClass classification system\u2019s product type definitions. The vector with the highest similarity suggests a product type - for example, one data sheet yielded \u201clime-sand brick\u201d with a similarity score of 0.6189. Then, OpenAI\u2019s GPT-4-based model (internal \u2018GPT 4o-mini\u2019) validates this suggestion using a Chain-of-Thought (CoT) prompt (Wei et al. 2022) by analyzing the document\u2019s content and establishing broader product groups (e.g., masonry units) and trades (e.g. masonry work)."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Product documents are first projected into a vector space via an OpenAI embedding model. The resulting vectors are compared with reference embeddings from the eClass classification system\u2019s product type definitions. The vector with the highest similarity suggests a product type - for example, one data sheet yielded \u201clime-sand brick\u201d with a similarity score of 0.6189. Then, OpenAI\u2019s GPT-4-based model (internal \u2018GPT 4o-mini\u2019) validates this suggestion using a Chain-of-Thought (CoT) prompt (Wei et al. 2022) by analyzing the document\u2019s content and establishing broader product groups (e.g., masonry units) and trades (e.g. masonry work)."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The system was tested on eight construction products, including two dispersion adhesives (DA), a lime-sand brick (LSB), a cellular concrete block (ACB), a multi-mortar (MM), a gypsum board (PB), a rafter insulation (RI), and a concrete (C). Accuracy was assessed by comparing extracted values with the original documents."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "This article introduces a GraphRAG (Graph-based Retrieval-Augmented Generation)-based pipeline that leverages Large Language Models (LLMs) to extract and structure unstructured product information from datasheets and Environmental Product Declarations (EPDs). We then map this data into a Neo4j property graph. A custom in-house Retrieval-Augmented Generation (RAG) framework supports context-aware queries and analyses of key sustainability indicators for building materials."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3 METHOD",
+   "quote": "The core concept is to leverage LLMs for both understanding (i.e., classification) and information extraction - supported by domain-specific knowledge."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 1",
+   "quote": "Figure 1. Systematic Overview of the GraphRAG Pipeline (own illustration)."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.2 Qualitative Evaluation of Query Responses",
+   "quote": "For each category, a user query is processed by the LLM using the structured knowledge graph and integrated PDF viewer, with external documents (e.g., price lists) uploaded for economic information."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The embedding model is attributed to OpenAI but its model name and release are not specified. Later extraction, validation, and query-response steps refer generically to an LLM without separately identifying their model. Chain-of-thought procedures and example reasoning are described, but actual prompt text is not supplied. The evaluation concerns the built decision-support system rather than the language model itself. References discuss GraphRAG and prompting research but do not directly cite the reported OpenAI models."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 33.1,
+ "usage": {
+  "input": 6528,
+  "cached_input": 6525,
+  "output": 1981,
+  "reasoning": 361
+ }
+}

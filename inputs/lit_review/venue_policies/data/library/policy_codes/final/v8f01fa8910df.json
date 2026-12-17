@@ -1,0 +1,164 @@
+{
+ "version_id": "v8f01fa8910df",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy.",
+     "operative_phrase": "must be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy.",
+     "operative_phrase": "must be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy.",
+     "operative_phrase": "may not be listed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "yes",
+   "quote": "Papers found in violation of this policy may be rejected."
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "Papers found in violation of this policy may be rejected."
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "Authors must be accountable for the work that was done and its presentation in a publication."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "We will be following the ACM Policy on Authorship"
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The excerpt is a conference submission page. Disclosure 'in the work' is coded as an other location; no specific section is named. 'Fully disclosed' does not specify any disclosure details. The accountability marker rests on the general authorship requirement in the Authorship and AI section, not an explicit statement about AI output. General authorship criteria and review-process instructions are not coded as separate AI instructions. Possible rejection is treated as discretionary enforcement. The AI/ML submission-topic listing is not an author AI-use rule."
+}

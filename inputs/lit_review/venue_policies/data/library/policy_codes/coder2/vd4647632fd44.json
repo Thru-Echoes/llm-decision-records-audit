@@ -1,0 +1,155 @@
+{
+ "form": {
+  "version_id": "vd4647632fd44",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Am I required to acknowledge use of Writefull in my manuscript? No. ACS Publications\u2019 policies regarding AI tools focus on situations in which text or imagery is being created, which is not the case with Writefull\u2019s model.",
+      "operative_phrase": "No.",
+      "phrase_form": "other",
+      "scope_quote": "free automated copy-editing suggestions",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Registration with Writefull is not required and the full terms and privacy notice are available at the link provided during submission.",
+      "operative_phrase": "is not required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Am I required to acknowledge use of Writefull in my manuscript? No. ACS Publications\u2019 policies regarding AI tools focus on situations in which text or imagery is being created, which is not the case with Writefull\u2019s model."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "For more information, navigate to the authorship section of the author guidelines at your preferred ACS journal."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a news article and service FAQ about a limited journal pilot, not a standalone AI policy. The acknowledgment exemption is specific to Writefull\u2019s copy-editing service; it is not coded as a general exemption for all language-editing tools. The question and answer are quoted together to preserve the meaning of \u201cNo.\u201d Optional registration is coded as another author-facing instruction. Descriptions of service availability, data handling, and upload mechanics are treated as service information rather than author instructions. The explanation that Writefull does not create content describes this particular tool rather than defining AI generally. The ability to pause or end the pilot is not treated as editorial discretion over manuscripts."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 37.4,
+ "usage": {
+  "input": 4019,
+  "cached_input": 4016,
+  "output": 1718,
+  "reasoning": 632
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "form": {
+  "setter": "Geoinformatics International",
+  "pages": [
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/authorinfo",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal's Author Guidelines contain a dedicated policy on authors' use of AI and link to AI declaration documents. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/authorinfo?utm_source=openai))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/about/submissions",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The submission checklist and embedded author guidelines address AI declarations, AI authorship, and manuscript preparation using AI. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/about/submissions))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/55",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal's Declaration of Generative AI Usage PDF provides author-facing AI policy and declaration guidance. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/55))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/57",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The downloadable Author's Guidelines include a Declaration of Generative AI Usage section addressing research and manuscript preparation. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/57))"
+   },
+   {
+    "url": "https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "An independently accessible journal-host address for the Author Guidelines, containing author-facing AI policy and declaration links. Retained for archive discovery. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo))"
+   },
+   {
+    "url": "https://ijg.journals.publicknowledgeproject.org/index.php/journal/about/submissions",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "An independently accessible journal-host address for the submission checklist and author guidelines, including AI-specific instructions. Retained for archive discovery. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/about/submissions))"
+   },
+   {
+    "url": "https://journals.sfu.ca/ijg/index.php/journal/libraryFiles/downloadPublic/55",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal's Author Guidelines directly link to this hosted copy of its Declaration of Generative AI Usage policy PDF. ([journals.sfu.ca](https://journals.sfu.ca/ijg/index.php/journal/libraryFiles/downloadPublic/55))"
+   },
+   {
+    "url": "https://journals.sfu.ca/ijg/index.php/journal/libraryFiles/downloadPublic/57",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal directly links to this hosted Author's Guidelines PDF, whose text includes guidance on declaring generative AI use. ([journals.sfu.ca](https://journals.sfu.ca/ijg/index.php/journal/libraryFiles/downloadPublic/57))"
+   },
+   {
+    "url": "https://journals.sfu.ca/ijg/index.php/journal/libraryFiles/downloadPublic/59",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "Linked from the journal's Author Guidelines as the AI Usage Declaration Form to accompany manuscripts. The download timed out, so its contents could not be independently inspected. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo))"
+   }
+  ],
+  "notes": "Searched for publisher-wide AI, authorship, publication-ethics and author-guideline policies, then searched the journal's e-geoinfo, Public Knowledge Project and SFU hosting addresses and followed declaration/download links. No separate publisher-wide AI policy, policy announcement, or hosting-company AI policy applicable to this journal was found. The publisher's main-site Author Guidelines page was also inspected but contained no AI-specific text. ([e-geoinfo.com](https://www.e-geoinfo.com/about)) Multiple host addresses serve journal policy material; confirmed accessible copies and directly linked PDF addresses are retained separately for archival discovery, without treating journal-authored documents as platform-wide policies. The downloadable guidelines identify a January 2026 revision in their document title; inclusion does not establish what was present in 2025. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/57))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 50.1,
+ "usage": {
+  "input": 47008,
+  "cached_input": 5044,
+  "output": 1841,
+  "reasoning": 767
+ }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, data, or decision log, please cite it as below, together with the chapter."
+type: software
+title: "llm-decision-records-audit: code, data, and decision log for 'AI use is disclosed but its decisions are not: an audit of environmental science papers and journal policies'"
+authors:
+  - family-names: Muellerklein
+    given-names: Oliver
+    affiliation: "University of California, Berkeley"
+date-released: 2026-12-17
+repository-code: "https://github.com/Thru-Echoes/llm-decision-records-audit"
+license: MIT
+keywords:
+  - large language models
+  - decision provenance
+  - research transparency
+  - environmental science
+  - AI disclosure

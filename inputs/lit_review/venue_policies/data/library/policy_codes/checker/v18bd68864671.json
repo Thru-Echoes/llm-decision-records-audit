@@ -1,0 +1,263 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v18bd68864671",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors are required to be transparent about the use of these tools.",
+       "operative_phrase": "are required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Large language models (LLMs) such as ChatGPT do not meet authorship criteria.",
+       "operative_phrase": "do not meet",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Thus, they cannot be listed as authors on manuscripts.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "on manuscripts",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors are responsible for ensuring that their manuscripts comply with MDPI\u2019s publication ethics policies.",
+       "operative_phrase": "are responsible",
+       "phrase_form": "declarative",
+       "scope_quote": "their manuscripts",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Read more about Authorship and AI at MDPI here.",
+       "operative_phrase": "Read",
+       "phrase_form": "imperative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "LLM AI models\u2014such as ChatGPT\u2014use\nnatural language processing to analyse and learn patterns in human-created texts\n."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Read more about Authorship and AI at MDPI here."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is a blog article containing an author-policy passage under \u201cAuthorship and AI at MDPI.\u201d General discussion, recommendations to educators, and reader comments were not treated as author-facing instructions. The disclosure clauses inherit \u201cin manuscript preparation\u201d; this names no particular kind of use. \u201cProduct details\u201d requests tool identification but does not explicitly request a version or provider. Responsibility for compliance with publication ethics policies does not explicitly establish responsibility for AI output. The general discussion of university disciplinary action for plagiarism is not an explicit consequence for violating these author AI instructions. The LLM mechanism explanation supports defines_ai. The imperative directing authors to further authorship guidance is recorded both as other_instruction and as points_to_other_page."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no,no scope wording",
+    "coder2": "no",
+    "final": "no,no scope wording",
+    "status": "coder1 correct",
+    "reason": "\u201cRead more about Authorship and AI at MDPI here.\u201d is an imperative within the author-policy passage, so it also belongs in other_instruction. It has no use-scope wording, while \u201ctheir manuscripts\u201d in the responsibility clause refers to the manuscript generally."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "2",
+    "coder2": "unclassified",
+    "final": "not coded; derived strength must be computed separately",
+    "status": "unresolved",
+    "reason": "The source supplies \u201care responsible\u201d and \u201cRead\u201d, but the supplied form has no strength_max field and the instructions prohibit judging binding strength. These operative phrases are retained without assigning a derived strength value."
+   }
+  ],
+  "notes": "Started from coder 1\u2019s form. An additional operative-phrase difference was present in the forms but absent from the listed differences: changed \u201cmust be disclosed\u201d to coder 2\u2019s \u201cmust\u201d in disclose_use, disclose_tool_name, and disclose_purpose, following the shortest-operative-phrase rule. No agreed substantive coding was changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 49.6,
+ "usage": {
+  "input": 8931,
+  "cached_input": 3672,
+  "output": 2971,
+  "reasoning": 1034
+ }
+}

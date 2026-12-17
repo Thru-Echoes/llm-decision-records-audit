@@ -1,0 +1,539 @@
+{
+ "form": {
+  "version_id": "vc4bb4c77a604",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Book authors must disclose their intent to employ Generative AI tools at the earliest possible stage to their editorial contacts for approval \u2013 either at the proposal phase if known, or if necessary, during the manuscript writing phase.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "their intent to employ Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "either at the proposal phase if known, or if necessary, during the manuscript writing phase"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For article submissions, this statement must be included in the Methods or Acknowledgments section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "For article submissions"
+     },
+     {
+      "quote": "Book authors must disclose their intent to employ Generative AI tools at the earliest possible stage to their editorial contacts for approval \u2013 either at the proposal phase if known, or if necessary, during the manuscript writing phase.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "their intent to employ Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "either at the proposal phase if known, or if necessary, during the manuscript writing phase"
+     },
+     {
+      "quote": "If approved, the book author must then include the statement in the preface or introduction of the book.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If approved"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly acknowledge within the article or book any use of Generative AI tools through a statement which includes: the full name of the tool used (with version number), how it was used, and the reason for use.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For article submissions, this statement must be included in the Methods or Acknowledgments section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "For article submissions"
+     },
+     {
+      "quote": "If approved, the book author must then include the statement in the preface or introduction of the book.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If approved"
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Generative AI tools must not be listed as an author, because such tools are unable to assume responsibility for the submitted content or manage copyright and licensing agreements.",
+      "operative_phrase": "must not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications. The term \u201cimages and figures\u201d includes pictures, charts, data tables, medical imagery, snippets of images, computer code, and formulas. The term \u201cmanipulation\u201d includes augmenting, concealing, moving, removing, or introducing a specific feature within an image or figure.",
+      "operative_phrase": "does not permit",
+      "phrase_form": "declarative",
+      "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images",
+       "research",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are accountable for the originality, validity, and integrity of the content of their submissions.",
+      "operative_phrase": "are accountable",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of their submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "In choosing to use Generative AI tools, journal authors are expected to do so responsibly and in accordance with our journal editorial policies on authorship and principles of publishing ethics and book authors in accordance with our book publishing guidelines.",
+      "operative_phrase": "are expected to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "In choosing to use Generative AI tools"
+     },
+     {
+      "quote": "This includes reviewing the outputs of any Generative AI tools and confirming content accuracy.",
+      "operative_phrase": "includes reviewing",
+      "phrase_form": "declarative",
+      "scope_quote": "use Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Taylor & Francis supports the responsible use of Generative AI tools that respect high standards of data security, confidentiality, and copyright protection in cases such as: Idea generation and idea exploration Language improvement Interactive online search with LLM-enhanced search engines Literature classification Coding assistance",
+      "operative_phrase": "supports",
+      "phrase_form": "declarative",
+      "scope_quote": "Idea generation and idea exploration Language improvement Interactive online search with LLM-enhanced search engines Literature classification Coding assistance",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "that respect high standards of data security, confidentiality, and copyright protection"
+     },
+     {
+      "quote": "Authors are responsible for ensuring that the content of their submissions meets the required standards of rigorous scientific and scholarly assessment, research and validation, and is created by the author.",
+      "operative_phrase": "are responsible for",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of their submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Note that some journals may not allow use of Generative AI tools beyond language improvement, therefore authors are advised to consult with the editor of the journal prior to submission.",
+      "operative_phrase": "are advised to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use of Generative AI tools beyond language improvement",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "some journals may not allow use of Generative AI tools beyond language improvement"
+     },
+     {
+      "quote": "Book authors must disclose their intent to employ Generative AI tools at the earliest possible stage to their editorial contacts for approval \u2013 either at the proposal phase if known, or if necessary, during the manuscript writing phase.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "their intent to employ Generative AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "either at the proposal phase if known, or if necessary, during the manuscript writing phase"
+     },
+     {
+      "quote": "If an author is intending to use an AI tool, they should ensure that the tool is appropriate and robust for their proposed use, and that the terms applicable to such tool provide sufficient safeguards and protections, for example around intellectual property rights, confidentiality and security.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use an AI tool",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If an author is intending to use an AI tool"
+     },
+     {
+      "quote": "Authors should not submit manuscripts where Generative AI tools have been used in ways that replace core researcher and author responsibilities, for example: text or code generation without rigorous revision synthetic data generation to substitute missing data without robust methodology generation of any types of content which is inaccurate including abstracts or supplemental materials",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in ways that replace core researcher and author responsibilities",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing",
+       "code",
+       "research",
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where Generative AI tools have been used in ways that replace core researcher and author responsibilities"
+     },
+     {
+      "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications. The term \u201cimages and figures\u201d includes pictures, charts, data tables, medical imagery, snippets of images, computer code, and formulas. The term \u201cmanipulation\u201d includes augmenting, concealing, moving, removing, or introducing a specific feature within an image or figure.",
+      "operative_phrase": "does not permit",
+      "phrase_form": "declarative",
+      "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images",
+       "research",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For additional information on Taylor & Francis\u2019 image policy for journals, please see Images and figures.",
+      "operative_phrase": "please see",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images",
+       "research",
+       "code"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Utilising Generative AI and AI-assisted technologies in any part of the research process should always be undertaken with human oversight and transparency.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in any part of the research process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "Generative AI tools can produce diverse forms of content, spanning text generation, image synthesis, audio, and synthetic data. Some examples include ChatGPT, Copilot, Gemini, Claude, NovelAI, Jasper AI, DALL-E, Midjourney, Runway, etc."
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "These types of cases may be subject to editorial investigation."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Taylor & Francis will retain its discretion over publication of the work, to ensure that integrity and guidelines have been upheld."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Peer reviewers are chosen experts in their fields and should not be using Generative AI for analysis or to summarise submitted articles or portions thereof in the creation of their reviews."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Therefore, editors must not upload unpublished manuscripts, including any associated files, images or information into Generative AI tools."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "In choosing to use Generative AI tools, journal authors are expected to do so responsibly and in accordance with our journal editorial policies on authorship and principles of publishing ethics and book authors in accordance with our book publishing guidelines. This includes reviewing the outputs of any Generative AI tools and confirming content accuracy."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "For additional information on Taylor & Francis\u2019 image policy for journals, please see Images and figures."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt covers both journal and book authors. Book authors must seek approval for intended use as well as include a statement if approved; advance disclosure of intent is coded under disclose_use and other_instruction. Generic article/book placement, book preface/introduction, and disclosure to editorial contacts are coded as other; the text does not explicitly identify a submission form for the latter. A required statement is coded as declaration_statement even though it need not have a standalone section. Reviewing outputs is required, but reporting that verification is not, so disclose_verification is not addressed. The confidentiality upload prohibitions apply only to editors and reviewers; author-facing safeguards do not explicitly prohibit uploads. The reference to language improvement concerns possible journal-specific permission limits, not a disclosure exemption; the writing exclusion for that clause represents language improvement only, not all writing. The image prohibition is grouped with its definitions to preserve its unusually broad coverage of computer code and original research data, and is also coded under other_instruction for those non-image restrictions. General author-accountability sentences in the Authors section are retained as contextual AI-related instructions. Introductory descriptions of opportunities and risks are not coded as instructions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 92.9,
+ "usage": {
+  "input": 4749,
+  "cached_input": 3175,
+  "output": 5416,
+  "reasoning": 750
+ }
+}

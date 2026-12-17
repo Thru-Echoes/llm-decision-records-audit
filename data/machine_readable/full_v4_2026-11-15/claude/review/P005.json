@@ -1,0 +1,180 @@
+{
+  "settled": {
+    "paper_key": "P005",
+    "items": [
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 7, Section 4.3 Model Selection; main p. 8, Section 5.1 and Tables 3-4",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "BLIP-2 paired with the OPT 2.7B variant",
+        "evidence_note": "Model names and sizes (BLIP-2 OPT 2.7B, Llama 3.1 8B, Llama 3.2 1B, FLAN T5 XL) on p. 7 and the 5%/10% fine-tuning levels in Tables 3-4 on p. 8 are given in text; no temperature or other parameters.",
+        "coverage": "partial",
+        "coverage_reason": "Model identities and fine-tuning fractions are given; decoding parameters, fine-tuning hyperparameters and system setup are not in the paper."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 5, Section 3.3; main p. 8, Section 4.3; main p. 9, Section 5.3; main p. 10, Table 6",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "implemented different prompting techniques",
+        "evidence_note": "The input is described as the BLIP-2 caption combined with the ad title (p. 5); zero, one and few-shot prompting are described (pp. 8-9) and scored in Table 6 (p. 10), but no prompt wording or in-prompt example is printed.",
+        "coverage": "description_only",
+        "coverage_reason": "Prompts are only described; Figure 3 (p. 7) labels an arrow 'Initial Prompt' without its content."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 6, Figure 2",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Picture of a silky shark jaw with the pipeline's output text: product type, wildlife name, suspected species, trade status, IUCN counts. Text appears only inside the picture.",
+        "coverage": "example_only",
+        "coverage_reason": "One illustrative listing; the outputs for the 1003 and 250 evaluated listings are not shown."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 7, Figure 3",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Pipeline diagram containing one BLIP-2 image description (a shark's tooth is on display in a black box) and the list of product types; the caption text is only in the picture.",
+        "coverage": "example_only",
+        "coverage_reason": "A single sample caption illustrating the VLM step, not the captions used as data."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 7, Figure 3 caption",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "product type (“Animal parts (bone or bone-like)”)",
+        "evidence_note": "The Figure 3 caption states in extractable text the language model's output for the sample listing: wildlife name 'silky shark' and product type 'Animal parts (bone or bone-like)'.",
+        "coverage": "example_only",
+        "coverage_reason": "One illustrative listing's two output fields, not the outputs the results rest on."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 13, Figure 4",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Picture showing the detailed CITES matching output for one listing; the list is cut off at the bottom. This step is text matching post-processing.",
+        "coverage": "example_only",
+        "coverage_reason": "One illustrative listing, truncated in the picture."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 13, Figure 5",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Picture showing the detailed IUCN status output for one listing, ending in an ellipsis. This step is database lookup post-processing.",
+        "coverage": "example_only",
+        "coverage_reason": "One illustrative listing, truncated in the picture."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:kinshuk1207/wildlifevlm files tree/llama2.py, tree/mistral.py, tree/t5.py, tree/table1.sh",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/llama2.py (text, 21508 bytes)",
+        "evidence_note": "Text scripts for the generative model runs and a shell script the README says reproduces table results; file contents were not included in the packet, so only the listing and README were seen.",
+        "coverage": "partial",
+        "coverage_reason": "Scripts are named llama2/mistral rather than Llama 3.1/3.2, and no BLIP-2 captioning script appears in the listing; contents unseen, so completeness is doubtful."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:kinshuk1207/wildlifevlm files tree/output/t5.txt, tree/output/t5_cleaned.txt, tree/output/llama2.txt, tree/output/llama2_cleaned.txt, tree/output/mistral.txt",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/output/t5.txt (text, 77278 bytes)",
+        "evidence_note": "Text output files for the T5, Llama 2 and Mistral runs; contents were not included in the packet, so whether they hold per-listing outputs or only scores is unseen.",
+        "coverage": "partial",
+        "coverage_reason": "Llama and Mistral output files are small (716 and 2042 bytes) and the Llama 3.1 8B fine-tuned results behind the main tables are not clearly present."
+      }
+    ],
+    "links": [
+      {
+        "link": "github:kinshuk1207/wildlifevlm",
+        "own_material": true,
+        "reason": "Footnote to 'All code/data for this paper is publicly available.'; the repository holds the authors' scripts, outputs and fine-tuning data."
+      }
+    ],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 2 (whole page rendered)",
+      "main p. 4 (whole page rendered)",
+      "main p. 6 (whole page rendered)",
+      "main p. 7 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)",
+      "main p. 10 (whole page rendered)",
+      "main p. 11 (whole page rendered)",
+      "main p. 13 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "Repository file contents were not in the packet except the README, so prompts or settings inside the scripts and the jsonl fine-tuning files could not be checked. robeta.py, string_match.py and their output files are supervised and string-match baselines, not the generative AI step. Result tables and charts are not recorded as outputs.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "description_only",
+        "reason": "Zero, one and few-shot prompting and an 'Initial Prompt' are mentioned, but no prompt wording is in the paper; the repository scripts may hold some, unseen.",
+        "form": "not_given"
+      },
+      {
+        "part": "output",
+        "coverage": "partial",
+        "reason": "Paper shows single example outputs as images and in the Figure 3 caption; the repository lists text output files whose contents were unseen and that look incomplete for the Llama 3.1 results.",
+        "form": "text"
+      },
+      {
+        "part": "code",
+        "coverage": "partial",
+        "reason": "Repository has text scripts for several models and a table1.sh, but names suggest Llama 2/Mistral and no BLIP-2 captioning script is listed; contents unseen.",
+        "form": "text"
+      },
+      {
+        "part": "settings",
+        "coverage": "partial",
+        "reason": "Model variants and fine-tuning percentages are given; temperature, hyperparameters and system setup are not.",
+        "form": "text"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "settings, main, main p. 7, Section 4.3 Model Selection",
+      "reason": "The 5%/10% fine-tuning levels the item cites are printed in Section 5.1 and Tables 3-4 on main p. 8 (e.g. 'Llama 3.1 (8B) Finetuned (10%)'), not on p. 7; where extended accordingly."
+    },
+    {
+      "action": "corrected",
+      "item": "prompt, main, main p. 8, Section 4.3 and Section 5.3",
+      "reason": "Section 5.3 sits on main p. 9 and Table 6 on p. 10, not p. 8; Section 3.3 on p. 5 describes the combined caption+title input ('bined into a single text input'). Where and note fixed."
+    },
+    {
+      "action": "corrected",
+      "item": "code, repository, github:kinshuk1207/wildlifevlm scripts",
+      "reason": "Dropped tree/robeta.py and tree/string_match.py: the paper calls RoBERTa 'a supervised text based classifier' and string match a 'naive baseline', so neither is code for the generative AI step."
+    },
+    {
+      "action": "corrected",
+      "item": "output, repository, github:kinshuk1207/wildlifevlm tree/output/*.txt",
+      "reason": "Limited to the T5, Llama 2 and Mistral output files; roberta.txt and string_match.txt are baseline outputs, not generative-model output. Note now says contents unseen (per-listing vs scores unknown)."
+    },
+    {
+      "action": "added",
+      "item": "output, main, main p. 7, Figure 3 caption",
+      "reason": "The caption text gives the LLM's output for the sample listing ('silky shark', 'Animal parts (bone or bone-like)') as extractable text, a separate place and form from the Figure 2/3 pictures."
+    }
+  ]
+}

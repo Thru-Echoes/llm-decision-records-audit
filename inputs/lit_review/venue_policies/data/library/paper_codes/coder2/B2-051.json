@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-051",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The main objective of this study is to evaluate the ability of Claude AI to perform content analysis of online news articles related to human-tiger interactions from Indonesian news outlets."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Claude 3.5 Sonnet",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "\u201cPlease analysis data again and make outputs of table that consist of four columns: category, description, excerpt, link\u201d."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "A prompt or command was run through the Claude 3.5 chatbot interface to separate news related to human-tiger negative interactions on Sumatra Island from those that were not."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "A manual and comprehensive review of these categories and their tagged excerpts revealed six interrelated themes: (1) incidence of negative human-tiger interactions, (2) socio-cultural aspects of the community, (3) authorities' response and mitigation, (4) tiger behavior, health and rehabilitation, (5) habitat and population conditions, and (6) illegal activities and law enforcement."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The result of this process is a spreadsheet file that contains four columns: category, description, news excerpt, and news link. A prompt was generated to ask Claude 3.5 Sonnet to sort and take out any duplicate categories. The list of unique categories was then used to develop themes from news content."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "II. MATERIALS AND METHODS",
+   "quote": "A Large Language Model from Anthropic, Claude 3.5 Sonnet, was used to perform text classification on a spreadsheet file containing news about Sumatran tigers."
+  },
+  "in_acknowledgments": {
+   "value": "yes",
+   "section_heading": "ACKNOWLEDGMENT",
+   "quote": "The first author thanks Dr. Fadhlullah Ramadhani for assistance with data management and prompt engineering."
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "I. INTRODUCTION",
+   "quote": "The main objective of this study is to evaluate the ability of Claude AI to perform content analysis of online news articles related to human-tiger interactions from Indonesian news outlets."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "Publication year is printed in the conference identification and copyright; no more specific publication date is given. The 2022\u20132023 period describes the news corpus, not AI use. Table I provides English prompt examples, while the methods state that all prompts and responses were in Indonesian; complete operational prompts are not supplied. Manual review of categories and excerpts is reported, but no separate validation of news classification is described. References discuss AI models in other studies rather than cite the tool used directly."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 22.1,
+ "usage": {
+  "input": 11399,
+  "cached_input": 11396,
+  "output": 1427,
+  "reasoning": 107
+ }
+}

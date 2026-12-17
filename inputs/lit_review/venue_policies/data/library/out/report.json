@@ -1,0 +1,831 @@
+{
+ "slot_agreement": [
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "addressed",
+   "n": 4608,
+   "agree": 4579,
+   "percent": 99.4
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "markers",
+   "n": 2880,
+   "agree": 2817,
+   "percent": 97.8
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "places",
+   "n": 288,
+   "agree": 269,
+   "percent": 93.4
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "strength",
+   "n": 4608,
+   "agree": 4536,
+   "percent": 98.4
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "text found",
+   "n": 288,
+   "agree": 287,
+   "percent": 99.7
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "uses",
+   "n": 13824,
+   "agree": 13349,
+   "percent": 96.6
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs coder2",
+   "family": "ALL",
+   "n": 26496,
+   "agree": 25837,
+   "percent": 97.5
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "addressed",
+   "n": 4608,
+   "agree": 4592,
+   "percent": 99.7
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "markers",
+   "n": 2880,
+   "agree": 2846,
+   "percent": 98.8
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "places",
+   "n": 288,
+   "agree": 276,
+   "percent": 95.8
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "strength",
+   "n": 4608,
+   "agree": 4566,
+   "percent": 99.1
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "text found",
+   "n": 288,
+   "agree": 288,
+   "percent": 100.0
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "uses",
+   "n": 13824,
+   "agree": 13527,
+   "percent": 97.9
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder1 vs final",
+   "family": "ALL",
+   "n": 26496,
+   "agree": 26095,
+   "percent": 98.5
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "addressed",
+   "n": 4608,
+   "agree": 4593,
+   "percent": 99.7
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "markers",
+   "n": 2880,
+   "agree": 2843,
+   "percent": 98.7
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "places",
+   "n": 288,
+   "agree": 279,
+   "percent": 96.9
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "strength",
+   "n": 4608,
+   "agree": 4571,
+   "percent": 99.2
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "text found",
+   "n": 288,
+   "agree": 287,
+   "percent": 99.7
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "uses",
+   "n": 13824,
+   "agree": 13579,
+   "percent": 98.2
+  },
+  {
+   "kind": "policy",
+   "comparison": "coder2 vs final",
+   "family": "ALL",
+   "n": 26496,
+   "agree": 26152,
+   "percent": 98.7
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "dates",
+   "n": 372,
+   "agree": 371,
+   "percent": 99.7
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "locations",
+   "n": 558,
+   "agree": 548,
+   "percent": 98.2
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "other",
+   "n": 279,
+   "agree": 276,
+   "percent": 98.9
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "reporting items",
+   "n": 837,
+   "agree": 797,
+   "percent": 95.2
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "tools",
+   "n": 93,
+   "agree": 76,
+   "percent": 81.7
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "uses",
+   "n": 837,
+   "agree": 816,
+   "percent": 97.5
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs coder2",
+   "family": "ALL",
+   "n": 2976,
+   "agree": 2884,
+   "percent": 96.9
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "dates",
+   "n": 372,
+   "agree": 371,
+   "percent": 99.7
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "locations",
+   "n": 558,
+   "agree": 553,
+   "percent": 99.1
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "other",
+   "n": 279,
+   "agree": 279,
+   "percent": 100.0
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "reporting items",
+   "n": 837,
+   "agree": 812,
+   "percent": 97.0
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "tools",
+   "n": 93,
+   "agree": 87,
+   "percent": 93.5
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "uses",
+   "n": 837,
+   "agree": 825,
+   "percent": 98.6
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder1 vs final",
+   "family": "ALL",
+   "n": 2976,
+   "agree": 2927,
+   "percent": 98.4
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "dates",
+   "n": 372,
+   "agree": 372,
+   "percent": 100.0
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "locations",
+   "n": 558,
+   "agree": 553,
+   "percent": 99.1
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "other",
+   "n": 279,
+   "agree": 276,
+   "percent": 98.9
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "reporting items",
+   "n": 837,
+   "agree": 820,
+   "percent": 98.0
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "tools",
+   "n": 93,
+   "agree": 82,
+   "percent": 88.2
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "uses",
+   "n": 837,
+   "agree": 828,
+   "percent": 98.9
+  },
+  {
+   "kind": "paper",
+   "comparison": "coder2 vs final",
+   "family": "ALL",
+   "n": 2976,
+   "agree": 2931,
+   "percent": 98.5
+  }
+ ],
+ "endpoint_agreement": [
+  {
+   "endpoint": "category",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 76
+  },
+  {
+   "endpoint": "category_with_platform",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category_with_platform",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category_with_platform",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "category_with_platform",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 76
+  },
+  {
+   "endpoint": "category_own_pages",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category_own_pages",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category_own_pages",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category_own_pages",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 78
+  },
+  {
+   "endpoint": "category_wide_scope",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "category_wide_scope",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 88
+  },
+  {
+   "endpoint": "category_wide_scope",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 89
+  },
+  {
+   "endpoint": "category_wide_scope",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 79
+  },
+  {
+   "endpoint": "category_narrow_scope",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 79
+  },
+  {
+   "endpoint": "category_narrow_scope",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 87
+  },
+  {
+   "endpoint": "category_narrow_scope",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 85
+  },
+  {
+   "endpoint": "category_narrow_scope",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 80
+  },
+  {
+   "endpoint": "category_open_list",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category_open_list",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category_open_list",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "category_open_list",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 76
+  },
+  {
+   "endpoint": "category_name_plus_version",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "category_name_plus_version",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "category_name_plus_version",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "category_name_plus_version",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 76
+  },
+  {
+   "endpoint": "g4a_strict",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "g4a_strict",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "g4a_strict",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "g4a_strict",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 85
+  },
+  {
+   "endpoint": "g4a_broad",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "g4a_broad",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "g4a_broad",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "g4a_broad",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "g4b_strict",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "g4b_strict",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "g4b_strict",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "g4b_strict",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 83
+  },
+  {
+   "endpoint": "g4b_expectation",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 89
+  },
+  {
+   "endpoint": "g4b_expectation",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "g4b_expectation",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 89
+  },
+  {
+   "endpoint": "g4b_expectation",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 79
+  },
+  {
+   "endpoint": "g4b_broad",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 89
+  },
+  {
+   "endpoint": "g4b_broad",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "g4b_broad",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 89
+  },
+  {
+   "endpoint": "g4b_broad",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 79
+  },
+  {
+   "endpoint": "outcome_strict",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 90
+  },
+  {
+   "endpoint": "outcome_strict",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "outcome_strict",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 92
+  },
+  {
+   "endpoint": "outcome_strict",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 82
+  },
+  {
+   "endpoint": "outcome_broad",
+   "comparison": "coder1 vs coder2",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "outcome_broad",
+   "comparison": "coder1 vs final",
+   "n": 93,
+   "agree": 93
+  },
+  {
+   "endpoint": "outcome_broad",
+   "comparison": "coder2 vs final",
+   "n": 93,
+   "agree": 91
+  },
+  {
+   "endpoint": "outcome_broad",
+   "comparison": "final vs adjudicated",
+   "n": 93,
+   "agree": 77
+  }
+ ],
+ "timing": [
+  {
+   "task": "discover",
+   "calls": 46,
+   "accepted": 46,
+   "first_try": 46,
+   "median_seconds": 62.1,
+   "max_seconds": 184.6,
+   "sum_minutes": 56.5,
+   "input_tokens": 3187061,
+   "output_tokens": 113995
+  },
+  {
+   "task": "paper-checker",
+   "calls": 57,
+   "accepted": 57,
+   "first_try": 56,
+   "median_seconds": 54.3,
+   "max_seconds": 120.6,
+   "sum_minutes": 54.2,
+   "input_tokens": 1407541,
+   "output_tokens": 199707
+  },
+  {
+   "task": "paper-coder1",
+   "calls": 93,
+   "accepted": 92,
+   "first_try": 39,
+   "median_seconds": 47.2,
+   "max_seconds": 96.6,
+   "sum_minutes": 75.6,
+   "input_tokens": 3105210,
+   "output_tokens": 265694
+  },
+  {
+   "task": "paper-coder2",
+   "calls": 93,
+   "accepted": 93,
+   "first_try": 44,
+   "median_seconds": 46.8,
+   "max_seconds": 105.5,
+   "sum_minutes": 74.5,
+   "input_tokens": 3046098,
+   "output_tokens": 263594
+  },
+  {
+   "task": "policy-checker",
+   "calls": 199,
+   "accepted": 199,
+   "first_try": 198,
+   "median_seconds": 72.0,
+   "max_seconds": 9409.1,
+   "sum_minutes": 1867.2,
+   "input_tokens": 2168226,
+   "output_tokens": 1029396
+  },
+  {
+   "task": "policy-coder1",
+   "calls": 362,
+   "accepted": 362,
+   "first_try": 357,
+   "median_seconds": 34.2,
+   "max_seconds": 54453.1,
+   "sum_minutes": 14949.7,
+   "input_tokens": 1720147,
+   "output_tokens": 970962
+  },
+  {
+   "task": "policy-coder2",
+   "calls": 361,
+   "accepted": 361,
+   "first_try": 357,
+   "median_seconds": 34.2,
+   "max_seconds": 54453.1,
+   "sum_minutes": 14948.0,
+   "input_tokens": 1713406,
+   "output_tokens": 969937
+  }
+ ],
+ "earlier_run_beside_new": [
+  {
+   "paper_key": "B2-007",
+   "old_outcome": "partly satisfied",
+   "old_g4b": "0",
+   "new_category": "meets everything asked",
+   "new_category_with_platform": "meets everything asked",
+   "new_category_wide_scope": "meets everything asked",
+   "new_g4b_strict": "1",
+   "new_g4b_broad": "1",
+   "new_missed": "",
+   "new_missed_with_platform": ""
+  },
+  {
+   "paper_key": "B2-025",
+   "old_outcome": "indeterminate",
+   "old_g4b": "unknown",
+   "new_category": "misses an obligation",
+   "new_category_with_platform": "misses an obligation",
+   "new_category_wide_scope": "misses an obligation",
+   "new_g4b_strict": "0",
+   "new_g4b_broad": "0",
+   "new_missed": "disclose_date_of_use(obligation)",
+   "new_missed_with_platform": "disclose_date_of_use(obligation)"
+  },
+  {
+   "paper_key": "P008",
+   "old_outcome": "breached",
+   "old_g4b": "0",
+   "new_category": "misses an obligation",
+   "new_category_with_platform": "misses an obligation",
+   "new_category_wide_scope": "misses an obligation",
+   "new_g4b_strict": "0",
+   "new_g4b_broad": "0",
+   "new_missed": "disclosure_location(obligation)",
+   "new_missed_with_platform": "disclosure_location(obligation)"
+  },
+  {
+   "paper_key": "P011",
+   "old_outcome": "breached",
+   "old_g4b": "0",
+   "new_category": "misses an obligation",
+   "new_category_with_platform": "misses an obligation",
+   "new_category_wide_scope": "misses an obligation",
+   "new_g4b_strict": "0",
+   "new_g4b_broad": "0",
+   "new_missed": "disclosure_location(obligation)",
+   "new_missed_with_platform": "disclosure_location(obligation)"
+  },
+  {
+   "paper_key": "P012",
+   "old_outcome": "breached",
+   "old_g4b": "0",
+   "new_category": "misses an obligation",
+   "new_category_with_platform": "misses an obligation",
+   "new_category_wide_scope": "misses an obligation",
+   "new_g4b_strict": "0",
+   "new_g4b_broad": "0",
+   "new_missed": "disclosure_location(obligation)",
+   "new_missed_with_platform": "disclosure_location(obligation)"
+  },
+  {
+   "paper_key": "P027",
+   "old_outcome": "partly satisfied",
+   "old_g4b": "0",
+   "new_category": "misses an obligation",
+   "new_category_with_platform": "misses an obligation",
+   "new_category_wide_scope": "misses an obligation",
+   "new_g4b_strict": "0",
+   "new_g4b_broad": "0",
+   "new_missed": "disclosure_location(obligation)",
+   "new_missed_with_platform": "disclosure_location(obligation)"
+  }
+ ]
+}

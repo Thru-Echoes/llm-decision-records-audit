@@ -1,0 +1,137 @@
+{
+ "paper_key": "B2-060",
+ "received_date": "2025-10-19",
+ "revised_date": "2025-12-23",
+ "accepted_date": "2026-01-20",
+ "published_date": "2026-02-02",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "we employed QwenMax (Alibaba, 2025), a Chinese LLM optimized for semantic understanding, to segment raw regulatory documents into hierarchical clause units following a chapter\u2013article\u2013subclause structure."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "Using the QwenMax model, prompt-based QA generation was applied to selected pollution control documents. After a combination of automated filtering and human validation for quality assurance, a final dataset of 3954 unique, high-quality QA pairs was compiled."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "All metrics were computed on a standardized test set across five model configurations: GPT-4o, Qwen3-8B (base), RAG, Fine-Tuned, and RAG + Fine-Tuned."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "Stage 2: The retrieved content, along with the original question, is passed to the LoRA-fine-tuned Qwen3-8B model. This model has been adapted using domain-specific technical corpora in pollution control, endowing it with enhanced domain modeling capabilities."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "Qwen3-8B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Given that all training and evaluation datasets in this study are in Chinese, Qwen3-\n8B (Alibaba, 2024) is selected as the base model."
+  },
+  {
+   "name": "QwenMax",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "we employed QwenMax (Alibaba, 2025), a Chinese LLM optimized for semantic understanding, to segment raw regulatory documents into hierarchical clause units following a chapter\u2013article\u2013subclause structure."
+  },
+  {
+   "name": "GPT-4o",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "All metrics were computed on a standardized test set across five model configurations: GPT-4o, Qwen3-8B (base), RAG, Fine-Tuned, and RAG + Fine-Tuned."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "Using the QwenMax model, prompt-based QA generation was applied to selected pollution control documents."
+ },
+ "versions_given": {
+  "value": "partial",
+  "quote": "All metrics were computed on a standardized test set across five model configurations: GPT-4o, Qwen3-8B (base), RAG, Fine-Tuned, and RAG + Fine-Tuned."
+ },
+ "provider_given": {
+  "value": "partial",
+  "quote": "Given that all training and evaluation datasets in this study are in Chinese, Qwen3-\n8B (Alibaba, 2024) is selected as the base model."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "A cosine learning rate scheduler was employed to ensure a smooth optimization process, with the initial learning rate set to 5e-5."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Using the QwenMax model, prompt-based QA generation was applied to selected pollution control documents."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "Using the QwenMax model, prompt-based QA generation was applied to selected pollution control documents. After a combination of automated filtering and human validation for quality assurance, a final dataset of 3954 unique, high-quality QA pairs was compiled."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "All metrics were computed on a standardized test set across five model configurations: GPT-4o, Qwen3-8B (base), RAG, Fine-Tuned, and RAG + Fine-Tuned."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3. Methodology",
+  "quote": "Given that all training and evaluation datasets in this study are in Chinese, Qwen3-\n8B (Alibaba, 2024) is selected as the base model."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "Alibaba, Cloud, 2024. Qwen3: open-Source large language model series. HuggingFace. https://huggingface.co/Qwen/Qwen3-8B."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Fig. 3. RAG Architecture Diagram.",
+  "quote": "Fig. 3. RAG Architecture Diagram. Depicts hybrid retrieval with vector + lexical search, semantic reranking, and final generation using Qwen3-8B LLM."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.1. Real-world task simulation and output comparison",
+  "quote": "The RAG + Fine-Tuned model combines the contextual accuracy of retrieval with the linguistic precision of domain fine-tuning."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Prompt templates, full datasets, workflows, evaluation code and the fine-tuned model are referenced in Supporting Information and repositories, but their contents are not supplied. Citation years are not dates of use. GPT-4o is called GPT-4 in Table 2 and parts of section 4.1; treated as one reported comparator rather than a separate confirmed model. Dify and Llama-Factory are implementation frameworks; BGE-M3, BGE-Reranker, E5-large-v2 and BERT are retrieval or evaluation models, not additional generative tools. Verification is partial because QA filtering and model-output evaluation are described, but checking QwenMax's clause segmentation and annotations is not explicitly described."
+}

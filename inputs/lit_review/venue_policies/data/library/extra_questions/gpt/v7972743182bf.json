@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v7972743182bf",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires disclosure of when and how AI tools were used and full details for more substantial uses, but does not explicitly request identification of particular outputs or manuscript portions, output disposition, human roles, records, or limitations. The Ethical Guidelines to Publication of Chemical Research is cited for authorship criteria, not identified as an outside basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.8,
+ "usage": {
+  "input": 2558,
+  "cached_input": 2270,
+  "output": 361,
+  "reasoning": 63
+ }
+}

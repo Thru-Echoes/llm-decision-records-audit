@@ -1,0 +1,38 @@
+Download the form
+Important: agree on your corresponding author and the order of co-authors, and check all affiliations and contact details before submitting.
+Taylor & Francis Editorial Policies on Authorship
+The following instructions (part of our
+Editorial Policies
+) apply to all Taylor & Francis Group journals.
+AI-based tools and technologies for content generation
+If you have used AI tools (e.g. large language models, generative AI, and chatbots) in your research or the writing of your article, please note the following authorship principles:
+You must not list AI tools as a co-author of your article
+. This is because authorship requires taking accountability for content, consenting to publication via a publishing agreement, and giving contractual assurances about the integrity of the work. These are uniquely human responsibilities that cannot be undertaken by AI tools.
+You must clearly acknowledge within your article use of Generative AI tools
+. Please add a statement in the Methods or Acknowledgments section which includes:
+The full name of the tool used (with version number).
+How it was used.
+The reason for use.
+When you submit your work to a Taylor & Francis journal you may be asked to confirm that you have disclosed within your manuscript any use of AI tools. This level of transparency makes sure that editors and reviewers are aware that AI tools have been used, so that they can assess whether they have been used appropriately and responsibly.
+Please see the
+Taylor & Francis AI Policy
+for more details.
+Corresponding author
+Co-authors must agree on who will take on the role of corresponding author. It is then the responsibility of the corresponding author to reach consensus with all co-authors regarding all aspects of the article, prior to submission. This includes the authorship list and order, and list of correct affiliations.
+The corresponding author is also responsible for liaising with co-authors regarding any editorial queries. And, they act on behalf of all co-authors in any communication about the article throughout: submission, peer review, production, and after publication. The corresponding author signs the publishing agreement on behalf of all the listed authors, and takes responsibility for any applicable APC.
+Patient authors
+Taylor & Francis is dedicated to collaborating with patients, their carers and their support communities. Through the publication of
+[...]
+Any significant contribution to the research reported, should be appropriately credited according to our authorship criteria.
+If any parts of the research were outsourced to professional laboratories or to data analysts, this should be clearly stated within the manuscript, alongside an explanation of their role. Or, they should be included in the author list if appropriate.
+Authors are responsible for retaining all of the original data related to their work, and should be prepared to share it with the journal editorial office if requested.
+Acknowledgments
+Any individuals who have contributed to the article (for example, technical assistance, formatting-related writing assistance, translators, scholarly discussions which significantly contributed to developing the article), but who do not meet the criteria for authorship, should be listed by name and affiliation in an ‘Acknowledgments’ section.
+It is the responsibility of the authors to notify and obtain permission from those they wish to identify in this section. The process of obtaining permission should include sharing the article, so that those being identified can verify the context in which their contribution is being acknowledged.
+Any assistance from AI tools for content generation (e.g. large language models) and other similar types of technical tools which generate article content,
+must
+be clearly acknowledged within the article. It is the responsibility of authors to ensure the validity, originality and integrity of their article content. Authors are expected to use these types of tools responsibly and in accordance with our editorial policies on authorship and principles of publishing ethics.
+Biographical note
+Please supply a short biographical note for each author. This could be adapted from your departmental website or academic networking profile and should be relatively brief (e.g. no more than 200 words).Authors are responsible for retaining all of the original data related to their work, and should be prepared to share it with the journal editorial office if requested.
+Author name changes on published articles
+There are many reasons why an author may change their name in the course of their career. And they may wish to update their published articles to reflect this change, without publicly announcing this through a correction notice. Taylor & Francis will update journal articles where an author makes a request for their own name change, full or partial, without the requirement for an accompanying correction notice. Any pronouns in accompanying author bios and declaration statements will also be updated as part of the name change, if required.

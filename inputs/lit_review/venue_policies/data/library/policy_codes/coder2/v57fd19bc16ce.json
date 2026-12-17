@@ -1,0 +1,543 @@
+{
+ "form": {
+  "version_id": "v57fd19bc16ce",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are required to disclose any use of AI-based tools to ensure research integrity, transparency, and accountability.",
+      "operative_phrase": "are required to disclose",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI-based tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "All submissions must include an AI Use Declaration, regardless of whether AI tools were used.",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "All submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "regardless of whether AI tools were used"
+     },
+     {
+      "quote": "If AI tools were used, authors must clearly describe how and for what purpose.",
+      "operative_phrase": "must clearly describe",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If AI tools were used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If AI tools were used"
+     },
+     {
+      "quote": "If no AI tools were used, authors must explicitly state this.",
+      "operative_phrase": "must explicitly state",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If no AI tools were used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If no AI tools were used"
+     },
+     {
+      "quote": "Routine use of standard software (e.g., GIS platforms, statistical packages) does not require disclosure, unless AI or ML modules were explicitly employed.",
+      "operative_phrase": "does not require disclosure",
+      "phrase_form": "declarative",
+      "scope_quote": "Routine use of standard software (e.g., GIS platforms, statistical packages)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "unless AI or ML modules were explicitly employed"
+     },
+     {
+      "quote": "Acceptable Uses (with disclosure)\n\uf0b7 Language editing or grammar correction\n\uf0b7 Assistance in coding or data processing\n\uf0b7 Exploratory data analysis or model development under human supervision",
+      "operative_phrase": "with disclosure",
+      "phrase_form": "other",
+      "scope_quote": "Language editing or grammar correction\n\uf0b7 Assistance in coding or data processing\n\uf0b7 Exploratory data analysis or model development under human supervision",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "code",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "under human supervision"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI tools were used, authors must clearly describe how and for what purpose.",
+      "operative_phrase": "must clearly describe",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If AI tools were used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If AI tools were used"
+     },
+     {
+      "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The AI Use Declaration should be included in \u201cUse of Artificial Intelligence\u201d section",
+      "operative_phrase": "should be included",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration must not appear in the abstract.",
+      "operative_phrase": "must not appear",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "All submissions must include an AI Use Declaration, regardless of whether AI tools were used.",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "All submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "regardless of whether AI tools were used"
+     },
+     {
+      "quote": "If no AI tools were used, authors must explicitly state this.",
+      "operative_phrase": "must explicitly state",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If no AI tools were used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If no AI tools were used"
+     },
+     {
+      "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The AI Use Declaration should be included in \u201cUse of Artificial Intelligence\u201d section",
+      "operative_phrase": "should be included",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration must not appear in the abstract.",
+      "operative_phrase": "must not appear",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools must not be listed as authors, and their use does not diminish the authors\u2019 full responsibility for the content of the manuscript.",
+      "operative_phrase": "must not be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Unacceptable Uses\n\uf0b7 Generating or fabricating data, results, or images\n\uf0b7 Manipulating figures or results in a misleading manner\n\uf0b7 Replacing critical scientific reasoning, interpretation, or conclusions\n\uf0b7 Submitting AI-generated content without human verification",
+      "operative_phrase": "Unacceptable Uses",
+      "phrase_form": "other",
+      "scope_quote": "Generating or fabricating data, results, or images\n\uf0b7 Manipulating figures or results in a misleading manner\n\uf0b7 Replacing critical scientific reasoning, interpretation, or conclusions\n\uf0b7 Submitting AI-generated content without human verification",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in a misleading manner"
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must ensure that:\n\uf0b7 AI use complies with copyright, licensing, and data protection regulations\n\uf0b7 Confidential, proprietary, or sensitive data were not uploaded to AI tools without authorization\n\uf0b7 AI-generated content does not violate plagiarism or publication ethics policies",
+      "operative_phrase": "must ensure",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Confidential, proprietary, or sensitive data",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "without authorization"
+     }
+    ]
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools must not be listed as authors, and their use does not diminish the authors\u2019 full responsibility for the content of the manuscript.",
+      "operative_phrase": "does not diminish",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The human authors are fully responsible and liable for the content of their manuscript, including any parts produced or edited by AI tools.",
+      "operative_phrase": "are fully responsible and liable",
+      "phrase_form": "declarative",
+      "scope_quote": "any parts produced or edited by AI tools",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are responsible for ensuring that AI-generated content is accurate, free from plagiarism, and properly cited.",
+      "operative_phrase": "are responsible for ensuring",
+      "phrase_form": "declarative",
+      "scope_quote": "AI-generated content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Acceptable Uses (with disclosure)\n\uf0b7 Language editing or grammar correction\n\uf0b7 Assistance in coding or data processing\n\uf0b7 Exploratory data analysis or model development under human supervision",
+      "operative_phrase": "Acceptable Uses",
+      "phrase_form": "other",
+      "scope_quote": "Language editing or grammar correction\n\uf0b7 Assistance in coding or data processing\n\uf0b7 Exploratory data analysis or model development under human supervision",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "code",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "with disclosure"
+     },
+     {
+      "quote": "Unacceptable Uses\n\uf0b7 Generating or fabricating data, results, or images\n\uf0b7 Manipulating figures or results in a misleading manner\n\uf0b7 Replacing critical scientific reasoning, interpretation, or conclusions\n\uf0b7 Submitting AI-generated content without human verification",
+      "operative_phrase": "Unacceptable Uses",
+      "phrase_form": "other",
+      "scope_quote": "Generating or fabricating data, results, or images\n\uf0b7 Manipulating figures or results in a misleading manner\n\uf0b7 Replacing critical scientific reasoning, interpretation, or conclusions\n\uf0b7 Submitting AI-generated content without human verification",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in a misleading manner"
+     },
+     {
+      "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+      "operative_phrase": "must include",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must ensure that:\n\uf0b7 AI use complies with copyright, licensing, and data protection regulations\n\uf0b7 Confidential, proprietary, or sensitive data were not uploaded to AI tools without authorization\n\uf0b7 AI-generated content does not violate plagiarism or publication ethics policies",
+      "operative_phrase": "must ensure",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "without authorization"
+     },
+     {
+      "quote": "Authors bear full responsibility for ensuring originality, accuracy, and ethical compliance.",
+      "operative_phrase": "bear full responsibility",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "AI tools include, but are not limited to:\n\uf0b7 Large Language Models (LLMs) for text generation or editing\n\uf0b7 Machine learning or deep learning models for data analysis or prediction\n\uf0b7 AI-based image processing, classification, or enhancement tools\n\uf0b7 AI-assisted code generation or debugging tools\n\uf0b7 AI-powered literature search or summarization tools"
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "Failure to provide a clear declaration may result in desk rejection or requests for revision prior to peer review."
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The human authors are fully responsible and liable for the content of their manuscript, including any parts produced or edited by AI tools."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "yes",
+    "quote": "The authors declare that an AI-based tool was used solely for language editing and grammatical refinement. All scientific content, interpretations, and conclusions were developed and verified by the authors."
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt contains apparent PDF extraction artifacts and an omitted passage. Lists with a shared instructional lead-in are quoted as contiguous groups to preserve that lead-in without joining nonadjacent text. Templates are treated as examples, not additional independent instructions. 'Purpose and scope of use' is coded as purpose, not as an explicit request to identify manuscript sections. The standard-software exemption is not a language-editing exemption; no excluded AI-use category is inferred from it. The abstract is coded as 'other' and is a prohibited, not permitted, disclosure location. 'All submissions' does not establish coverage of every publisher journal. The possible rejection or revision consequence does not explicitly assign discretion to editors. The general responsibility language about parts 'produced or edited' is coded as writing; unqualified AI-generated content is left unspecified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54453.1,
+ "usage": {
+  "input": 3931,
+  "cached_input": 3175,
+  "output": 4853,
+  "reasoning": 488
+ }
+}

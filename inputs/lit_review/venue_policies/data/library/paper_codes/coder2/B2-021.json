@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-021",
+  "received_date": "2025-07-31",
+  "revised_date": "2025-09-13",
+  "accepted_date": "2025-09-16",
+  "published_date": "2025-09-18",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "To further improve the accuracy and semantic consistency of the clustering results, this study uses the GPT-4 model to generate hashtags for each cluster."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "The study will then enhance the interpretability of the research results using ChatGPT-4.0 for semantic enhancement, optimizing the clustering and label generation process."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4.0",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "The model was run under low-randomness settings to limit variation and enhance semantic stability."
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "please generate (i) a concise research topic label (\u226410 words) and (ii) a one-sentence thematic summary highlighting the research scope and focus. Keywords: {keyword_list}."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "All results were recorded verbatim and reviewed by two domain experts in AI and NBS, with discrepancies resolved by consensus or by re-running the prompt. Only minor grammatical edits were made without altering meaning."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2. Data Processing",
+   "quote": "To standardize and refine topic labels, the GPT-4.0 model (November 2024 version) was accessed via the official ChatGPT web interface."
+  },
+  "in_acknowledgments": {
+   "value": "unclear",
+   "section_heading": "Acknowledgments:",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 3.",
+   "quote": "Table 3. Clustered topic model results with ChatGPT-generated topic naming."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.2. Thematic Structure and Application Domains",
+   "quote": "To further improve the accuracy and semantic consistency of the clustering results, this study uses the GPT-4 model to generate hashtags for each cluster."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "GPT-4.0, GPT-4, ChatGPT-4.0 and ChatGPT are treated as names for the same reported use, not separate tools. November 2024 identifies a model version, not an explicit date of use. Settings are described only as low-randomness, with no numerical values or run count. Generated labels and summaries are analytical outputs used in the literature review; manuscript writing assistance is not explicitly reported. The acknowledgments mention reviewing and editing 'the output' without identifying AI, so AI disclosure there is unclear. References discuss ChatGPT and other language models but do not directly cite the tool used. The paper describes an analytical framework rather than a built LLM-based tool or system."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 55.0,
+ "usage": {
+  "input": 35473,
+  "cached_input": 19010,
+  "output": 2741,
+  "reasoning": 347
+ }
+}

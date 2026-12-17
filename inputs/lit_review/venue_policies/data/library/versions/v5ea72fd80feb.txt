@@ -1,0 +1,27 @@
+Artificial Intelligence (AI) |
+Springer — International Publisher
+skip to context
+SpringerLink shop
+Subjects
+Services
+About Us
+Artificial Intelligence (AI)
+Springer Nature is monitoring ongoing developments in this area closely and will review (and update) these policies as appropriate.
+1. AI Authorship
+2. Generative AI Images
+AI Authorship
+Large Language Models (LLMs), such as ChatGPT, do not currently satisfy our
+authorship
+criteria. Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs. Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.
+Generative AI Images
+The fast moving area of generative AI image creation has resulted in novel legal copyright and research integrity issues. As publishers, we strictly follow existing copyright law and best practices regarding publication ethics. While legal issues relating to AI-generated images and videos remain broadly unresolved, Springer Nature journals are unable to permit its use for publication.
+Exceptions are images/art obtained from agencies that we have contractual relationships with that have created images in a legally acceptable manner. Other exceptions to this policy include images and video that are directly referenced in a piece that is specifically about AI and will be reviewed on a case-by-case basis.
+As we expect things to develop rapidly in this field in the near future, we will review this policy regularly and adapt it if necessary.
+Please note:
+Not all AI tools are generative. The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.
+Editorial Policies
+Resources
+Statistics Guide
+Interactive course
+Springer’s guide on publishing ethics
+Book and Proceedings policies

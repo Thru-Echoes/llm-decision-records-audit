@@ -1,0 +1,27 @@
+{
+ "paper_key": "B2-034",
+ "items": [
+  {"part":"prompt","source":"main","where":"main p. 3, section 2.4 AI Model Architecture","form":"text","own_material":true,
+   "evidence_quote":"image content based on prompts provided by the",
+   "evidence_note":"The paper says the researcher prompted ChatGPT-4o in natural language but never gives the wording of any prompt.",
+   "coverage":"description_only","coverage_reason":"Prompts are mentioned (also in the abstract, 'natural language prompts') but no prompt text, template or example appears anywhere in the packet."},
+  {"part":"output","source":"main","where":"main p. 4, Figure 2 (a) and (b)","form":"image","own_material":true,
+   "evidence_quote":"",
+   "evidence_note":"Fig. 2 is a grid map for 2018 and 2025 colored by land use class (AF, BL, IA, SF) per 50x50 m cell; a map drawn from the model's cell interpretations, not the model's own text. Page picture viewed.",
+   "coverage":"description_only","coverage_reason":"The only trace of the per-cell outputs is this map plus summary percentages in the text; the model's descriptive responses and confidence ratings are not given."},
+  {"part":"settings","source":"main","where":"main p. 3, section 2.4 AI Model Architecture","form":"text","own_material":true,
+   "evidence_quote":"capabilities, specifically the latest ChatGPT-4o model as",
+   "evidence_note":"Names the model (ChatGPT-4o via its chat interface) and, in 2.3, that images were exported as JPEG and resized to 1600 x 1200 pixels.",
+   "coverage":"partial","coverage_reason":"Model name and input image size are given; no model snapshot or date, temperature, system settings or conversation setup."}
+ ],
+ "links": [],
+ "images_viewed": ["main p. 2 (whole page rendered)","main p. 4 (whole page rendered)","main p. 5 (whole page rendered)"],
+ "packet_read": "all",
+ "notes": "The packet's 'links found in the paper' section is empty, so no links are listed and there is no repository. No supplements are in the packet. Page 5 pictures (Fig. 3 and 4) show verification points and street view comparisons, not prompts or model output text.",
+ "parts": [
+  {"part":"prompt","coverage":"description_only","reason":"Researcher prompts to ChatGPT-4o are mentioned but no wording or example is given.","form":"not_given"},
+  {"part":"output","coverage":"description_only","reason":"Only a land use map (Fig. 2) and summary percentages from the outputs appear; the model's responses per grid cell are not given.","form":"not_given"},
+  {"part":"code","coverage":"none","reason":"No code or script for the AI step is mentioned; the model was used through a chat interface.","form":"not_given"},
+  {"part":"settings","coverage":"partial","reason":"Model name (ChatGPT-4o) and input image size given; no version date, temperature or other configuration.","form":"text"}
+ ]
+}

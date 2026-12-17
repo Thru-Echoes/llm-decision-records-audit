@@ -1,0 +1,237 @@
+{
+ "form": {
+  "version_id": "v179782caa6c8",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors need to declare their use of AI upon submission.",
+      "operative_phrase": "need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must declare any AI use upon manuscript submission.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors need to declare their use of AI upon submission.",
+      "operative_phrase": "need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "AI use will be published as part of the metadata of their articles if/when published.",
+      "operative_phrase": "will be published",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "if/when published"
+     },
+     {
+      "quote": "Authors must declare any AI use upon manuscript submission.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.",
+      "operative_phrase": "do not recognise",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Pensoft and ARPHA require authors to take full responsibility for their submitted work.",
+      "operative_phrase": "require",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "their submitted work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers must not upload unpublished manuscripts to generative AI tools."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors must not use AI for editorial evaluation and decision making."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Pensoft and ARPHA require authors to take full responsibility for their submitted work."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The metadata sentence is coded as a declarative disclosure-location provision, not as an additional author disclosure requirement. Declaring use upon submission does not explicitly require a dedicated declaration section or form. The responsibility sentence is interpreted in its AI-section context. The statement about AI tools' inability to assert conflicts or manage agreements explains their lack of accountability rather than imposing a separate author instruction. Reviewer/editor upload and evaluation restrictions are not coded as author clauses. Following up suspected AI misuse and potentially reporting it to the publisher is treated as a stated procedural consequence and a discretionary editorial decision; no specific rejection or retraction penalty for AI misuse is given. The reference to COPE\u2019s position is treated as pointing to another policy. Naming Pensoft and ARPHA does not explicitly establish coverage of every publisher journal."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.0,
+ "usage": {
+  "input": 4764,
+  "cached_input": 4761,
+  "output": 1881,
+  "reasoning": 229
+ }
+}

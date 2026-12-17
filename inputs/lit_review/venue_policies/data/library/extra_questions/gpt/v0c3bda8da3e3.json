@@ -1,0 +1,62 @@
+{
+ "form": {
+  "version_id": "v0c3bda8da3e3",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Listing AI tools in the relevant figure caption identifies specific AI-created figures. Requirements to check AI-generated content and critically revise generated text do not ask authors to report their revisions or describe the human role. The excerpt names no outside source for its AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.3,
+ "usage": {
+  "input": 2515,
+  "cached_input": 2270,
+  "output": 425,
+  "reasoning": 83
+ }
+}

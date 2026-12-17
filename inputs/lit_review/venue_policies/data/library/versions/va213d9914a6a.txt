@@ -1,0 +1,55 @@
+Please read our
+guide to defining authorship
+. It includes details on:
+Corresponding authors
+Changes in authorship
+Assistance from scientific, medical, technical writers or translators
+Acknowledging use of AI
+Assistance with experiments and data analysis
+Acknowledgments
+Author name change policy
+Citations
+Play an audio reading of this section:
+Your browser does not support the audio tag.
+[...]
+Your browser does not support the audio tag.
+You must obtain the necessary permission to reuse third-party material in your article. These materials may include – but are not limited to – text, illustration, photographs, tables, data, audio, video, film stills, screenshots, or musical notation.
+The use of short extracts of text and some other types of material is usually permitted, on a limited basis, for the purposes of criticism and review without securing formal permission. If you wish to include any material in your paper for which you do not hold copyright, and which is not covered by this informal agreement, you will need to obtain written permission from the copyright owner prior to submission.
+Further resources on our Author Services site provide detailed FAQs on topics such as the use of X (formerly Twitter) quotes and screenshots, the use of images of old paintings, redrawn images and derivative copyright, the quotation of poetry or songs, and guidance on the use of third-party content in open access articles.
+Read more information on
+requesting permission to reproduce work(s) under copyright
+Using artificial intelligence (AI) in your research
+Artificial intelligence (AI) provides a host of exciting opportunities for researchers to speed up and expand their work. Taylor & Francis supports researchers who want to use AI, in a responsible way, for new forms of content creation and analysis. Examples of its potential uses in research include:
+Idea generation and exploration
+Interactive online search
+Literature classification
+Coding assistance
+AI ethics and best practice
+Artificial intelligence is still relatively new and additional applications for research are continually being developed. This means that guidelines for the use of AI in research are still evolving too. Please bookmark our
+AI policy
+to keep up to date with the latest guidance.
+Key principles to be aware of when using AI in any part of the research process include:
+AI technologies should always be used with
+human oversight and transparency
+.
+You must ensure any tools you intend to use respect
+high standards of data security, confidentiality, and copyright protection
+.
+You must receive
+permission from copyright holders prior to using copyrighted material
+in an AI tool. This applies for example when working on literature reviews and summaries.
+Some potential uses of AI in research are considered unethical
+. For example, generative AI tools should not be used in ways that replace core researcher and author responsibilities. See our
+guidance on misconduct
+for more details.
+You must also acknowledge the use of AI in any papers you write
+based on that research. Read our
+authorship guidance
+for more details.
+Above all, however you use AI, it remains your responsibility to make sure that your work meets the highest standards in your field of research.
+Contact us
+Contact us
+Cookie Policy
+Accessibility Statement
+Privacy Policy
+Terms & Conditions

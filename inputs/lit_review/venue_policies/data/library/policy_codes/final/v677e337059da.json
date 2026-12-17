@@ -1,0 +1,113 @@
+{
+ "version_id": "v677e337059da",
+ "has_author_ai_text": "no",
+ "topics": {
+  "disclose_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "MDPI\u2019s policies regarding artificial intelligence cover use during manuscript preparation by authors, by reviewers, and in editorial decision-making."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "This is an industry-news blog post, not an author policy. It discusses authors\u2019 AI use but gives no instructions addressed to authors. The DOAJ list describes topics that forthcoming requirements will require journals\u2019 policies to address; it does not itself impose author disclosure, validation, authorship, or citation rules. Accordingly, that list was not coded as author-facing clauses or as an operative language-editing exemption. The COPE disclosure questions are discussion questions, not instructions. References to reviewers and editors describe activities and policy coverage rather than giving them rules. The post points to MDPI\u2019s AI policy on another page; that policy\u2019s contents were not inferred."
+}

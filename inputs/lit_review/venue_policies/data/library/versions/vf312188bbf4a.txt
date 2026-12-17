@@ -1,0 +1,20 @@
+Please read this statement to ensure your submission complies.
+Note that conference proceedings are a form of publication.
+To verify originality, your article may be checked by the originality detection service
+CrossCheck
+.
+Ethics: AI Tools
+IWA Publishing allows the use of AI tools used within a manuscript,
+but does not allow for AI-generated content to be used in the place of
+human authorship.
+Authors will be held liable for any errors, potential plagiarism or inconsistencies introduced by AI tools.
+Authorship must be verifiable, which is not possible from an AI tool or content generator.
+If AI tools are used on an article submitted to IWA Publishing,
+their use must be clearly explained within the methodology section.
+If AI-generated content is included within a manuscript without
+explanation, this will be grounds for rejection of the work at the
+discretion of the Editorial Board.
+Author Rights
+For the rights of the author to reuse your work, please refer to the
+Rights and Permissions page
+.

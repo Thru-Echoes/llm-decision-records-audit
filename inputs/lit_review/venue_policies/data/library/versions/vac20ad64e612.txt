@@ -1,0 +1,16 @@
+All author affiliations related to the work are indicated.
+Any real or perceived conflicts of interest related to this work are declared to the editors in the cover letter
+Data needed to understand, evaluate, and build upon the reported research must be available at the time of peer review and publication. Additionally, authors should make available software that has a significant impact on the research. For further details, see the
+Data & Software for Authors
+guidance.
+The paper is an original submission and not under active consideration elsewhere. All papers are checked for plagiarism. Papers with significant overlap will be rejected or returned for correction.
+Authorship and AI tools:
+According to the
+Committee on Publication Ethics
+(COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent. As non-legal entities AI tools cannot assert the presence or absence of conflicts of interest nor manage copyright and license agreements. Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper. Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus responsible for any breach of publication ethics.
+General guidelines
+Please prepare your manuscript following our checklists and templates listed under our
+How to Submit resources
+.
+Length
+For most journals, Research Articles are allowed to be up to 25 publication units (PU), where 1 PU is 500 words or 1 display element (figure or table). The title, authors, affiliations, key points, keywords, text in tables (but not captions) and references are excluded from word counts. Longer papers are assessed an

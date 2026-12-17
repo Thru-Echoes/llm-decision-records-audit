@@ -1,0 +1,20 @@
+{
+ "paper_key": "PW13",
+ "task": "pass",
+ "model": "gpt-6.1-terra",
+ "started": "2026-11-16T01:56:54+00:00",
+ "seconds": 36.1,
+ "attempts": 1,
+ "finish_reason": "stop",
+ "input_tokens": 38823,
+ "output_tokens": 2561,
+ "reasoning_tokens": 857,
+ "cost_usd_estimate": 0.0516,
+ "version": 4,
+ "packet_version": 4,
+ "packet_sha256": "faecfb603d4c89f565bca9d1c351acb8368d4306ac0f61927c5137606e3eef28",
+ "instructions_sha256": "0c7fed3327c81501749b4fb0e0d60b57e410cecca2d11a329849898da66dbdb5",
+ "valid": true,
+ "error": "",
+ "saved_as": "PW13"
+}

@@ -1,0 +1,165 @@
+{
+ "settled": {
+  "paper_key": "P047",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:vastuhlfauth/git_repo_sufficiency_policy file tree/code/1_policy_extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Define the following key variables for the extraction process:",
+    "evidence_note": "Full f-string extraction prompt inside extract_features_and_correlations (variable definitions, steps, JSON format, {text} placeholder) plus the system message 'You are a helpful assistant.'",
+    "coverage": "likely_complete",
+    "coverage_reason": "Complete template with all instructions and the abstract placeholder, in the notebook that runs the only generative-AI step; the paper says the extraction pipeline including prompts is public."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, section 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "structured information from abstracts, identifying policies, affected dimensions, and reported impacts",
+    "evidence_note": "Main text describes what the model was asked to extract; p. 6 section 3.3 adds that iterative prompt engineering was used, and p. 12 section 5.1 says the prompts are public. No prompt wording in the main text.",
+    "coverage": "description_only",
+    "coverage_reason": "Only the extraction task is described; the prompt wording is given only in the repository notebook."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:vastuhlfauth/git_repo_sufficiency_policy file tree/code/1_policy_extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def process_in_batches(df, batch_size=10):",
+    "evidence_note": "Whole notebook for the gpt-4o-mini step: API call with retry/backoff, per-abstract function, batched threaded processing, CSV export. Paths and API key left blank.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Entire extraction script from input to export; only credentials and file paths are blank, and a 1000-row test sample cell is included."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:vastuhlfauth/git_repo_sufficiency_policy file tree/code/1_policy_extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "It uses gpt-4o-mini from the OpenAI library.",
+    "evidence_note": "Model name gpt-4o-mini, chat completions call with system and user messages, retry settings; no temperature or other sampling parameters set, so defaults apply.",
+    "coverage": "partial",
+    "coverage_reason": "Model name and call structure given; no dated model snapshot, no temperature or other parameters stated, so the settings cannot be confirmed as complete."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:vastuhlfauth/git_repo_sufficiency_policy file tree/README.md",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "It uses gpt-4o-mini from the OpenAI library.",
+    "evidence_note": "The README section for 1_policy_extraction repeats the model name gpt-4o-mini; no parameters.",
+    "coverage": "partial",
+    "coverage_reason": "Model name only; no snapshot date, temperature or other parameters."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6, section 3.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "(LLM, gpt-4o-mini) without fine-tuning",
+    "evidence_note": "Main text names the model and says it was not fine-tuned; p. 11 section 5.1 repeats 'untuned LLM (gpt-4o-mini)'. No version date or parameters.",
+    "coverage": "partial",
+    "coverage_reason": "Gives model name and no fine-tuning only; no temperature or snapshot in the main text."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, section 3.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Policies and practices were extracted from the 18,138 abstracts",
+    "evidence_note": "Main text describes the extraction from 18,138 abstracts and its validation counts, but no extracted records are shown. Figures 3 to 5 are aggregates and are not recorded as outputs.",
+    "coverage": "description_only",
+    "coverage_reason": "Output described and summarised; the data availability link points to a repository that holds only the notebooks and README, with no extracted JSON or data files in the snapshot."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:vastuhlfauth/git_repo_sufficiency_policy",
+    "own_material": true,
+    "reason": "Data availability statement gives it as the place where the data supporting the findings are available; it holds the authors' own notebooks."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 15 (whole page rendered)",
+   "main p. 16 (whole page rendered)",
+   "main p. 17 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Supplements A.4, A.4.1, A.6 and D are cited but not in the packet. Notebooks 2 and 3 are cut mid-line by the packet (lines 1738, 2155); notebook 4 reads local paths. Notebooks 2-3 parse the model's JSON and recode variant CORRELATION labels (e.g. 'U-shaped') in a hard-coded list: treated as downstream processing, not as code or an output record. Main-text workflow text and Figure 1 are descriptions, not code. Pages show no prompt, code or output in images.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "likely_complete",
+    "reason": "The single LLM step has its full prompt template and system message in the repository notebook; main text only describes iterative prompt engineering, and earlier prompt versions are not given.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "Extracted records are described and validated in the main text, but none are shown and the repository snapshot contains no data files; notebook output cells are empty or hold only warnings.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "likely_complete",
+    "reason": "Complete runnable extraction notebook for the gpt-4o-mini step, with paths and key blank; downstream clustering notebooks also present though two are cut in the packet.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model name gpt-4o-mini, system message and retry logic are given; no temperature, sampling parameters or dated model version are stated.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "settings, main, main p. 5, section 3.3",
+   "reason": "Section 3.3 sits under the packet's [main p. 6] label (printed page 5, picture page_006), so where is now main p. 6, section 3.3. Content kept."
+  },
+  {
+   "action": "corrected",
+   "item": "output, main, main p. 5, section 3.3",
+   "reason": "Section 3.3 sits under the packet's [main p. 6] label (printed page 5), so where is now main p. 6, section 3.3. Content and description_only kept."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 4, section 3",
+   "reason": "Main text describes the prompt task: 'structured information from abstracts, identifying policies, affected dimensions, and reported impacts'; no wording, so description_only. The pass recorded no main-text prompt item."
+  },
+  {
+   "action": "added",
+   "item": "settings, repository, tree/README.md",
+   "reason": "README is a separate repository file that also names the model: 'It uses gpt-4o-mini from the OpenAI library.' One item per place; partial, model name only."
+  },
+  {
+   "action": "corrected",
+   "item": "notes",
+   "reason": "Pass said notebooks 2-6 use no generative model; notebooks 2-3 also parse the model's JSON output and recode variant labels. Added supplement A.6 and the Figure 1 workflow note."
+  }
+ ]
+}

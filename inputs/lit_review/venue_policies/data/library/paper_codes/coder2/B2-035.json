@@ -1,0 +1,163 @@
+{
+ "form": {
+  "paper_key": "B2-035",
+  "received_date": "2024-11-01",
+  "revised_date": "",
+  "accepted_date": "2025-10-14",
+  "published_date": "2025-11-03",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The Geo-CLASS framework combines LLMs and SLMs to extract geoprocessing modeling knowledge from crowdsourced scripts, as shown in Figure 2."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The first set of experiments evaluated the performance of the proposed Geo-CLASS framework against baseline LLMs in entity recognition and relation extraction tasks."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Meta-Llama-3-70B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens."
+   },
+   {
+    "name": "GPT-3.5-turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-3.5-turbo: An LLM from OpenAI, capable of understanding and generating both natural language and code, with a context window of 16,385 tokens."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o: A frontier model from OpenAI with a context window of 128,000 tokens."
+   },
+   {
+    "name": "bge-m3",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "bge-m3: A multi-granularity semantic vector model from BAAI, capable of processing inputs of varying granularities, from short sentences to long documents of up to 8,192 tokens."
+   },
+   {
+    "name": "sentence-t5-large",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "sentence-t5-large: A sentence embedding model based on Transformers. The model performs well on sentence similarity tasks."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "When the two SLMs were compared under the same LLM baseline, sentence-t5-large and bge-m3 produced roughly similar results. In the Theme dimension, sentence-t5-large outperformed bge-m3 by approximately 0.08 in F1-score under GPT-3.5, while for Llama-3 and GPT-4o the differences were limited to 0.002."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "When the two SLMs were compared under the same LLM baseline, sentence-t5-large and bge-m3 produced roughly similar results. In the Theme dimension, sentence-t5-large outperformed bge-m3 by approximately 0.08 in F1-score under GPT-3.5, while for Llama-3 and GPT-4o the differences were limited to 0.002."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Furthermore, to ensure stable results in logical reasoning and text generation, the temperature for all LLMs was set to 0.2. API calls with identical prompt templates were used to implement the three LLM baselines."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Different model configurations were evaluated on a fixed dataset of 237 scripts, using Lin similarity for matching. The threshold for entity recognition was set to 0.8, based on Lin similarity for parent and child nodes within the customized functional dictionary and the GCMD ontology, which had mean similarities of 0.795 and 0.793, respectively."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Therefore, we evaluated the synergy between LLMs and SLMs by assessing entity recognition on the Theme and Function dimensions. In the Relation dimension, we evaluated relationships between DataSource and Function."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3. Methodology",
+   "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Dubey, A., et al., 2024. The llama 3 herd of models. arXiv preprint arXiv:2407.21783."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 2.",
+   "quote": "Figure 2. An overview of the Geo-CLASS framework. Given a script as input, an LLM with a schema-aware prompt extracts entities and relations, and an SLM then standardizes the entity descriptions by mapping them to a geoscience knowledge base."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5.1. Comparative analysis",
+   "quote": "The first set of experiments evaluated the performance of the proposed Geo-CLASS framework against baseline LLMs in entity recognition and relation extraction tasks."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The paper reports methodological AI use, not manuscript assistance. The two embedding models are included because they are explicitly used as language-model components of Geo-CLASS. Generated entity descriptions are extraction outputs rather than synthetic input data. Prompt construction is described, but the supplied text contains no actual prompt wording; Figures 4 and 5 refer to example guidance whose contents are not transcribed. The data and code repository is linked, but its contents are not supplied. Future code generation and RAG applications are proposed, not reported as performed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 30.0,
+ "usage": {
+  "input": 23598,
+  "cached_input": 1977,
+  "output": 1956,
+  "reasoning": 125
+ }
+}

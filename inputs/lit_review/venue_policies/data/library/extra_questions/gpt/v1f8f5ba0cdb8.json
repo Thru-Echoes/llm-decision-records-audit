@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v1f8f5ba0cdb8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires acknowledgment of AI use but not identification of particular outputs or sections. It requires human oversight and revision, without asking authors to describe their role or report changes to outputs. Authors must be aware of limitations, not discuss them. The data-retention rule prohibits retention for AI training; it does not require authors to keep or supply records. No venue enforcement action or AI check is named. Links to authorship and misconduct guidance are the publisher's own guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.1,
+ "usage": {
+  "input": 2918,
+  "cached_input": 2270,
+  "output": 396,
+  "reasoning": 70
+ }
+}

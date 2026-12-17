@@ -1,0 +1,253 @@
+{
+ "form": {
+  "version_id": "va213d9914a6a",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "You must also acknowledge the use of AI in any papers you write based on that research.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using AI in any part of the research process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "based on that research"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please bookmark our AI policy to keep up to date with the latest guidance.",
+      "operative_phrase": "Please bookmark",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI technologies should always be used with human oversight and transparency .",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using AI in any part of the research process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "You must ensure any tools you intend to use respect high standards of data security, confidentiality, and copyright protection .",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using AI in any part of the research process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "You must receive permission from copyright holders prior to using copyrighted material in an AI tool.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using copyrighted material in an AI tool",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "prior to using copyrighted material in an AI tool"
+     },
+     {
+      "quote": "Some potential uses of AI in research are considered unethical . For example, generative AI tools should not be used in ways that replace core researcher and author responsibilities.",
+      "operative_phrase": "should not be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "uses of AI in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in ways that replace core researcher and author responsibilities"
+     },
+     {
+      "quote": "See our guidance on misconduct for more details.",
+      "operative_phrase": "See",
+      "phrase_form": "imperative",
+      "scope_quote": "uses of AI in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Read our authorship guidance for more details.",
+      "operative_phrase": "Read",
+      "phrase_form": "imperative",
+      "scope_quote": "the use of AI in any papers you write based on that research",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Above all, however you use AI, it remains your responsibility to make sure that your work meets the highest standards in your field of research.",
+      "operative_phrase": "remains your responsibility",
+      "phrase_form": "declarative",
+      "scope_quote": "however you use AI",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Above all, however you use AI, it remains your responsibility to make sure that your work meets the highest standards in your field of research."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Please bookmark our AI policy to keep up to date with the latest guidance."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The opening authorship-guide list mentions acknowledging AI but does not itself state an AI disclosure requirement. The later explicit acknowledgment requirement is coded. 'In any papers you write' does not identify a particular disclosure location. Human oversight is required, but authors are not instructed to disclose verification. The requirement for tools to respect confidentiality is coded as other_instruction: it does not explicitly restrict uploading manuscripts or confidential data. Replacing core researcher and author responsibilities is prohibited, but the text does not explicitly prohibit AI authorship. Examples of research applications are not treated as a definition of AI. General third-party copyright instructions preceding the AI heading are not coded as AI instructions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 41.0,
+ "usage": {
+  "input": 3837,
+  "cached_input": 3175,
+  "output": 2252,
+  "reasoning": 451
+ }
+}

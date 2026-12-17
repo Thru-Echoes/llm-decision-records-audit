@@ -1,0 +1,64 @@
+{
+ "form": {
+  "version_id": "vf0614fb79d4c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Please review the\nACM Policy on Authorship\nand the\nFrequently Asked Questions\nsection for policies for using generative AI, authorship criteria, and unacceptable authorship practices.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ACM Policy on Authorship",
+    "Frequently Asked Questions"
+   ]
+  },
+  "notes": "Authors must disclose generative AI use in the acknowledgments or appendix, but no specific outputs, human roles, output handling, records, or discussion of limitations are requested. Responsibility for avoiding plagiarized or false content is not a reporting requirement. The preceding sanctions concern general publication misconduct and are not explicitly linked to AI use. The conference directs authors to ACM-level authorship guidance for its generative AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.7,
+ "usage": {
+  "input": 2620,
+  "cached_input": 2270,
+  "output": 488,
+  "reasoning": 91
+ }
+}

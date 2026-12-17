@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "B2-029",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025-05-23",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "To bridge this dual communication challenge, we present CLEAR (Climate PoLicy rEtrieval and summARization), a system powered by Large Language Models (LLMs) which can analyze resident queries and provide customized responses addressing their climate concerns based on relevant local government policy documents."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "Generating community-context and climate-policy reports and structured feedback emails to local governments.",
+  "tools": [
+   {
+    "name": "Llama-3.2-3B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+   },
+   {
+    "name": "GPT4",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "\ud835\udc45\ud835\udc50= \ud835\udc53GPT4(S\ud835\udc3f\u2295\ud835\udc5d\ud835\udc50)"
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "\ud835\udc45\ud835\udc50= \ud835\udc53GPT4(S\ud835\udc3f\u2295\ud835\udc5d\ud835\udc50)"
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Training on an NVIDIA A100 GPU used batch size 6, sequence length 1024, AdamW optimizer (weight decay 0.05), cosine scheduler (learning rate 5 \u00d7 10\u22125), and ran for 10 epochs."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The action delivery module processes decomposed resident queries (i.e., \ud835\udc3f, \ud835\udc3c,\ud835\udc47) to generate tailored reports and actionable feedback."
+  },
+  "verification_described": {
+   "value": "none",
+   "quote": ""
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The action delivery module processes decomposed resident queries (i.e., \ud835\udc3f, \ud835\udc3c,\ud835\udc47) to generate tailored reports and actionable feedback."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2 CLEAR System Design",
+   "quote": "To enhance query interpretation, we fine-tuned a Llama-3.2-3B model on 330 manually annotated queries, each mapped to (\ud835\udc3f, \ud835\udc3c,\ud835\udc47) by four Australia-based annotators with media communication backgrounds, chosen for their familiarity with local climate policy discourse."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 4",
+   "quote": "Figure 4: Automated Policy Feedback Email Generation"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "unclear",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "GPT4 is named in the report-generation equations, without further model identification. OpenAI is explicitly named only for the text-embedding-3 retrieval model; that embedding model is not counted as a generative AI tool here. Prompt templates are described symbolically but their actual text is not supplied. The GitHub source-code repository is referenced but its contents are not provided. Charts, maps, and report screenshots are shown, but it is unclear whether the language models generate the visual elements themselves. The policy-collection period is not a stated AI-use period."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 47.4,
+ "usage": {
+  "input": 17370,
+  "cached_input": 9936,
+  "output": 3067,
+  "reasoning": 301
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "v00a0f82ec0e8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s\nEditorial Process\nand our\nTerms and Conditions\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI follows the Committee on Publication Ethics (COPE)\nposition statement\nwhen it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publication Ethics (COPE) position statement"
+   ]
+  },
+  "notes": "Disclosure of how the tool was used and its product details does not require identifying particular outputs, describing human roles, or supplying AI-use records. Reviewing content is required, but reporting what was retained or changed is not. The right to request further information is stated within the AI policy, although the information is not specified. The reference to editorial decisions names no consequence for misuse or noncompliance. ICMJE is cited for consortium authorship, not as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 12.5,
+ "usage": {
+  "input": 2779,
+  "cached_input": 2270,
+  "output": 765,
+  "reasoning": 290
+ }
+}

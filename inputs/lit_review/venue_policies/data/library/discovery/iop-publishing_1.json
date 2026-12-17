@@ -1,0 +1,58 @@
+{
+ "form": {
+  "setter": "IOP Publishing",
+  "pages": [
+   {
+    "url": "https://publishingsupport.iopscience.iop.org/ethical-policy-journals/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide ethical policy containing an author-facing Generative AI Tools section. Environmental Research Communications is explicitly listed among the journals covered. ([publishingsupport.iopscience.iop.org](https://publishingsupport.iopscience.iop.org/ethical-policy-journals/?utm_source=openai))"
+   },
+   {
+    "url": "https://publishingsupport.iopscience.iop.org/questions/generative-ai-tools/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Standalone policy page explicitly addressing generative AI, large language models and chatbots used by authors in IOP Publishing journals. ([publishingsupport.iopscience.iop.org](https://publishingsupport.iopscience.iop.org/questions/generative-ai-tools/?utm_source=openai))"
+   },
+   {
+    "url": "https://publishingsupport.iopscience.iop.org/wp-content/uploads/2025/06/Researcher-publishing-guide-15th-May-2025-1.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher's researcher publishing guide includes author-facing guidance about generative AI in research and manuscript preparation. ([publishingsupport.iopscience.iop.org](https://publishingsupport.iopscience.iop.org/wp-content/uploads/2025/06/Researcher-publishing-guide-15th-May-2025-1.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://publishingsupport.iopscience.iop.org/publishing-support/authors/authoring-for-journals/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "General author-guidelines entry point for IOP journals, retained as a candidate for archived author instructions and their linked policy documents; the indexed current text does not itself state AI-specific rules. ([publishingsupport.iopscience.iop.org](https://publishingsupport.iopscience.iop.org/publishing-support/authors/authoring-for-journals/?utm_source=openai))"
+   },
+   {
+    "url": "https://publishingsupport.iopscience.iop.org/journals/environmental-research-communications/about-environmental-research-communications/",
+    "level": "journal",
+    "applies_to": [
+     "environmental-research-communications"
+    ],
+    "reason": "Journal-specific instructions and editorial-policy page covering article types, special requirements and ethics. It explicitly directs authors to comply with IOP Publishing's Ethical Policy, which contains the author AI policy. ([publishingsupport.iopscience.iop.org](https://publishingsupport.iopscience.iop.org/journals/environmental-research-communications/about-environmental-research-communications/?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched IOP Publishing and IOPscience Publishing Support for author AI policies, generative AI, ChatGPT, authorship, general author guidelines, publishing-guide PDFs, and Environmental Research Communications instructions and editorial policies. Direct requests to several Publishing Support pages redirected to an IOPscience service-unavailable notice, although indexed text remained available. The general author-guidelines entry point is included for archive discovery rather than as confirmed current AI-policy text. No separate journal-specific AI policy or applicable external hosting/co-publishing policy was found. Excluded reviewer-only guides and corporate AI-content-licensing pages."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 58.4,
+ "usage": {
+  "input": 72091,
+  "cached_input": 5044,
+  "output": 1672,
+  "reasoning": 1011
+ }
+}

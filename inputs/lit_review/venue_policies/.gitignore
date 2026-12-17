@@ -1,0 +1,6 @@
+# Raw HTTP responses, re-created by the fetch scripts from the archive URLs recorded in captures.json
+data/fetch_cache/
+# Raw archived HTML; the extracted text (*.txt) and capture metadata (*.json) beside each file are kept
+snapshots/**/*.html
+# Per-clause scoring dumps, re-created by scripts/score.py
+clauses_in_force.*

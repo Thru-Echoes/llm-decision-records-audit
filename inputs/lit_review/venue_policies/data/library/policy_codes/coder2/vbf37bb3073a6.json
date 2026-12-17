@@ -1,0 +1,140 @@
+{
+ "form": {
+  "version_id": "vbf37bb3073a6",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The current standard in the scholarly publishing community is that authors may use generative AI (genAI) in preparing submissions, (with some caveats; see this COPE position statement and the PLOS policy ).",
+      "operative_phrase": "may",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in preparing submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "(with some caveats; see this COPE position statement and the PLOS policy )"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Many journal policies specify that editors and reviewers must not upload submission content to genAI tools, and some either forbid genAI use in peer review altogether (e.g. Science ), or allow select AI use cases, such as to translate or edit one\u2019s own review comments (e.g. PLOS , Wiley )."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Many journal policies specify that editors and reviewers must not upload submission content to genAI tools, and some either forbid genAI use in peer review altogether (e.g. Science ), or allow select AI use cases, such as to translate or edit one\u2019s own review comments (e.g. PLOS , Wiley )."
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "The current standard in the scholarly publishing community is that authors may use generative AI (genAI) in preparing submissions, (with some caveats; see this COPE position statement and the PLOS policy )."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a blog discussion of AI in peer review, not a standalone author policy. The statement permitting authors to use generative AI is coded as other_instruction, although it describes a community standard and refers elsewhere for caveats. Preparing submissions does not specify a particular kind of AI use. Confidential-upload restrictions and permission to translate or edit review comments concern editors and reviewers, not authors. The description of genAI detecting and averaging preexisting content is not treated as a definition of what counts as AI. The NEJM AI example describes an editorial workflow rather than granting policy discretion."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.4,
+ "usage": {
+  "input": 4309,
+  "cached_input": 4306,
+  "output": 1370,
+  "reasoning": 283
+ }
+}

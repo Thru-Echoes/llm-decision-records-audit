@@ -1,0 +1,261 @@
+{
+ "$defs": {
+  "Change": {
+   "additionalProperties": false,
+   "description": "One change a review made to a reading pass.",
+   "properties": {
+    "action": {
+     "description": "What the review did",
+     "enum": [
+      "kept",
+      "corrected",
+      "removed",
+      "added"
+     ],
+     "type": "string"
+    },
+    "item": {
+     "description": "The item concerned, as part, source and where",
+     "type": "string"
+    },
+    "reason": {
+     "description": "Why, with the evidence, at most 300 characters",
+     "type": "string"
+    }
+   },
+   "required": [
+    "action",
+    "item",
+    "reason"
+   ],
+   "type": "object"
+  },
+  "FindingsV4": {
+   "additionalProperties": false,
+   "description": "Version 4: version-2 findings plus one verdict per part with its form.",
+   "properties": {
+    "paper_key": {
+     "description": "The paper key given in the packet",
+     "type": "string"
+    },
+    "items": {
+     "description": "Every part of the AI-use record found, one item per place and form",
+     "items": {
+      "$ref": "#/$defs/ItemV2"
+     },
+     "type": "array"
+    },
+    "links": {
+     "description": "One entry per link listed in the packet",
+     "items": {
+      "$ref": "#/$defs/LinkCall"
+     },
+     "type": "array"
+    },
+    "images_viewed": {
+     "description": "The label of every picture viewed, exactly as listed",
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "packet_read": {
+     "description": "'all' when every line of the packet text was read; otherwise the line ranges read",
+     "type": "string"
+    },
+    "notes": {
+     "description": "Anything a checker should know, at most 500 characters",
+     "type": "string"
+    },
+    "parts": {
+     "description": "Exactly four verdicts, one each for prompt, output, code and settings",
+     "items": {
+      "$ref": "#/$defs/PartVerdictV4"
+     },
+     "type": "array"
+    }
+   },
+   "required": [
+    "paper_key",
+    "items",
+    "links",
+    "images_viewed",
+    "packet_read",
+    "notes",
+    "parts"
+   ],
+   "type": "object"
+  },
+  "ItemV2": {
+   "additionalProperties": false,
+   "description": "An item with how complete it is.",
+   "properties": {
+    "part": {
+     "description": "prompt, output (model output reported as a result or used as data), code (for the AI step), or settings (model settings and configuration)",
+     "enum": [
+      "prompt",
+      "output",
+      "code",
+      "settings"
+     ],
+     "type": "string"
+    },
+    "source": {
+     "description": "Where it sits",
+     "enum": [
+      "main",
+      "supplement",
+      "repository"
+     ],
+     "type": "string"
+    },
+    "where": {
+     "description": "Exact location: page and figure or table, supplement file and page, or repository and file path, as named in the packet",
+     "type": "string"
+    },
+    "form": {
+     "description": "text: software can read it as text; image: only inside an image; text_not_extractable: printed as text but it does not extract intact; video_or_app: only in a video or an interactive application; not_retrievable: linked but software cannot retrieve it (login, request only, dead link, offline)",
+     "enum": [
+      "text",
+      "image",
+      "text_not_extractable",
+      "video_or_app",
+      "not_retrievable"
+     ],
+     "type": "string"
+    },
+    "own_material": {
+     "description": "True when it is the paper's own record; false for tools, models or datasets the paper only cites",
+     "type": "boolean"
+    },
+    "evidence_quote": {
+     "description": "A short verbatim quote from the packet text that shows the item, or an empty string when the item exists only inside an image",
+     "type": "string"
+    },
+    "evidence_note": {
+     "description": "What the item is and why it has this form, at most 300 characters",
+     "type": "string"
+    },
+    "coverage": {
+     "description": "likely_complete: the reader judges this is probably the whole part as used (a full prompt template, a whole script, all outputs); partial: verbatim but only an excerpt, an opening or some of it; example_only: an illustrative example (for instance a question a user might ask), not the part as used in the study; description_only: the paper describes it without giving its wording or content",
+     "enum": [
+      "likely_complete",
+      "partial",
+      "example_only",
+      "description_only"
+     ],
+     "type": "string"
+    },
+    "coverage_reason": {
+     "description": "Why this coverage, from the text, at most 300 characters; a complete part can never be proven, so say what makes it likely or not",
+     "type": "string"
+    }
+   },
+   "required": [
+    "part",
+    "source",
+    "where",
+    "form",
+    "own_material",
+    "evidence_quote",
+    "evidence_note",
+    "coverage",
+    "coverage_reason"
+   ],
+   "type": "object"
+  },
+  "LinkCall": {
+   "additionalProperties": false,
+   "description": "How one linked repository or host relates to the paper.",
+   "properties": {
+    "link": {
+     "description": "The link as named in the packet, such as figshare:29399987",
+     "type": "string"
+    },
+    "own_material": {
+     "description": "True when the link holds the paper's own code, prompts, outputs or data",
+     "type": "boolean"
+    },
+    "reason": {
+     "description": "Why, from the text around the link, at most 200 characters",
+     "type": "string"
+    }
+   },
+   "required": [
+    "link",
+    "own_material",
+    "reason"
+   ],
+   "type": "object"
+  },
+  "PartVerdictV4": {
+   "additionalProperties": false,
+   "description": "A version-3 part verdict plus the form of the most complete version given.",
+   "properties": {
+    "part": {
+     "description": "prompt, output, code or settings",
+     "enum": [
+      "prompt",
+      "output",
+      "code",
+      "settings"
+     ],
+     "type": "string"
+    },
+    "coverage": {
+     "description": "none: never mentioned; description_only, example_only, partial or likely_complete as for items, but judged across everything the study used: likely_complete only if everything the study used for this part appears to be given",
+     "enum": [
+      "none",
+      "description_only",
+      "example_only",
+      "partial",
+      "likely_complete"
+     ],
+     "type": "string"
+    },
+    "reason": {
+     "description": "Why, naming what is given and what is missing, at most 300 characters",
+     "type": "string"
+    },
+    "form": {
+     "description": "The form of the most complete version of this part the paper gives: text, image, text_not_extractable, video_or_app, not_retrievable, or not_given when coverage is none or description_only",
+     "enum": [
+      "text",
+      "image",
+      "text_not_extractable",
+      "video_or_app",
+      "not_retrievable",
+      "not_given"
+     ],
+     "type": "string"
+    }
+   },
+   "required": [
+    "part",
+    "coverage",
+    "reason",
+    "form"
+   ],
+   "type": "object"
+  }
+ },
+ "additionalProperties": false,
+ "description": "A review of one version-4 reading pass.",
+ "properties": {
+  "settled": {
+   "$ref": "#/$defs/FindingsV4"
+  },
+  "changes": {
+   "description": "Every change made; items and verdicts left as they were need no entry",
+   "items": {
+    "$ref": "#/$defs/Change"
+   },
+   "type": "array"
+  }
+ },
+ "required": [
+  "settled",
+  "changes"
+ ],
+ "type": "object"
+}

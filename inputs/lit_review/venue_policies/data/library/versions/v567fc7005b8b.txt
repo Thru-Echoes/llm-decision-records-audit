@@ -1,0 +1,55 @@
+SPE Policy on AI-Generated Content in Publications
+SPE
+JPT Home
+About JPT
+Archive
+Current Issue
+Sign In
+[...]
+Sponsored Content
+Advertise
+Show Search
+Search Query
+Submit Search
+SPE News
+SPE Policy on AI-Generated Content in Publications
+The SPE Board has approved a new policy allowing AI-generated content to be used within SPE publications but under specific conditions.
+March 27, 2023
+Journal of Petroleum Technology
+Twitter
+LinkedIn
+Pinterest
+YouTube
+[...]
+Pinterest
+YouTube
+Copy Link URL
+Copied!
+Print
+Userba011d64_201/Getty Images/iStockphoto
+AI-assisted language tools (such as ChatGPT) have gained widespread attention recently, particularly for their capability to assist in drafting scientific papers. While these tools have the potential to enhance the efficiency and speed of academic and technical writing, the ethics and best practices for their use are still evolving. These tools may generate useful information and content but are also prone to errors and inconsistencies.
+The SPE Board has approved a new policy for authors who use AI language tools
+to generate content for their papers. The policy states that AI-generated content may be used within SPE publications but under specific conditions.
+AI language tools may not be listed as an author. The AI tool cannot sign publishing agreements or transfers of copyright.
+Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and disclosed.
+If AI language tools are used within a manuscript, their use should be clearly explained within the methodology or acknowledgement section of the paper. If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review.
+The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references, plagiarism, or misleading content included from the AI tool.
+It is important to note that technology for AI language tools is advancing rapidly. SPE plans to periodically review and update this policy to ensure its relevance and effectiveness. Any modifications to the policy will be communicated transparently and in a timely manner.
+Topics
+SPE News
+Tags
+artificial intelligence
+Related Content
+Drilling
+Review of Stuck Pipe Prediction Methods and Future Directions
+April 10, 2025 • SPE Journal
+•
+Journal of Petroleum Technology
+Robotics/unmanned systems
+Geosteering Robot Powered by Multiple Probabilistic Interpretation and Artificial Intelligence: Benchmarking Against Human Experts
+March 13, 2025 • SPE Journal
+•
+Journal of Petroleum Technology
+AI/machine learning
+Trilemma or Opportunity? Leaders Optimistic About Industry’s Future
+September 24, 2024 • Jennifer Pallanich

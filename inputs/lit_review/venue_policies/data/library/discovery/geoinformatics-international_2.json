@@ -1,0 +1,74 @@
+{
+ "form": {
+  "setter": "Geoinformatics International",
+  "pages": [
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/authorinfo",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal's Author Guidelines contain a dedicated policy on authors' use of AI and link to AI declaration guidance and a declaration form. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/authorinfo))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/about/submissions",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The submission checklist and manuscript instructions explicitly address authors' AI use and declarations. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/about/submissions))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/55",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The journal's two-page Declaration of Generative AI Usage document provides author-facing AI policy text and declaration templates. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/55))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/57",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "The downloadable full author guidelines include a Declaration of Generative AI Usage section addressing AI use during research and manuscript preparation. ([ijg.e-geoinfo.com](https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/57))"
+   },
+   {
+    "url": "https://ijg.e-geoinfo.com/index.php/journal/libraryFiles/downloadPublic/59",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "Candidate document linked from the Author Guidelines as the AI Usage Declaration Form that accompanies submissions. The document itself could not be retrieved, so its contents remain unverified. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo))"
+   },
+   {
+    "url": "https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "A separately accessible hosted version of the journal's Author Guidelines contains the author-facing AI policy and declaration instructions; retained for archive discovery. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/authorinfo?utm_source=openai))"
+   },
+   {
+    "url": "https://ijg.journals.publicknowledgeproject.org/index.php/journal/about/submissions",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geoinformatics"
+    ],
+    "reason": "A separately accessible hosted version of the journal's Submissions page contains AI declaration instructions and a dedicated AI policy section; retained for archive discovery. ([ijg.journals.publicknowledgeproject.org](https://ijg.journals.publicknowledgeproject.org/index.php/journal/about/submissions?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched the publisher and journal names with AI, generative AI, authors, ethics, and policy terms; checked the publisher website, journal author instructions, submissions pages, announcements, and linked documents. No separate publisher-wide or hosting-platform AI policy was found. The historical addresses https://journals.sfu.ca/ijg/index.php/journal/authorinfo and https://journals.sfu.ca/ijg/index.php/journal/about/submissions redirect to the corresponding ijg.e-geoinfo.com addresses; those historical addresses may be useful for archive lookup. ([journals.sfu.ca](https://journals.sfu.ca/ijg/index.php/journal/about/submissions)) The separate publisher-site author guide at https://www.e-geoinfo.com/about was checked, but no AI-specific text was found in its retrieved contents. ([e-geoinfo.com](https://www.e-geoinfo.com/about)) Download 59 is a linked candidate rather than a content-verified document."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 46.5,
+ "usage": {
+  "input": 58009,
+  "cached_input": 5131,
+  "output": 1918,
+  "reasoning": 985
+ }
+}

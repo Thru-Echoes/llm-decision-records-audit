@@ -1,0 +1,118 @@
+{
+ "paper_key": "B2-046",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Figure 4",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 4 is a picture of the chain-of-thought classification prompt: a product_type_descriptions dictionary of five product types and a system_prompt_type with numbered steps. The text is not in the packet text for p. 5.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The figure shows the whole classification system prompt with its placeholder and steps, but it is only the classification-step prompt; other prompts are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, section 4 Targeted Data Extraction per Product Type",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "validation prompt in which the LLM is asked to check the",
+   "evidence_note": "The extraction system prompt and the validation prompt are described in prose (returns JSON; replies OK or value|unit) but their wording is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "The text says what the extraction and validation prompts ask for, without their wording."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 7, Example Query 1 and Example Query 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Answer: The sand-lime brick that meets all the criteria",
+   "evidence_note": "Two sample GraphRAG queries with the generated Cypher and the LLM answer, printed as text.",
+   "coverage": "example_only",
+   "coverage_reason": "Two illustrative queries out of an unstated number; they are samples, not all outputs the results rest on."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6, Results",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "with multiple dimensional variants, a total of 29 JSON",
+   "evidence_note": "The extracted JSON objects (29 objects, 208 fields) and classification results are reported only as counts and an average confidence score, not shown.",
+   "coverage": "description_only",
+   "coverage_reason": "Only counts and a mean confidence of 0.986 are given; the extracted records themselves are not reproduced."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 6, section 4 and p. 5 sections 1-2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Specialized Python scripts are employed during data",
+   "evidence_note": "Python scripts (scraping, pdfplumber/camelot, LangChain, extraction, validation loop, Cypher matching) are described in prose; no code listing or link.",
+   "coverage": "description_only",
+   "coverage_reason": "The workflow is described in words; no source code is given."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, section 3 Product Classification Using LLM",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "model (OpenAI 2025) is employed as an LLM via API,",
+   "evidence_note": "Model GPT-4o-mini via API through LangChain is named; no temperature or other parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Model name and library are given; sampling parameters and the model used for extraction, validation and GraphRAG are not stated."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, section 4 Targeted Data Extraction per Product Type",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "validation occur after the maximum number of iterations",
+   "evidence_note": "Validation loop configuration: maximum 10 iterations, confidence 1.0 after two identical results, 0.5 otherwise.",
+   "coverage": "partial",
+   "coverage_reason": "Pipeline settings are given in prose, but no model parameters or configuration file."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet has no 'links found' entries, so links is empty. No repository or supplement. The Cypher-generation (GraphRAG) prompt is not given or described in wording. Figure 2 is a JSON requirements schema, not model output.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Classification system prompt shown in full only as an image (Figure 4); extraction, validation and GraphRAG prompts are described without wording.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Two sample Cypher queries with answers are given as text; the 29 extracted JSON objects and classifications are only summarised by counts.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "Python scripts and libraries are described in prose; no code or repository is given.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model name (GPT-4o-mini), LangChain and the validation-loop limits are given; temperature and other parameters are not.",
+   "form": "text"
+  }
+ ]
+}

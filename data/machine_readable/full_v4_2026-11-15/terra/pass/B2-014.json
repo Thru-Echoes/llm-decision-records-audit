@@ -1,0 +1,172 @@
+{
+ "paper_key": "B2-014",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "We reﬁned the prompting strategy iteratively until it consistently produced coherent and accurate",
+   "evidence_note": "The prose describes iterative refinement of QA-generation prompts but does not reproduce their wording.",
+   "coverage": "description_only",
+   "coverage_reason": "The final template and its instructions are not quoted."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure describes prompt requirements for context selection, question generation, answer selection and formatting; its text is absent from the packet extraction.",
+   "coverage": "description_only",
+   "coverage_reason": "The figure paraphrases requirements rather than presenting the prompts as given to the model."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "our hydrology dataset incorporates structured prompts requiring speciﬁc",
+   "evidence_note": "The paper describes structured QA prompts used for model experiments.",
+   "coverage": "description_only",
+   "coverage_reason": "It identifies the response formats but does not give the prompts verbatim."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "a dataset of approximately 8,800 question–answer (QA) pairs using advanced prompting",
+   "evidence_note": "The GPT-4o-mini-generated QA dataset used for fine-tuning is described.",
+   "coverage": "description_only",
+   "coverage_reason": "No individual generated QA pairs are reproduced."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, DATA AVAILABILITY STATEMENT",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Data cannot be made publicly available; readers should contact the corresponding author for details.",
+   "evidence_note": "The study data, including the generated QA dataset, are not publicly retrievable; the statement directs readers to the author for details.",
+   "coverage": "description_only",
+   "coverage_reason": "The statement does not provide the generated records or promise that they will be supplied."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Table 1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Comprehensive performance results (%) across all models",
+   "evidence_note": "The table summarizes accuracies and cosine similarities derived from model predictions, not the predictions themselves.",
+   "coverage": "description_only",
+   "coverage_reason": "No individual evaluated answers or labels are provided."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "GPT-4o-mini was used solely for data generation",
+   "evidence_note": "Identifies the model used to generate training data.",
+   "coverage": "partial",
+   "coverage_reason": "The model name is provided, but generation parameters and a precise model snapshot are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf,",
+   "evidence_note": "The paper names the evaluated model families and describes the GPU infrastructure and training setup.",
+   "coverage": "partial",
+   "coverage_reason": "Model names and infrastructure are given, but not all run-specific hyperparameters, seeds or inference settings."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text_not_extractable",
+   "own_material": true,
+   "evidence_quote": "rank r ¼ 8, α ¼ 16, dropout p ¼ 0.05",
+   "evidence_note": "The printed LoRA configuration uses equality signs, but these are garbled as ¼ in the packet text.",
+   "coverage": "partial",
+   "coverage_reason": "The representative rank, alpha, dropout and target matrices are reported, not every configuration tested."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "increased dropout (0.05 →0.1)",
+   "evidence_note": "The 32B overfitting experiments report changes to dropout and weight decay.",
+   "coverage": "partial",
+   "coverage_reason": "Only selected settings for two 32B experiments are reported."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7",
+   "form": "text_not_extractable",
+   "own_material": true,
+   "evidence_quote": "reduced learning rate",
+   "evidence_note": "The learning-rate exponents in the printed 32B experiment settings are garbled in the extracted packet text.",
+   "coverage": "partial",
+   "coverage_reason": "The two learning rates are reported for one comparison, not all experiments."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. Supplementary Figure A.1 is referenced, but no supplement is supplied in the packet. Figure 1 is a workflow description, not a verbatim prompt; Figure 2 is not code. Performance charts and Table 1 aggregate predictions rather than reproducing them.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "The paper and Figure 1 describe QA-generation requirements and structured evaluation prompts, but do not give their actual wording.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "The generated training dataset and evaluated answers are described, and aggregate scores are reported, but no individual outputs are supplied. Data are not publicly available.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No scripts or runnable code for generation, fine-tuning or evaluation are identified; the workflow diagram and prose are not code.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model names, infrastructure, representative LoRA settings and selected 32B hyperparameters are reported. Generation parameters, exact seeds and complete run-specific settings are missing.",
+   "form": "text"
+  }
+ ]
+}

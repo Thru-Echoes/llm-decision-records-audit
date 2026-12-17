@@ -1,0 +1,383 @@
+{
+ "settled": {
+  "paper_key": "B2-029",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 3, Section 2.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "I live in Burwood (i.e., a suburb in either Vic.\nor NSW) and want details on renewable energy initiatives. Are solar\nfarms planned?",
+    "evidence_note": "An illustrative resident query for query interpretation.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one illustrative query, not an instruction template."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 3, Section 2.2.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "What emis-\nsions reduction targets have been set for Sunshine Coast, QLD?",
+    "evidence_note": "The query supplied for the illustrated schema-matching extraction.",
+    "coverage": "example_only",
+    "coverage_reason": "Only one example query is given."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Figure 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "In Oakford, WA, in the Serpentine-Jarrahdale LGA, water scarcity and extreme heat are major challenges.",
+    "evidence_note": "The demonstration's resident query is extracted as text from the system overview.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one case-study query, not the application's instruction template."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Section 2.3.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "𝑝𝑐is the prompt-\ning template for community analysis",
+    "evidence_note": "The paper describes community and policy analysis templates without giving their wording here.",
+    "coverage": "description_only",
+    "coverage_reason": "The templates are identified by purpose and variables, not reproduced."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/prompt.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Extract location, topics, and search queries from Australian climate policy questions.",
+    "evidence_note": "Source contains the query-extraction, community analysis, policy analysis and feedback-email templates, including system messages and placeholders.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The file provides complete template functions for the four application generation steps."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/train_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "### Response (valid JSON only):",
+    "evidence_note": "The training script supplies the complete Alpaca-style wrapper around each training instruction, input and output.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full wrapper and its formatting function are shown; individual instructions come from the dataset."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/data/query_model/io_dataset_instruct.json",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "\"input\": \"Sustainable farming actions around Mount Arthur?\"",
+    "evidence_note": "Training examples contain instructions and user inputs. The dataset text in the packet ends mid-entry.",
+    "coverage": "partial",
+    "coverage_reason": "Only the opening entries of the training dataset are shown in the packet."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/main.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "default=\"In Oakford, WA, in the Serpentine-Jarrahdale LGA, water scarcity and extreme heat are major challenges. What programs are in place to promote water efficiency and manage climate impacts in our region?\",",
+    "evidence_note": "The application supplies the Oakford case-study query as its default input.",
+    "coverage": "example_only",
+    "coverage_reason": "The default is one demonstration query."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/load_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "query = \"How is Dubbo, NSW supporting farmers with drought-resistant crops?\"",
+    "evidence_note": "The model-loading script passes this example query to the prompt constructor in its test block.",
+    "coverage": "example_only",
+    "coverage_reason": "This is a single test query."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 3, Section 2.2.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "\"lga\": \"Sunshine Coast\"",
+    "evidence_note": "Example query interpretation includes a location JSON fragment; intent and topics are represented by ellipses.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative query's extraction is shown, and even that representation is abbreviated."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 4, Figure 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Oakford is an outer suburb of Perth, located within the Shire of Serpentine-Jarrahdale",
+    "evidence_note": "The figure's generated community overview is included in the packet text. Its charts are not themselves model outputs.",
+    "coverage": "example_only",
+    "coverage_reason": "The figure illustrates one community report and does not establish the full underlying report."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 5, Figure 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "No clear timelines provided for key programs",
+    "evidence_note": "The case-study policy analysis and identified information gaps are extracted as text.",
+    "coverage": "example_only",
+    "coverage_reason": "The displayed policy analysis is one illustrative case, not all generated reports."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 5, Figure 4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Subject: Information Request: Climate Policy Query for Oakford Resident",
+    "evidence_note": "The generated feedback email is reproduced in the packet text.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one generated email illustrating the feedback mechanism."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/output/20250203_234154/data_object.json",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "\"query_suburb\": \"Oakford\"",
+    "evidence_note": "The saved data object contains the case-study query extraction, including location, topics and search queries.",
+    "coverage": "example_only",
+    "coverage_reason": "It records the extraction for one case-study query."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/output/20250203_234154/community_analysis_text",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "tree/output/20250203_234154/community_analysis_text",
+    "evidence_note": "The repository lists the saved community generation; the application writes generation strings as UTF-8 text. The file's contents are not shown in the packet.",
+    "coverage": "example_only",
+    "coverage_reason": "The listed file is one saved run, not the full set of outputs."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/output/20250203_234154/document_analysis_text",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "tree/output/20250203_234154/document_analysis_text",
+    "evidence_note": "The repository lists the saved policy analysis; the application writes generation strings as UTF-8 text. The file's contents are not shown in the packet.",
+    "coverage": "example_only",
+    "coverage_reason": "The listed file represents one saved run."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/output/20250203_234154/email_report_text",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "tree/output/20250203_234154/email_report_text",
+    "evidence_note": "The repository lists the saved email generation; the application writes generation strings as UTF-8 text. The file's contents are not shown in the packet.",
+    "coverage": "example_only",
+    "coverage_reason": "The listed file represents one saved run."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/main.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def generate_extraction(user_query, model, tokenizer, device, max_retries=2):",
+    "evidence_note": "The application script calls the local model, constructs prompts, calls GPT, and saves generated results.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete application script is shown, although it does not implement every detail of the paper's described workflow."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/prompt.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def section_topic_question_prompt(data_obj, text_obj, image_uris):",
+    "evidence_note": "The source implements prompt construction and PDF-to-image conversion for the AI steps.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full prompt-construction file is shown."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/train_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "trainer = SFTTrainer(",
+    "evidence_note": "The script loads data, formats examples and fine-tunes the query model using LoRA.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete training script is provided, with configurable model and data paths."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/load_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def load_model_and_tokenizer(model_name: str = \"oscarwu/Llama-3.2-3B-CLEAR\", device: str = None):",
+    "evidence_note": "The source loads the fine-tuned model and tokenizer for inference.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The model-loading function is shown in full."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/utilize.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def extract_json_response(text: str) -> dict:",
+    "evidence_note": "This helper parses the local model's generated JSON response.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full response-parsing helper is shown."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 3, Section 2.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Training on an NVIDIA A100\nGPU used batch size 6, sequence length 1024, AdamW optimizer",
+    "evidence_note": "The paper reports the fine-tuning model, hardware, optimizer, scheduler, learning rate and epochs.",
+    "coverage": "partial",
+    "coverage_reason": "Training details are given, but generation settings for all model calls are not specified here."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 4, Section 2.3.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "using OpenAI text-embedding-3 model:",
+    "evidence_note": "The equations identify GPT-4 for report generation and an OpenAI embedding model for policy selection.",
+    "coverage": "partial",
+    "coverage_reason": "Model families and retrieval setup are named, but not full versions or generation parameters."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/train_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "lora_alpha=16,",
+    "evidence_note": "Training defaults include the base model, LoRA configuration, optimizer, batch size and scheduler.",
+    "coverage": "partial",
+    "coverage_reason": "The script exposes training defaults, but does not cover all application inference settings."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/clear/load_model.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "model_dtype = torch.float16 if device == \"mps\" else torch.float32",
+    "evidence_note": "The model-loading code identifies the fine-tuned model, device selection and data type.",
+    "coverage": "partial",
+    "coverage_reason": "This gives loading configuration, not all training and generation settings."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:wuyoscar/CLEAR file tree/main.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def call_gpt(prompt_messages, model=\"gpt-4o\", temperature=0.2, top_p=0.1):",
+    "evidence_note": "The application specifies GPT defaults and local extraction token limits and retries.",
+    "coverage": "partial",
+    "coverage_reason": "Several inference settings are explicit, but other model defaults and the paper's embedding configuration are not fully specified."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:wuyoscar/CLEAR",
+    "own_material": true,
+    "reason": "The paper identifies this as its source-code repository; it contains application and training code, prompts and saved case-study data."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository text is cut at 80,000 characters, including mid-entry in the training JSON. Three listed extensionless generation files are not displayed; the application writes those results as UTF-8 text. Training labels are manually annotated, not model outputs. The paper describes embedding-based selection and sequential reports; the shown application instead sends policy images to GPT and does not visibly implement that selection.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Application templates for extraction, community analysis, policy analysis and email are in source, as is the training wrapper. Only the opening training-data instructions and inputs are visible in the cut snapshot.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "example_only",
+    "reason": "The paper shows illustrative extraction, report and email content, and the repository exposes one saved extraction. Listed full generated-report files are not exposed in the packet.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "Training, model loading, prompt construction and application scripts are available. The shown application does not visibly implement the paper's embedding-based policy selection or its described sequential report inputs.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Training parameters, model identifiers and several inference defaults are given, but full model versions and generation or embedding settings for every described step are not established.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 3, Section 2.1",
+   "reason": "The paper gives an illustrative query: “Are solar\nfarms planned?”"
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 3, Section 2.2.2",
+   "reason": "The schema-matching example supplies a query: “What emis-\nsions reduction targets have been set for Sunshine Coast, QLD?”"
+  },
+  {
+   "action": "added",
+   "item": "prompt, repository, repository github:wuyoscar/CLEAR file tree/main.py",
+   "reason": "The application sets the demonstration query as its default: “In Oakford, WA, in the Serpentine-Jarrahdale LGA”."
+  },
+  {
+   "action": "added",
+   "item": "prompt, repository, repository github:wuyoscar/CLEAR file tree/clear/load_model.py",
+   "reason": "The model-loading test constructs a prompt from “How is Dubbo, NSW supporting farmers with drought-resistant crops?”"
+  },
+  {
+   "action": "corrected",
+   "item": "output, repository, repository github:wuyoscar/CLEAR file tree/output/20250203_234154/community_analysis_text",
+   "reason": "Changed form to text: the repository is available and main.py writes generation strings with “encoding=\"utf-8\"”. The packet does not show this file's contents; that alone does not make it not retrievable."
+  },
+  {
+   "action": "corrected",
+   "item": "output, repository, repository github:wuyoscar/CLEAR file tree/output/20250203_234154/document_analysis_text",
+   "reason": "Changed form to text: the repository is available and main.py writes generation strings with “encoding=\"utf-8\"”. The packet does not show this file's contents; that alone does not make it not retrievable."
+  },
+  {
+   "action": "corrected",
+   "item": "output, repository, repository github:wuyoscar/CLEAR file tree/output/20250203_234154/email_report_text",
+   "reason": "Changed form to text: the repository is available and main.py writes generation strings with “encoding=\"utf-8\"”. The packet does not show this file's contents; that alone does not make it not retrievable."
+  }
+ ]
+}

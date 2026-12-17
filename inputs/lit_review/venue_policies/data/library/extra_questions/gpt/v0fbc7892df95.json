@@ -1,0 +1,138 @@
+{
+ "form": {
+  "version_id": "v0fbc7892df95",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We suggest that authors follow this format when preparing their statement:",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should document their use of AI, including the name of the AI Tool used, the purpose of the use, and the extent of their oversight.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "We suggest that authors follow this format when preparing their statement:",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "inputs"
+   ],
+   "records_how": [
+    "on request"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The suggested disclosure format supports fate_of_outputs because it asks authors to use wording reporting that they reviewed and edited the content; it does not request an itemized account of changes. Checking accuracy or bias is not a request to discuss limitations. The named consequence is informing the publisher, not a specified investigation or sanction. RELX Responsible AI Principles are mentioned as standards to which internal technologies conform, not expressly as the source or basis of the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.7,
+ "usage": {
+  "input": 6204,
+  "cached_input": 2270,
+  "output": 1525,
+  "reasoning": 595
+ }
+}

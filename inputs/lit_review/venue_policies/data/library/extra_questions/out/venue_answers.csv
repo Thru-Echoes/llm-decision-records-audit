@@ -1,0 +1,79 @@
+venue_id,n_papers,which_outputs_published,which_outputs_R2025,fate_of_outputs_published,fate_of_outputs_R2025,human_role_published,human_role_R2025,records_published,records_R2025,limitations_published,limitations_R2025,consequence_published,consequence_R2025,venue_checks_published,venue_checks_R2025,guidance_published,guidance_R2025
+2024-international-conference-on-decision-aid-sciences-and-a,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+2024-ist-africa-conference,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+2025-5th-asia-pacific-conference-on-communications-technolog,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+2025-8th-international-conference-on-computer-information-sc,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+2025-ieee-international-conference-on-consumer-technology-eu,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+2025-international-conference-on-information-and-communicati,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+6th-acm-international-conference-on-ai-in-finance-icaif-202,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+advances-in-transdisciplinary-engineering,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+african-journal-of-range-and-forage-science,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+applied-sciences-basel,2,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+atmosphere,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+big-data-and-cognitive-computing,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+bio-web-of-conferences,2,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,yes,yes
+biodiversity-data-journal,2,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+climatic-change,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+communications-engineering,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+companion-proceedings-of-the-acm-web-conference-2025-www-co,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+computational-urban-science,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,yes,no,no,no
+drones,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+ecological-indicators,1,specific outputs or decisions,specific outputs or decisions,no,no,yes,no,yes,yes,no,no,no,no,yes,yes,no,no
+electronics,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+energies,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+energy-proceedings,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+environmental-evidence,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no
+environmental-modelling-and-software,1,specific outputs or decisions,specific outputs or decisions,no,no,yes,no,yes,yes,no,no,no,no,yes,yes,no,no
+environmental-research-communications,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+environmental-science-and-ecotechnology,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+environmental-science-and-technology,2,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,yes,yes,no,no,yes,yes
+expert-systems-with-applications,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+frontiers-in-communication,1,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+geo-spatial-information-science,1,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,no
+groundwater,1,no,no,no,no,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes
+hydrology,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+ieee-geoscience-and-remote-sensing-magazine,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+ieee-transactions-on-geoscience-and-remote-sensing,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+international-conference-on-electrical-computer-communicat,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+international-journal-of-data-science-and-analytics,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,yes,no,no,no
+international-journal-of-geographical-information-science,2,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes,yes,no
+international-journal-of-geoinformatics,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+isprs-international-journal-of-geo-information,2,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+journal-of-african-earth-sciences,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+journal-of-cleaner-production,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+journal-of-environmental-management,3,specific outputs or decisions,specific outputs or decisions,no,no,yes,no,yes,yes,no,no,no,no,yes,yes,no,no
+journal-of-hazardous-materials,1,no,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+journal-of-hydroinformatics,1,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+knowledge-based-systems,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,yes,yes,no,no,no,no,yes,yes,no,no
+land,3,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+legal-knowledge-and-information-systems-jurix-2025,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+mathematics,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+natural-hazards,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+new-trends-in-theory-and-practice-of-digital-libraries-tpdl,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+nexus,1,specific outputs or decisions,specific outputs or decisions,no,no,yes,no,yes,yes,no,no,no,no,yes,yes,no,no
+npj-climate-action,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+npj-climate-and-atmospheric-science,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+plos-computational-biology,0,no,specific outputs or decisions,no,no,no,no,no,no,no,no,no,yes,no,yes,no,yes
+plos-one,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,yes,yes,yes,yes,no,yes
+practice-and-experience-in-advanced-research-computing-2025,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+proceeding-of-2025-ieee-2nd-international-conference-on-deep,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+proceedings-of-international-structural-engineering-and-cons,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+proceedings-of-the-2024-chi-conference-on-human-factors-in-c,1,specific outputs or decisions,specific outputs or decisions,yes,yes,no,no,yes,yes,no,no,yes,yes,yes,yes,yes,yes
+proceedings-of-the-2024-workshop-on-edge-and-mobile-foundati,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,yes,yes,no,no,yes,yes
+proceedings-of-the-2025-the-12th-acm-international-conferenc,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+proceedings-of-the-24th-acm-ieee-joint-conference-on-digital,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,no,no,no,no,yes,yes
+proceedings-of-the-european-conference-on-computing-in-const,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+proceedings-of-the-nineteenth-acm-conference-on-recommender,1,parts or sections only,parts or sections only,yes,yes,no,no,yes,yes,no,no,yes,yes,no,no,yes,yes
+scientific-reports,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+smart-cities,1,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+smart-innovation-systems-and-technologies,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+society-of-petroleum-engineers-adipec-2024,1,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+sustainability,5,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+tqcebt-2024-2nd-ieee-international-conference-on-trends-in,1,parts or sections only,parts or sections only,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+turkish-journal-of-fisheries-and-aquatic-sciences,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+water,2,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes,yes,yes
+water-practice-and-technology,1,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+water-resources-research,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,yes,yes
+water-science-and-technology,1,no,no,no,no,no,no,no,no,no,no,yes,yes,no,no,no,no
+web-and-wireless-geographical-information-systems-w2gis-202,1,specific outputs or decisions,specific outputs or decisions,no,no,no,no,no,no,no,no,no,no,no,no,no,no

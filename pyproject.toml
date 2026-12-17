@@ -1,0 +1,39 @@
+# The analysis package of the audit: every number, figure and table, rebuilt from saved inputs.
+[project]
+name = "chapter1-analysis"
+version = "0.1.0"
+description = "Reproducible analysis for Chapter 1: survey, paper audit, venue policies, machine readability"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic==2.13.4",
+    "pymupdf==1.27.2.3",
+    "pypdf==6.12.2",
+    "python-docx==1.1.2",
+    "openpyxl==3.1.5",
+    "requests==2.32.3",
+    "matplotlib==3.11.2",
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "pandas==3.1.1",
+    "scipy==1.18.1",
+    "krippendorff==0.9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2"]
+ai = [
+    "openai==3.54.0",
+]
+# The venue-policy library (inputs/lit_review/venue_policies): page parsing and the model coders.
+policies = [
+    "openai==3.54.0",
+    "beautifulsoup4==4.14.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.pyright]
+typeCheckingMode = "basic"
+extraPaths = ["."]

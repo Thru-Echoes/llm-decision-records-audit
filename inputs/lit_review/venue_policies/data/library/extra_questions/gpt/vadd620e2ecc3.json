@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vadd620e2ecc3",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The only AI-specific rule prohibits listing GenAI tools and LLMs as authors. It does not request AI-use disclosures or records, name enforcement actions or checks, or cite outside guidance. MDPI\u2019s own authorship requirements do not count as outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.5,
+ "usage": {
+  "input": 2786,
+  "cached_input": 2270,
+  "output": 313,
+  "reasoning": 32
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "form": {
+  "version_id": "v5063d6b57c31",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "It is thus good practice to go back over an edit by an AI editor to ensure that none of these problems arise.",
+      "operative_phrase": "is thus good practice",
+      "phrase_form": "declarative",
+      "scope_quote": "an edit by an AI editor",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies.",
+      "operative_phrase": "must ensure",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the content of their manuscript, including any material contributed by AI or AI-assisted tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies. Read more\nhere\n."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is an MDPI Blog advice article, not a standalone policy page. Descriptions of AI editing capabilities, limitations, and changing attitudes are not coded as author instructions; the general warning introducing the limitations is treated as context. Reviewing AI edits and ensuring compliance are coded as other_instruction, not disclose_verification, because authors are not asked to report that review. The responsibility sentence does not specify particular AI uses despite the article's editing focus. The adjacent 'Read more here' is treated as a policy-page referral in the publication-ethics context; its destination is not supplied. 'At MDPI' does not explicitly establish coverage of every publisher journal."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 22.0,
+ "usage": {
+  "input": 4585,
+  "cached_input": 4582,
+  "output": 1349,
+  "reasoning": 282
+ }
+}

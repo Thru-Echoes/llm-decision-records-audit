@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "vc4bb4c77a604",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly. Taylor & Francis will retain its discretion over publication of the work, to ensure that integrity and guidelines have been upheld.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    },
+    {
+     "quote": "Authors should not submit manuscripts where Generative AI tools have been used in ways that replace core researcher and author responsibilities, for example:\ntext or code generation without rigorous revision\nsynthetic data generation to substitute missing data without robust methodology\ngeneration of any types of content which is inaccurate including abstracts or supplemental materials\nThese types of cases may be subject to editorial investigation.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "code",
+      "research"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides",
+    "investigate"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Disclosure of the tool, version, how it was used, and reason for use does not require identifying particular outputs or sections. Reviewing outputs, rigorous revision, and human oversight are required, but authors are not asked to describe those activities or report what they retained or changed. Risks are described without requiring authors to discuss them. Venue checks is yes based on the explicit statement that editors can assess whether AI was used; no detection tools or requests for records are named. Only internal policies and unnamed research ethics guidelines are referenced."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.6,
+ "usage": {
+  "input": 3844,
+  "cached_input": 2270,
+  "output": 816,
+  "reasoning": 225
+ }
+}

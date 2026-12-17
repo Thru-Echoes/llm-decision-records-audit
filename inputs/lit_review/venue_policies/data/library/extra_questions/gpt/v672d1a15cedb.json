@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v672d1a15cedb",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use, but the text does not require identifying affected outputs or sections, describing human contributions or output handling, or retaining records. The sections named are disclosure locations, not affected sections. Asking researchers to reflect on transparency does not require reporting limitations. The prohibition on LLM authorship names no consequence for noncompliance. Springer Nature is developing detection technologies, but the excerpt does not say the venue will or may screen submissions. Its own author guide is not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.5,
+ "usage": {
+  "input": 4072,
+  "cached_input": 2270,
+  "output": 445,
+  "reasoning": 117
+ }
+}

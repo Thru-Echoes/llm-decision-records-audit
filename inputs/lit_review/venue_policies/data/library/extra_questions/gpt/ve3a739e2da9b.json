@@ -1,0 +1,113 @@
+{
+ "form": {
+  "version_id": "ve3a739e2da9b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "While submissions will not be rejected solely because of the disclosed use of GenAI tools, if the editor becomes aware that GenAI was inappropriately used in the preparation of a submission without disclosure, the editor reserves the right to reject the submission at any time during the publishing process.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "If editors suspect the use of Generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "investigate",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The primary or partial use of AI tools and/or LLMs that produce content such as references, text, images, or any other content that directly impacts the research methodology, analysis, results and/or conclusions must be disclosed upon submission so the editorial team can evaluate the content generated.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ]
+    },
+    {
+     "quote": "Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should flag their concerns with the journal editor. If editors suspect the use of Generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE"
+   ]
+  },
+  "notes": "Disclosure of generative use is required, but the text does not explicitly request identification of particular outputs or manuscript portions. Accuracy checks and author responsibility do not require reporting output disposition, human roles, or limitations. The prohibition involving prompts does not require retaining or supplying records. 'Other' covers editorial assessment or contacting a Sage representative for advice. Reviewer/editor sanctions concern their own AI use and are not counted as author consequences. Further-reading items are not explicitly identified as the basis of the rules; COPE is explicitly linked to investigations."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 17.2,
+ "usage": {
+  "input": 3192,
+  "cached_input": 2270,
+  "output": 1198,
+  "reasoning": 308
+ }
+}

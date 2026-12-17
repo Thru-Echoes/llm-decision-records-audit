@@ -1,0 +1,87 @@
+The journals published by EDP Sciences use single or double blind peer reviewing with either one or two reviewers per manuscript. If the two reviewers’ conclusions are opposing, a third peer reviewer may be invited by some journals. Reviewers are expected to give any constructive comments with the view to improving the article’s quality, however reviewers are also expected to inform the Editor-in-Chief about any suspicion of misconduct.
+The Editors-in-Chief then compile a report with the suggestions from the peer reviewers. Some journals allow authors to explain why they do not agree with the peer reviewer’s point of view and, depending on the justifications given by the authors, the Editor-in-Chief may or may not accept this.
+If the journal uses an online article submission and peer reviewing system, authors are given access to the system to monitor the progress of the peer reviewing process.
+The Editors-in-Chief are expected to monitor the peer reviewer’s activity, regarding timeliness, constructive comments and quality of the comments. The reviewers will be given the expectations that the Editors-in-Chief have regarding their activity.
+Ethical Guidelines for Reviewers
+Contribution to editorial decisions
+Peer reviewers play a vital role in maintaining the quality and integrity of scholarly communication. By providing expert and constructive evaluations, reviewers support editors in making informed decisions and assist authors in improving their manuscripts. Reviewers should also flag any ethical concerns, such as plagiarism, duplicate publication, data fabrication or inappropriate use of AI.
+Confidentiality
+Manuscripts under review must be treated as strictly confidential. Reviewers must not share, reproduce, or discuss the manuscript with others without prior authorization from the editor. Information from peer review must not be used for personal advantage or research purposes.
+Objectivity and competing interests
+Reviews must be impartial, respectful, and based on scholarly merit. Personal criticism is inappropriate. Reviewers must disclose any potential conflicts of interest, such as recent collaborations, institutional affiliations, or personal relationships with the authors and recuse themselves if necessary.
+Co-reviewing and acknowledgement
+If a reviewer wishes to involve a colleague or trainee in the evaluation process, prior approval must be obtained from the editor, and any co-reviewer should be named for appropriate credit.
+Use of AI tools
+Please consult
+EDP Sciences’ Policy on the Use of Generative AI and AI-Assisted Technologies
+.
+Back to top
+Data Sharing and Citation Policy
+Research data
+Research data could be defined as information that has been collected, observed, generated or created to validate original research findings.
+There are many different definitions of research data available and the definition depends on the scientific discipline and subject area. The data can take many forms: documents, spreadsheets, data files, database contents (video, audio, text, images) etc. (see some examples
+[...]
+Back to top
+Repository Policy
+See
+Copyright and licensing : Section EDP Sciences Self-Archiving Policy
+Back to top
+AI and Ethics
+At EDP Sciences, we are committed to maintaining the integrity, transparency, and reliability of our publishing. As part of this commitment, we recognise the opportunities and challenges presented by generative AI
+*
+and AI-assisted technologies
+**
+. This policy sets out principles for their responsible use across all stages of the publishing process, offering practical direction for authors, reviewers, editors, and contributors while allowing flexibility for our journals.
+In line with COPE’s position (
+1
+[...]
+,
+3
+,
+4
+), this policy will be reviewed and updated regularly to reflect ongoing technological and regulatory developments.
+For Authors
+The use of generative AI and AI-assisted technologies in scientific writing
+This policy applies solely to the writing process, not to the use of AI tools for data analysis or research activities. Authors may use generative AI or AI-assisted tools to improve language, grammar, or clarity, but only under human oversight. Authors must thoroughly review all AI-assisted content, as AI-generated outputs may be inaccurate, incomplete, distorted, out-of-context or biased.
+Authors are ultimately responsible and accountable for the content of the work.
+The Publisher (EDP Sciences) reserves the right, at its sole discretion, to refuse the publication of any article that is found to contravene EDP Sciences AI policy. Should such misconduct be discovered after the article has been published, the Publisher shall be entitled to retract the article(s) without any obligation to provide reimbursement or compensation to the author(s) or any third party.
+AI tools cannot be credited as authors or cited as sources, as authorship requires human responsibility, consent, and accountability. All authors must meet standard authorship criteria and ensure the work respects third-party rights and publishing ethics.
+Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role. Declaring the use of these technologies supports transparency and trust between authors, readers, reviewers, editors, and contributors, and facilitates compliance with the terms of use of the relevant tool or technology.
+The use of generative AI and AI-assisted tools in images and artwork
+The use of generative AI or AI-assisted tools to create or modify images, figures, or visual data in submitted manuscripts is not permitted. This includes enhancing, obscuring, moving, removing, or introducing features within a visual element. Basic adjustments to brightness, contrast, or color balance are acceptable only if they do not alter or obscure original information. To ensure integrity, submitted images may be screened using specialized software that identifies potential alterations.
+Exceptions are allowed only when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation. In such cases, authors must provide a reproducible description in the methods section, including the tool’s name, version, provider, and purpose. Authors may be asked to submit original or unprocessed images for verification.
+The use of generative AI in graphical abstracts is not permitted. For cover illustrations, exceptions may be considered with prior approval from the journal editor and publisher, provided that all necessary rights have been secured and appropriate attribution is ensured.
+This policy will be reviewed regularly as legal and technological developments unfold.
+For Reviewers
+The use of generative AI and AI-assisted technologies in the peer review process
+Manuscripts under review must be treated as strictly confidential. Peer reviewers must not upload submitted manuscripts or any part of their content into generative AI tools, as this may violate confidentiality, data protection regulations, and the proprietary rights of authors. AI tools must not be used to generate, draft, or substantially edit review reports. However, limited use of AI-assisted technologies for minor language or grammar checking of the reviewer’s own text may be acceptable, provided that such use is clearly disclosed in the review report.
+Peer review relies on expert human judgment and subject-specific insight, which are invaluable and cannot be replicated by generative AI tools. Reviewers are fully responsible and accountable for the content and integrity of their assessments.
+EDP Sciences acknowledges the evolving role of AI and may develop or adopt secure internal tools to support editorial workflows. However, peer review must remain a human-led process, grounded in trust, rigour, and confidentiality.
+For Editors
+The use of generative AI and AI-assisted technologies in the peer review process
+Editors must treat all submitted manuscripts and related communications as strictly confidential. Manuscript content, decision letters, or author correspondence must not be uploaded to generative AI tools, even for language editing, as this may breach confidentiality, data protection laws, and proprietary rights.
+Editorial evaluation relies on expert human judgment and responsibility, which cannot be delegated to generative AI. Editors must not use AI tools to assess manuscripts or support decision-making, as these tools may generate biased, incomplete, or inaccurate conclusions. Editors remain fully accountable for the editorial process, final decisions, and author communications.
+If an editor suspects inappropriate AI use by an author or reviewer, they should report it to the publisher. EDP Sciences may use secure, identity-protected AI tools internally, for example, for plagiarism detection, reviewer suggestions or technical checks, provided they uphold confidentiality, comply with ethical and legal standards, and do not replace human judgment.
+* Generative AI
+: A type of artificial intelligence technology that can produce various forms of content, including text, imagery, audio, video, or synthetic data. Examples include ChatGPT, NovelAI, Jasper AI, Rytr AI, and DALL·E.
+** AI-assisted technologies
+: Software tools that apply AI methods to assist or enhance specific tasks without autonomously generating original content. Examples include language editing (e.g. Grammarly), reference management, image analysis, or plagiarism checking
+References
+(1)
+COPE Authorship and AI tools
+(last update February 2023)
+(2)
+Guidelines on the responsible use of generative AI in research developed by the European Research Area Forum
+(last update March 2024)
+(3)
+Living guidelines on the responsible use of generative AI in research European Union Commission
+(last update April 2025)
+(4)
+https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+AI Policy updated on September 2025.
+Back to top
+ORCID policy
+ORCIDs, or ORCID iDs, are persistent identifiers for researchers. EDP Sciences recommends that all authors of published articles are identified with their
+ORCID
+. Unique ORCID avoids ambiguities related to common names, different naming conventions, and name changes (see also
+EDP Sciences Author name change policy

@@ -1,0 +1,130 @@
+{
+ "paper_key": "B2-055",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "LLMs (ChatGPT [6], Grok [7]) extracted summaries, biases (e.g., static scenarios), and effect sizes."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "LLM Performance Comparison is as follows: ChatGPT (90% summarization accuracy) and Grok (92% quantitative validation) were compared."
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "yes",
+  "quote": "LLMs (ChatGPT [6], Grok [7]) extracted summaries, biases (e.g., static scenarios), and effect sizes."
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Using LLMs (ChatGPT [6], Grok [7]), we evaluate MAPLIA\u2019s air quality modeling, health impacts, and cost-efficiency, comparing it with Lisbon, London, Beijing, Milan, Delhi, and Oslo [8]\u2013[13]."
+  },
+  {
+   "name": "Grok",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Using LLMs (ChatGPT [6], Grok [7]), we evaluate MAPLIA\u2019s air quality modeling, health impacts, and cost-efficiency, comparing it with Lisbon, London, Beijing, Milan, Delhi, and Oslo [8]\u2013[13]."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "LLMs (ChatGPT [6], Grok [7]) extracted summaries, biases (e.g., static scenarios), and effect sizes."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "[6] OpenAI, \u201cChatgpt: A large-scale language model for text generation,\u201d 2023.\n[7] xAI, \u201cGrok: A truth-seeking ai for scientific and analytical tasks,\u201d 2024."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "ChatGPT summarized narratives, Grok validated data, and savings used EU models [14]."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "LLM Performance Comparison is as follows: ChatGPT (90% summarization accuracy) and Grok (92% quantitative validation) were compared."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "LLMs (ChatGPT [6], Grok [7]) extracted summaries, biases (e.g., static scenarios), and effect sizes."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "II. METHODS",
+  "quote": "LLMs (ChatGPT [6], Grok [7]) extracted summaries, biases (e.g., static scenarios), and effect sizes."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "REFERENCES",
+  "quote": "[6] OpenAI, \u201cChatgpt: A large-scale language model for text generation,\u201d 2023.\n[7] xAI, \u201cGrok: A truth-seeking ai for scientific and analytical tasks,\u201d 2024."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Fig. 1.",
+  "quote": "Fig. 1. Meta-analysis workflow: Selection of MAPLIA studies, LLM-based data extraction, statistical synthesis, city comparisons, economic savings analysis, and policy recommendations."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "I. INTRODUCTION",
+  "quote": "Our methodology, detailed in Figure 1, leverages LLMs for data synthesis and city comparisons."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The paper reports summarization accuracy and quantitative-validation percentages but does not explain their calculation, evaluation data, or human checking procedures. Grok is described as validating data, without specifying whether these were ChatGPT outputs. Narrative summarization is reported as part of the literature meta-analysis, not explicitly as manuscript editing. Reference years are not dates of tool use. The publication year is printed in the conference identification and copyright line."
+}

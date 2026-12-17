@@ -1,0 +1,154 @@
+{
+ "form": {
+  "version_id": "v1f2c3fea220c",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The guidance for authors is based on the principle that they remain accountable for the originality, validity, and integrity of the content they submit to publishers.",
+      "operative_phrase": "remain accountable",
+      "phrase_form": "declarative",
+      "scope_quote": "the content they submit to publishers",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Taylor & Francis welcomes the new possibilities offered by AI tools and encourages researchers to use them responsibly and in accordance with the new guidance.",
+      "operative_phrase": "encourages",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Editors and reviewers are reminded in the policy of the risks posed by AI use to accuracy, confidentiality, proprietary rights and data. With that in mind, the guidance outlines a number of tasks that AI tools should not be used for, in order to uphold editorial and peer review quality standards."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors and reviewers are reminded in the policy of the risks posed by AI use to accuracy, confidentiality, proprietary rights and data. With that in mind, the guidance outlines a number of tasks that AI tools should not be used for, in order to uphold editorial and peer review quality standards."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The guidance for authors is based on the principle that they remain accountable for the originality, validity, and integrity of the content they submit to publishers."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Taylor & Francis welcomes the new possibilities offered by AI tools and encourages researchers to use them responsibly and in accordance with the new guidance."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a newsroom announcement summarizing and referring readers to a separate policy. The accountability principle and encouragement to use AI responsibly are coded as author-facing instructions. The mention of authorship attribution, acknowledgement of AI use, and prohibited activities merely lists subjects covered by the separate guidance; it does not state specific disclosure requirements or prohibitions. Editor and reviewer guidance is described without identifying the prohibited tasks. Examples of AI applications are not treated as a definition of AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.5,
+ "usage": {
+  "input": 3820,
+  "cached_input": 3175,
+  "output": 1361,
+  "reasoning": 212
+ }
+}

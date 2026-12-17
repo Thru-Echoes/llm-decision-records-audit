@@ -1,0 +1,58 @@
+{
+ "form": {
+  "setter": "IWA Publishing",
+  "pages": [
+   {
+    "url": "https://iwaponline.com/pages/ethical_guidance",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide Ethics Policies and Guidance contains an Artificial Intelligence (AI) Tools section addressed to manuscript authors. The same policy document also includes AI guidance for reviewers and editors. ([iwaponline.com](https://iwaponline.com/pages/ethical_guidance?utm_source=openai))"
+   },
+   {
+    "url": "https://iwaponline.com/pages/Instructions_for_authors",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Shared Instructions for Authors explicitly addresses AI-use statements during submission and links to the publisher's ethical guidance. Its journal table includes all three listed venues. ([iwaponline.com](https://iwaponline.com/pages/Instructions_for_authors?utm_source=openai))"
+   },
+   {
+    "url": "https://iwaponline.com/jh/pages/Instructions_for_authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-hydroinformatics"
+    ],
+    "reason": "Journal-specific instructions address supplied as an archival-discovery candidate using the publisher's journal URL pattern. Direct retrieval returned HTTP 403; its current or historical AI-related text could not be verified."
+   },
+   {
+    "url": "https://iwaponline.com/wpt/pages/Instructions_for_authors",
+    "level": "journal",
+    "applies_to": [
+     "water-practice-and-technology"
+    ],
+    "reason": "Venue-specific Instructions for Authors page currently directs authors to the shared publisher instructions containing AI-related submission guidance. Retained for examination of earlier archived versions. ([iwaponline.com](https://iwaponline.com/wpt/pages/Instructions_for_authors?utm_source=openai))"
+   },
+   {
+    "url": "https://iwaponline.com/wst/pages/Instructions_for_authors",
+    "level": "journal",
+    "applies_to": [
+     "water-science-and-technology"
+    ],
+    "reason": "Venue-specific author-instructions address is linked from a conference's directions for submitting full papers to Water Science & Technology. Retained for archival examination; direct retrieval returned HTTP 403, so AI-related text at this address was not verified. ([tugraz.at](https://www.tugraz.at/events/spn10/submissions/publishing-with-iwa?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched iwaponline.com and iwapublishing.com for AI, generative AI, artificial intelligence, ChatGPT, ethics, authorship, policy announcements, and author instructions; also searched each venue's journal-specific instructions URL and for hosting-partner policies. Two publisher-wide pages were verified through search-indexed text. The Water Practice & Technology instructions page now points to centralized instructions. Many direct page requests returned HTTP 403, limiting verification. The Journal of Hydroinformatics journal-level URL is pattern-derived rather than independently confirmed and should be treated as a lower-confidence archival candidate. No separate AI-policy announcement or applicable third-party platform author-AI policy was found. Reviewer-only guidance and general website AI-training restrictions were excluded."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 67.2,
+ "usage": {
+  "input": 63835,
+  "cached_input": 5044,
+  "output": 1513,
+  "reasoning": 840
+ }
+}

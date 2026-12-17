@@ -1,0 +1,140 @@
+{
+ "form": {
+  "version_id": "v229502417f58",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI Tools & Technology policy\n\u2013 explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance.",
+      "operative_phrase": "require",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if concerns arise about noncompliance"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "PLOS may reject, retract, or take other action if concerns arise about noncompliance."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "PLOS may reject, retract, or take other action if concerns arise about noncompliance."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "AI Tools & Technology policy\n\u2013 explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a dated explanatory post summarizing policies, not the AI policy itself. Its explicit disclosure requirement is coded, but the acceptable and unacceptable uses are not specified. The named AI policy is treated as a reference to another policy page. The Ethical Peer Review policy summary mentions expectations for editors and reviewers and AI use in peer review, but supplies no actual rules for those roles, so the corresponding markers are no. The noncompliance condition concerns possible publisher action rather than limiting the disclosure requirement."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 41.6,
+ "usage": {
+  "input": 3967,
+  "cached_input": 3175,
+  "output": 1329,
+  "reasoning": 352
+ }
+}

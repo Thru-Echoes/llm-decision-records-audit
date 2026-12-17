@@ -1,0 +1,151 @@
+{
+ "paper_key": "PW13",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 29, Figure 10",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows first-round instructions, a JSON question template with categories and options, and an example answer format. The figure's text is absent from the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The figure presents the structured first-round question set and instructions, which the paper describes as complete; it does not establish how article text was inserted into API calls."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 30, Figure 11",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The code image includes a classification system message and a generic question with placeholder categories A, B and C.",
+   "coverage": "example_only",
+   "coverage_reason": "The classification question and categories are generic placeholders, not demonstrably the categories used in the study."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 30, Figure 12",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The code image contains five second-round questions, expected response instructions, and a system message directing an expert in flood resilience research.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The figure presents the second-round question set and system instruction, described by the paper as complete; the article context supplied to the model is not evident."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "This chapter presents systematic findings from the structured questioning of 412 articles.",
+   "evidence_note": "The paper reports aggregate findings based on model answers, but not the underlying article-level answers. Figure 10 and Figure 12 contain expected-format examples, not actual model outputs.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper gives summaries of the outputs rather than the individual generated answers or classifications on which they rest."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 30, Figure 11",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows Python for API querying, weighted classifications and Excel output, with generic categories and placeholder paths.",
+   "coverage": "partial",
+   "coverage_reason": "A script is shown, but its generic categories and placeholders do not establish the complete code used for the study's actual classifications."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 30, Figure 12",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows Python defining second-round questions, making API calls and saving JSON responses.",
+   "coverage": "partial",
+   "coverage_reason": "The listing contains the query mechanism but does not show how the 412 articles or first-round results are supplied as context."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "specifically ChatGPT-4O",
+   "evidence_note": "The paper identifies the model used for literature analysis.",
+   "coverage": "partial",
+   "coverage_reason": "The model family is named, but an exact model snapshot and complete API configuration are not supplied here."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 30, Figure 11",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The code image shows a GPT-4 model identifier, temperature zero and a request timeout.",
+   "coverage": "partial",
+   "coverage_reason": "Some call settings are visible, but the model identifier differs from the paper's GPT-4O description and the listing uses generic classification placeholders."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 30, Figure 12",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The second-round code image specifies a GPT-4o model identifier and system message.",
+   "coverage": "partial",
+   "coverage_reason": "The model identifier and system role are visible, but the figure does not specify all generation parameters or an exact model snapshot."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 16 (whole page rendered)",
+  "Picture: main p. 17 (whole page rendered)",
+  "Picture: main p. 19 (whole page rendered)",
+  "Picture: main p. 20 (whole page rendered)",
+  "Picture: main p. 21 (whole page rendered)",
+  "Picture: main p. 23 (whole page rendered)",
+  "Picture: main p. 26 (whole page rendered)",
+  "Picture: main p. 29 (whole page rendered)",
+  "Picture: main p. 30 (whole page rendered)",
+  "Picture: main p. 36 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. Figures 1–3 describe the workflow rather than provide runnable code. Figure 4 and the other charts summarize findings, not individual model outputs. The appendix figures' contents are absent from the extracted packet text; their captions are present.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Both rounds' question sets are shown in images, along with a second-round system message. The exact assembled inputs and article context are not established, and Figure 11 uses generic placeholder categories.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Aggregated results and descriptions are reported, but the underlying generated answers or classifications for the 412 articles are not provided.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "Two image-based Python listings show querying and statistics mechanisms, but contain placeholders or omit how article context and first-round results are supplied.",
+   "form": "image"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "The paper names GPT-4O; the figures show model identifiers and some settings. Figure 11 specifies GPT-4 rather than GPT-4O, and complete settings and exact snapshots are missing.",
+   "form": "image"
+  }
+ ]
+}

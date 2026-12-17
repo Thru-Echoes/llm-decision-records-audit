@@ -1,0 +1,137 @@
+{
+ "paper_key": "P007",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2026",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "In a \ufb01nal step, we optionally guide the LLM to transform the descriptive data into structured tables capturing individual traits (e.g., wing span, colouration patterns, activity periods)."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "The output of the LLM is assembled into a dataset containing cleaned and standardised descriptions per species, one for the morphological traits and the other for the behavioural characteristics (more broadly, including larval behaviour, eating patterns, and months)."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Due to its smaller size and the lack of sam- pling, LLaMA 3 exhibited lower performance in our summarisation task com- pared to gpt4-o-mini."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "In this work, we present our experience building a pipeline that leverages large language models (LLMs) to guide the extraction, standardisation, and format- ting of species descriptions into usable forms for moth species."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "gpt4-o-mini",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "large language models, including gpt4-o-mini [ 18, 19] and LLaMA 3 [ 8]."
+  },
+  {
+   "name": "LLaMA 3",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "We used LLaMA 3 via the Hugging Face Transformers pipeline."
+  },
+  {
+   "name": "GPT4-o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "This metric estimates how well the generated text is grounded in the provided sources by using a reference LLM (in this case, GPT4-o [ 18, 19]), larger than the one used in the summarisation, to check whether each factual statement in the summary can be traced back to the source material."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "large language models, including gpt4-o-mini [ 18, 19] and LLaMA 3 [ 8]."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "This metric estimates how well the generated text is grounded in the provided sources by using a reference LLM (in this case, GPT4-o [ 18, 19]), larger than the one used in the summarisation, to check whether each factual statement in the summary can be traced back to the source material."
+ },
+ "provider_given": {
+  "value": "partial",
+  "quote": "OpenAI, et al.: Gpt-4o system card (2024). https://arxiv.org/abs/2410.21276"
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "All generations were performed with the following parameters: do sample set to False (i.e., deterministic decoding), max new tokens set to 512. OpenAI models used the following generation parameters: temperature=1.0, top_p=1.0, max_tokens set by default (up to the model\u2019s context limit), and both frequency_penalty and presence_penalty set to 0.0."
+ },
+ "prompts_disclosed": {
+  "value": "partial",
+  "quote": "Each prompt included: (i) a speci\ufb01c framing or role context for the model (e.g., \u201cYou are an entomologist writing short scienti\ufb01c sum- maries\u201d), (ii) a list of target traits or guide words (e.g., wingspan, forewings, antennae, colouration, host plants, \ufb02ight period), and (iii) concrete examples of input-output pairs illustrating the expected format and content."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "This metric estimates how well the generated text is grounded in the provided sources by using a reference LLM (in this case, GPT4-o [ 18, 19]), larger than the one used in the summarisation, to check whether each factual statement in the summary can be traced back to the source material."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "To verify the factual accuracy of the generated summaries, we applied the faithfulness metric from the RAGAS evaluation framework 4."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The full implementation of the summarisation process with each model, along with the evaluation results of each step and examples, are available in the public repository."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3.2 LLM-Guided Summarization",
+  "quote": "large language models, including gpt4-o-mini [ 18, 19] and LLaMA 3 [ 8]. We used LLaMA 3 via the Hugging Face Transformers pipeline."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "Gratta\ufb01ori, A., et al.: The llama 3 herd of models (2024). https://arxiv.org/abs/ 2407.21783"
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "1 Introduction",
+  "quote": "In this work, we present our experience building a pipeline that leverages large language models (LLMs) to guide the extraction, standardisation, and format- ting of species descriptions into usable forms for moth species."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Translation uses DeepTranslator; the authors explicitly state that they avoided LLMs for translation. LLaVA and GPT-4-V are proposed possibilities, not reported uses. The all-MiniLM-L6-v2 sentence-embedding model is excluded as a non-generative analysis model. Full prompts, implementation and evaluation materials are referenced externally but not supplied. Verification describes source-grounding checks on summaries, not independent validation of the GPT4-o evaluator; expert validation remains necessary. The publication year is printed, but no more specific publication date is supplied."
+}

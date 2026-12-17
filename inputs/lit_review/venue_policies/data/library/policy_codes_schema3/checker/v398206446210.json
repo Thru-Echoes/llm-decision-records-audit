@@ -1,0 +1,270 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v398206446210",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described, transparently and in detail, in the Methods section (or via a disclosure or within the Acknowledgements section, as applicable).",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described, transparently and in detail, in the Methods section (or via a disclosure or within the Acknowledgements section, as applicable).",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described, transparently and in detail, in the Methods section (or via a disclosure or within the Acknowledgements section, as applicable).",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Tools cannot be accountable for a published work or for research design, which is a generally held requirement of authorship (as discussed in the Authorship section in these guidelines), nor does it have legal standing or the ability to hold or assign copyright.",
+       "operative_phrase": "cannot",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Therefore\u2014in accordance with COPE\u2019s position statement on Authorship and AI tools \u2014these tools cannot fulfil the role of, nor be listed as, an author of an article.",
+       "operative_phrase": "cannot fulfil the role of, nor be listed as",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends.",
+       "operative_phrase": "is fully responsible",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "GenAI tools must not be used to create, alter or manipulate original research data and results.",
+       "operative_phrase": "must not",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these guidelines.",
+       "operative_phrase": "are not included",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [
+        "writing"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "that are used to improve spelling, grammar, and general editing"
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "Generative Artificial Intelligence tools (GenAI)\u2014such as ChatGPT and others based on large language models (LLMs)\u2014can increase productivity and foster innovation if used appropriately in a safe, ethical and secure manner."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal\u2019s editor or other party responsible for the publication\u2019s editorial policy."
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "Independent of this limited use case, editors or peer reviewers should not upload manuscripts (or any parts of manuscripts including figures and tables) into GenAI tools or services."
+    },
+    "addresses_editors": {
+     "value": "yes",
+     "quote": "Independent of this limited use case, editors or peer reviewers should not upload manuscripts (or any parts of manuscripts including figures and tables) into GenAI tools or services."
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends."
+    },
+    "exempts_language_editing": {
+     "value": "yes",
+     "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these guidelines."
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "STM has general guidance for all stakeholders in scholarly publishing which addresses the role of generative AI technologies."
+    }
+   },
+   "notes": "Describing AI use transparently and in detail is coded as describing how AI was used, and therefore addresses disclose_purpose as well as disclose_use. It does not explicitly require a tool name, version, provider, affected sections, or verification disclosure. The phrase 'via a disclosure' specifies neither a manuscript location nor a dedicated declaration section or form; only Methods and Acknowledgements are coded as places. The location alternatives are additionally qualified by 'as applicable'. The language-editing exemption applies to the guidelines generally; its writing exclusion covers only the stated spelling, grammar, and general-editing uses, not all writing. The definition marker rests on the examples and large-language-model description, not a comprehensive definition. The accountability sentence identifies an authorship requirement tools cannot meet; the preceding statement about initiating research is treated as explanatory context. Peer-review disclosure requirements and upload restrictions address editors and reviewers, not authors. The research-data prohibition does not explicitly identify images. Responsibility for accuracy and supporting references is neither a verification-disclosure requirement nor a prohibition on citing AI."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_purpose.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The requirement that AI use be 'described, transparently and in detail' calls for an account of how it was used, rather than merely stating that use occurred. This falls within disclose_purpose."
+   },
+   {
+    "slot": "disclose_purpose.applies_to",
+    "coder1": "",
+    "coder2": "writing",
+    "final": "writing",
+    "status": "coder2 correct",
+    "reason": "The disclosure clause concerns using a tool 'to develop any portion of a manuscript', which identifies manuscript writing as the covered use."
+   },
+   {
+    "slot": "disclose_purpose.strength_max",
+    "coder1": "none",
+    "coder2": "3",
+    "final": "Not assigned; operative_phrase is 'must'.",
+    "status": "unresolved",
+    "reason": "The source supplies the exact operative phrase 'must', which is retained in the purpose clause. The supplied coding rules provide no numerical strength scale and expressly leave bindingness computation to a later step."
+   },
+   {
+    "slot": "disclosure_location.places",
+    "coder1": "any of:acknowledgments,methods",
+    "coder2": "any of:acknowledgments,methods,other",
+    "final": "any of:acknowledgments,methods",
+    "status": "coder1 correct",
+    "reason": "The sentence names the Methods and Acknowledgements sections as locations. 'Via a disclosure' describes a disclosure mechanism without naming another manuscript or submission location, so it does not support an additional 'other' place."
+   }
+  ],
+  "notes": "Started from coder 1's form and added the disclose_purpose clause. No agreed topic or marker values were changed. The forms also differ in the first no_ai_author operative phrase, although that difference was not listed; coder 1's 'cannot' is retained as the shortest exact modal. The strength_max difference cannot be assigned a numerical final value under the supplied rules; the final form records only 'must' for later computation."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 84.6,
+ "usage": {
+  "input": 7900,
+  "cached_input": 3204,
+  "output": 4276,
+  "reasoning": 1753
+ }
+}

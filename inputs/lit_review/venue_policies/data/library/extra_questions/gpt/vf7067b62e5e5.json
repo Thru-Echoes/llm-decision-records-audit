@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "vf7067b62e5e5",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI\u2019s AI team are developing and deploying a range of tools to help address concerns about detecting AI-generated content and dealing with the large volume of articles being produced. They seek to generally help and assist us during the editorial process to improve the quality of our journals.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Regarding AI tools in manuscript preparation, MDPI follows the Committee on Publications Ethics (COPE) position statement.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publications Ethics (COPE) position statement"
+   ]
+  },
+  "notes": "The requirement to declare AI use with sufficient details and transparency does not explicitly request particular outputs, affected sections, human roles, output handling, or records. Discussion of AI biases and hallucinations does not ask authors to discuss these limitations. No action for violating AI rules is named. Venue checks is yes based on the stated development and deployment of tools addressing AI-content detection, although no specific screening workflow is described."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.9,
+ "usage": {
+  "input": 4340,
+  "cached_input": 2270,
+  "output": 661,
+  "reasoning": 198
+ }
+}

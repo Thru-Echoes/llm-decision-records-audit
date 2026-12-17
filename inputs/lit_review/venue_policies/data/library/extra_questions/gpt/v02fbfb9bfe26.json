@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v02fbfb9bfe26",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt announces approval of an AI-generated-content policy and links to its details, but does not state rules for authors. Its descriptions of SPE's AI systems, source tracing, and volunteer testing concern member services, not author disclosure requirements or venue checks of submitted work."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.6,
+ "usage": {
+  "input": 3991,
+  "cached_input": 2270,
+  "output": 281,
+  "reasoning": 0
+ }
+}

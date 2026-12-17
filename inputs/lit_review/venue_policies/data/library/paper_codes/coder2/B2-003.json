@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "B2-003",
+  "received_date": "2025-07-23",
+  "revised_date": "2025-08-14",
+  "accepted_date": "2025-08-19",
+  "published_date": "2025-08-20",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "In the key data extraction stage, the initial dataset of plant names and species in each paper is extracted by programmatically utilizing the Kimi large language model K1.5 (Kimi LLM K1.5) API interface and utilizing its powerful text comprehension capability."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "In this study, we also calculated the model\u2019s precision and recall during a manual random review stage."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "As shown in Figure 3, the corresponding API key and base URL are configured to establish the connection with the specified LLM \u201cmoonshot-v1-32k\u201d [33]."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "This file is a statistical record of effective plants in various cities, compiled by extracting plant names and their corresponding research cities from numerous relevant papers with the assistance of the Kimi LLM."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Kimi large language model K1.5 (Kimi LLM K1.5)",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "In the key data extraction stage, the initial dataset of plant names and species in each paper is extracted by programmatically utilizing the Kimi large language model K1.5 (Kimi LLM K1.5) API interface and utilizing its powerful text comprehension capability."
+   },
+   {
+    "name": "moonshot-v1-32k",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "As shown in Figure 3, the corresponding API key and base URL are configured to establish the connection with the specified LLM \u201cmoonshot-v1-32k\u201d [33]."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In the key data extraction stage, the initial dataset of plant names and species in each paper is extracted by programmatically utilizing the Kimi large language model K1.5 (Kimi LLM K1.5) API interface and utilizing its powerful text comprehension capability."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "As shown in Figure 3, the corresponding API key and base URL are configured to establish the connection with the specified LLM \u201cmoonshot-v1-32k\u201d [33]."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The extracted plant names and corresponding research cities are stored in a CSV file, forming the foundational dataset for plant species analysis."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "In this study, we also calculated the model\u2019s precision and recall during a manual random review stage."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "In the key data extraction stage, the initial dataset of plant names and species in each paper is extracted by programmatically utilizing the Kimi large language model K1.5 (Kimi LLM K1.5) API interface and utilizing its powerful text comprehension capability."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2. Dataset Creation",
+   "quote": "As shown in Figure 3, the corresponding API key and base URL are configured to establish the connection with the specified LLM \u201cmoonshot-v1-32k\u201d [33]."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Data Availability Statement:",
+   "quote": "In this study, the API interface of the Kimi LLM is utilized to leverage its advanced semantic understanding capabilities for extracting key data from the thesis based on custom requirements."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The methods name Kimi K1.5 and moonshot-v1-32k for the extraction workflow without clarifying their relationship; both reported model names are retained. Temperature, maximum token length and retry settings are mentioned, but their actual values and the prompt text are not supplied. The GitHub extraction-code repository is referenced but its contents are absent; its access date is not treated as a date of AI use. Model precision and recall are evaluated. The built-system flag refers to the implemented API-based extraction workflow, not the proposed future LLM question-answering system; the demonstrated knowledge-graph query interface uses templates and regular expressions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 60.0,
+ "usage": {
+  "input": 30134,
+  "cached_input": 16297,
+  "output": 2994,
+  "reasoning": 419
+ }
+}

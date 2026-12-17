@@ -1,0 +1,338 @@
+{
+ "form": {
+  "version_id": "v469467acb21c",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of LLMs to assist in developing text is not banned, but we ask that authors be transparent about their use, just as for any other method used in the research.",
+      "operative_phrase": "we ask",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to assist in developing text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Any LLM use should be clearly documented in the paper\u2019s Methods or Acknowledgements section.",
+      "operative_phrase": "should be",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Any LLM use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "We do permit use of non-generative machine learning tools to manipulate existing images, but we require this to be disclosed in the figure caption.",
+      "operative_phrase": "we require",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use of non-generative machine learning tools to manipulate existing images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Any LLM use should be clearly documented in the paper\u2019s Methods or Acknowledgements section.",
+      "operative_phrase": "should be",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Any LLM use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "We do permit use of non-generative machine learning tools to manipulate existing images, but we require this to be disclosed in the figure caption.",
+      "operative_phrase": "we require",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use of non-generative machine learning tools to manipulate existing images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Firstly, we do not permit LLMs to be credited as an author on a research paper.",
+      "operative_phrase": "do not permit",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on a research paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "This is simply because a LLM cannot satisfy our authorship criteria (see Nature Portfolio authorship criteria ): a model cannot approve a manuscript or be personally accountable for its contributions to the work.",
+      "operative_phrase": "cannot satisfy",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on a research paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Secondly, we currently do not allow the use of AI-generated images and videos.",
+      "operative_phrase": "do not allow",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI-generated images and videos",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Until regulatory and legal systems catch up, we will be unable to publish visual content made using generative AI.",
+      "operative_phrase": "will be unable to publish",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "visual content made using generative AI",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "Until regulatory and legal systems catch up"
+     },
+     {
+      "quote": "We do permit use of non-generative machine learning tools to manipulate existing images, but we require this to be disclosed in the figure caption.",
+      "operative_phrase": "do permit",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use of non-generative machine learning tools to manipulate existing images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": "but we require this to be disclosed in the figure caption"
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of LLMs to assist in developing text is not banned, but we ask that authors be transparent about their use, just as for any other method used in the research.",
+      "operative_phrase": "is not banned",
+      "phrase_form": "declarative",
+      "scope_quote": "to assist in developing text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "but we ask that authors be transparent about their use, just as for any other method used in the research"
+     },
+     {
+      "quote": "Authors should not blindly adopt text suggested by LLMs, but think critically about whether it is accurate 3 .",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "text suggested by LLMs",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors, not the tools they use, are responsible for the integrity of their contributions to a scientific paper.",
+      "operative_phrase": "are responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "their contributions to a scientific paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Given the risks of inaccuracies being introduced, authors should consider whether alternatives such as editing assistance from a colleague may be adequate.",
+      "operative_phrase": "should consider",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "authors who face language barriers in communicating their science in English in international journals",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "Increasingly sophisticated generative AI \u2014 \u2018deep-learning\u2019 models that use neural networks akin to a human brain to generate content or data based on their training \u2014 provides researchers with tantalizing new ways to assemble and improve scientific papers."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Any other use of AI tools in evaluating a manuscript should be declared transparently in the peer review report."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Also, because manuscripts may contain confidential information that cannot be shared outside the peer review process, we ask reviewers (and our editors) not to upload manuscripts into generative AI tools."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors, not the tools they use, are responsible for the integrity of their contributions to a scientific paper."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "We therefore have set some initial ground rules for the use of AI in our papers (see Nature Portfolio AI editorial policy )."
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "In this rapidly evolving AI landscape, Nature Geoscience , along with all Springer Nature journals, recognize the need to protect the transparency and integrity of the scientific research that we publish from the risks that AI presents 1 . We therefore have set some initial ground rules for the use of AI in our papers (see Nature Portfolio AI editorial policy )."
+   }
+  },
+  "notes": "This is an editorial explaining ground rules, rather than the linked policy page itself. The all-journals marker uses the explicit reference to all Springer Nature journals together with the immediately following statement establishing ground rules. The inability to publish generative-AI visual content is coded as an image restriction, not a separate consequence for noncompliance. Reviewer/editor upload and disclosure rules are not coded as author instructions. Critical checking of LLM text is an instruction to verify output, not to disclose verification. Permission to use non-generative image manipulation is distinguished from the ban on generative images. Citation numerals and whitespace around linked text are retained in quotes where they interrupt sentences."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54.7,
+ "usage": {
+  "input": 4333,
+  "cached_input": 4330,
+  "output": 3187,
+  "reasoning": 516
+ }
+}

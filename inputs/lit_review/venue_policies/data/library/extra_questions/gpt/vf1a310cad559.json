@@ -1,0 +1,63 @@
+{
+ "form": {
+  "version_id": "vf1a310cad559",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "IOS Press follows COPE in stating that AI tools cannot be listed as an author of a paper.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE"
+   ]
+  },
+  "notes": "The disclosure rule specifies where to disclose AI use, not which outputs or manuscript parts involved AI. Author responsibility and liability name no venue action and do not require reporting human oversight. CRediT and ICMJE concern general authorship definitions, not an expressly stated basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.4,
+ "usage": {
+  "input": 2513,
+  "cached_input": 2270,
+  "output": 456,
+  "reasoning": 111
+ }
+}

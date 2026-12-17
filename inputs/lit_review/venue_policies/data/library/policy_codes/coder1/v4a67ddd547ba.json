@@ -1,0 +1,227 @@
+{
+ "form": {
+  "version_id": "v4a67ddd547ba",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Acknowledge and share any use of generative AI tools in your work as stipulated in Taylor and Francis\u2019 editorial policy",
+      "operative_phrase": "Acknowledge and share",
+      "phrase_form": "imperative",
+      "scope_quote": "any use of generative AI tools in your work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "as stipulated in Taylor and Francis\u2019 editorial policy"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Remember you must always check the terms and conditions of any AI tool before use, and make sure that you retain all copyright, IPR, AND the AI tool cannot reuse your input (e.g. to improve the AI tool itself).",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "before use"
+     },
+     {
+      "quote": "You must never upload your entire articles to any AI tool.",
+      "operative_phrase": "must never",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "upload your entire articles to any AI tool",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "However for different content formats\u2014such as visual abstracts for social media, PDFs for academic networks, or video summaries for broader audiences\u2014 it is ok to input article title and abstract as they are public metadata.",
+      "operative_phrase": "it is ok",
+      "phrase_form": "declarative",
+      "scope_quote": "for different content formats\u2014such as visual abstracts for social media, PDFs for academic networks, or video summaries for broader audiences\u2014",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "as they are public metadata"
+     }
+    ]
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI Disclaimer \u2013 Utilise AI tools without compromising your research",
+      "operative_phrase": "Utilise",
+      "phrase_form": "imperative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "without compromising your research"
+     },
+     {
+      "quote": "Remember you must always check the terms and conditions of any AI tool before use, and make sure that you retain all copyright, IPR, AND the AI tool cannot reuse your input (e.g. to improve the AI tool itself).",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "before use"
+     },
+     {
+      "quote": "Employ AI with caution",
+      "operative_phrase": "Employ",
+      "phrase_form": "imperative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Check out our AI policies under the Taylor & Francis editorial policies on authorship section."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a digital-presence guide rather than the linked official AI policy. The imperative AI headings are included as general instructions. The requirement that a tool cannot reuse input is coded as an upload safeguard as well as a general terms-and-rights instruction. Permission to input public titles and abstracts is recorded alongside the prohibition on uploading entire articles; its multimedia examples are not restrictions on AI-generated images. Creating AI-readable publication metadata concerns discoverability, not authors' use of AI tools, so it is not coded as an AI-use instruction. No requirements from the linked policies are inferred."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 35.9,
+ "usage": {
+  "input": 3829,
+  "cached_input": 3175,
+  "output": 2014,
+  "reasoning": 396
+ }
+}

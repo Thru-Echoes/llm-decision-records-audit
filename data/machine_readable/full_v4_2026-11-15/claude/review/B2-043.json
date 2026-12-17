@@ -1,0 +1,435 @@
+{
+ "settled": {
+  "paper_key": "B2-043",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 3-5, Box S1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are a chemical engineer with exceptional mathematical calculation skills.",
+    "evidence_note": "Two prompts verbatim: prompt_recovery (mass balance and recoveries) and prompt_dstwu (DSTWU .inp generation) with a placeholder for the learning examples.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Full template with every instruction; example file contents are placeholders."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 15-17, Box S4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Utilize maximum model capacity to execute the following tasks based on provided input files.",
+    "evidence_note": "RadFrac generation prompt, verbatim, with placeholders for guide, report and examples.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Full template for this step."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 80-83, Box S7",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Please analyze the following Aspen Plus sensitivity analysis report and extract data for chart",
+    "evidence_note": "Prompt for extracting minimum reflux ratio data for charting.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole template given with placeholder for report."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 83-86, Box S8",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Extract the RADFRAC unit name from the simulation report:",
+    "evidence_note": "Four step prompts selecting the optimal condition.",
+    "coverage": "likely_complete",
+    "coverage_reason": "All four step prompts given."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 93-98, Box S11",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert in Aspen Plus simulation and Chemical Engineering.",
+    "evidence_note": "Heat pump input generation prompt with placeholders.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Full template with placeholders."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 124-127, Box S14",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are a senior chemical process engineer. Utilize maximum model capacity to execute the",
+    "evidence_note": "Carbon accounting prompt for traditional distillation, with placeholders for tables and factors.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Full template; placeholder contents not shown here."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 131-134, Box S16",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Calculate carbon emissions for heat pump design and provide the complete detailed",
+    "evidence_note": "Carbon accounting prompt for heat pump process.",
+    "coverage": "partial",
+    "coverage_reason": "Text says Box S16 was made by modifying key energy-consumed sections; it lacks the role line and general instructions of Box S14, which were probably reused, so the box alone is likely not the whole prompt as sent."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:TSH-AI/Aspen-AI file tree/AI-automated-Aspen-main/src/data_collection_github_agent/prompt.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "- full_file_list_{page_number}.txt: a list of all the files you found, with their github url, separated by new lines.",
+    "evidence_note": "Prompt for the agent that searches GitHub for .bkp files.",
+    "coverage": "partial",
+    "coverage_reason": "Whole GitHub-search prompt, but the paper describes retrieval prompts with naming conventions, hosting sites, web search, crawling and link filtering that this file does not contain."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 11",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "we developed targeted prompts that guided the agent to .bkp files.",
+    "evidence_note": "Paper describes the retrieval prompts in words.",
+    "coverage": "description_only",
+    "coverage_reason": "Describes content (extensions, naming, hosting sites) without wording."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 17",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "What is the exact value of default, lower, and upper",
+    "evidence_note": "Example question put to the RAG system for emission factors; the RAG prompt template is not given.",
+    "coverage": "example_only",
+    "coverage_reason": "Given with 'e.g.' to illustrate retrieval; the actual RAG queries for each scenario are not shown."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 17",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the results and prompts were passed to the agent to generate figures",
+    "evidence_note": "Prompts used to make the agent generate the result figures in .html format; wording not given.",
+    "coverage": "description_only",
+    "coverage_reason": "Only mentioned; no figure-generation prompt appears in the paper, supplement or repository files shown."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 5-7, Box S2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The generated .inp file shown in Box S2 according to the prompts could be executed",
+    "evidence_note": "LLM generated DSTWU .inp file in full.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole file shown."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 17-20, Box S5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "According to the prompt, the .inp file for RadFrac model was generated (Box S5) by",
+    "evidence_note": "LLM generated RadFrac .inp file in full.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole file shown."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 98-101, Box S12",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Box S12 included the specific content of heat pump-assisted distillation process.",
+    "evidence_note": "LLM generated heat pump .inp file in full.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole file shown."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 127-131, Box S15",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Generated on: 2025-07-25 15:49:01",
+    "evidence_note": "LLM carbon emissions report for the traditional distillation, from its header to the final emissions table.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole report shown, from header to final table; its totals (20.31, 11.35, 1.45 kg/h) are the values the main results rest on, and one run per process is reported."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf pp. 134-137, Box S17",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Generated on: 2025-07-25 21:54:49",
+    "evidence_note": "LLM carbon emissions report for the heat pump process, from its header to the final table.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole report shown; its values 8.92, 5.69 and 0.34 kg/h are those reported in the main text."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf p. 124, Supplementary Table 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "carbon emission factors extracted from 100+ downloaded literature by RAG",
+    "evidence_note": "Emission factors and ranges for six fuel cases that the RAG system extracted, presented as a table with references.",
+    "coverage": "partial",
+    "coverage_reason": "Gives the extracted values only; the RAG responses are not shown and the main text says the factors were verified, so the table may have been edited."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf p. 83, Supplementary Figure 1",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Scatter chart on supplement p. 83 of the lowest reflux ratio per number of stages, extracted by the LLM with the Box S7 prompt; the JSON output itself is not shown.",
+    "coverage": "description_only",
+    "coverage_reason": "A chart drawn from the outputs and their only trace, so recorded as description_only."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 22, Fig. 2 and Fig. 3 legends",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Figure 2b &c were drawn by the code generated by the agent according to the results.",
+    "evidence_note": "Agent-generated plotting code that drew Fig. 2b,c and Fig. 3; the code itself is not given.",
+    "coverage": "description_only",
+    "coverage_reason": "Only mentioned in the legends."
+   },
+   {
+    "part": "code",
+    "source": "supplement",
+    "where": "supplement record_3443_supp1.pdf p. 86, Box S9",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "aspen.Tree.FindNode(nstage_path).Value = optimal_stages",
+    "evidence_note": "Short snippet calling Aspen from Python.",
+    "coverage": "partial",
+    "coverage_reason": "Only two commands; not the whole script."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:TSH-AI/Aspen-AI file tree/AI-automated-Aspen-main/src/data_collection_github_agent/graph.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "agent = create_react_agent(model, client.get_tools())",
+    "evidence_note": "LangGraph agent script for the retrieval step.",
+    "coverage": "partial",
+    "coverage_reason": "Covers retrieval only; model name, URL and key are placeholders; no code for simulation, RAG or carbon steps seen."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "combining a LLM, Grok 3",
+    "evidence_note": "Model named in the text; no temperature or other parameters.",
+    "coverage": "partial",
+    "coverage_reason": "Model name given; sampling parameters and version not given."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 10",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The agent was implemented with LangChain, which mediates all interactions between Grok 3 and",
+    "evidence_note": "Agent setup: LangChain, two tool classes (LangChain tool calling and MCP tools) and a short-term conversation memory.",
+    "coverage": "partial",
+    "coverage_reason": "Framework, tool classes and memory named; versions, memory settings and model parameters not given."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 17",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "using the bge-base-en-v1.5 embedding model",
+    "evidence_note": "Embedding model for the RAG system stated.",
+    "coverage": "partial",
+    "coverage_reason": "Embedding model and Qdrant named; chunk size and retrieval settings not given."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:TSH-AI/Aspen-AI file tree/rag_modular/config.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "LLM_MODEL = os.getenv(\"LLM_MODEL\", \"<your model>\")",
+    "evidence_note": "Config with placeholders; its default embedding model differs from the paper's.",
+    "coverage": "partial",
+    "coverage_reason": "Model fields are placeholders; embedding default is all-MiniLM-L6-v2, not bge-base-en-v1.5."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:TSH-AI/Aspen-AI",
+    "own_material": true,
+    "reason": "Code Availability Statement gives this link for the study's code, stated as available upon request."
+   }
+  ],
+  "images_viewed": ["main p. 1 (whole page rendered)", "main p. 2 (whole page rendered)", "main p. 16 (whole page rendered)", "main p. 18 (whole page rendered)", "main p. 23 (whole page rendered)", "main p. 24 (whole page rendered)", "main p. 25 (whole page rendered)", "main p. 26 (whole page rendered)", "main p. 27 (whole page rendered)", "supplement record_3443_supp1.pdf p. 1 (whole page rendered)", "supplement record_3443_supp1.pdf p. 3 (whole page rendered)", "supplement record_3443_supp1.pdf p. 4 (whole page rendered)", "supplement record_3443_supp1.pdf p. 5 (whole page rendered)", "supplement record_3443_supp1.pdf p. 6 (whole page rendered)", "supplement record_3443_supp1.pdf p. 7 (whole page rendered)", "supplement record_3443_supp1.pdf p. 8 (whole page rendered)", "supplement record_3443_supp1.pdf p. 9 (whole page rendered)", "supplement record_3443_supp1.pdf p. 10 (whole page rendered)", "supplement record_3443_supp1.pdf p. 11 (whole page rendered)", "supplement record_3443_supp1.pdf p. 12 (whole page rendered)", "supplement record_3443_supp1.pdf p. 13 (whole page rendered)", "supplement record_3443_supp1.pdf p. 14 (whole page rendered)", "supplement record_3443_supp1.pdf p. 15 (whole page rendered)", "supplement record_3443_supp1.pdf p. 16 (whole page rendered)", "supplement record_3443_supp1.pdf p. 17 (whole page rendered)", "supplement record_3443_supp1.pdf p. 18 (whole page rendered)", "supplement record_3443_supp1.pdf p. 19 (whole page rendered)", "supplement record_3443_supp1.pdf p. 20 (whole page rendered)", "supplement record_3443_supp1.pdf p. 21 (whole page rendered)", "supplement record_3443_supp1.pdf p. 22 (whole page rendered)", "supplement record_3443_supp1.pdf p. 23 (whole page rendered)", "supplement record_3443_supp1.pdf p. 24 (whole page rendered)", "supplement record_3443_supp1.pdf p. 25 (whole page rendered)", "supplement record_3443_supp1.pdf p. 26 (whole page rendered)", "supplement record_3443_supp1.pdf p. 27 (whole page rendered)", "supplement record_3443_supp1.pdf p. 28 (whole page rendered)", "supplement record_3443_supp1.pdf p. 29 (whole page rendered)", "supplement record_3443_supp1.pdf p. 30 (whole page rendered)", "supplement record_3443_supp1.pdf p. 31 (whole page rendered)", "supplement record_3443_supp1.pdf p. 32 (whole page rendered)", "supplement record_3443_supp1.pdf p. 33 (whole page rendered)", "supplement record_3443_supp1.pdf p. 34 (whole page rendered)", "supplement record_3443_supp1.pdf p. 35 (whole page rendered)", "supplement record_3443_supp1.pdf p. 36 (whole page rendered)", "supplement record_3443_supp1.pdf p. 37 (whole page rendered)", "supplement record_3443_supp1.pdf p. 38 (whole page rendered)", "supplement record_3443_supp1.pdf p. 39 (whole page rendered)", "supplement record_3443_supp1.pdf p. 40 (whole page rendered)", "supplement record_3443_supp1.pdf p. 41 (whole page rendered)", "supplement record_3443_supp1.pdf p. 42 (whole page rendered)", "supplement record_3443_supp1.pdf p. 43 (whole page rendered)", "supplement record_3443_supp1.pdf p. 44 (whole page rendered)", "supplement record_3443_supp1.pdf p. 45 (whole page rendered)", "supplement record_3443_supp1.pdf p. 46 (whole page rendered)", "supplement record_3443_supp1.pdf p. 47 (whole page rendered)", "supplement record_3443_supp1.pdf p. 48 (whole page rendered)", "supplement record_3443_supp1.pdf p. 49 (whole page rendered)", "supplement record_3443_supp1.pdf p. 50 (whole page rendered)", "supplement record_3443_supp1.pdf p. 51 (whole page rendered)", "supplement record_3443_supp1.pdf p. 52 (whole page rendered)", "supplement record_3443_supp1.pdf p. 53 (whole page rendered)", "supplement record_3443_supp1.pdf p. 54 (whole page rendered)", "supplement record_3443_supp1.pdf p. 55 (whole page rendered)", "supplement record_3443_supp1.pdf p. 56 (whole page rendered)", "supplement record_3443_supp1.pdf p. 57 (whole page rendered)", "supplement record_3443_supp1.pdf p. 58 (whole page rendered)", "supplement record_3443_supp1.pdf p. 59 (whole page rendered)", "supplement record_3443_supp1.pdf p. 60 (whole page rendered)", "supplement record_3443_supp1.pdf p. 61 (whole page rendered)", "supplement record_3443_supp1.pdf p. 62 (whole page rendered)", "supplement record_3443_supp1.pdf p. 63 (whole page rendered)", "supplement record_3443_supp1.pdf p. 64 (whole page rendered)", "supplement record_3443_supp1.pdf p. 65 (whole page rendered)", "supplement record_3443_supp1.pdf p. 66 (whole page rendered)", "supplement record_3443_supp1.pdf p. 67 (whole page rendered)", "supplement record_3443_supp1.pdf p. 68 (whole page rendered)", "supplement record_3443_supp1.pdf p. 69 (whole page rendered)", "supplement record_3443_supp1.pdf p. 70 (whole page rendered)", "supplement record_3443_supp1.pdf p. 71 (whole page rendered)", "supplement record_3443_supp1.pdf p. 72 (whole page rendered)", "supplement record_3443_supp1.pdf p. 73 (whole page rendered)", "supplement record_3443_supp1.pdf p. 74 (whole page rendered)", "supplement record_3443_supp1.pdf p. 75 (whole page rendered)", "supplement record_3443_supp1.pdf p. 76 (whole page rendered)", "supplement record_3443_supp1.pdf p. 77 (whole page rendered)", "supplement record_3443_supp1.pdf p. 78 (whole page rendered)", "supplement record_3443_supp1.pdf p. 79 (whole page rendered)", "supplement record_3443_supp1.pdf p. 80 (whole page rendered)", "supplement record_3443_supp1.pdf p. 81 (whole page rendered)", "supplement record_3443_supp1.pdf p. 82 (whole page rendered)", "supplement record_3443_supp1.pdf p. 83 (whole page rendered)", "supplement record_3443_supp1.pdf p. 84 (whole page rendered)", "supplement record_3443_supp1.pdf p. 85 (whole page rendered)", "supplement record_3443_supp1.pdf p. 86 (whole page rendered)", "supplement record_3443_supp1.pdf p. 87 (whole page rendered)", "supplement record_3443_supp1.pdf p. 88 (whole page rendered)", "supplement record_3443_supp1.pdf p. 89 (whole page rendered)", "supplement record_3443_supp1.pdf p. 90 (whole page rendered)", "supplement record_3443_supp1.pdf p. 91 (whole page rendered)", "supplement record_3443_supp1.pdf p. 92 (whole page rendered)", "supplement record_3443_supp1.pdf p. 93 (whole page rendered)", "supplement record_3443_supp1.pdf p. 94 (whole page rendered)", "supplement record_3443_supp1.pdf p. 95 (whole page rendered)", "supplement record_3443_supp1.pdf p. 96 (whole page rendered)", "supplement record_3443_supp1.pdf p. 97 (whole page rendered)", "supplement record_3443_supp1.pdf p. 98 (whole page rendered)", "supplement record_3443_supp1.pdf p. 99 (whole page rendered)", "supplement record_3443_supp1.pdf p. 100 (whole page rendered)", "supplement record_3443_supp1.pdf p. 101 (whole page rendered)", "supplement record_3443_supp1.pdf p. 102 (whole page rendered)", "supplement record_3443_supp1.pdf p. 103 (whole page rendered)", "supplement record_3443_supp1.pdf p. 104 (whole page rendered)", "supplement record_3443_supp1.pdf p. 105 (whole page rendered)", "supplement record_3443_supp1.pdf p. 106 (whole page rendered)", "supplement record_3443_supp1.pdf p. 107 (whole page rendered)", "supplement record_3443_supp1.pdf p. 108 (whole page rendered)", "supplement record_3443_supp1.pdf p. 109 (whole page rendered)", "supplement record_3443_supp1.pdf p. 110 (whole page rendered)", "supplement record_3443_supp1.pdf p. 111 (whole page rendered)", "supplement record_3443_supp1.pdf p. 112 (whole page rendered)", "supplement record_3443_supp1.pdf p. 113 (whole page rendered)", "supplement record_3443_supp1.pdf p. 114 (whole page rendered)", "supplement record_3443_supp1.pdf p. 115 (whole page rendered)", "supplement record_3443_supp1.pdf p. 116 (whole page rendered)", "supplement record_3443_supp1.pdf p. 117 (whole page rendered)", "supplement record_3443_supp1.pdf p. 118 (whole page rendered)", "supplement record_3443_supp1.pdf p. 119 (whole page rendered)", "supplement record_3443_supp1.pdf p. 120 (whole page rendered)", "supplement record_3443_supp1.pdf p. 121 (whole page rendered)", "supplement record_3443_supp1.pdf p. 122 (whole page rendered)", "supplement record_3443_supp1.pdf p. 123 (whole page rendered)", "supplement record_3443_supp1.pdf p. 124 (whole page rendered)", "supplement record_3443_supp1.pdf p. 125 (whole page rendered)", "supplement record_3443_supp1.pdf p. 126 (whole page rendered)", "supplement record_3443_supp1.pdf p. 127 (whole page rendered)", "supplement record_3443_supp1.pdf p. 128 (whole page rendered)", "supplement record_3443_supp1.pdf p. 129 (whole page rendered)", "supplement record_3443_supp1.pdf p. 130 (whole page rendered)", "supplement record_3443_supp1.pdf p. 131 (whole page rendered)", "supplement record_3443_supp1.pdf p. 132 (whole page rendered)", "supplement record_3443_supp1.pdf p. 133 (whole page rendered)", "supplement record_3443_supp1.pdf p. 134 (whole page rendered)", "supplement record_3443_supp1.pdf p. 135 (whole page rendered)", "supplement record_3443_supp1.pdf p. 136 (whole page rendered)", "supplement record_3443_supp1.pdf p. 137 (whole page rendered)"],
+  "packet_read": "1-6892 read line by line; 6893-9156 (15 bundled pip files under rag_table/.venv) checked by file header and keyword scan",
+  "notes": "All 145 listed pictures viewed; figure pages show diagrams and charts, no prompt or code only in image form. Lines 6893-9156 are 15 bundled pip files under rag_table/.venv, checked by file header and keyword scan only. The packet cut the repository listing (1232 files unlisted) and text at 80000 characters. Boxes S3, S6, S10, S13 are Aspen .rep reports captioned 'by the LLM', not counted as model output. Repo flow_analysis_agent (gpt-4-vision-preview) is not described in the paper.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Templates for every simulation, optimization and carbon step (Boxes S1, S4, S7, S8, S11, S14, S16) and the GitHub search prompt are given; RAG query prompts (one example only), figure prompts, web-search and crawl prompts, and the inserted example files are not.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Three LLM .inp files, both carbon reports and the RAG-extracted factor table are given; the responses to Boxes S1, S7 and S8 (S7 only as a chart), RAG answers, retrieval lists and the plotting code the agent wrote are not.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "A retrieval agent script and a short Aspen snippet are given; code for simulation control, RAG and carbon steps, and figure code, are not seen (statement says upon request).",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Grok 3, LangChain, bge-base-en-v1.5 and Qdrant are named; temperature, versions and other parameters are not; repository config uses placeholders.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 3-5 Box S1",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 3-5, Box S1' as the packet names it. Note now says the box holds two prompts (prompt_recovery and prompt_dstwu)."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 15-17 Box S4",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 15-17, Box S4'."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 80-83 Box S7",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 80-83, Box S7'."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 83-86 Box S8",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 83-86, Box S8'."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 93-98 Box S11",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 93-98, Box S11'."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 124-127 Box S14",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 124-127, Box S14'."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, pp. 131-134 Box S16",
+   "reason": "Where named 'supplement' twice. Coverage likely_complete to partial: text says S16 was made 'by modifying key energy-consumed sections' and it lacks the S14 role line and general instructions."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, repository, data_collection_github_agent/prompt.py",
+   "reason": "Coverage kept partial, reason fixed: the paper's retrieval prompts add naming conventions, hosting sites, web search, crawling and filtering of forum hits, none of which is in this GitHub-search prompt."
+  },
+  {
+   "action": "removed",
+   "item": "prompt, repository, flow_analysis_agent/prompt.py",
+   "reason": "Repository image-to-mermaid prompt for a gpt-4-vision-preview agent; the paper never describes flow-diagram analysis and names Grok 3 as its LLM, so it is not part of the study's AI-use record."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, p. 17 RAG example question",
+   "reason": "Main p. 17 gives an example RAG query: 'What is the exact value of default, lower, and upper' CO2 emission factors for natural gas; illustrative only, so example_only."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, p. 17 figure-generation prompts",
+   "reason": "Main p. 17: 'the results and prompts were passed to the agent to generate figures' in .html; these prompts are not given anywhere in the packet, so description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, pp. 5-7 Box S2",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 5-7, Box S2'."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, pp. 17-20 Box S5",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 17-20, Box S5'."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, pp. 98-101 Box S12",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf pp. 98-101, Box S12'."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, pp. 127-131 Box S15",
+   "reason": "Where named 'supplement' twice. Coverage partial to likely_complete: the box holds the whole report whose totals match the main results; other outputs belong to the part verdict. Quote changed to the report's own header line."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, pp. 134-137 Box S17",
+   "reason": "Where named 'supplement' twice. Coverage partial to likely_complete: whole report shown and its 8.92, 5.69, 0.34 kg/h match the main text; RAG answers are a separate output. Quote changed to the report's header line."
+  },
+  {
+   "action": "added",
+   "item": "output, supplement, p. 124 Supplementary Table 2",
+   "reason": "Supplement p. 124: 'The carbon emission factors extracted from 100+ downloaded literature by RAG were presented in Supplementary Table 2'; extracted records in text, partial since RAG responses are not shown."
+  },
+  {
+   "action": "added",
+   "item": "output, supplement, p. 83 Supplementary Figure 1",
+   "reason": "Picture p. 83 shows a chart of the minimum reflux ratio per stage count extracted by the LLM (Box S7); the JSON output is not shown, so the chart is its only trace and is recorded as description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "code, main, p. 22 Fig. 2 and Fig. 3 legends",
+   "reason": "Part code to output: the legends say Fig. 2b,c and Fig. 3 'were drawn by the code generated by the agent', so this is model-generated content, not code for the AI step; still description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "code, supplement, p. 86 Box S9",
+   "reason": "Where named 'supplement' twice; set to 'supplement record_3443_supp1.pdf p. 86, Box S9'."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, p. 10 agent setup",
+   "reason": "Main p. 10 states the agent 'was implemented with LangChain', with LangChain tool calling, MCP tools and short-term conversation memory; the settings verdict cites LangChain but no item held it."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict, prompt",
+   "reason": "Reason corrected: .bkp-to-.inp conversion ran through Aspen API commands and cooling tower selection is inside Box S14, so neither is a missing prompt; RAG queries, figure prompts and web-search prompts are missing."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict, output",
+   "reason": "Reason updated to include the added Supplementary Table 2 and Supplementary Figure 1 items and the agent-written plotting code; coverage and form unchanged."
+  }
+ ]
+}

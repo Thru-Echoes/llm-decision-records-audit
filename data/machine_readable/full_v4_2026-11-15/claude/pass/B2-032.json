@@ -1,0 +1,95 @@
+{
+ "paper_key": "B2-032",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, section 2.2.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "generate a JavaScript code snippet that filters the Sentinel-2 image collection",
+   "evidence_note": "One paraphrased example request ('a request might be made for Copilot to...') given in running prose; not shown as the exact prompt typed.",
+   "coverage": "example_only",
+   "coverage_reason": "Framed as a hypothetical example ('For example, a request might be made'); no other prompts, no verbatim wording, and the paper's 'pre-prepared textual prompts' are not given."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 6, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Page 6 picture shows a JavaScript GEE snippet (~8 lines: filter S2_SR_HARMONIZED by bounds, date, cloud, first(), clip) in a Copilot panel marked 'AI-generated code'. Not in packet text.",
+   "coverage": "partial",
+   "coverage_reason": "Only a short snippet for the first step; the full script covering classification, tuning, accuracy and export (steps in 2.2.5) is not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The same Figure 2 snippet is the only Copilot-generated content shown, as a picture of code on page 6.",
+   "coverage": "partial",
+   "coverage_reason": "One generated snippet shown verbatim in an image; the paper says Copilot generated code for all stages but gives no other generated responses."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4, section 2.2.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Microsoft Copilot is an evolution of the language model ChatGPT developed by the",
+   "evidence_note": "Names the tool only as Microsoft Copilot; no model version, interface, date of use, or parameters.",
+   "coverage": "description_only",
+   "coverage_reason": "Tool named generically; no version or configuration given. Random Forest hyperparameters were tuned manually and are not AI model settings."
+  }
+ ],
+ "links": [
+  {
+   "link": "osf:d84q6",
+   "own_material": false,
+   "reason": "A cited reference (Jungherr, using ChatGPT for academic paper assignments, DOI 10.31235/osf.io/d84q6); not the paper's own record. Snapshot failed with not found."
+  }
+ ],
+ "images_viewed": [
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Section 2.2.5 workflow steps and 2.2.6 are prose, not code or prompts. Figures 1, 3, 4, 5 are maps/charts from results, not outputs. No repository of the paper's own; only a failed osf link to a cited reference.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "One hypothetical example request is paraphrased in prose; the prompts actually used and any 'pre-prepared prompts' are not given.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Only one short generated snippet (Figure 2) is shown, as an image; the rest of the generated code is not given.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "A first-step GEE snippet is shown as a picture; the full script behind the classification and accuracy results is not provided.",
+   "form": "image"
+  },
+  {
+   "part": "settings",
+   "coverage": "description_only",
+   "reason": "Copilot is named without version, date, interface or parameters.",
+   "form": "not_given"
+  }
+ ]
+}

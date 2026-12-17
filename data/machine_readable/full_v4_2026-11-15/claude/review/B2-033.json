@@ -1,0 +1,387 @@
+{
+ "settled": {
+  "paper_key": "B2-033",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG file tree/data_preparation/main_summ.py (CODE_PROMPT)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Assume that you were a proficient geospatial modeling scientist and Google Earth Engine developer",
+    "evidence_note": "Full code-summarization prompt template with a code placeholder and numbered instructions, as a string constant in the script.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole template with code placeholder, seven instructions, prohibitions and output format; it is the code summarization phase of Section 3.2.2. The script calls gpt-3.5-turbo, not the GPT-4o mini the paper reports."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG file tree/data_preparation/main_step.py (STEP_PROMPT, STEP_EXAMPLE)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Assume that you were a proficient geospatial modeling scientist and you are good at understanding the workflow",
+    "evidence_note": "Step-standardization prompt plus the JSON output-format example, as string constants in the script.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole template with 12 instructions and the format example for Section 3.2.3; it takes only the summary, while the paper says the raw code is also combined into this prompt."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG file tree/data_preparation/knowledge_enhance_cot.py (STEP_PROMPT, STEP_EXTRACT_PROMPT)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Given a structure(target step) that contains descriptions of part of functionality in a geospatial workflow script.",
+    "evidence_note": "Knowledge-enhanced CoT prompt for invoke-relation extraction (target step, candidate steps, previous connections, ten reasoning instructions) and a follow-up decision-extraction prompt.",
+    "coverage": "partial",
+    "coverage_reason": "Templates are verbatim with placeholders, but the task role that Section 3.2.5 and Figure 4 place in the template ('Assume you are: 1. A geoscience expert...') is absent and no system message is sent; the simple-CoT baseline prompt is not shown."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG file tree/kg_generation/canon/content_update.ipynb (PROMPT)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Suppose you are a geospatial scientist, given is a sentence:",
+    "evidence_note": "Two notebook cells hold the prompt that rewrites each raw entity's short name (makes times and places generic, expands abbreviations) before embedding for canonicalization; one for IO-data, one for functional steps.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Full prompt text for the pre-embedding rewrite step, in two near-identical versions. A prompt naming merged canonical components (Section 3.3, Table 3) is not among the visible files."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3139_supp_info.docx, S3 Example Prompt",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are designed to be a professional Google Earth Engine developer and geospatial modeler",
+    "evidence_note": "Simplified example prompt for generating a geoprocessing script from the landslide solution graph, with the five steps and instructions.",
+    "coverage": "example_only",
+    "coverage_reason": "Supplement says it is a concise example for one case and a simplified version of Li and Ning's method; the prompt design is from that other work."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 9, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Figure 4 shows the knowledge-enhanced CoT prompt (task role, step descriptions, existing connection, reasoning instructions) and an example reasoning answer; text only in the picture, ending with 'More reasoning instructions'.",
+    "coverage": "partial",
+    "coverage_reason": "Picture shows the prompt structure and some instructions but is cut with an ellipsis; the full text is in the repository file."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Figure 1 (Prompt box)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Overview figure has a small prompt box ('Suppose you are a geospatial scientist...', Task, two instructions, ellipses) and a response box; legible only in the picture.",
+    "coverage": "partial",
+    "coverage_reason": "A few lines of a modeling-plan prompt with ellipses, shown to illustrate the pipeline."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 15, Figure 7(b) LLM Interactive Window",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Prototype screenshot shows the demand-parsing prompt text ('Suppose you are a geospatial scientist; ... extract features from the given modeling requirement') with example user demand; cut off in the window.",
+    "coverage": "partial",
+    "coverage_reason": "Visible part of the demand-parsing template in a screenshot; the scroll area cuts it and no text version of promptdemand is given."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 14, Section 4.2.2 (simple CoT baseline)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "method that directly uses functional step descriptions",
+    "evidence_note": "The baseline simple CoT prompt used for the Table 2 comparison is described: step descriptions as prompt plus an instruction to think step by step.",
+    "coverage": "description_only",
+    "coverage_reason": "Only described in prose; its wording is not given in the paper, supplement or visible repository files."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG files tree/data/result_4_cot/, tree/data/result_4_kacot/, tree/data/result_4mini_cot/ (script_*.txt), tree/data/result_4_cot.json, tree/data/result_4_kacot.json",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "tree/data/result_4_cot.json (text, 14730 bytes)",
+    "evidence_note": "Per-script text files of model invoke-relation predictions for simple CoT and knowledge-enhanced CoT, by model (GPT-4, GPT-4o-mini shown); contents of the files are not in the packet, only the listing.",
+    "coverage": "partial",
+    "coverage_reason": "Predictions for the evaluation set appear present for some models; listing is cut (626 files unlisted), and outputs for all 4820 scripts are not visible. Data availability statement says request only."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 18, Table 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "(Land cover image, transfer, Remap land cover classes)",
+    "evidence_note": "Triples extracted for the two landslide-case subgraphs; they come from the LLM-built graph.",
+    "coverage": "partial",
+    "coverage_reason": "Triples for two application cases only, not the 98,906-entity graph or the per-script LLM outputs."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 8, Figure 3",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Figure 3 shows example LLM outputs for one script: overall summary and step summary, standardized step JSON, extracted entities and relations; text exists only in the picture.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative script, with ellipses, to explain the extraction strategy."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 9, Figure 4 (Reasoning answer (example))",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Lower-left panel of Figure 4 shows an example LLM reasoning answer for target Step4 (inputs, candidate outputs, matches, 'Final Decision: Step3 is connected'); text only in the picture.",
+    "coverage": "example_only",
+    "coverage_reason": "Labelled as an example, one answer with an elided part ('Answer for question (4)'), shown to illustrate the method."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 15, Figure 7(b) Solution & Program",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "GUI screenshot shows LLM-generated modeling-solution text ('In this step, land cover classes are remapped...', '[Step 2: Calculate NDVI] This step calculates...'); text only in the picture.",
+    "coverage": "example_only",
+    "coverage_reason": "A fragment cut by the scroll window, shown to illustrate the prototype interface."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 16, Figure 8 (Assembly Code, ArcPy)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshot of LLM-generated ArcPy assembly code for flood inundation analysis, small and partial; text only in the picture.",
+    "coverage": "partial",
+    "coverage_reason": "Shows the first part of generated code; the rest is not visible."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 17, Figure 9 (Assembly Code, Earth Engine Python)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshot of generated assembly code for the landslide case (retrieval of Landsat, sampling training data); text only in the picture.",
+    "coverage": "partial",
+    "coverage_reason": "A few steps of the generated code are visible, not the whole program."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3139_supp_info.docx, Figure S2 (embedded image media/image2.png)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Picture shows raw script lines mapped by the LLM method to Step1, Step3 and Step4 with DEM path, transfer and invoke relations; an example of extraction output.",
+    "coverage": "example_only",
+    "coverage_reason": "Illustration for one script, not the actual model output text."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG files tree/data_preparation/main_summ.py, tree/data_preparation/main_step.py, tree/data_preparation/knowledge_enhance_cot.py, tree/data_preparation/main_entity2db.py, tree/data_preparation/Preprocessing.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "files_to_process = input_files - output_files",
+    "evidence_note": "Python scripts that call the OpenAI API for summarization, step standardization and invoke-relation extraction, then load results into SQLite; paths and keys are placeholders.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Whole scripts covering each LLM phase of Section 3.2; paths and API keys are placeholders."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG files tree/kg_generation/canon/content_update.ipynb, tree/kg_generation/canon/main_canon.ipynb, tree/kg_generation/canon/functional_step_embedding.py, tree/kg_generation/canon/io_data_embedding.py, tree/kg_generation/augment/main_aug.ipynb, tree/kg_generation/raw/init_iodata_embedding.py, tree/kg_generation/raw/main_process4raw.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "similarity>=0.76",
+    "evidence_note": "Notebooks and scripts for LLM short-name rewriting, bge-m3 embeddings, canonicalization and augmentation; main_process4raw.ipynb is cut in the packet.",
+    "coverage": "partial",
+    "coverage_reason": "Most files are shown, but repository text was cut at 80000 characters and the end of main_process4raw.ipynb and later files are not visible."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 12, Section 4.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "set to 0.2, and top_p is set to 1 to reduce output",
+    "evidence_note": "Names GPT-4o mini (baseline), GPT-4, Llama3-70B, Llama3-8B; temperature 0.2, top_p 1; bge-m3 embedding, similarity above 0.75 and top three.",
+    "coverage": "partial",
+    "coverage_reason": "Temperature, top_p and model names are given, but not model snapshot versions or how Llama models were run."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:GenuineJianyuan/SGMKG files tree/data_preparation/main_summ.py, tree/data_preparation/main_step.py, tree/data_preparation/knowledge_enhance_cot.py, tree/kg_generation/canon/content_update.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def get_completion(prompt, model=\"gpt-3.5-turbo\", temperature=0.2, messages=None):",
+    "evidence_note": "Code sets temperature 0.2; main_summ.py and main_step.py use gpt-3.5-turbo, knowledge_enhance_cot.py and the canon notebook use gpt-4o-mini; thresholds 0.76, 0.8 and 0.68 appear.",
+    "coverage": "partial",
+    "coverage_reason": "Settings are visible in code but differ from the paper (gpt-3.5-turbo, no top_p, other thresholds) and cover only the OpenAI model."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3139_supp_info.docx, S3 Example Prompt",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "including GPT-4, GPT-4 mini, Llama 70B, and DeepSeek-V3",
+    "evidence_note": "Names the models the S3 code-generation prompt was tested on, including DeepSeek-V3, which the main text does not mention.",
+    "coverage": "partial",
+    "coverage_reason": "Model names only; no versions, parameters, or which model produced the Figure 8 and 9 code."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:GenuineJianyuan/SGMKG",
+    "own_material": true,
+    "reason": "Supplement: the core implementations, schema layer and entity relations of the S-GMKG are made available here."
+   },
+   {
+    "link": "github:gladcolor/LLM-Geo",
+    "own_material": false,
+    "reason": "Cited as Li and Ning's open-source project, whose LLM interaction method the paper adopts; not the paper's own work."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 15 (whole page rendered)",
+   "main p. 16 (whole page rendered)",
+   "main p. 17 (whole page rendered)",
+   "main p. 18 (whole page rendered)",
+   "main p. 19 (whole page rendered)",
+   "main p. 20 (whole page rendered)",
+   "main p. 21 (whole page rendered)",
+   "supplement record_3139_supp_info.docx, embedded image media/image3.png",
+   "supplement record_3139_supp_info.docx, embedded image media/image2.png",
+   "supplement record_3139_supp_info.docx, embedded image media/image1.png"
+  ],
+  "packet_read": "all",
+  "notes": "Repository listing cut (626 more files not listed) and repository text cut at 80000 characters (main_process4raw.ipynb ends mid-cell); evaluation.ipynb stops inside an embedded plot image; result_* file contents and README not shown. LLM-Geo is a cited tool's repository (its prompt constants and kernel were read, not the paper's record). S4 pseudocode is not code. No code or prompts for the Llama runs or the simple-CoT baseline seen.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Text in the repository: summarization, step standardization, invoke-relation CoT (without the task role in Figure 4) and short-name rewriting prompts; S3 example. Missing: simple-CoT baseline, demand-parsing template in text, canonical naming prompt.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Evaluation-set prediction files are listed in the repository and Table 5 triples are in text; the outputs for all 4820 scripts are not visible, and the data statement says request only.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "Scripts for each LLM phase, canonicalization and augmentation are given as text with placeholders; packet text cut at 80000 characters and no retrieval or prototype code seen.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Temperature 0.2, top_p 1 and model names are given in text; no snapshot versions or Llama serving details, and repository defaults (gpt-3.5-turbo) differ from the paper.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, repository, tree/data_preparation/main_summ.py (CODE_PROMPT)",
+   "reason": "where dropped the 'tree/' prefix the packet uses ('file tree/data_preparation/main_summ.py'); coverage_reason now notes the script calls model=\"gpt-3.5-turbo\"."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, repository, tree/data_preparation/main_step.py (STEP_PROMPT, STEP_EXAMPLE)",
+   "reason": "where lacked the packet's 'tree/' prefix; coverage_reason no longer says it fully matches 3.2.3, since the paper says 'each step summary is combined with the raw code' while the template has only a model-description slot."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, repository, tree/data_preparation/knowledge_enhance_cot.py",
+   "reason": "likely_complete to partial: Section 3.2.5 says 'the LLM is designated a role' and Figure 4 shows a Task Role block, but STEP_PROMPT starts 'Given a structure(target step)' and only a user message is sent. where prefix fixed."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, repository, tree/kg_generation/canon/content_update.ipynb (PROMPT)",
+   "reason": "where prefix fixed; note and reason clarified: the prompt rewrites each raw entity name before embedding (instruction 'make them universal'), not the naming of merged canonical components, whose prompt is not visible."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, p. 14 Section 4.2.2 (simple CoT baseline)",
+   "reason": "The baseline compared in Table 2 is described ('method that directly uses functional step descriptions as prompt') but its wording is never given: description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "output, repository, tree/data/result_4_cot, result_4_kacot, result_4mini_cot",
+   "reason": "where lacked the 'tree/' prefix used in the packet listing ('- tree/data/result_4_cot.json (text, 14730 bytes)')."
+  },
+  {
+   "action": "added",
+   "item": "output, main, p. 9 Figure 4 (Reasoning answer (example))",
+   "reason": "Page picture shows a 'Reasoning answer (example)' panel with the model's step-by-step answer and 'Final Decision'; text absent from the packet for p. 9. Example output, image form."
+  },
+  {
+   "action": "added",
+   "item": "output, main, p. 15 Figure 7(b) Solution & Program",
+   "reason": "Screenshot shows generated modeling-solution text ('[Step 2: Calculate NDVI] This step calculates...'); p. 16 says the LLM generates a detailed modeling solution. Only in the picture; example_only."
+  },
+  {
+   "action": "corrected",
+   "item": "code, repository, tree/data_preparation/*.py",
+   "reason": "where lacked the 'tree/' prefix the packet uses for each file header."
+  },
+  {
+   "action": "corrected",
+   "item": "code, repository, tree/kg_generation/ files",
+   "reason": "where lacked the 'tree/' prefix and used a wildcard; now lists each file as named in the packet, including tree/kg_generation/raw/init_iodata_embedding.py."
+  },
+  {
+   "action": "corrected",
+   "item": "settings, main, Section 4.1",
+   "reason": "Page was wrong: 'set to 0.2, and top_p is set to 1 to reduce output' sits under [main p. 12] in the packet, and the p. 12 picture shows Section 4.1; changed p. 13 to p. 12."
+  },
+  {
+   "action": "corrected",
+   "item": "settings, repository, data_preparation and canon files",
+   "reason": "where lacked the 'tree/' prefix the packet uses for file headers."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, S3 Example Prompt",
+   "reason": "S3 says the prompt 'has been thoroughly tested across multiple large language models (LLMs), including GPT-4, GPT-4 mini, Llama 70B, and DeepSeek-V3'; model names with no versions or parameters."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict, prompt",
+   "reason": "Coverage and form unchanged; reason now names the missing task role in the repository CoT template and the canonical naming prompt among what is missing."
+  }
+ ]
+}

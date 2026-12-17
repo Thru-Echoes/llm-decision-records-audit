@@ -1,0 +1,144 @@
+{
+ "paper_key": "P005",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025-07-21",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "We also used the LLM on a subset of the dataset to enhance its ability to detect and classify wildlife products based on their intended use."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Another ablation study was conducted to evaluate the impact of different prompting strategies on the performance of LLM variants for classifying product types and species."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "An important part of the method was to keep the VLM and the LLM independent so that any of those could be swapped out in the future when better models are available."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "BLIP-2 paired with the OPT 2.7B variant",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "For image understanding tasks, we used the Visual Language Model (VLM) BLIP-2 paired with the OPT 2.7B variant."
+  },
+  {
+   "name": "Llama 3.1 (8B)",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+  },
+  {
+   "name": "Llama 3.2 (1B)",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+  },
+  {
+   "name": "FLAN T5 XL",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "For image understanding tasks, we used the Visual Language Model (VLM) BLIP-2 paired with the OPT 2.7B variant."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+ },
+ "provider_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "It achieves a score of 0.69 without any fine-tuning, which increases to 90% with just the addition of 5% finetuning labeled data."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title. These are fed into the language model, which identifies the wildlife name (\u201csilky shark\u201d) and product type (\u201cAnimal parts (bone or bone-like)\u201d) and then passes the result through a post-processing step that appends relevant CITES/IUCN data."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "For the product type identification, the validation was done simply by using the accuracy of the prediction with the ground-truth product types."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title. These are fed into the language model, which identifies the wildlife name (\u201csilky shark\u201d) and product type (\u201cAnimal parts (bone or bone-like)\u201d) and then passes the result through a post-processing step that appends relevant CITES/IUCN data."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3.2 Step 1: Image Description Generation.",
+  "quote": "Each advertisement image I is input into the Vision Language Model (VLM) BLIP-2 [17], specifically chosen for its advanced capabilities in generating detailed captions from visual data."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "The llama 3 herd of models. arXiv preprint arXiv:2407.21783 (2024)."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 3",
+  "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "5.5 Discussion",
+  "quote": "An important part of the method was to keep the VLM and the LLM independent so that any of those could be swapped out in the future when better models are available."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Generated image captions are used as intermediate data, not to create images. BLIP-2 and its OPT 2.7B backbone are recorded together. RoBERTa, ResNet and ViT are supervised baselines and are not counted as generative AI tools. Output verification is partial: final product-type and species predictions are evaluated against manually labeled data, but a separate check of BLIP-2 captions is not described. Prompting strategies are compared, but actual prompt text is absent. The paper links to https://github.com/kinshuk1207/wildlifevlm for code/data; repository contents are not supplied. Section 5.3 refers once to Llama 3.2 8B, inconsistent with the Llama 3.1 8B model identified elsewhere and in the accompanying table."
+}

@@ -1,0 +1,248 @@
+{
+ "papers": 92,
+ "by_pipeline_papers": {
+  "claude": 47,
+  "openai": 45
+ },
+ "parts": {
+  "prompt": {
+   "with_content": 60,
+   "text": 48,
+   "M1": 11,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "blocked": 12,
+   "example_only_parts": 12,
+   "example_blocked": 6
+  },
+  "output": {
+   "with_content": 56,
+   "text": 42,
+   "M1": 12,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "blocked": 14,
+   "example_only_parts": 11,
+   "example_blocked": 7
+  },
+  "code": {
+   "with_content": 28,
+   "text": 26,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "blocked": 2,
+   "example_only_parts": 0,
+   "example_blocked": 0
+  },
+  "settings": {
+   "with_content": 84,
+   "text": 82,
+   "M1": 2,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "blocked": 2,
+   "example_only_parts": 0,
+   "example_blocked": 0
+  }
+ },
+ "any_content": 88,
+ "narrow": 21,
+ "broad": 21,
+ "narrow_incl_examples": 30,
+ "broad_incl_examples": 30,
+ "example_only": 9,
+ "any_place_narrow": 62,
+ "any_place_broad": 64,
+ "papers_by_mechanism": {
+  "M1": 18,
+  "M2": 4,
+  "M3": 0,
+  "M4": 0
+ },
+ "papers_broad": [
+  "B2-025",
+  "B2-026",
+  "B2-028",
+  "B2-032",
+  "B2-042",
+  "B2-045",
+  "B2-046",
+  "B2-053",
+  "B2-063",
+  "B2-064",
+  "P015",
+  "P024",
+  "P027",
+  "P029",
+  "P038",
+  "P041",
+  "PW01",
+  "PW02",
+  "PW06",
+  "PW08",
+  "PW13"
+ ],
+ "papers_example_only": [
+  "B2-011",
+  "B2-031",
+  "B2-041",
+  "P007",
+  "P009",
+  "P016",
+  "P018",
+  "P030",
+  "PW15"
+ ],
+ "by_pipeline": {
+  "claude": {
+   "narrow": 12,
+   "broad": 12,
+   "narrow_incl_examples": 18
+  },
+  "openai": {
+   "narrow": 9,
+   "broad": 9,
+   "narrow_incl_examples": 12
+  }
+ },
+ "by_pipeline_fisher": {
+  "narrow": 0.6222835300968536,
+  "broad": 0.6222835300968536,
+  "narrow_incl_examples": 0.27099693286176085
+ },
+ "checks": {
+  "claude": {
+   "readings": 47,
+   "quotes_not_verbatim": 0,
+   "papers_with_quotes_not_verbatim": 0,
+   "papers_packet_not_read_all": 1,
+   "pictures_not_listed": 0
+  },
+  "openai": {
+   "readings": 45,
+   "quotes_not_verbatim": 2,
+   "papers_with_quotes_not_verbatim": 2,
+   "papers_packet_not_read_all": 0,
+   "pictures_not_listed": 564
+  }
+ },
+ "form_cross_check": {
+  "B2-058": {
+   "form_agree": 4,
+   "claude": {
+    "prompt": "text",
+    "output": "text",
+    "code": "not_given",
+    "settings": "text"
+   },
+   "openai": {
+    "prompt": "text",
+    "output": "text",
+    "code": "not_given",
+    "settings": "text"
+   }
+  },
+  "B2-061": {
+   "form_agree": 4,
+   "claude": {
+    "prompt": "text",
+    "output": "not_given",
+    "code": "not_given",
+    "settings": "text"
+   },
+   "openai": {
+    "prompt": "text",
+    "output": "not_given",
+    "code": "not_given",
+    "settings": "text"
+   }
+  },
+  "PW13": {
+   "form_agree": 4,
+   "claude": {
+    "prompt": "image",
+    "output": "not_given",
+    "code": "image",
+    "settings": "image"
+   },
+   "openai": {
+    "prompt": "image",
+    "output": "not_given",
+    "code": "image",
+    "settings": "image"
+   }
+  }
+ },
+ "human_check": {
+  "parts_checked": 12,
+  "picture_confirmed": 12,
+  "text_copy_found": 0,
+  "roles": {
+   "own": 5,
+   "example": 6,
+   "not_ai": 1
+  },
+  "role_agree": 8,
+  "disagreements": [
+   {
+    "paper": "B2-041",
+    "part": "output",
+    "reader": "own",
+    "human": "not_ai",
+    "picture_only": "Yes",
+    "text_copy": ""
+   },
+   {
+    "paper": "B2-041",
+    "part": "prompt",
+    "reader": "own",
+    "human": "example",
+    "picture_only": "Yes",
+    "text_copy": ""
+   },
+   {
+    "paper": "B2-042",
+    "part": "output",
+    "reader": "example",
+    "human": "own",
+    "picture_only": "Yes",
+    "text_copy": "No"
+   },
+   {
+    "paper": "PW06",
+    "part": "output",
+    "reader": "example",
+    "human": "own",
+    "picture_only": "Yes",
+    "text_copy": "No"
+   }
+  ],
+  "papers": [
+   "B2-041",
+   "B2-042",
+   "B2-063",
+   "P007",
+   "P018",
+   "P030",
+   "PW06",
+   "PW15"
+  ],
+  "narrow_before_check": [
+   "B2-041",
+   "B2-042",
+   "B2-063",
+   "PW06"
+  ],
+  "narrow_after_check": [
+   "B2-042",
+   "B2-063",
+   "PW06"
+  ]
+ },
+ "missing": []
+}

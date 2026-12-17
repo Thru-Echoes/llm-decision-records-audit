@@ -1,0 +1,228 @@
+{
+ "form": {
+  "final": {
+   "version_id": "ve48df8bcb6ab",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data, authors are required to declare this during the submission process.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing",
+        "research",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data, authors are required to declare this during the submission process.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing",
+        "research",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data"
+      },
+      {
+       "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "GenAI tools and other large language models (LLMs) cannot be listed as authors, as these tools do not meet MDPI\u2019s requirements for authorship.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions ."
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "GenAI tools and other large language models (LLMs) should not be used by reviewers in the preparation of review reports."
+    },
+    "addresses_editors": {
+     "value": "yes",
+     "quote": "Given this significant responsibility, Academic Editors must not use GenAI tools during the editorial review or decision-making process."
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions ."
+    }
+   },
+   "notes": "The requirement to provide the tool\u2019s \u201cproduct details\u201d is coded under other_instruction because the excerpt does not specify name, version, or provider. Declaring use during submission does not explicitly require a dedicated declaration section or form. The discarded-report consequence concerns reviewers only; no author-specific or manuscript consequence for AI-policy noncompliance is stated. Reviewer and editor upload prohibitions are not coded as author instructions. The limited language-editing permission concerns reviewers and still requires disclosure, so it is not an author language-editing exemption. GenAI examples and acronym expansions are not treated as a definition. The reference to Editorial Process and Terms and Conditions is treated as pointing to other policy pages. The excerpt contains an omission within the author-facing AI policy."
+  },
+  "resolutions": [
+   {
+    "slot": "markers.consequence_stated",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The stated consequence, \u201cthe report will be discarded,\u201d applies to inappropriate AI use in a review report, not to authors or their manuscripts. The author-facing text reserves editorial discretion but specifies no consequence for noncompliance."
+   }
+  ],
+  "notes": "Used coder 1\u2019s form as the base and changed consequence_stated to no. Retained coder 1\u2019s operative phrase \u201care required to\u201d; the supplied difference list does not include the coders\u2019 operative-phrase differences. No agreed substantive coding was changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 49.1,
+ "usage": {
+  "input": 6925,
+  "cached_input": 3204,
+  "output": 2598,
+  "reasoning": 784
+ }
+}

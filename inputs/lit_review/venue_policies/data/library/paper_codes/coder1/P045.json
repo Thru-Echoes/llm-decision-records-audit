@@ -1,0 +1,156 @@
+{
+ "form": {
+  "paper_key": "P045",
+  "received_date": "2025-05-07",
+  "revised_date": "2025-10-08",
+  "accepted_date": "2025-10-09",
+  "published_date": "2025-10-16",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "In the first stage, the fine-tuned classification model rapidly retrieves relevant articles by analyzing abstracts."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Using our developed LLM, we submitted the same formulated query multiple times, and the resulting responses were stored and analyzed to produce the box plot shown in Figure 3a."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Results were benchmarked against open-source databases (e.g., USLCI) and literature, comparing Sustain-LLaMA (with RAG), the base LLaMA-2\u22127B with RAG, and ChatGPT-4o."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The final model is encapsulated as a Python script with an input function operating like a chatbot that helps retrieve environmental impact and LCI data for a specific domain or product."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "This data set is fed to the classification fine-tuning stage (i.e., the first red box in Figure 1a) of LLaMA-2-7B to classify all the rest of the extracted abstracts into their respective classes."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "LLaMA-2-7B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "yes",
+    "quote": "This section describes the domain-adaptive training along with data annotation steps for developing a customized LLM-based framework using LLaMA-2-7B, which focuses on environmental impact and LCI data for a product\u2019s life cycle from scientific literature."
+   },
+   {
+    "name": "Sustain-LLaMA-Methanol",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The respective fine-tuned models are named as follows: \u201cSustain-LLaMA-Methanol\u201d for the methanol case, and \u201cSustain-LLaMA-Plastic\u201d for the plastic packaging case."
+   },
+   {
+    "name": "Sustain-LLaMA-Plastic",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The respective fine-tuned models are named as follows: \u201cSustain-LLaMA-Methanol\u201d for the methanol case, and \u201cSustain-LLaMA-Plastic\u201d for the plastic packaging case."
+   },
+   {
+    "name": "ChatGPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Their outputs were then systematically compared with results from ChatGPT-4o and the baseline LLaMA model without retraining."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Results were benchmarked against open-source databases (e.g., USLCI) and literature, comparing Sustain-LLaMA (with RAG), the base LLaMA-2\u22127B with RAG, and ChatGPT-4o."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "Results were benchmarked against open-source databases (e.g., USLCI) and literature, comparing Sustain-LLaMA (with RAG), the base LLaMA-2\u22127B with RAG, and ChatGPT-4o."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "Some available versions of powerful LLMs are GPTs (Generative Pretrained Transformer),6\u22128 and LLaMA (Large Language Model Meta AI) versions9\u221212 that have been recently released by OpenAI and Meta, respectively."
+  },
+  "date_of_use_given": {
+   "value": "partial",
+   "quote": "(12) Meta Llama 3 and Llama 2: Connect 2024\u0001Expanding AI with Vision and Edge Capabilities. https://ai.meta.com/, accessed Nov 1, 2024."
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "To reflect the expected uncertainty in our study, we set the temperature to 0.7, based on our testing experience with the model\u2019s responses."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Question: Which parameters (e.g., pressure, temperature, catalyst life) contribute most to environmental hotspots in a methanol plant\u2019s LCA?"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Results were benchmarked against open-source databases (e.g., USLCI) and literature, comparing Sustain-LLaMA (with RAG), the base LLaMA-2\u22127B with RAG, and ChatGPT-4o."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The resulting quantitative and qualitative responses were verified by an LCA expert, who also curated a set of queries for both case studies (Section Performance of \u201cPerformance of Sustain-LLaMA-Methanol\u201d for methanol and Section of \u201cPerformance of Sustain-LLaMA-Plastic\u201d for plastic packaging). To ensure reliability, the retrained models were first validated against the expert\u2019s knowledge, relevant literature, and the external LCI database (USLCI). Their outputs were then systematically compared with results from ChatGPT-4o and the baseline LLaMA model without retraining."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Results were benchmarked against open-source databases (e.g., USLCI) and literature, comparing Sustain-LLaMA (with RAG), the base LLaMA-2\u22127B with RAG, and ChatGPT-4o."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "DATA EXTRACTION AND METHODOLOGY",
+   "quote": "This section describes the domain-adaptive training along with data annotation steps for developing a customized LLM-based framework using LLaMA-2-7B, which focuses on environmental impact and LCI data for a product\u2019s life cycle from scientific literature."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "Llama 2: Open foundation and fine-tuned chat models. arXiv:2307.09288. arXiv.org e-Print archive https://arxiv.org/abs/2307.09288. 2023."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 1.",
+   "quote": "The query and retrieved content are then processed by Sustain-LLaMA to generate a source-grounded response."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "DISCUSSION",
+   "quote": "Their outputs were then systematically compared with results from ChatGPT-4o and the baseline LLaMA model without retraining."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The supplied supplement includes example queries, model responses, and training hyperparameters. External Mendeley and Hugging Face repositories containing code, datasets, and trained models are referenced but their contents are not supplied. Custom-model version reporting is based on the explicitly identified LLaMA-2-7B foundation model. The only tool-access date is the Meta website citation, not an experimental-use date. OpenAI and Meta are identified as the GPT and LLaMA providers; no company provider is specified for the authors' custom models. Training settings and dataset sizes differ between the main text and supplementary Tables S6\u2013S7; reported Q&A performance values also differ between the main text and Table S4. No manuscript-writing AI use is reported."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 78.2,
+ "usage": {
+  "input": 70285,
+  "cached_input": 35872,
+  "output": 5006,
+  "reasoning": 743
+ }
+}

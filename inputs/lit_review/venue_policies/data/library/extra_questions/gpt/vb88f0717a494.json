@@ -1,0 +1,63 @@
+{
+ "form": {
+  "version_id": "vb88f0717a494",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "investigate"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Rigorous revision is required, but authors are not asked to report their revisions or human contribution. AI-powered integrity screening targets compromised manuscripts and misconduct; it is not explicitly described as detecting AI use or AI-generated content. Editorial investigation is named as a consequence of AI noncompliance, rather than a separate AI-use screening procedure. Support for the STM Integrity Hub is stated, but it is not identified as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 14.3,
+ "usage": {
+  "input": 2968,
+  "cached_input": 2270,
+  "output": 751,
+  "reasoning": 365
+ }
+}

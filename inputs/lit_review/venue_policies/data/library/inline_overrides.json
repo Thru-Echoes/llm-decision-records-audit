@@ -1,0 +1,410 @@
+{
+ "description": "Inline adjudication applied on top of the final agent forms to produce the 'adjudicated' source. The final forms are not edited.",
+ "papers": [
+  {
+   "paper_key": "P027",
+   "field": "in_acknowledgments",
+   "value": "no",
+   "reason": "The Acknowledgments credit the GERA data platform of the Coeus Institute and the funder. They do not name the generative AI tool the Methods report (OpenAI GPT-3.5 Turbo), so the GenAI tool's product details are not in the Acknowledgments."
+  },
+  {
+   "paper_key": "B2-021",
+   "field": "in_acknowledgments",
+   "value": "no",
+   "reason": "The Acknowledgments contain the MDPI template sentence 'The authors have reviewed and edited the output and take full responsibility for the content of this publication' but no tool name or product details, so AI use is not stated there."
+  },
+  {
+   "paper_key": "B2-025",
+   "field": "supplement_referenced_not_in_text",
+   "value": "no",
+   "reason": "Supporting Information S1 (2025WR042117-sup-0001, stored as papers/fulltext/record_2524_supp1.pdf, sha256 c920e403...ecf775) was read in full. It names GPT-4 and gives prompt variants and outputs (Tables S2, S5 to S11) but no date or year of GPT-4 use and no sampling parameters, so the date of use is absent from the paper and its supplement, not unassessable."
+  },
+  {
+   "paper_key": "P009",
+   "field": "in_other_place",
+   "value": "no",
+   "reason": "The only clause in force for this paper with the place 'other' is the Springer Nature book policy sentence 'We thus ask that the use of an LLM be properly documented in the Acknowledgements, or in the Introduction or Preface of the manuscript', where 'other' stands for the Introduction or Preface. The paper mentions its AI use in section 4.5 Conclusion, not in an Introduction or Preface, so it does not use the other place this policy names. The paper uses AI in research only, so the image-field clause that also uses 'other' does not apply."
+  },
+  {
+   "paper_key": "P015",
+   "field": "in_other_place",
+   "value": "no",
+   "reason": "The only clause in force for this paper with the place 'other' is the Springer Nature book policy sentence 'We thus ask that the use of an LLM be properly documented in the Acknowledgements, or in the Introduction or Preface of the manuscript', where 'other' stands for the Introduction or Preface. The paper mentions its AI use in section 5 Results and the Methods, not in an Introduction or Preface, so it does not use the other place this policy names. The paper uses AI in research only, so the image-field clause that also uses 'other' does not apply."
+  },
+  {
+   "paper_key": "P004",
+   "field": "prompts_disclosed",
+   "value": "full",
+   "reason": "The paper states 'The dataset, code, and prompt are available at our GitHub repository' (footnote 3, github.com/rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR). The repository file prompt/system_prompt holds the full system prompt and was committed on 2025-09-10 (commits d711efbf71 and 5506bd190e), before publication on 2025-12-02."
+  },
+  {
+   "paper_key": "P004",
+   "field": "supplement_referenced_not_in_text",
+   "value": "no",
+   "reason": "The referenced repository was read. See the prompts_disclosed override."
+  },
+  {
+   "paper_key": "B2-044",
+   "field": "prompts_disclosed",
+   "value": "full",
+   "reason": "The paper links its repository (https://github.com/tail-unica/GreenFoodLens), and the repository, read on 2026-11-03, contains the actual prompts: src/prompt_templates_guidance.py holds the system prompt and few-shot examples used for ingredient classification. The human coders scored G1 (prompts) 2 for this paper. The repository may have changed after publication."
+  },
+  {
+   "paper_key": "P005",
+   "field": "prompts_disclosed",
+   "value": "full",
+   "reason": "The paper links its repository (https://github.com/kinshuk1207/wildlifevlm), and the repository, read on 2026-11-03, contains the actual prompts: llama2.py and mistral.py hold the instruction prompts and the system prompt for species and product-type identification. The human coders scored G1 (prompts) 2 for this paper. The repository may have changed after publication."
+  },
+  {
+   "paper_key": "PW02",
+   "field": "prompts_disclosed",
+   "value": "full",
+   "reason": "The paper links its repository (https://github.com/tyyim/esg-data-analysis-dashboard), and the repository, read on 2026-11-03, contains the actual prompts: the prompt/ folder holds the extraction and assessment prompt templates. The human coders scored G1 (prompts) 2 for this paper. The repository may have changed after publication."
+  }
+ ],
+ "wording": [
+  {
+   "version_id": "*",
+   "operative_phrase": "In your Methods",
+   "level": 2,
+   "label": "expectation (list item under 'should be placed')",
+   "reason": "Wiley AI guidelines list item. The lead-in sentence reads 'AI disclosure should be placed in the following sections of your manuscript'."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "In your figure captions",
+   "level": 2,
+   "label": "expectation (list item under 'should be placed')",
+   "reason": "As above, same Wiley list."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "In your Acknowledgments",
+   "level": 2,
+   "label": "expectation (list item under 'should be placed')",
+   "reason": "As above, same Wiley list."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "are not included",
+   "level": null,
+   "label": "scope statement, not an instruction",
+   "reason": "Wiley sentence excluding spelling and grammar tools from the disclosure guidelines. It sets scope and requires nothing."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "ask",
+   "level": 2,
+   "label": "polite directive",
+   "reason": "Elsevier and Taylor and Francis sentences 'we ask authors to ...' and 'We thus ask that ...'. The coder kept only the verb, so the table's 'we ask' row did not match. Same level as 'we ask'."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "request",
+   "level": 2,
+   "label": "polite directive",
+   "reason": "Elsevier sentence 'We request that authors who have used AI ... include a declaration statement'. A request addressed to authors in the same register as 'we ask'."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "does not apply",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'This declaration does not apply to the use of basic tools for checking grammar, spelling, references etc.' A scope exemption for basic tools."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "need no declaration",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'Basic checks of grammar, spelling and punctuation need no declaration.' A scope exemption."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "there is no need",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'If there is nothing to disclose, there is no need to add a statement.' Exempts authors with nothing to disclose."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "does not cover",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'the policy does not cover reference managers ...'. A scope exemption."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "does not relate",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'No, this policy does not relate to tools such as spelling or grammar checkers.' A scope exemption."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "does not relate to",
+   "level": 0,
+   "label": "exemption",
+   "reason": "As above, same sentence."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "is generally outside the intent of the above policy",
+   "level": 0,
+   "label": "exemption",
+   "reason": "IEEE sentence placing editing and grammar enhancement outside the policy. A scope exemption, hedged by 'generally'."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "is generally outside the intent",
+   "level": 0,
+   "label": "exemption",
+   "reason": "As above, same IEEE sentence."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "are to be considered exceptions",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'Basic word processing systems are to be considered exceptions to this disclosure requirement.' A scope exemption."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "No.",
+   "level": 0,
+   "label": "exemption",
+   "reason": "Elsevier FAQ 'Am I required to acknowledge use of Writefull in my manuscript? No.' An exemption for one tool.",
+   "quote_contains": "acknowledge use of Writefull"
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "can",
+   "level": 0,
+   "label": "exemption",
+   "reason": "'These tools can be used by authors without disclosure.' Permission to use a class of tools without disclosure, read as an exemption.",
+   "quote_contains": "can be used by authors without disclosure"
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "requirement to disclose",
+   "level": 0,
+   "label": "exemption",
+   "reason": "Ghost Writing exception sentence of the same policy: it describes an exception to the disclosure requirement, not a new requirement."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "used",
+   "level": 2,
+   "label": "template field (lead-in is a polite directive)",
+   "reason": "Template sentence 'During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].' The template is required by the lead-in 'We ask authors ... to insert a statement', so its fields carry that level."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "reviewed and edited",
+   "level": 2,
+   "label": "template field (lead-in is a polite directive)",
+   "reason": "Template sentence 'the author(s) reviewed and edited the content as needed and take(s) full responsibility'. Same lead-in as above."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "Title of new section",
+   "level": 2,
+   "label": "template field (lead-in is a polite directive)",
+   "reason": "Template heading 'Declaration of generative AI and AI-assisted technologies in the writing process'. Same lead-in as above."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "using the disclosure template",
+   "level": 2,
+   "label": "imperative",
+   "reason": "IOS Press 'Detail where the AI-generated content appears, using the disclosure template ... and provide this disclosure along with your submission.' A bare imperative."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "Name of the Generative AI tool used:",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "IOS Press disclosure template field. The template is required by the imperative 'Detail ... using the disclosure template ... and provide this disclosure'."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "The name of the Generative AI Tool(s)",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "Brief description",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "Rationale",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "How it was used?",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "What did you use AI to do?",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "Final prompt given:",
+   "level": 2,
+   "label": "template field (lead-in is an imperative)",
+   "reason": "As above, IOS Press template field asking for the final prompt and response."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "could include",
+   "level": 0,
+   "label": "permission (example)",
+   "reason": "'For example, the authors could include the following statement in the Acknowledgements'. An example wording, not a requirement."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "could",
+   "level": 0,
+   "label": "permission (example)",
+   "reason": "As above, same example sentence."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "would be sufficient",
+   "level": 0,
+   "label": "permission (sufficiency)",
+   "reason": "'If the amount of text being generated is small ... it would be sufficient to add a footnote ... and include a general disclaimer in the Acknowledgements'. States what suffices, adds no requirement."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "can appear",
+   "level": 0,
+   "label": "permission",
+   "reason": "'AI tools ... cannot be listed as authors, but can appear in the acknowledgements.' Permission."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "requiring",
+   "level": 3,
+   "label": "obligation (reported requirement)",
+   "reason": "PLOS 'implemented a new policy requiring authors to disclose any AI tools used'. The publisher states its own policy requires disclosure."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "requiring disclosure",
+   "level": 3,
+   "label": "obligation (reported requirement)",
+   "reason": "Wiley 'AI assistance that creates or transforms content (requiring disclosure)'. States disclosure is required for that class of use."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "it is essential to disclose",
+   "level": 3,
+   "label": "obligation (necessity)",
+   "reason": "'it is essential to disclose the extent and nature of this use in a section titled Acknowledgments'. A necessity statement, read as an obligation."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "are no substitute for",
+   "level": 2,
+   "label": "expectation (implied)",
+   "reason": "'such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts'. Implies detailed in-text disclosure is expected, without obligation wording."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "includes",
+   "level": null,
+   "label": "list heading, not an instruction",
+   "reason": "'Inappropriate use of GenAI includes:' followed by a list. Describes uses, requires nothing.",
+   "quote_contains": "Inappropriate use of GenAI includes"
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "must",
+   "quote_contains": "Book authors must disclose their intent to employ Generative AI tools",
+   "level": null,
+   "label": "book-only instruction, not for journal articles",
+   "reason": "Taylor and Francis sentence addressed to book authors ('Book authors must disclose their intent to employ Generative AI tools'). Every Taylor and Francis venue in the sample is a journal, so it sets no requirement for these papers."
+  },
+  {
+   "version_id": "*",
+   "operative_phrase": "must",
+   "quote_contains": "If approved, the book author must then include the statement in the preface or introduction of the book",
+   "level": null,
+   "label": "book-only instruction, not for journal articles",
+   "reason": "Taylor and Francis sentence addressed to book authors ('If approved, the book author must then include the statement in the preface or introduction of the book'). Every Taylor and Francis venue in the sample is a journal, so it sets no requirement for these papers."
+  }
+ ],
+ "scope": [
+  {
+   "quote_prefix": "If this is done, such use must be described in a reproducible manner in the methods section",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Elsevier: 'The only exception is if the use of AI or AI-assisted tools is part of the research design or research methods (such as in AI-assisted imaging approaches ...). If this is done ...'). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "If this is done, we require a clear description of the content that was created or altered",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Elsevier, same image exception). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Elsevier, same image exception). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "This should include an explanation of how the generative AI or AI-assisted tools were used in the image creation or alteration process",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Elsevier, same image exception). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "If this is the case, such use must be described in a reproducible manner in the methods section",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Journal of Environmental Management guide quoting the Elsevier image policy). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "In such cases, authors must provide a reproducible description in the methods section",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (BIO Web of Conferences: 'Exceptions are allowed only when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation. In such cases ...'). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "These uses must be disclosed in the methods section including the software used",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Wiley: 'AI may be used to analyze photographs you have collected during the course of your research ... These uses must be disclosed ...'). It covers image uses only, not every research use."
+  },
+  {
+   "quote_prefix": "These uses should be disclosed in your methods section and may also be included in your supplemental materials",
+   "applies_to": [
+    "images"
+   ],
+   "reason": "The sentence sits in the publisher's section on AI in images and figures and refers back to the exception for AI used to create, alter or analyse images as part of the research methods (Wiley: 'AI Technologies may be used to analyze photographs as part of your research methodology. These uses should be disclosed ...'). It covers image uses only, not every research use."
+  }
+ ]
+}

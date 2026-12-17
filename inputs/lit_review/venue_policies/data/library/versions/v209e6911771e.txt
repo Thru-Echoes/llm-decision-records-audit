@@ -1,0 +1,45 @@
+A clear indication and an active e-mail address of the corresponding author
+If available, the 16-digit
+ORCID
+of the author(s)
+If address information is provided with the affiliation(s) it will also be published.
+For authors that are (temporarily) unaffiliated we will only capture their city and country of residence, not their e-mail address unless specifically requested.
+Large Language Models (LLMs), such as
+ChatGPT
+, do not currently satisfy our
+authorship criteria
+. Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs. Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.
+Abstract
+Please provide an abstract of 150 to 250 words. The abstract should not contain any undefined abbreviations or unspecified references.
+For life science journals only (when applicable)
+Trial registration number and date of registration for prospectively registered trials
+Trial registration number and date of registration, followed by “retrospectively registered”, for retrospectively registered trials
+Keywords
+[...]
+In order to give people of all abilities and disabilities access to the content of your figures, please make sure that
+All figures have descriptive captions (blind users could then use a text-to-speech software or a text-to-Braille hardware)
+Patterns are used instead of or in addition to colors for conveying information (colorblind users would then be able to distinguish the visual elements)
+Any figure lettering has a contrast ratio of at least 4.5:1
+Generative AI Images
+Please check
+Springer’s policy on generative AI images
+and make sure your work adheres to the principles described therein.
+Back to top
+Supplementary Information (SI)
+Springer accepts electronic multimedia files (animations, movies, audio, etc.) and other supplementary files to be published online along with an article or a book chapter. This feature can add dimension to the author's article, as certain information cannot be printed or is more convenient in electronic form.
+Before submitting research datasets as Supplementary Information, authors should read the journal’s Research data policy. We encourage research data to be archived in data repositories wherever possible.
+Submission
+[...]
+Accessibility
+In order to give people of all abilities and disabilities access to the content of your supplementary files, please make sure that
+The manuscript contains a descriptive caption for each supplementary material
+Video files do not contain anything that flashes more than three times per second (so that users prone to seizures caused by such effects are not put at risk)
+Generative AI Images
+Please check
+Springer’s policy on generative AI images
+and make sure your work adheres to the principles described therein.
+Back to top
+Ethical Responsibilities of Authors
+This journal is committed to upholding the integrity of the scientific record. As a member of the Committee on Publication Ethics (
+COPE
+) the journal will follow the

@@ -1,0 +1,377 @@
+{
+ "settled": {
+  "paper_key": "B2-068",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 34–48, sections 2.2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "2.2.3 Detailed Prompts for Qualitative Data Extraction",
+    "evidence_note": "Qualitative extraction prompts and a quantitative GWP extraction prompt, including rules and JSON format examples.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The sections present detailed instructions for the final qualitative and quantitative extraction tasks."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 21–35, sections 2.2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "2.2.3 Detailed Prompts for Quantitative Data Extraction Results",
+    "evidence_note": "Duplicate of the detailed extraction prompts appended to the main PDF.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The qualitative and quantitative sections provide task instructions, rules and output-format examples."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 54–57, section 2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert in plastic classification.",
+    "evidence_note": "Resin, additive and geographic normalization prompts. The geographic prompt is repeated on p. 57.",
+    "coverage": "partial",
+    "coverage_reason": "Several post-processing prompts are given, but the described software-classification prompt is not provided as such."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 41–44, section 2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert in the classification of plastic additives.",
+    "evidence_note": "Duplicate resin, additive and geographical normalization prompts.",
+    "coverage": "partial",
+    "coverage_reason": "Several normalization prompts are given; the software-classification prompt is described but its wording is not identified."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 27, Figure S2",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Figure S2 shows an abbreviated spatial and temporal extraction prompt, rules and an illustrative JSON format; the figure text is absent from the page extraction.",
+    "coverage": "example_only",
+    "coverage_reason": "The figure illustrates prompt-design logic with an abbreviated prompt and an ellipsis."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 14, Figure S2",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The duplicate Figure S2 displays an abbreviated spatiotemporal prompt, rules and example answer format.",
+    "coverage": "example_only",
+    "coverage_reason": "The figure illustrates prompt-design logic with an abbreviated prompt."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:Knitua/PLCEI-database file tree/llm_extraction/Abstract Text Extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Respond in JSON format to each of the following questions only based on the text:",
+    "evidence_note": "Three screening prompts q1–q3 are included as notebook source strings.",
+    "coverage": "likely_complete",
+    "coverage_reason": "All three screening prompt strings and their output-format examples are visible."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:Knitua/PLCEI-database file tree/llm_extraction/Main Text Extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert in the field of plastics LCA.",
+    "evidence_note": "Notebook source contains extraction prompts; the provided repository text cuts off during the second prompt.",
+    "coverage": "partial",
+    "coverage_reason": "The first prompt and the beginning of the next are visible; the notebook snapshot is cut."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement mmc3.xlsx sheet S17 (PLCEI database)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Resin_Type",
+    "evidence_note": "Spreadsheet cells contain structured extracted and post-processed records used in analysis, rather than raw JSON responses.",
+    "coverage": "partial",
+    "coverage_reason": "The database covers the final qualitative records, but screening and evaluation outputs and raw responses are not all supplied. The packet cuts the sheet text."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement mmc3.xlsx sheet Table of Content",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "GWP values for 1 kg plastic resin with cradle-to-gate boundaries",
+    "evidence_note": "The contents identify sheets S19 and S20 as quantitative GWP records and their filtered subset; their cells are not shown in the cut packet.",
+    "coverage": "description_only",
+    "coverage_reason": "The contents describe the quantitative records but do not show their values."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 10–11, Construction of the PLCEI database driven by LLMs",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "performed the first round of classification using LLMs to analyze",
+    "evidence_note": "The paper describes model screening of titles and abstracts and reports the retained article count, not the individual screening labels.",
+    "coverage": "description_only",
+    "coverage_reason": "The individual screening classifications are not provided here."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 14, section 2.2.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "first-round classification was then performed using a LLM to analyze titles and abstracts,",
+    "evidence_note": "The duplicate methods description reports LLM screening and the size of the retained literature set.",
+    "coverage": "description_only",
+    "coverage_reason": "It does not give the individual screening classifications."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 72, Figure S14",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The database-interface screenshot displays a few resin and additive record fields not transcribed in the page text.",
+    "coverage": "partial",
+    "coverage_reason": "Only a few displayed database rows and fields are visible."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 59, Figure S14",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Duplicate screenshot shows a small selection of database records.",
+    "coverage": "partial",
+    "coverage_reason": "The screenshot shows only a few rows and fields."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:Knitua/PLCEI-database file tree/llm_extraction/Abstract Text Extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def send_request(filename):",
+    "evidence_note": "Notebook code creates batch requests, downloads responses and processes screening results. Its packet listing is cut.",
+    "coverage": "partial",
+    "coverage_reason": "Substantial screening code is visible, but the notebook listing is truncated."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:Knitua/PLCEI-database file tree/llm_extraction/Main Text Extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def get_answer_list(filepath):",
+    "evidence_note": "Main-text extraction notebook includes request and parsing code; the visible definition of check_batch_status lacks a colon.",
+    "coverage": "partial",
+    "coverage_reason": "The packet cuts off the notebook and the visible code contains a syntax error; the whole extraction pipeline cannot be verified."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 12, Construction of the PLCEI database driven by LLMs",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "All models had a temperature setting of 0, and the output format was JSON.",
+    "evidence_note": "The paper names four benchmarked models and specifies temperature and output format.",
+    "coverage": "partial",
+    "coverage_reason": "Model names, temperature and format are given, but exact model snapshots and other parameters are not."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement mmc1.pdf p. 17, section 2.2.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "and the output format is JSON.",
+    "evidence_note": "Duplicate description of the four benchmark models, temperature zero and JSON output.",
+    "coverage": "partial",
+    "coverage_reason": "Not all model versions and request parameters are specified."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:Knitua/PLCEI-database file tree/llm_extraction/Abstract Text Extraction.ipynb",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "gpt-4-turbo",
+    "evidence_note": "Screening request configuration identifies the model, temperature and response format.",
+    "coverage": "partial",
+    "coverage_reason": "This is the screening configuration, not the configuration for every study run."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:Knitua/PLCEI-database",
+    "own_material": true,
+    "reason": "The data and code availability statement identifies this as the study's code repository."
+   },
+   {
+    "link": "zenodo:10996298",
+    "own_material": false,
+    "reason": "It is a cited independent policy brief on the global plastics treaty science-policy interface."
+   }
+  ],
+  "images_viewed": [
+   "Picture: main p. 1 (whole page rendered)",
+   "Picture: main p. 2 (whole page rendered)",
+   "Picture: main p. 3 (whole page rendered)",
+   "Picture: main p. 4 (whole page rendered)",
+   "Picture: main p. 5 (whole page rendered)",
+   "Picture: main p. 6 (whole page rendered)",
+   "Picture: main p. 7 (whole page rendered)",
+   "Picture: main p. 8 (whole page rendered)",
+   "Picture: main p. 9 (whole page rendered)",
+   "Picture: main p. 10 (whole page rendered)",
+   "Picture: main p. 11 (whole page rendered)",
+   "Picture: main p. 12 (whole page rendered)",
+   "Picture: main p. 13 (whole page rendered)",
+   "Picture: main p. 14 (whole page rendered)",
+   "Picture: main p. 16 (whole page rendered)",
+   "Picture: main p. 17 (whole page rendered)",
+   "Picture: main p. 18 (whole page rendered)",
+   "Picture: main p. 19 (whole page rendered)",
+   "Picture: main p. 20 (whole page rendered)",
+   "Picture: main p. 25 (whole page rendered)",
+   "Picture: main p. 26 (whole page rendered)",
+   "Picture: main p. 27 (whole page rendered)",
+   "Picture: main p. 32 (whole page rendered)",
+   "Picture: main p. 33 (whole page rendered)",
+   "Picture: main p. 40 (whole page rendered)",
+   "Picture: main p. 41 (whole page rendered)",
+   "Picture: main p. 42 (whole page rendered)",
+   "Picture: main p. 49 (whole page rendered)",
+   "Picture: main p. 50 (whole page rendered)",
+   "Picture: main p. 51 (whole page rendered)",
+   "Picture: main p. 52 (whole page rendered)",
+   "Picture: main p. 53 (whole page rendered)",
+   "Picture: main p. 59 (whole page rendered)",
+   "Picture: main p. 60 (whole page rendered)",
+   "Picture: main p. 61 (whole page rendered)",
+   "Picture: main p. 62 (whole page rendered)",
+   "Picture: main p. 64 (whole page rendered)",
+   "Picture: main p. 65 (whole page rendered)",
+   "Picture: main p. 66 (whole page rendered)",
+   "Picture: main p. 67 (whole page rendered)",
+   "Picture: main p. 68 (whole page rendered)",
+   "Picture: main p. 69 (whole page rendered)",
+   "Picture: main p. 70 (whole page rendered)",
+   "Picture: main p. 71 (whole page rendered)",
+   "Picture: main p. 72 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 1 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 3 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 4 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 5 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 6 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 7 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 12 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 13 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 14 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 19 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 20 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 27 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 28 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 29 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 36 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 37 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 38 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 39 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 40 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 46 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 47 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 48 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 49 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 51 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 52 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 53 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 54 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 55 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 56 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 57 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 58 (whole page rendered)",
+   "Picture: supplement mmc1.pdf p. 59 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Spreadsheet mmc2 and mmc3 text and GitHub repository text are cut in the packet. Figure S2's algorithm is pseudocode, not runnable code. The platform has no retrieval status in the packet. Prompt-iteration model descriptions differ between main text and supplement.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Detailed final extraction and several normalization prompts are in text; screening prompts appear in the notebook. Earlier iteration wording and the described software-classification prompt are missing.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "The qualitative database contains post-processed records. Quantitative records are listed but their cells are cut from the packet; screening labels, raw responses and evaluation outputs are not all visible.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "Screening and main-text extraction notebooks are linked and partially visible, but their packet listings are cut; the main-text notebook also shows a syntax error.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Four model names, temperature zero and JSON format are given, and screening request configuration is visible. Exact snapshots and other parameters for all runs are not established.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, main, main p. 27, Figure S2",
+   "reason": "The picture shows an illustrative, abbreviated prompt-design example, not a partial transcription of a complete prompt as used."
+  },
+  {
+   "action": "corrected",
+   "item": "prompt, supplement, supplement mmc1.pdf p. 14, Figure S2",
+   "reason": "The duplicate picture shows an illustrative, abbreviated prompt-design example."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, supplement mmc3.xlsx sheet S17 (PLCEI database)",
+   "reason": "The original evidence quote came from the contents sheet; replaced it with the actual S17 field name “Resin_Type”."
+  },
+  {
+   "action": "added",
+   "item": "output, supplement, supplement mmc3.xlsx sheet Table of Content",
+   "reason": "The contents list “GWP values for 1 kg plastic resin with cradle-to-gate boundaries”; the packet cuts off before those sheet cells."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 10–11, Construction of the PLCEI database driven by LLMs",
+   "reason": "The paper reports that it “performed the first round of classification using LLMs to analyze” titles and abstracts, but does not give individual labels there."
+  },
+  {
+   "action": "added",
+   "item": "output, supplement, supplement mmc1.pdf p. 14, section 2.2.1",
+   "reason": "The duplicate description says “first-round classification was then performed using a LLM to analyze titles and abstracts,” without individual labels."
+  },
+  {
+   "action": "corrected",
+   "item": "settings, repository, repository github:Knitua/PLCEI-database file tree/llm_extraction/Abstract Text Extraction.ipynb",
+   "reason": "The original quotation omitted JSON escape characters. Replaced it with the verbatim model identifier “gpt-4-turbo”."
+  },
+  {
+   "action": "corrected",
+   "item": "output verdict",
+   "reason": "The partial verdict remains, but the reason now distinguishes the listed quantitative sheets from cells actually visible in the truncated packet."
+  }
+ ]
+}

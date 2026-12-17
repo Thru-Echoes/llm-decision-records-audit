@@ -1,0 +1,47 @@
+If authorship is retained by the consortium or group, the consortium or group should be listed as an author. Individual consortium or group author members listed in the author byline must qualify for authorship according to ICMJE guidelines.
+Authorship Disagreements
+In an ideal situation, this would be resolved before the publication of the manuscript. However, there are always times when this isn’t the case.
+In the instance where a disagreement arises, be it with an author wishing to be removed or added. The complainant should first speak to the listed authors of the manuscript. If all authors agree to add or remove an author, then the process is much simpler. To ensure an expeditious process, it is advised that the complainant inform the university of the dispute at the same time as (or before) they contact the publisher.
+Many publishers are not able to resolve authorship disputes until the university has ruled, so having this process already rolling will massively help speed up the authorship change procedure.
+COPE provides a useful guide on how to reduce disputes between authors.
+Role of AI in Authorship
+AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria. While it can be used to aid study design and assist in drafting the work, it cannot provide approval for the final version of the manuscript, and it cannot be held accountable for all aspects of the work.
+AI’s Role in Publication Ethics in the Future
+It’s not yet clear how AI will affect publication ethics in the future, as the true scope and ability of AI when it comes to research publications have yet to be explored. However, we at MDPI are following the guidance set by
+COPE on the matter
+. We are continuously updating our policies to reflect the rapidly changing landscape of AI and its presence in the publishing industry.
+Other Resources
+If you had any questions regarding authorship we hope that this answered your questions. However, if you need further information we also have articles on topics such as
+Ethics in Open Access Publishing
+and
+Ethical Considerations in Artificial intelligence
+.
+Related posts
+Open Science
+,
+Academic Resources
+,
+Open Access
+Open Access in India
+Open Science
+Using Citizen Science and AI to Protect Public Health
+Open Science
+,
+Interviews
+Prof. Richard DiMarchi: Winner of the 2024 Tu Youyou Award
+Open Science
+,
+[...]
+,
+Open Science
+How Open Access Supports Health Equity
+Open Science
+,
+Academic Resources
+Research Integrity Team: AI Ethics and Industry News
+Open Access
+,
+Open Science
+What are Open Access Repositories?
+Add comment
+Cancel reply

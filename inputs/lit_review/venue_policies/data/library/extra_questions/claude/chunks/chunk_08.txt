@@ -1,0 +1,544 @@
+[s05956] screen=records versions=1
+  before: ChatGPT in Research and Education:
+  >>> Continuing the Conversation | ACS Publications Chemistry Blog
+  after: This website uses cookies to improve your user experience.
+
+[s05963] screen=consequence versions=3
+  before: This demonstrates that, while ChatGPT is very capable when it comes to interpreting chemical symbolism and communicating in ways chemistry students will understand, it is a below-average chemistry student itself and should not be relied upon for general chemistry instruction.
+  >>> However, ChatGPT could be used for students to demonstrate their understanding of certain topics by identifying and correcting the chatbot’s mistakes.
+  after: 3
+
+[s05964] screen=limitations versions=3
+  before: 4
+  >>> However, for queries focused on application of knowledge and interpretation with non-text information, the technology reached a limitation.
+  after: The work was undertaken in the context of the pharmaceutical science program, a general applied chemistry discipline.
+
+[s05967] screen=consequence versions=3
+  before: M.
+  >>> Investigating the Use of an Artificial Intelligence Chatbot with General Chemistry Exam Questions
+  after: .
+
+[s05969] screen=records versions=3
+  before: , a natural language generation model that can learn and fine-tune outputs based on labeled prompt data, ranking of responses, and proximal policy optimization.
+  >>> Just two months after its launch, ChatGPT was estimated to have reached 100 million monthly active users, making it the fastest-growing consumer application in history.
+  after: 1
+
+[s05976] screen=limitations versions=3
+  before: C. et al.
+  >>> Risks and Benefits of Large Language Models for the Environment
+  after: .
+
+[s05988] screen=fate_of_outputs,consequence versions=3
+  before: From an environmental perspective, the authors argue the possibility of direct and indirect environmental impacts, including energy consumption, resource use, and carbon dioxide production.
+  >>> Turning again to chemistry education, several recent articles have investigated how ChatGPT may be used in academia to support both educators and students.
+  after: It seems likely that students will increasingly turn to AI for help with homework and for information and guidance on a wide range of topics.
+
+[s05993] screen=fate_of_outputs versions=3
+  before: Environmental Science & Technology
+  >>> aim to demonstrate how GPT can be used for
+  after: research in the environmental sciences
+
+[s06023] screen=venue_checks versions=1
+  before: Added twice the number of examples.
+  >>> Added new citations covering artificial intelligence/generative AI, datasets, software and program code, and social media.
+  after: Updated citations: large language models and generative AI chatbots
+
+[s06039] screen=human_role versions=1
+  before: Machine learning methods and models for legal document classification, information retrieval, automatic summarization of legal text
+  >>> Machine learning methods and models in support to regulatory and contract drafting Natural language processing for legal text analysis, including law-specific standard NLP tasks (Named Entity Recognition, Semantic Role Labelling, Translation, etc.)
+  after: Information extraction, text understanding (e.g. entailment) from legal data and texts
+
+[s06066] screen=consequence versions=1
+  before: ICoICT 2025
+  >>> The 13th International Conference on Information and Communication Technology Bandung (Hybrid) 30-31 July 2025
+  after: Driving a Sustainable Future with AI, IoT, and Data Science Technologies
+
+[s06089] screen=fate_of_outputs versions=1
+  before: or image generation should be disclosed in the manuscript within the Acknowledgment section
+  >>> with a description of when and how the tools were used.
+  after: For more substantial use cases or
+
+[s06106] screen=fate_of_outputs,consequence versions=3
+  before: Editors will make a decision based on the reviewers’ reports and authors are sent these reports along with the editorial decision on their manuscript.
+  >>> Authors should note that even in light of one positive report, concerns raised by another reviewer may fundamentally undermine the study and result in the manuscript being rejected.
+  after: AI use by peer reviewers
+
+[s06110] screen=which_outputs versions=3
+  before: Submissions felt to be suitable for consideration will be sent for peer review by appropriate independent experts identified by the Handling Editor.
+  >>> Editors will make a decision based on the reviewers’ reports and authors are sent these reports along with the editorial decision on their manuscript.
+  after: Authors should note that even in light of one positive report, concerns raised by another reviewer may fundamentally undermine the study and result in the manuscript being rejected.
+
+[s06142] screen=venue_checks versions=2
+  before: Journal Editors maintain overall responsibility for the content published in their journal and act as gatekeepers of the scholarly record.
+  >>> Editors may use Generative AI tools for assistance in looking for suitable peer-reviewers.
+  after: Generative AI
+
+[s06143] screen=which_outputs versions=2
+  before: Reviewers using ChatGPT or other Generative AI tools to generate review reports inappropriately will not be invited to review for the journal and their review will not be included in the final decision.
+  >>> Editors must not use ChatGPT or other Generative AI to generate decision letters, or summaries of unpublished research.
+  after: Undisclosed or Inappropriate use of Generative AI
+
+[s06146] screen=guidance versions=3
+  before: New white paper launch:
+  >>> Generative AI in Scholarly Communications - STM (stm-assoc.org)
+  after: Committee on Publication Ethics (COPE)’s position statement on Authorship and AI tools
+
+[s06150] screen=fate_of_outputs versions=2
+  before: Authors should cite original sources, rather than Generative AI tools as primary sources within the references.
+  >>> If your submission was primarily or partially generated using AI, this must be disclosed upon submission so the Editorial team can evaluate the content generated.
+  after: Authors are required to follow
+
+[s06151] screen=consequence versions=2
+  before: While submissions will not be rejected because of the disclosed use of generative AI, if the Editor becomes aware that Generative AI was inappropriately used in the preparation of a submission without disclosure, the Editor reserves the right to reject the submission at any time during the publishin
+  >>> Inappropriate use of Generative AI includes the generation of incorrect text or content, plagiarism or inappropriate attribution to prior sources.
+  after: For reviewers and editors
+
+[s06153] screen=fate_of_outputs,records versions=2
+  before: If they do so, they maintain responsibility for the content, accuracy and constructive feedback within the review.
+  >>> Journal Editors maintain overall responsibility for the content published in their journal and act as gatekeepers of the scholarly record.
+  after: Editors may use Generative AI tools for assistance in looking for suitable peer-reviewers.
+
+[s06160] screen=consequence versions=2
+  before: Undisclosed or Inappropriate use of Generative AI
+  >>> Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should flag their concerns with the Journal Editor.
+  after: If Editors suspect the use of ChatGPT or any other generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.
+
+[s06161] screen=which_outputs versions=2
+  before: Generative AI
+  >>> Reviewers using ChatGPT or other Generative AI tools to generate review reports inappropriately will not be invited to review for the journal and their review will not be included in the final decision.
+  after: Editors must not use ChatGPT or other Generative AI to generate decision letters, or summaries of unpublished research.
+
+[s06162] screen=consequence versions=2
+  before: If Editors suspect the use of ChatGPT or any other generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.
+  >>> Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article.
+  after: The investigation will be undertaken in accordance with guidance issued by COPE and our internal
+
+[s06166] screen=which_outputs versions=3
+  before: While these opportunities can be transformative, they are unable to replicate human creative and critical thinking.
+  >>> Sage’s policy on the use of AI technology has been developed to assist authors, reviewers and editors to make good judgements about the ethical use of such technology.
+  after: Artificial Intelligence Policy
+
+[s06170] screen=consequence,guidance versions=2
+  before: Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article.
+  >>> The investigation will be undertaken in accordance with guidance issued by COPE and our internal
+  after: policies
+
+[s06176] screen=limitations versions=2
+  before: Please use the methods or acknowledgements section, as appropriate.
+  >>> Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models
+  after: and correct any errors, biases or inconsistencies.
+
+[s06178] screen=consequence versions=2
+  before: on your submission.
+  >>> While submissions will not be rejected because of the disclosed use of generative AI, if the Editor becomes aware that Generative AI was inappropriately used in the preparation of a submission without disclosure, the Editor reserves the right to reject the submission at any time during the publishing process.
+  after: Inappropriate use of Generative AI includes the generation of incorrect text or content, plagiarism or inappropriate attribution to prior sources.
+
+[s06180] screen=limitations,consequence versions=2
+  before: Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models
+  >>> and correct any errors, biases or inconsistencies.
+  after: Be conscious of the potential for plagiarism
+
+[s06185] screen=limitations versions=2
+  before: ChatGPT), is not in line with our authorship criteria.
+  >>> All authors are wholly responsible for the originality, validity and integrity of the content of their submissions.
+  after: Therefore, LLMs and other similar types of tools do not meet the criteria for authorship.
+
+[s06187] screen=guidance versions=2
+  before: Authors must be aware that using AI-based tools and technologies for article content generation, e.g. large language models (LLMs), generative AI, and chatbots (e.g.
+  >>> ChatGPT), is not in line with our authorship criteria.
+  after: All authors are wholly responsible for the originality, validity and integrity of the content of their submissions.
+
+[s06197] screen=which_outputs versions=2
+  before: The use of content generated by artificial intelligence (AI) in a paper (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section of any paper submitted to an IEEE publication.
+  >>> The AI system used shall be identified, and specific sections of the paper that use AI-generated content shall be identified and accompanied by a brief explanation regarding the level at which the AI system was used to generate the content.
+  after: The use of AI systems for editing and grammar enhancement is common practice and, as such, is generally outside the intent of the above policy.
+
+[s06203] screen=records versions=1
+  before: saves
+  >>> ChatGPT prompts
+  after: 26 stories
+
+[s06219] screen=venue_checks versions=2
+  before: These policies aim to provide greater transparency and guidance to authors, reviewers, editors, readers and contributors.
+  >>> Elsevier will monitor this development and will adjust or refine policies when appropriate.
+  after: For authors
+
+[s06235] screen=records versions=1
+  before: If using enterprise AI tools with appropriate privacy controls, it may be possible to work with identifiable data when it aligns with institutional data governance policies, IRB approval (where applicable), and any consent or compliance requirements.
+  >>> For example, some enterprise tools could be used to assist with de-identification by replacing identifiable information with anonymized identifiers, or to support qualitative analysis of interview transcripts.
+  after: If you work with embargoed data:
+
+[s06238] screen=records versions=1
+  before: To address this, use AI tools that connect to live databases or supplement with direct searches in academic databases.
+  >>> If your research requires historical context or foundational work from earlier decades, consult with librarians who specialize in archival research collections.
+  after: How can AI help me test assumptions and broaden my perspectives?
+
+[s06240] screen=which_outputs,consequence versions=1
+  before: If your work involves data from individuals or private entities:
+  >>> Remove personally identifiable information before using non-enterprise AI tools.
+  after: If using enterprise AI tools with appropriate privacy controls, it may be possible to work with identifiable data when it aligns with institutional data governance policies, IRB approval (where applicable), and any consent or compliance requirements.
+
+[s06244] screen=limitations versions=1
+  before: When you use AI Technologies to support manuscript drafting, you may introduce risks such as unintended exposure of your unpublished findings, accidental sharing of confidential data, diminished intellectual property rights, or other ethical concerns.
+  >>> Understanding how to evaluate Technologies — and which practices can reduce these risks—will help you protect both your work and your responsibilities as a researcher.
+  after: How should I evaluate AI Technologies for data and intellectual property risks?
+
+[s06245] screen=fate_of_outputs,consequence versions=1
+  before: Potential copyright infringement can be difficult to detect because the original source material may not be easily identifiable in AI outputs.
+  >>> Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction or even to legal claims for infringement.
+  after: Best practices to reduce this risk:
+
+[s06260] screen=records,limitations versions=1
+  before: In line with COPE’s position statement and international best practice, this policy will be reviewed and updated regularly to reflect new developments in technology and regulation.
+  >>> By setting clear boundaries for the use of AI and AI-assisted technologies, EDP Sciences aims to support responsible innovation while protecting the reliability and credibility of the scientific record.
+  after: Prev
+
+[s06267] screen=which_outputs,human_role versions=1
+  before: The policy also makes clear that AI-generated or modified images and figures are not permitted, except when AI forms part of the research methodology and is described transparently.
+  >>> For reviewers and editors, the policy states the importance of confidentiality and expert human judgement.
+  after: Manuscripts and review reports must never be uploaded to generative AI tools, and peer review remains a human-led process grounded in trust and rigour.
+
+[s06268] screen=consequence,guidance versions=1
+  before: EDP Sciences recognises that AI technologies continue to evolve rapidly.
+  >>> In line with COPE’s position statement and international best practice, this policy will be reviewed and updated regularly to reflect new developments in technology and regulation.
+  after: By setting clear boundaries for the use of AI and AI-assisted technologies, EDP Sciences aims to support responsible innovation while protecting the reliability and credibility of the scientific record.
+
+[s06269] screen=which_outputs,human_role versions=1
+  before: , provides practical guidance for authors, reviewers, and editors while reinforcing the publisher’s commitment to integrity, transparency, and human accountability in scientific publishing.
+  >>> It distinguishes between acceptable uses of AI, for example, language editing under human supervision, and those that are prohibited, such as the use of generative AI for creating images or conducting confidential peer reviews.
+  after: For authors, the policy requires that any use of AI tools in the writing process be fully disclosed at submission, including the tool and its purpose, to support openness and trust.
+
+[s06275] screen=fate_of_outputs versions=1
+  before: AI tools cannot be credited as authors, and authors remain solely responsible for the content of their work.
+  >>> The policy also makes clear that AI-generated or modified images and figures are not permitted, except when AI forms part of the research methodology and is described transparently.
+  after: For reviewers and editors, the policy states the importance of confidentiality and expert human judgement.
+
+[s06279] screen=which_outputs versions=2
+  before: This leads to a vast number of redundant changes (for example, changing words that are already correctly used to synonyms that do not enhance the text).
+  >>> This detracts heavily from the author’s voice—professional specialist editors are trained to be judicious in the choices they make, not to indiscriminately change words and phrases.
+  after: They are also much better able to explain their choices to the author, so any misunderstandings can be cleared up.
+
+[s06293] screen=limitations versions=1
+  before: Topics of interest may include (but not limited to):
+  >>> Designing technologies or applications for underserved, marginalized, or at-risk communities
+  after: Human-centered AI (where the contribution is related to the design, usage, sociotechnical context, or application rather than the AI itself)
+
+[s06302] screen=limitations versions=1
+  before: Data collection and techniques for building models for underrepresented contexts, including data regarding different groups and communities, underrepresented languages of the world, low-resource areas, etc.
+  >>> Handling of missing, messy, and biased data, including data cleaning, data wrangling, data integration, and domain adaptation methods.
+  after: Data privacy, security, and anonymity while building machine learning models.
+
+[s06312] screen=venue_checks versions=1
+  before: FATE (fairness, accountability, transparency, and ethics) in AI and ML, especially as it applies to applications of these technologies in social impact domains.
+  >>> Methods may be applied to relevant areas that aim towards social impact and sustainable societies, including but not limited to: agriculture, poverty mapping, disease surveillance, health screening, learning outcomes, resource allocation, etc.
+  after: We encourage (but do not require) real-world deployment and evaluation of methods in collaboration with public sector partners such as government or NGOs.
+
+[s06364] screen=guidance versions=2
+  before: Authors must make a substantial contribution to the Work; and Authors must be accountable for the work that was done and its presentation in a publication.
+  >>> Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy.
+  after: Papers found in violation of this policy may be rejected.
+
+[s06371] screen=consequence versions=2
+  before: Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy.
+  >>> Papers found in violation of this policy may be rejected.
+  after: Review Process
+
+[s06399] screen=consequence versions=1
+  before: manuscripts submitted to IEEE publications.
+  >>> C. 8.2.4.F Allegations of Misconduct
+  after: Addresses the procedure regarding the application of post publication notices for
+
+[s06466] screen=venue_checks versions=1
+  before: Some researchers will use generative AI to some extent during the creation of their manuscripts, and we have also seen some reviewers using generative AI to write or augment their peer review reports.
+  >>> Currently, publishers have no way to accurately detect whether text has been generated by AI.
+  after: At IOP Publishing, we have done extensive testing and research to find hallmarks of generative AI in manuscripts and peer review reports.
+
+[s06474] screen=human_role,records versions=1
+  before: Concluding remarks
+  >>> Peer reviewers play a crucial role in advancing science and maintaining the integrity of the scholarly record.
+  after: In the context of a changing technological and social landscape, it’s important that peer reviewers are they are being listened to, recognised, rewarded, and supported to undertake this important work.
+
+[s06476] screen=which_outputs versions=1
+  before: Scholarly publishers have been working hard to create generative AI policies that protect the integrity of peer review, while also remaining pragmatic.
+  >>> Some researchers will use generative AI to some extent during the creation of their manuscripts, and we have also seen some reviewers using generative AI to write or augment their peer review reports.
+  after: Currently, publishers have no way to accurately detect whether text has been generated by AI.
+
+[s06483] screen=consequence versions=1
+  before: At IOP Publishing, we have done extensive testing and research to find hallmarks of generative AI in manuscripts and peer review reports.
+  >>> The use of generative AI to write or augment peer review reports raises a number of ethical issues, including data protection and breaches of confidentiality, and concerns about the veracity and accuracy of reviewer reports.
+  after: Given the rapidly changing landscape, publisher policies around generative AI need to be adaptable and fair.
+
+[s06498] screen=human_role versions=1
+  before: Uploading manuscripts or the intellectual property of those under review to LLMs and other generative AI tools violates the confidentiality of the peer review process and is not permitted.
+  >>> Any use of LLMs and other generative AI tools to smooth language or check references should be reviewed by the human reviewer and be limited to the reviewer’s own text, not the text of the manuscript to maintain confidentiality.
+  after: This use should also be disclosed to the editor upon submission of the review.
+
+[s06514] screen=records versions=1
+  before: All insights and opinions in a review submitted to AGU journals must be those of the invited reviewer or acknowledged co-reviewer.
+  >>> Manuscripts sent to a reviewer are confidential, and there is no guarantee of how LLMs and other generative AI tools send, save, view or use manuscripts shared on their platforms.
+  after: Uploading manuscripts or the intellectual property of those under review to LLMs and other generative AI tools violates the confidentiality of the peer review process and is not permitted.
+
+[s06526] screen=consequence versions=1
+  before: Manuscripts sent to a reviewer are confidential, and there is no guarantee of how LLMs and other generative AI tools send, save, view or use manuscripts shared on their platforms.
+  >>> Uploading manuscripts or the intellectual property of those under review to LLMs and other generative AI tools violates the confidentiality of the peer review process and is not permitted.
+  after: Any use of LLMs and other generative AI tools to smooth language or check references should be reviewed by the human reviewer and be limited to the reviewer’s own text, not the text of the manuscript to maintain confidentiality.
+
+[s06529] screen=records versions=1
+  before: AGU Advances
+  >>> publishes a paper, we will also make available online the history of the review process, including reviewer comments (anonymous or self-identified) but not reviewer names.
+  after: Thus, reviewers and authors need to know that their comments may be published on the web, though only in the case of papers that are ultimately accepted for publication.
+
+[s06550] screen=which_outputs,fate_of_outputs,consequence,venue_checks versions=2
+  before: Some suspicious articles may be legitimate.
+  >>> Editors reserve the right to reject any article that appears to be generated by artificial intelligence (AI) tools, whether identified by AI detection software or exhibiting characteristics commonly associated with AI-generated content, including but not limited to lack of original insights, and unnatural tone or style.
+  after: Back to top
+
+[s06581] screen=records versions=1
+  before: AI policy
+  >>> to keep up to date with the latest guidance.
+  after: Key principles to be aware of when using AI in any part of the research process include:
+
+[s06590] screen=records versions=1
+  before: Limitations of the [AI tool/system/approach] include [describe known limitations, potential biases, and ethical concerns].
+  >>> A detailed description of the methodology, including parameters and validation procedures as well as [prompts, code snippets,…] is available in [supplementary materials and/or protocol].”
+  after: References
+
+[s06601] screen=limitations versions=1
+  before: Validation of the AI system
+  >>> Describe any validation processes conducted to evaluate the performance of the system, the accuracy and reliability of AI-generated outputs.
+  after: Document the extent of agreement between AI-generated results and human reviewers.
+
+[s06602] screen=fate_of_outputs,venue_checks versions=1
+  before: Justify use of AI system(s) and reference published validation studies if available
+  >>> Describe where, how, and why AI is used in the overall evidence synthesis workflow, specifying the automated or semi-automated tasks involved (e.g., for search strategy planning, screening, data extraction, critical appraisal).
+  after: Report any modifications or custom parameters applied to the AI system.
+
+[s06604] screen=limitations versions=1
+  before: Limitations and ethical considerations
+  >>> Disclose any known limitations of the AI system’s performance and the steps taken to mitigate these.
+  after: Report how errors or misclassifications were identified and addressed.
+
+[s06605] screen=limitations versions=1
+  before: Report how errors or misclassifications were identified and addressed.
+  >>> Discuss any ethical considerations, such as privacy concerns or potential impacts on the integrity of the evidence synthesis process.
+  after: Additional files
+
+[s06606] screen=which_outputs,human_role versions=1
+  before: Describe any validation processes conducted to evaluate the performance of the system, the accuracy and reliability of AI-generated outputs.
+  >>> Document the extent of agreement between AI-generated results and human reviewers.
+  after: Where no validation was conducted, explain the reasons for this.
+
+[s06609] screen=records versions=1
+  before: Provide all code and scripts, used to generate or analyse results.
+  >>> For AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.
+  after: Funding and Conflicts of Interest
+
+[s06618] screen=human_role versions=1
+  before: Ge et al. 2024).
+  >>> However, the integration of AI into evidence synthesis must be undertaken transparently, reproducibly, and ethically with appropriate human oversight and rigorous validation of AI outputs to maintain the rigor of evidence synthesis (Thomas et al. 2025).
+  after: In this context, AI use in evidence synthesis refers to the application of any predictive or generative AI systems, tools, or processes at any stage of the review process, including planning, searching, deduplication, screening, critical appraisal, data extraction, synthesis, and reporting.
+
+[s06619] screen=venue_checks versions=1
+  before: However, the integration of AI into evidence synthesis must be undertaken transparently, reproducibly, and ethically with appropriate human oversight and rigorous validation of AI outputs to maintain the rigor of evidence synthesis (Thomas et al. 2025).
+  >>> In this context, AI use in evidence synthesis refers to the application of any predictive or generative AI systems, tools, or processes at any stage of the review process, including planning, searching, deduplication, screening, critical appraisal, data extraction, synthesis, and reporting.
+  after: The following guidance provides recommendations for the transparent reporting of AI use in environmental evidence synthesis.
+
+[s06621] screen=guidance versions=1
+  before: The following guidance provides recommendations for the transparent reporting of AI use in environmental evidence synthesis.
+  >>> It aligns with the Position statement on artificial intelligence (AI) use in evidence synthesis (Flemyng et al. 2025) and the principles of RAISE (Responsible AI in Evidence Synthesis;
+  after: Thomas et al. 2025) – an international initiative to standardise recommendations for responsible AI use in evidence synthesis.
+
+[s06625] screen=limitations versions=1
+  before: Where no validation was conducted, explain the reasons for this.
+  >>> Limitations and ethical considerations
+  after: Disclose any known limitations of the AI system’s performance and the steps taken to mitigate these.
+
+[s06626] screen=limitations versions=1
+  before: Outputs from the [AI tool/system/approach] were [describe validation process].
+  >>> Limitations of the [AI tool/system/approach] include [describe known limitations, potential biases, and ethical concerns].
+  after: A detailed description of the methodology, including parameters and validation procedures as well as [prompts, code snippets,…] is available in [supplementary materials and/or protocol].”
+
+[s06650] screen=guidance versions=1
+  before: Flemyng, Ella, Anna Noel-Storr, Biljana Macura, et al. 2025.
+  >>> “Position Statement on Artificial Intelligence (AI) Use in Evidence Synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025.”
+  after: Environmental Evidence
+
+[s06659] screen=consequence versions=1
+  before: and follows the same editorial guideline regarding the use of AI tools.
+  >>> Serious misconduct (for example, data fabrication, falsification or plagiarism) is taken seriously into consideration and is further investigated.
+  after: When a suspicion of misconduct turns out to be confirmed, the available sanction is applied.
+
+[s06662] screen=consequence versions=1
+  before: Serious misconduct (for example, data fabrication, falsification or plagiarism) is taken seriously into consideration and is further investigated.
+  >>> When a suspicion of misconduct turns out to be confirmed, the available sanction is applied.
+  after: Before publication,
+
+[s06690] screen=records versions=1
+  before: ).
+  >>> Additionally, third party services such as AI tools may store or use any information provided as a prompt to generate
+  after: future text, which could result in a breach of the confidentiality of the peer review process.
+
+[s06723] screen=fate_of_outputs,consequence versions=1
+  before: (but not limited to) AI tools used to generate substantive commentary or extensive literature reviews.
+  >>> This determination may result in manuscript rejection or a request for revision to remove or reduce
+  after: AI-generated portions of the manuscript.
+
+[s06730] screen=which_outputs,consequence versions=1
+  before: Additionally, third party services such as AI tools may store or use any information provided as a prompt to generate
+  >>> future text, which could result in a breach of the confidentiality of the peer review process.
+  after: As stated in the
+
+[s06733] screen=fate_of_outputs versions=1
+  before: be disclosed in the manuscript within the Acknowledgment section with a description
+  >>> of when and how the tools were used.
+  after: For more substantial use cases or descriptions
+
+[s06739] screen=guidance versions=1
+  before: Authors using AI tools should use
+  >>> them transparently and ethically, in accordance with the
+  after: ACS Ethical Guidelines to Publication of Chemical Research
+
+[s06763] screen=consequence versions=1
+  before: Information or content contained in or about a manuscript under review shall not be processed through a public platform (directly or indirectly) for AI generation of content for a review.
+  >>> Doing so is considered a breach of confidentiality because AI systems generally learn from any input.
+  after: Back to Top
+
+[s06774] screen=fate_of_outputs versions=1
+  before: The declaration of AI use aims to ensure transparency, research integrity, and accountability in scholarly publishing.
+  >>> Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript
+  after: preparation processes.
+
+[s06781] screen=human_role,consequence versions=1
+  before: preparation processes.
+  >>> This declaration does not imply misconduct but allows editors and readers to assess the role of
+  after: AI in the study.
+
+[s06789] screen=consequence versions=1
+  before: Paper Mill Detection Tool
+  >>> , which uses AI technology, combined with shared intelligence and data, to spot paper mill signals and identify submissions that require further investigation.
+  after: Return to Taylor & Francis Editorial Policies
+
+[s06791] screen=venue_checks versions=1
+  before: We employ a range of AI tools, combined with the expertise of our experienced teams, to detect potential cases of fraud and misconduct, including plagiarism, image manipulation and papermills.
+  >>> Articles submitted to Taylor & Francis journals are subject to automated integrity screening by AI, to identify potentially compromised manuscripts.
+  after: Our Publishing Ethics & Integrity team has access to additional tools to assess papers in more detail when concerns are raised.
+
+[s06798] screen=records,limitations versions=1
+  before: Synthetic data generation to substitute missing data without robust methodology.
+  >>> Generation of any types of content which is inaccurate including abstracts or supplemental materials.
+  after: Please note that Taylor & Francis does not permit the use of Generative AI in the creation and manipulation of images and figures.
+
+[s06803] screen=consequence versions=1
+  before: Despite its many benefits for enhancing the quality, efficiency and accessibility of scholarly research, the growth of AI use also presents new challenges to research integrity and legitimacy.
+  >>> If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.
+  after: Taylor & Francis is an active supporter of the
+
+[s06807] screen=venue_checks versions=1
+  before: The suite of solutions developed by this initiative includes a
+  >>> Paper Mill Detection Tool
+  after: , which uses AI technology, combined with shared intelligence and data, to spot paper mill signals and identify submissions that require further investigation.
+
+[s06810] screen=consequence versions=1
+  before: , which uses AI technology, combined with shared intelligence and data, to spot paper mill signals and identify submissions that require further investigation.
+  >>> Return to Taylor & Francis Editorial Policies
+  after: Contact us
+
+[s06815] screen=fate_of_outputs versions=1
+  before: You should not submit manuscripts where generative AI tools have been used in ways that replace core researcher and author responsibilities, for example:
+  >>> Text or code generation without rigorous revision.
+  after: Synthetic data generation to substitute missing data without robust methodology.
+
+[s06819] screen=consequence,venue_checks versions=1
+  before: Taylor & Francis is actively employing artificial intelligence to help maintain the integrity of published research.
+  >>> We employ a range of AI tools, combined with the expertise of our experienced teams, to detect potential cases of fraud and misconduct, including plagiarism, image manipulation and papermills.
+  after: Articles submitted to Taylor & Francis journals are subject to automated integrity screening by AI, to identify potentially compromised manuscripts.
+
+[s06822] screen=records versions=1
+  before: our guide to using third-party material in your article
+  >>> for more information on requesting permission to reproduce work(s) under copyright.
+  after: How Taylor & Francis is using AI to improve research integrity
+
+[s06828] screen=which_outputs versions=1
+  before: Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section, if relevant, or in a separate section preceding references or bibliography.
+  >>> In which section of the manuscript should authors disclose the use of AI-assisted technologies, and where will this statement appear in the chapter or work?
+  after: We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript immediately above the references or bibliography entitled ‘Declaration of AI and AI-assisted technologies in the writing process’.
+
+[s06831] screen=which_outputs versions=1
+  before: These tools can be used by authors without disclosure.
+  >>> This policy is specific to AI and AI-assisted tools, such as Large Language Models, which can generate output that may be used to create original content for publication.
+  after: Does this policy refer to AI and AI-assisted tools that are used in the research process, for example to process data?
+
+[s06841] screen=limitations versions=1
+  before: While AI can contribute intellectually to the writing process, it is now widely accepted that it cannot take responsibility of the content it produces.
+  >>> Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript and must ensure that it complies with all of MDPI’s publication ethics policies.
+  after: AI technology can still be used when writing academic papers.
+
+[s06845] screen=fate_of_outputs versions=1
+  before: However, this must be appropriately declared when submitting a paper to an MDPI journal.
+  >>> In such cases, authors are required to be fully transparent, within the “Acknowledgments” section, about which tools were used, and to describe in detail how the tools were used, in the “Materials and Methods” section.
+  after: Our new guideline is in line with the Committee on Publication Ethics (COPE) position statement on the use of AI and AI-assisted technology in manuscript preparation.
+
+[s06846] screen=consequence versions=1
+  before: Our new guideline is in line with the Committee on Publication Ethics (COPE) position statement on the use of AI and AI-assisted technology in manuscript preparation.
+  >>> It holds that "authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+  after: Contact
+
+[s06849] screen=consequence,guidance versions=1
+  before: In such cases, authors are required to be fully transparent, within the “Acknowledgments” section, about which tools were used, and to describe in detail how the tools were used, in the “Materials and Methods” section.
+  >>> Our new guideline is in line with the Committee on Publication Ethics (COPE) position statement on the use of AI and AI-assisted technology in manuscript preparation.
+  after: It holds that "authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+
+[s06854] screen=fate_of_outputs versions=1
+  before: on Authorship recognize that tools such as the AI chatbot ChatGPT and other large language models (LLMs) do not meet authorship criteria and thus cannot be listed as authors on manuscripts.
+  >>> While AI can contribute intellectually to the writing process, it is now widely accepted that it cannot take responsibility of the content it produces.
+  after: Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript and must ensure that it complies with all of MDPI’s publication ethics policies.
+
+[s06865] screen=records versions=2
+  before: Consolidated Standards of Reporting Trials
+  >>> (CONSORT) 25-item checklist and include a CONSORT flow diagram in the figures or supplementary material.
+  after: Clinical trials and artificial intelligence (AI)
+
+[s06871] screen=which_outputs versions=1
+  before: Importantly, this AI tool does not participate in editorial decision-making, and should not be used for that purpose.
+  >>> Academic editors and invited community reviewers remain solely responsible for the accuracy, integrity, and relevance of their peer review reports and editorial decisions.
+  after: Any use of external AI tools must be discussed with the editorial team in advance, and - if approved - clearly disclosed to authors in the review.
+
+[s06875] screen=consequence versions=1
+  before: Our artificial intelligence review assistant (AIRA) is trained to detect specific types of recycling, modifications, and manipulation.
+  >>> Any concerns raised over undeclared image modifications will be investigated, and the authors will be asked to provide the original images and data (see more about
+  after: providing raw data
+
+[s06894] screen=venue_checks versions=3
+  before: Where multiple comparisons are employed (such as microarray data or genome-wide association studies), any analysis should correct for false positive results.
+  >>> Descriptions of statistical procedures should include the software and analysis used, and must be sufficiently detailed to be reproduced.
+  after: Artificial intelligence: fair use and disclosure policy
+
+[s06898] screen=fate_of_outputs,consequence versions=3
+  before: ).
+  >>> Failure by authors to adequately address such concerns will result in rejection of the manuscript, and the issue may be raised with the authors' institutions.
+  after: If it is brought to our attention post-publication, it will be investigated, and authors will be required to provide the original images.
+
+[s06909] screen=guidance versions=2
+  before: Authors should not list a generative AI technology as a co-author or author of any submitted manuscript.
+  >>> Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.
+  after: If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, this use must comply to all Frontiers guidelines and policies.
+
+[s06911] screen=venue_checks versions=3
+  before: Where control images are re-used for illustrative purposes, this must be clearly declared in the figure legend.
+  >>> If any form of image processing is legitimately required for the interpretation of the data, the software and the enhancement technique must be declared in the methods section of the manuscript.
+  after: Image grouping and splicing must be clearly stated in the manuscript and the figure text.
+
+[s06913] screen=fate_of_outputs versions=2
+  before: Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.
+  >>> If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgments section of the manuscript and the methods section, if applicable.
+  after: This explanation must list the name, version, model, and source of the generative AI technology.
+
+[s06914] screen=fate_of_outputs versions=2
+  before: Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.
+  >>> If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, this use must comply to all Frontiers guidelines and policies.
+  after: Specifically, the author remains responsible for checking the factual accuracy of all content created using generative AI technology.
+
+[s06917] screen=which_outputs versions=1
+  before: It helps by summarizing manuscript content, highlighting areas for analysis, and assisting in drafting constructive feedback - while fully preserving author privacy.
+  >>> Importantly, this AI tool does not participate in editorial decision-making, and should not be used for that purpose.
+  after: Academic editors and invited community reviewers remain solely responsible for the accuracy, integrity, and relevance of their peer review reports and editorial decisions.

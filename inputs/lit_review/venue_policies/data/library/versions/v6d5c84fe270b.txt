@@ -1,0 +1,41 @@
+Contributor Role Taxonomy
+(CRediT), in order to recognise individual author input within a publication, thereby ensuring professional and ethical conduct, while avoiding authorship disputes, gift / ghost authorship and similar pressing issues in academic publishing.
+During manuscript submission, the submitting author is strongly recommended to specify a contributor role for each of co-author, i.e. Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data Curation, Writing - Original draft, Writing - Review and Editing, Visualization, Supervision, Project administration, Funding Acquisition (see
+more
+). For the journals that are not integrated with CRediT, the submitting author is encouraged to specify the roles as a free text. Once published the article will include the contributor role for all authors in the article metadata.
+Use of AI
+Authors must be transparent about the use of Artificial Intelligence tools such as ChatGPT and other large language models in the manuscript preparation, and disclose details of how the AI tool was used within the "Materials and Methods" section.
+Desk Rejection
+During the pre-review evaluation, Editors-in-Chief or Subject editors check the manuscript for compliance with the journal's guidelines, focus, and scope. At this point, they may reject a manuscript prior to sending it out for peer review, specifying the reasons. The most common ones are non-conformity with the journal's focus, scope and policies and/or low scientific or linguistic quality. In such cases, authors are encouraged to considerably improve their manuscript and resubmit it for a review. We encourage authors whose manuscripts have been desk rejected due to being out of the scope of this journal to consider another potentially suitable title from the
+Pensoft portfolio
+.
+In case the manuscript is suitable for the journal but has to be corrected technically or linguistically, it will be returned to the authors for improvement. The authors will not need to re-submit the manuscript but only to upload the corrected file(s) to their existing submission.
+Peer Review
+[...]
+Contributor Role Taxonomy
+(CRediT), in order to recognise individual author input within a publication, thereby ensuring professional and ethical conduct, while avoiding authorship disputes, gift / ghost authorship and similar pressing issues in academic publishing.
+During manuscript submission, the submitting author is strongly recommended to select a contributor role for each of co-author, using a list of 14 predefined roles, i.e. Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data Curation, Writing - Original draft, Writing - Review and Editing, Visualization, Supervision, Project administration, Funding Acquisition (see
+more
+). Once published, the article will be including the contributor role for all authors in the article metadata.
+Authorship of AI
+Artificial Intelligence (AI) tools do not meet authorship criteria and thus cannot be listed as authors on manuscripts, nor cited as authors. If AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details in the Materials and Methods section of the manuscript.
+Preprints
+The journal is integrated with the
+ARPHA Preprints
+platform, thereby allowing authors to post their pre-review manuscript as a preprint by simply checking the relevant box while completing the submission of their manuscript.
+Due to the integration, the authors are not required to re-format or submit any additional files, as the system uses the manuscript to automatically generate a preprint. Subject to a basic editorial screening, the preprint will be posted on ARPHA Preprints within a few days after the manuscript’s submission.
+When submitting their manuscripts and requesting a preprint publication authors must keep in mind that preprints are preliminary versions of works accessible electronically in advance of publication of the final version. They are not issued for the purposes of botanical, mycological or zoological nomenclature and
+[...]
+If you wish to correct any of the BioSamples records imported into the supplementary table, correct them within the BioSamples database first. Then, click on the "Re-import from BioSamples" button within the Supplementary file editor and the new records would be re-imported.
+Finally, you should define the usage rights for the described datasets within the "Usage licence" section.
+After making your modifications to the manuscript, click ‘Validate’ from the menu on the left to ensure that the manuscript is not missing any of the required fields. After that, you can submit the manuscript for technical review. Once the manuscript is confirmed by the editorial office as suitable for the journal, you can further submit it for peer review and publication.
+Nanopublications
+Nanopublications complement human-created narratives of scientific knowledge with elementary, machine-actionable, simple and straightforward scientific statements that prompt sharing, finding, accessibility, citability and interoperability.
+The machine-actionability of nanopublications is a standard due to the fact that each assertion consists of subject, object and predicate (type of relation between the subject and the object), complemented with provenance, authorship and publishing information. The unique feature of the nanopublications is that each of the elements is linked to an online resource, such as controlled vocabularies, ontologies and standards.
+They also make it easier for reviewers, scientific editors and, ultimately, readers to focus on and evaluate the very foundations of the study. Additionally, this structured format can also be used to better equip, for example, AI assistants, to correctly ‘read’, ‘interpret’ and deliver the knowledge reported in the publication.
+You can
+find more
+about the nanopublication workflow
+and format and its advantages on the Pensoft blog and watch the "
+Nanopublications for Biodiversity
+" video

@@ -1,0 +1,202 @@
+{
+ "form": {
+  "setter": "Frontiers",
+  "pages": [
+   {
+    "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide publication ethics document containing an author-facing artificial intelligence policy. Editor and reviewer provisions are part of the same document. ([frontiersin.org](https://www.frontiersin.org/guidelines/policies-and-publication-ethics?utm_source=openai))"
+   },
+   {
+    "url": "https://www.frontiersin.org/guidelines/author-guidelines",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide author guidelines include a section on artificial intelligence and related technologies in manuscript preparation. ([frontiersin.org](https://www.frontiersin.org/guidelines/author-guidelines))"
+   },
+   {
+    "url": "https://www.frontiersin.org/news/2026/04/13/frontiers-launches-unique-ai-practical-guidance-for-researchers-editors-and",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Announcement of Frontiers' AI guidance, including practical guidance directed to researchers preparing and publishing research. ([frontiersin.org](https://www.frontiersin.org/news/2026/04/13/frontiers-launches-unique-ai-practical-guidance-for-researchers-editors-and))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/home",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Frontiers' researcher-facing AI playbook introduces guidance across research and publication stages and connects it to Frontiers' publication policies. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/home))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Author-relevant framework describing human oversight and responsibility in AI-assisted research. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/be-transparent",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance for researchers on documenting and disclosing AI use in research and publication. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/be-transparent))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/ensure-accountability",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance addressing researcher accountability for AI-assisted outputs and corrections to the published record. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/ensure-accountability))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Researcher-facing component of the playbook addressing selection and use of AI tools. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/work-with-right-tools))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/inform-yourself",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Researcher-facing component of the playbook providing guidance on informed use of AI tools. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/inform-yourself))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/stay-traceable",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Researcher-facing component of the playbook addressing traceability of AI-assisted research. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/stay-traceable))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/be-wise-framework/embed-equity",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Researcher-facing component of the playbook addressing equity in AI-assisted research. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/be-wise-framework/embed-equity))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/ai-basics-for-researchers",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Provides researchers with AI-use guidance, verification considerations, and checkpoints before relying on AI outputs. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/ai-basics-for-researchers))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/advanced-ai-for-researchers",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Provides advanced prompting guidance for responsible oversight of AI-assisted research. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/advanced-ai-for-researchers))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Author-relevant overview of AI use across the research cycle within Frontiers' playbook. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/study-design-governance",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance for researchers using AI in study design and research governance. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/study-design-governance))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/data-collection-quality",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance for researchers using AI in data collection and quality control. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/data-collection-quality))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/analysis-code-statistics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance for researchers using AI in analysis, coding, and statistics. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/analysis-code-statistics))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/interpretation-robustness",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance for researchers using AI in interpretation and robustness assessment. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/interpretation-robustness))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/reporting-figures-citations",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance addressing AI use in reporting research, figures, and citations. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/reporting-figures-citations))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/visualization-images",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance addressing AI use in visualizations and images for research outputs. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/visualization-images))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/submission-revision-publication",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Playbook guidance directed to researchers using AI during submission, revision, and post-publication activities. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/submission-revision-publication))"
+   },
+   {
+    "url": "https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editor/reviewer-facing section included because it forms part of the same multi-page AI playbook that addresses authors throughout the research and publication lifecycle. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/research-stages/review-decision-making))"
+   },
+   {
+    "url": "https://www.frontiersin.org/journals/communication/for-authors/author-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "frontiers-in-communication"
+    ],
+    "reason": "Frontiers in Communication's own author-guidelines page contains a section titled Guidelines for artificial intelligence. ([frontiersin.org](https://www.frontiersin.org/journals/communication/for-authors/author-guidelines))"
+   }
+  ],
+  "notes": "Searched Frontiers' publisher-wide ethics and author guidelines, the journal-specific author-guidelines address, news announcements, and help-center results using AI, generative AI, ChatGPT, authorship, and disclosure terms. Followed the AI-guidance announcement through the playbook and its linked framework and research-stage pages. The playbook identifies itself as a living document published in April 2026; its guidance pages are included separately from the formal publication policies for later archival review. No applicable external hosting or co-publishing platform policy was identified. Search results also surfaced Frontiers: The Interdisciplinary Journal of Study Abroad, an unrelated publication excluded from this list. ([frontiersin.org](https://www.frontiersin.org/ai-playbook/home))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 71.7,
+ "usage": {
+  "input": 54655,
+  "cached_input": 5119,
+  "output": 2847,
+  "reasoning": 770
+ }
+}

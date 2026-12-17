@@ -1,0 +1,165 @@
+{
+ "paper_key": "B2-014",
+ "received_date": "2025-07-28",
+ "revised_date": "",
+ "accepted_date": "2025-09-09",
+ "published_date": "2025-09-18",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "From these materials, we curated a dataset of approximately 8,800 question\u2013answer (QA) pairs using advanced prompting techniques with GPT-4o-mini."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "We systematically evaluated three base model architectures: the Qwen 1.5B and 14B variants, and the Llama-8B variant."
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "GPT-4o-mini",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "GPT-4o-mini A smaller, computationally ef\ufb01cient variant of the GPT-4 large language model by OpenAI, used in this study for generating domain-aligned question\u2013answer data."
+  },
+  {
+   "name": "DeepSeek-R1-Distill-Qwen 32B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+  },
+  {
+   "name": "DeepSeek-R1-Distill-Qwen-14B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The DeepSeek-R1-Distill-Qwen-14B model showed excellent performance on structured question formats, achieving the highest individual scores on book-derived questions with 96.1% MCQ accuracy and 88.0% true/false accuracy."
+  },
+  {
+   "name": "DeepSeek-R1-Distill-Qwen 1.5B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+  },
+  {
+   "name": "DeepSeek-R1-Distill-Llama-8B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+  },
+  {
+   "name": "Llama-2-7b-chat-hf",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "To test this hypothesis, we \ufb01ne-tuned several instruction-tuned models \u2013 including Meta\u2019s Llama-2-7b-chat-hf and Qwen\u2019s Qwen1.5-1.8B-Chat \u2013 under identical dataset and training conditions as our base model experiments."
+  },
+  {
+   "name": "Qwen1.5-1.8B-Chat",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "To test this hypothesis, we \ufb01ne-tuned several instruction-tuned models \u2013 including Meta\u2019s Llama-2-7b-chat-hf and Qwen\u2019s Qwen1.5-1.8B-Chat \u2013 under identical dataset and training conditions as our base model experiments."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "While GPT-4o-mini was used solely for data generation, all \ufb01ne-tuning and evaluation exper- iments were conducted on distinct model families, including DeepSeek-R1-Distill (Llama and Qwen variants) (Guo et al. 2025), Llama-2-7B-Chat (Touvron et al. 2023), and Qwen1.5-1.8B-Chat (Bai et al. 2023)."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "These models, pre-trained with instruction-following objectives, provided a useful contrast to DeepSeek\u2019s distilled variants and allowed us to assess whether prior exposure to instructional formatting would enhance domain adaptation in hydrology- speci\ufb01c tasks."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "We experi- mented with multiple LoRA settings and found the reported con\ufb01guration (rank r \u00bc 8, \u03b1 \u00bc 16, dropout p \u00bc 0.05) to be a stable and representative choice across models, applied to the attention projection matrices."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "While GPT-4o-mini was used solely for data generation, all \ufb01ne-tuning and evaluation exper- iments were conducted on distinct model families, including DeepSeek-R1-Distill (Llama and Qwen variants) (Guo et al. 2025), Llama-2-7B-Chat (Touvron et al. 2023), and Qwen1.5-1.8B-Chat (Bai et al. 2023)."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "To verify quality, we conducted random spot checks on approximately 5% of the dataset, which con\ufb01rmed that generated items were faithful to the source passages. Validation was carried out by a single researcher, and we did not compute inter-anno- tator agreement at this stage."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "While GPT-4o-mini was used solely for data generation, all \ufb01ne-tuning and evaluation exper- iments were conducted on distinct model families, including DeepSeek-R1-Distill (Llama and Qwen variants) (Guo et al. 2025), Llama-2-7B-Chat (Touvron et al. 2023), and Qwen1.5-1.8B-Chat (Bai et al. 2023)."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.2. Data collection and experimental setup",
+  "quote": "From these materials, we curated a dataset of approximately 8,800 question\u2013answer (QA) pairs using advanced prompting techniques with GPT-4o-mini."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "REFERENCES",
+  "quote": "Touvron, H., Martin, L., Stone, K., Albert, P., Almahairi, A., Babaei, Y., Bashlykov, N., Batra, S., Bhargava, P., Bhosale, S. & Bikel, D. (2023) Llama 2: open foundation and \ufb01ne-tuned chat models. arXiv preprint arXiv:2307.09288."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 4",
+  "quote": "Figure 4 | Fine-tuned model performance across question types and content sources."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "GLOSSARY",
+  "quote": "A smaller, computationally ef\ufb01cient variant of the GPT-4 large language model by OpenAI, used in this study for generating domain-aligned question\u2013answer data."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "The paper reports synthetic QA generation and diagnostic fine-tuning/evaluation toward HydroLLM, rather than integrating an LLM as a component of a tool or system built in the study. The sentence-transformer embedding model is an evaluation method, not counted as a generative AI tool. GPT-4o-mini generation settings and actual prompt text are absent from the supplied text; Figure 1 is referenced as a prompt workflow but only its caption is supplied. Verification also includes classification accuracy, semantic similarity, and training/validation diagnostics for the evaluated models. Provider identification is distributed across the glossary and methods, including OpenAI, Meta, Alibaba for Qwen, and DeepSeek. Supplementary Figure A.1 is referenced but not supplied. The accepted-in-revised-form date is treated as acceptance, not a separately reported revision date. References to o3-mini and other models concern prior work or future comparisons, not use in this study."
+}

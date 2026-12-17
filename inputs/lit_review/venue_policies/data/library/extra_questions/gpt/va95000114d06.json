@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "va95000114d06",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "For graphics, a brief description of AI use should be included in the figure caption to explain to readers how the image was created.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "The use of AI tools for image generation in cover artwork is permitted but should be disclosed in the cover art caption submitted alongside the artwork file.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The editor may, at their discretion, determine that the AI use in a given submission is too extensive, including (but not limited to) AI tools used to generate substantive commentary or extensive literature reviews. This determination may result in manuscript rejection or a request for revision to remove or reduce AI-generated portions of the manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified",
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "other",
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Caption-level disclosure identifies particular graphics or cover artwork involving AI. General requests to describe when and how tools were used do not independently identify specific outputs. Editorial discretion names rejection and revision but does not explicitly describe screening or checks for AI use. The cited ACS guidelines are the publisher's own, not outside guidance. Responsibility for content and possible required revisions do not ask authors to report their human role or how outputs were retained or changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.2,
+ "usage": {
+  "input": 3232,
+  "cached_input": 2270,
+  "output": 799,
+  "reasoning": 272
+ }
+}

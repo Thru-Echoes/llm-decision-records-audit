@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v5e2d92226ef2",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "This is a Viewpoint rather than a dedicated policy page. It asks authors to disclose text or image generation in the manuscript, but does not ask them to identify particular outputs or sections. Advice to fact-check responses, recognize limitations, and treat AI as an assistant does not require reporting output handling, human roles, or limitations. The authors describe their own workflows and provide example interactions as supporting information; these are not requests that other authors supply records. School bans are background discussion, not venue consequences. The American Chemical Society is the publisher itself, not an outside source of guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.9,
+ "usage": {
+  "input": 12140,
+  "cached_input": 2270,
+  "output": 394,
+  "reasoning": 48
+ }
+}

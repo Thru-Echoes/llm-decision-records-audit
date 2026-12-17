@@ -1,0 +1,197 @@
+{
+ "version_id": "v01b897227598",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors are required to be transparent about the use of these tools.",
+     "operative_phrase": "are required",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Large language models (LLMs) such as ChatGPT do not meet authorship criteria.",
+     "operative_phrase": "do not meet",
+     "phrase_form": "declarative",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Thus, they cannot be listed as authors on manuscripts.",
+     "operative_phrase": "cannot be listed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors are responsible for ensuring that their manuscripts comply with MDPI\u2019s publication ethics policies.",
+     "operative_phrase": "are responsible",
+     "phrase_form": "declarative",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "yes",
+   "quote": "LLM AI models\u2014such as ChatGPT\u2014use natural language processing to analyse and learn patterns in human-created texts."
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Read more about Authorship and AI at MDPI here."
+  }
+ },
+ "notes": "This is a blog article with an explicit author-policy passage under \u201cAuthorship and AI at MDPI.\u201d General discussion of risks, educational uses, and advice to educators was not treated as author instructions. \u201cProduct details\u201d is not specified as a tool name, version, or provider, so that requirement is captured under other_instruction without inferring those fields. The responsibility sentence concerns compliance with publication ethics policies, not explicitly responsibility for AI output; authors_responsible is therefore marked no. The general statement about university disciplinary action for plagiarism is not an explicit consequence for failure to comply with these AI instructions. The link to the authorship policy is captured in points_to_other_page."
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v68b20bd9488a",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt offers authors an AI-powered language-checking service but states no AI disclosure or recordkeeping requirements. The language check is an author-facing editing service, not venue screening for AI use. AJE is named as a service partner, not as a source of AI rules. The source-file submission requirement and associated production delays are not linked to AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.7,
+ "usage": {
+  "input": 2512,
+  "cached_input": 2270,
+  "output": 352,
+  "reasoning": 52
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "B2-066",
+  "received_date": "2024-12-20",
+  "revised_date": "2025-07-04",
+  "accepted_date": "2025-09-06",
+  "published_date": "2025-09-15",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "This way, all the mass, volume and impact data are sent to the LLM along with the query and analysis on the data can be conducted."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "For comparative purposes the same questions have been asked in the three available LLMs."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Both GPT-4 and Claude make more obvious use of the data sent through the add-on, commenting on the materials and processes used and proposing alternatives, although generally also quite open-ended."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Finally, the EcoAdvisor module is an innovative implementation based on communicating the Blender environment with an LLM to include into the system an AI agent ecodesign advisor."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Meta Llama 3 Instruct I 7B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+   },
+   {
+    "name": "GPT-4",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+   },
+   {
+    "name": "Claude 3 Sonnet",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "API access to OpenAI and Anthropic models are also available."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Using the EcoAdvisor module, several analyses of this concept are carried out using the environmental impact data and the characteristics of the parts. For comparative purposes the same questions have been asked in the three available LLMs."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "Additionally, the designer can use the EcoMats module to obtain more information about the options proposed by the LLMs. As an example, a comparison between two of the proposed materials, PLA and recycled PP, is shown."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Using the EcoAdvisor module, several analyses of this concept are carried out using the environmental impact data and the characteristics of the parts. For comparative purposes the same questions have been asked in the three available LLMs."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2.2. Selection of the software and add-on structure",
+   "quote": "Finally, the EcoAdvisor module is an innovative implementation based on communicating the Blender environment with an LLM to include into the system an AI agent ecodesign advisor."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "LM Studio, 2025. LM Studio\u2014Discover, download, and run local LLMs. LM Studio. https://lmstudio.ai."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 3.",
+   "quote": "The add-on modules link external resources (environmental impacts databases, online resources and LLM models) with Blender environment and functionalities."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.1. Case study 1: coffee maker conceptual design",
+   "quote": "The model used in LM Studio is Meta Llama 3 Instruct I 7B, while in the other two cases GPT-4 and Claude 3 Sonnet have been used."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The paper references an unavailable supplementary document containing all LLM interactions (LLMs chats.PDF) and an unavailable EcoBlend UI description. Prompt purposes and automatic inclusion of impact-table data are described, but actual prompt text is not supplied in the provided main text. LM Studio is reported as the local-model runtime; BlenderGPT is cited as an interface design reference, not as a model used in the case study. The Llama model designation is retained exactly as printed. Material comparisons and redesign assessments provide partial checking of suggestions, rather than systematic validation of all LLM outputs."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 33.4,
+ "usage": {
+  "input": 25154,
+  "cached_input": 1977,
+  "output": 1941,
+  "reasoning": 384
+ }
+}

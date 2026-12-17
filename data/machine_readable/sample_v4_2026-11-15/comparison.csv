@@ -1,0 +1,13 @@
+pipeline,stage,paper,seconds,input_tokens,output_tokens,cost_usd_estimate,status,items,quotes_not_verbatim,links_not_answered,narrow,broad,own_links,absent_parts,note_checks_passed,note_checks_failed,prompt_form,output_form,code_form,settings_form,prompt_status,output_status,code_status,settings_status,narrow_liberal,narrow_conservative,images_not_viewed,packet_read_all
+claude,Sonnet pass,B2-058,60.2,133774,,,ok,6,0,0,True,True,,,,,text,image,not_given,text,partial,partial,description_only,partial,True,False,0,True
+claude,Sonnet pass,B2-061,121.8,306469,,,ok,5,0,0,True,True,,code,,,text,not_given,not_given,text,partial,description_only,none,partial,False,False,0,True
+claude,Sonnet pass,PW13,62.8,129583,,,ok,9,0,0,True,True,,,,,image,not_given,image,image,likely_complete,description_only,partial,partial,True,True,0,True
+claude,Opus review,B2-058,245.7,157198,,,ok,14,0,0,True,True,,,,,text,image,not_given,text,partial,partial,description_only,partial,True,False,0,True
+claude,Opus review,B2-061,201.1,315038,,,ok,4,0,0,False,False,,code,,,text,not_given,not_given,text,partial,description_only,none,partial,False,False,0,True
+claude,Opus review,PW13,208.6,147495,,,ok,8,0,0,True,True,,,,,image,not_given,image,image,partial,description_only,partial,partial,True,True,0,True
+terra,gpt-6.1-terra pass,B2-058,52.0,43364,2453,0.0556,ok,13,0,0,True,True,,code,,,text,text,not_given,text,partial,partial,none,partial,True,False,13,True
+terra,gpt-6.1-terra pass,B2-061,84.5,187551,2657,0.2008,ok,7,0,0,True,True,,code,,,text,not_given,not_given,text,partial,description_only,none,partial,True,False,48,True
+terra,gpt-6.1-terra pass,PW13,36.1,38823,2561,0.0516,ok,9,0,0,True,True,,,,,image,not_given,image,image,partial,description_only,partial,partial,True,True,16,True
+terra,gpt-6.1-terra review,B2-058,48.9,45770,2986,0.0607,ok,14,0,0,True,True,,code,,,text,text,not_given,text,partial,partial,none,partial,True,False,13,True
+terra,gpt-6.1-terra review,B2-061,85.3,190022,3073,0.2054,ok,8,0,0,True,True,,code,,,text,not_given,not_given,text,partial,description_only,none,partial,True,False,48,True
+terra,gpt-6.1-terra review,PW13,34.8,40795,2644,0.054,ok,10,0,0,True,True,,,,,image,not_given,image,image,partial,description_only,partial,partial,True,True,16,True

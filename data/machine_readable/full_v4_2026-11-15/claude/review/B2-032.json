@@ -1,0 +1,161 @@
+{
+ "settled": {
+  "paper_key": "B2-032",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, section 2.2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "generate a JavaScript code snippet that filters the Sentinel-2 image collection",
+    "evidence_note": "One request described in reported speech ('a request might be made for Copilot to generate...'), tied to the Figure 2 output; the wording actually typed is not given. The packet keeps the words in order, split one per line.",
+    "coverage": "description_only",
+    "coverage_reason": "Says what was asked (filter 2023 Sentinel-2 images under 10% cloud, take the first, clip to the boundary) without the prompt wording; the requests for the later analysis stages are not described at all."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, section 2.2.6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Task Definition: The specific GEE task is defined in natural language.",
+    "evidence_note": "Describes the prompting step of the study's Copilot workflow (task stated in natural language, Copilot generates code, code reviewed and run in GEE); no prompt wording.",
+    "coverage": "description_only",
+    "coverage_reason": "Procedure only; none of the natural-language task definitions used for the analysis stages is given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, Figure 2",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Page 6 picture: a Copilot 'JavaScript' panel with 9 lines filtering COPERNICUS/S2_SR_HARMONIZED by bounds, 2023 dates and CLOUDY_PIXEL_PERCENTAGE < 10, then first() and clip(boundary), footer 'AI-generated code'. The packet text has only the caption.",
+    "coverage": "partial",
+    "coverage_reason": "One generated snippet shown verbatim, for the first step only; the paper says Copilot generated code for the analysis stages up to result evaluation, none of which is shown."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, section 2.2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Copilot often suggested default hyperparameters or generic values",
+    "evidence_note": "Reports Copilot's hyperparameter suggestions for the Random Forest classifier (default numbers of trees, maximum depth) as a finding, without the suggested values or responses.",
+    "coverage": "description_only",
+    "coverage_reason": "The suggestions are characterised ('default numbers were recommended') but no suggested value or response text is given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12, section 3 Result and discussion",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the ability to generate comprehensive JavaScript code covering various analysis stages",
+    "evidence_note": "States that Copilot generated JavaScript for the analysis stages from data preparation to result evaluation; the generated code itself is not given here.",
+    "coverage": "description_only",
+    "coverage_reason": "Describes the body of generated code the results rest on without giving any of it."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 4, section 2.2.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Microsoft Copilot is an evolution of the language model ChatGPT developed by the",
+    "evidence_note": "Names the tool only as Microsoft Copilot; no model version, interface, date of use, or parameters.",
+    "coverage": "description_only",
+    "coverage_reason": "Tool named generically; no version or configuration given. Random Forest hyperparameters were tuned manually and are not AI model settings."
+   }
+  ],
+  "links": [
+   {
+    "link": "osf:d84q6",
+    "own_material": false,
+    "reason": "A cited reference (Jungherr, using ChatGPT for academic paper assignments, DOI 10.31235/osf.io/d84q6); not the paper's own record. Snapshot failed with not found."
+   }
+  ],
+  "images_viewed": [
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 17 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The Copilot-generated GEE JavaScript is recorded as output, not code: Copilot was used through its chat and no code that runs the AI step is mentioned. The Copilot description cites GitHub Copilot sources (refs 15, 37, 40; 'launched in 2021'), so the product used is not stated unambiguously. Figures 1, 3, 4, 5 are maps and charts of Random Forest results, not model outputs. Garbled packet lines 383-386 (p. 9) are not AI-record text. No repository of the paper's own.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "description_only",
+    "reason": "Only described: one request in reported speech (p. 5) and the task-definition step (p. 7); 'pre-prepared textual prompts' are mentioned but no prompt wording is given for any stage.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Only one short generated snippet (Figure 2) is shown, as an image; the rest of the generated code is not given.",
+    "form": "image"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "Copilot was used interactively through its chat; no code, script or notebook that runs the AI step is mentioned. The Copilot-generated GEE snippet in Figure 2 is recorded as output.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "description_only",
+    "reason": "Copilot is named without version, date, interface or parameters.",
+    "form": "not_given"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, main, main p. 5, section 2.2.3",
+   "reason": "Coverage example_only -> description_only: the request is given in reported speech ('a request might be made for Copilot to generate...'), stating what was asked but not the prompt wording."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 7, section 2.2.6",
+   "reason": "Missed description of the study's prompting step: 'Task Definition: The specific GEE task is defined in natural language.' No wording is given, so description_only."
+  },
+  {
+   "action": "removed",
+   "item": "code, main, main p. 6, Figure 2",
+   "reason": "The snippet is Copilot's generated content (the picture's panel footer reads 'AI-generated code'), already recorded as output; it does not run the AI step, so it is not code for the AI step."
+  },
+  {
+   "action": "corrected",
+   "item": "output, main, main p. 6, Figure 2",
+   "reason": "Evidence note now describes what the page 6 picture shows on its own, since the code item it referred to was removed; part, form and coverage unchanged."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 6, section 2.2.3",
+   "reason": "Copilot's hyperparameter suggestions are reported as a finding ('Copilot often suggested default hyperparameters or generic values') without the values; description_only."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 12, section 3 Result and discussion",
+   "reason": "The paper says Copilot generated code across the analysis stages ('the ability to generate comprehensive JavaScript code covering various analysis stages') but gives none of it; description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "verdict prompt",
+   "reason": "example_only/text -> description_only/not_given: no prompt wording is given anywhere, only a reported-speech request (p. 5) and a procedural description (p. 7)."
+  },
+  {
+   "action": "corrected",
+   "item": "verdict code",
+   "reason": "partial/image -> none/not_given: the only code shown is Copilot's output (recorded as output); no code for the AI step is mentioned."
+  }
+ ]
+}

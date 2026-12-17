@@ -1,0 +1,148 @@
+{
+ "settled": {
+  "paper_key": "B2-047",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Figure 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "What is the Average Treatment Effect (ATE) \nof poverty rate on PM 2.5 exposure?",
+    "evidence_note": "An example causal question shown with a data table.",
+    "coverage": "example_only",
+    "coverage_reason": "The figure illustrates a question rather than providing the complete prompt used for a run."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Section 3.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Using the information from the table, let’s think step by",
+    "evidence_note": "The CoT sentence continues across the extracted columns. The section also describes the one-shot example and the PoT instruction.",
+    "coverage": "partial",
+    "coverage_reason": "The CoT add-on is given, but the one-shot example and the full PoT instruction are only described."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Section 3.4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Direct Hints explicitly ask the model\nto use propensity score matching.",
+    "evidence_note": "The section describes indirect and direct hints and their application to zero-shot and programming-based strategies.",
+    "coverage": "description_only",
+    "coverage_reason": "The section describes the hints rather than giving their full wording."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Figure 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Task: You are a data analyst and good at quantitative",
+    "evidence_note": "The extracted figure gives the base template and direct and indirect hint wording.",
+    "coverage": "partial",
+    "coverage_reason": "Column explanations and natural-language and program-based solution templates are placeholders; the one-shot example is not supplied."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Section 4.1.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "instruct the LLM to place the final result on the last indepen-",
+    "evidence_note": "The result-extraction section describes an output-format instruction for natural-language prompts.",
+    "coverage": "description_only",
+    "coverage_reason": "The instruction is described, but its exact prompt wording is not supplied."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 4, Figure 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "CoT: -1.138",
+    "evidence_note": "The figure reports example CoT and PoT answers, including answers from execution of generated code.",
+    "coverage": "example_only",
+    "coverage_reason": "Only a few answers for an illustrative table are shown, not the outputs underlying the full benchmark."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, Section 4.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "it is impractical to calculate the score.",
+    "evidence_note": "A quoted fragment of a GPT-4-Turbo response to a direct-hint prompt.",
+    "coverage": "partial",
+    "coverage_reason": "Only a fragment of one response is quoted; the full response and other benchmark outputs are absent."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 4, Section 4.1.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "GPT-3.5-turbo (model version: gpt-3.5-turbo-0125)",
+    "evidence_note": "The paper names the three models, specifies the two GPT versions, and says they were accessed through APIs.",
+    "coverage": "partial",
+    "coverage_reason": "Model identities and API access are given, but generation parameters and other configuration details are not."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The links found section contains no entries. The paper describes extracting and executing model-generated Python, but supplies no AI-step script; the workflow description is not code. Figures 4 and 5 aggregate results, rather than showing individual outputs.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "The base template, hints and CoT add-on are given, but solution-template wording, column explanations and the one-shot example are missing.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "A few example answers and a response fragment are given; the complete responses and benchmark outputs are not.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "No runnable study script is provided or specifically identified. The paper describes executing generated code but does not show it.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model names, two version identifiers and API access are given; generation parameters and fuller configuration are missing.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, main, main p. 4, Section 3.3",
+   "reason": "Added coverage of the one-shot and PoT descriptions in the same section: “a single example with step-” and “PoT prompting instructs models”."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 4, Section 3.4",
+   "reason": "The section describes the hints and their use across strategies: “Direct Hints explicitly ask the model\nto use propensity score matching.”"
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 5, Section 4.1.2",
+   "reason": "The section describes an output-format instruction: “instruct the LLM to place the final result on the last indepen-”."
+  }
+ ]
+}

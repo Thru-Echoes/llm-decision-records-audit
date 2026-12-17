@@ -1,0 +1,14 @@
+{
+  "description": "Random sample and full-text exclusions that produced the Chapter 1 paper sample. Drawn from the 547 records that passed title and abstract screening.",
+  "source": "investigator-reported (2026-11-16); removals reported as one total across the three reasons, by the investigator's decision",
+  "drawn_from": 547,
+  "sampled": 100,
+  "exclusion_criteria": [
+    "not environmental science",
+    "no generative language model used",
+    "not in English"
+  ],
+  "excluded_by_reason": null,
+  "final": 92,
+  "years": "2024-2026"
+}

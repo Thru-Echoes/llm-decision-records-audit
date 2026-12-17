@@ -1,0 +1,123 @@
+{
+ "paper_key": "B2-065",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025-10",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "Apply the SATGPT generative AI tool to automatically retrieve and generate flood maps or raster data outputs for the same period and area, using natural language queries."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "SATGPT produced parallel flood maps for 2016\u20132020 (Figure 6). Outputs included composite layers of flood extents, land cover (ESA WorldCover), population density (GPWv4), and soil texture (OpenLandMap). The SATGPT results showed generally broader pixel-level coverage than the GEE/SAR maps but with more fragmented patterns."
+ },
+ "use_code_generation": {
+  "value": "yes",
+  "quote": "ATGPT uses a transformer-based LLM to interpret user queries and dynamically generate Google Earth Engine (GEE) scripts [33]. The LLM handles query reasoning and code generation, while GEE performs large-scale EO data processing."
+ },
+ "use_images_figures": {
+  "value": "yes",
+  "quote": "SATGPT produced parallel flood maps for 2016\u20132020 (Figure 6). Outputs included composite layers of flood extents, land cover (ESA WorldCover), population density (GPWv4), and soil texture (OpenLandMap)."
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "This study evaluated two contrasting yet complementary flood monitoring techniques: the physics-based Sentinel-1 SAR change detection approach following UN-SPIDER recommendations and the generative AI-based SATGPT system."
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "SATGPT",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "SATGPT (Satellite GPT) is a cloud-based geospatial decision-support system developed by UN ESCAP that integrates a large language model (LLM) with Earth Observation (EO) data processing [32]."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The analytical techniques employed in this study include the UN-SPIDER recommendations and the generative AI-based platform, SATGPT."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "SATGPT (Satellite GPT) is a cloud-based geospatial decision-support system developed by UN ESCAP that integrates a large language model (LLM) with Earth Observation (EO) data processing [32]."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "partial",
+  "quote": "A precise query specifying the study area and time period is entered in the chat input field (e.g., \u201cMap the inundated extent of the 2016 flood in Ayutthaya Province, Thailand\u201d)."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Apply the SATGPT generative AI tool to automatically retrieve and generate flood maps or raster data outputs for the same period and area, using natural language queries."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "The interannual comparison (2016\u20132020) revealed that both methods consistently identified recurrent flood hotspots in the western and northern portions of Ayutthaya Province, particularly along low-relief floodplains and distributary networks. The concurrence of results in the high-flood years (2017\u20132018) validates the robustness of both systems."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "SATGPT produced parallel flood maps for 2016\u20132020 (Figure 6). Outputs included composite layers of flood extents, land cover (ESA WorldCover), population density (GPWv4), and soil texture (OpenLandMap)."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.2.4 SATGPT",
+  "quote": "SATGPT (Satellite GPT) is a cloud-based geospatial decision-support system developed by UN ESCAP that integrates a large language model (LLM) with Earth Observation (EO) data processing [32]."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "[33] Mehmood, H., (2025). Leveraging Large Language Models for Floods Mapping and Advanced Spatial Decision Support: A User-Friendly Approach with SATGPT, ITU Journal, Vol. 6(1); 57\u201366."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 6",
+  "quote": "Figure 6: Spatial distribution of floods derived from SATGPT (a) 2016, (b) 2017, (c) 2018, (d) 2019, and (e) 2020"
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "3.2 Flood Extent from SATGPT",
+  "quote": "SATGPT produced parallel flood maps for 2016\u20132020 (Figure 6). Outputs included composite layers of flood extents, land cover (ESA WorldCover), population density (GPWv4), and soil texture (OpenLandMap)."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "yes",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The study applies and evaluates an existing LLM-enabled platform rather than building one. SATGPT's underlying LLM is not identified. Generated flood maps are analyzed as comparative study outputs; they are not described as synthetic observations. The disclosed prompt is an example, not a complete prompt record. Verification includes qualitative comparison with GEE/SAR maps, and the methods explain executing generated scripts to verify inundation patterns. The limitations acknowledge missing ground validation data and limited quantitative accuracy assessment. The 2016\u20132020 period identifies mapped events, not AI-use dates; July 5, 2025 access dates concern cited information sources. Interface options are described, but actual selected settings and model inference parameters are not reported."
+}

@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "P023",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2024",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "In this study, we utilized ChatGPT-3.5-turbo to analyze textual data related to pollutant levels and environmental factors."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Our research compares the performance of traditional ML regression models with state-of-the-art LLM models, particularly the GPT-3.5-turbo-instruct model, to demonstrate the advanced capabilities of Generative Pre-trained Transformers in this domain."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-3.5-turbo-instruct",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Our research compares the performance of traditional ML regression models with state-of-the-art LLM models, particularly the GPT-3.5-turbo-instruct model, to demonstrate the advanced capabilities of Generative Pre-trained Transformers in this domain."
+   },
+   {
+    "name": "ChatGPT-3.5-turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "ChatGPT-3.5-turbo: ChatGPT-3.5-turbo is an advanced language model developed by OpenAI."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The methods used include Ridge regression, Stepwise regression, Polynomial regression, Linear regression, and the ChatGPT-3.5-turbo language model."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "Our research compares the performance of traditional ML regression models with state-of-the-art LLM models, particularly the GPT-3.5-turbo-instruct model, to demonstrate the advanced capabilities of Generative Pre-trained Transformers in this domain."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "ChatGPT-3.5-turbo: ChatGPT-3.5-turbo is an advanced language model developed by OpenAI."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "In this study, we utilized ChatGPT-3.5-turbo to analyze textual data related to pollutant levels and environmental factors. The model was prompted with relevant context and questions to generate insights and predictions based on the input data."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Model Evaluation: All models were evaluated using k-fold cross-validation, with performance metrics including R-squared (R2) and Mean Squared Error (MSE)."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "In this study, we utilized ChatGPT-3.5-turbo to analyze textual data related to pollutant levels and environmental factors. The model was prompted with relevant context and questions to generate insights and predictions based on the input data."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2. Methods",
+   "quote": "In this study, we utilized ChatGPT-3.5-turbo to analyze textual data related to pollutant levels and environmental factors."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1. Introduction",
+   "quote": "Our research compares the performance of traditional ML regression models with state-of-the-art LLM models, particularly the GPT-3.5-turbo-instruct model, to demonstrate the advanced capabilities of Generative Pre-trained Transformers in this domain."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The abstract, introduction and results name GPT-3.5-turbo-instruct, whereas the methods name ChatGPT-3.5-turbo; both are recorded because the paper does not clarify whether these denote the same experimental model. OpenAI is explicitly identified only for ChatGPT-3.5-turbo. The abstract reports fine-tuning, but no fine-tuning settings or actual prompts are supplied. The dataset period is not a date of AI use. The conclusion reports R2 and MSE values that differ from Table 2. The publication year is taken from the printed copyright year."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 26.8,
+ "usage": {
+  "input": 7081,
+  "cached_input": 1977,
+  "output": 1598,
+  "reasoning": 256
+ }
+}

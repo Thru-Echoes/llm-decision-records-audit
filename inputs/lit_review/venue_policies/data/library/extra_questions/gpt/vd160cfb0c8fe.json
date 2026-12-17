@@ -1,0 +1,72 @@
+{
+ "form": {
+  "version_id": "vd160cfb0c8fe",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact-checked, and disclosed with published references by the authors.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement to disclose AI-generated content with published references is treated as identifying the content itself, beyond merely naming a tool or its purpose. Vetting, fact-checking and author responsibility do not require reporting output changes, human roles or limitations. Published references are not records of AI interactions. The named code of conduct review is classified as a misconduct procedure."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.2,
+ "usage": {
+  "input": 2810,
+  "cached_input": 2270,
+  "output": 814,
+  "reasoning": 377
+ }
+}

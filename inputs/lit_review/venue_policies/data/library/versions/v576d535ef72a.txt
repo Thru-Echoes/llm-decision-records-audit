@@ -1,0 +1,34 @@
+It is very important to be honest about any competing interests, whether sources of research funding, direct or indirect financial support, supply of equipment or materials, or other support.
+Read our full guidelines on
+what a competing interest is and how to declare it when you submit your paper
+.
+For some areas of research, such as medicine, evidence of ethical approval needs to be provided before the journal will publish the research. Always check the journal’s instructions for authors for information about proof of ethics approval.
+If an author does not declare a competing interest to the journal upon submission, or during review, and it affects the actual or potential interpretation of the results, the paper may be rejected or retracted.
+Case 5: Using artificial intelligence
+There is a growing range of opportunities to use artificial intelligence throughout the research process, from generating ideas through to polishing the language of your journal article. There are however ethical considerations to keep in mind for each of these uses.
+Artificial intelligence is still relatively new and additional applications for research are continually being developed. This means that guidelines for the use of AI in research and research communication are still evolving too. Please bookmark our
+AI policy
+to keep up to date.
+Key issues you should be aware of in the ethical use of AI include:
+AI in the research process
+: AI provides a host of exciting opportunities for researchers to speed up and expand their work. However, you must always use tools responsibly and choose tools that meet the highest standards of data security, confidentiality, and copyright protection. Find out about
+best practice when using AI in your research
+.
+AI for writing
+: AI tools can help you to write an article that is clearer and easier to read, however they also have limitations. You should not submit a manuscript where AI has been used for text generation without rigorous revision. You must make sure your input and output data is not retained for AI training when you use third-party AI tools during manuscript writing. Read our guidance on using
+AI when writing your paper
+.
+AI and copyright
+: You must receive written permission from copyright holders prior to using copyrighted material in an AI tool.
+AI and authorship
+: If you have used AI in your research or writing, you must acknowledge that use in your article. However, AI tools do not meet the criteria for authorship and cannot be listed as a co-author. Please read our
+authorship guidelines
+.
+Images:
+Taylor & Francis does not permit the use of generative AI in the creation and manipulation of images and figures. Please read the guidance on
+images and figures
+.
+Ready to submit your paper? Your ethics checklist
+Before you submit, make sure you’ve:
+Read the journal’s instructions for authors, and checked and followed any instructions regarding data sets, ethics approval, or statements.
+Named all authors on the paper, and the online submission form.

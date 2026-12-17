@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "ve3b0c44298fc",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt contains only navigation labels, including \u201cGuidelines for AI Tools,\u201d but no substantive AI policy or instructions to authors."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.1,
+ "usage": {
+  "input": 2325,
+  "cached_input": 2270,
+  "output": 253,
+  "reasoning": 0
+ }
+}

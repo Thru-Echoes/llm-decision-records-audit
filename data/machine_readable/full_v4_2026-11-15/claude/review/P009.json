@@ -1,0 +1,145 @@
+{
+  "settled": {
+    "paper_key": "P009",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 8, section 4.4 Experimental Results",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Then, we inputted text",
+        "evidence_note": "The paper says behavior timestamp text files were fed to its ChatGPT UI web system; no system prompt, instruction or template wording is given.",
+        "coverage": "description_only",
+        "coverage_reason": "Only describes giving text files to ChatGPT; no instructions or prompt template to the model are shown anywhere in the main text."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 11, Figure 4.12",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "App screenshot: the question was given as a short audio clip and appears transcribed in the 'question you entered' box as 異常是什麼時候 (roughly 'when is the abnormality'). Only inside the picture; the p. 11 packet text has just the caption.",
+        "coverage": "example_only",
+        "coverage_reason": "A single illustrative user query in a screenshot; it is not the instructions or system prompt the application sends to the model."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 7, Figure 4.5",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Fig. 4.5 holds a small phone screenshot of the same app screen as Fig. 4.12, with the same question box; barely legible at this size, matched by layout. Only inside the picture.",
+        "coverage": "example_only",
+        "coverage_reason": "The same single illustrative user question as Fig. 4.12, shown inside a system diagram; not the instructions or system prompt sent to the model."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 11, Figure 4.12",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Screenshot of one ChatGPT text answer in Chinese listing grinding-wall times 0:0:3, 0:0:5, 0:0:6, 0:0:13, cut off mid-sentence at the box edge. The console table beside it is the DeepLabCut behavior result, not model output.",
+        "coverage": "example_only",
+        "coverage_reason": "One sample answer to one question, shown to illustrate the interface and cut off at the box edge; the spoken answer appears only as an audio player and no other outputs are given."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 7, Figure 4.5",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "The phone screenshot in Fig. 4.5 shows the same answer box as Fig. 4.12 (four timestamped lines) at a size too small to read reliably; matched by layout. Only inside the picture.",
+        "coverage": "example_only",
+        "coverage_reason": "A smaller copy of the one illustrative answer in Fig. 4.12; no other outputs are given."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 7, section 4.3.4 ChatGPT UI Web",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "The system is integrated with Gradio, allowing seamless",
+        "evidence_note": "Describes the setup of the AI step: the app runs on Gradio and connects to Google Cloud and ChatGPT (Fig. 4.5 shows a ChatGPT API fed a behavior txt file). The model is named only as ChatGPT.",
+        "coverage": "description_only",
+        "coverage_reason": "No model version, temperature or other parameters are given; only the system setup is described in prose and a diagram."
+      }
+    ],
+    "links": [],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 4 (whole page rendered)",
+      "main p. 5 (whole page rendered)",
+      "main p. 6 (whole page rendered)",
+      "main p. 7 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)",
+      "main p. 10 (whole page rendered)",
+      "main p. 11 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "The 'links found' section is empty; the DOI and LinkedIn URLs in the references are not listed there. The console table in Fig. 4.12 is the behavior result fed to ChatGPT as its database, not a prompt or output. The spoken question and answer appear only as audio players in the screenshots. Gradio, Google Cloud and the ChatGPT API are named but no code is given. Fig. 4.7 lists the DeepLabCut environment, not ChatGPT settings.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "example_only",
+        "reason": "Only one example user question appears, in a screenshot (Fig. 4.12). The text says timestamp files were input to ChatGPT, but no system prompt or instructions are given.",
+        "form": "image"
+      },
+      {
+        "part": "output",
+        "coverage": "example_only",
+        "reason": "One sample ChatGPT answer is shown in a screenshot (Fig. 4.12); the other answers are not given. The 92.5% accuracy rests on the DeepLabCut pipeline, not on ChatGPT outputs.",
+        "form": "image"
+      },
+      {
+        "part": "code",
+        "coverage": "none",
+        "reason": "The paper mentions Gradio integration and the ChatGPT API in prose and a diagram but gives no code, notebook or link to one for the AI step.",
+        "form": "not_given"
+      },
+      {
+        "part": "settings",
+        "coverage": "description_only",
+        "reason": "The paper names ChatGPT and describes its setup (Gradio app linked to Google Cloud and the ChatGPT API, behavior text files as its database) but gives no model version, temperature or other parameters; Fig. 4.7 concerns DeepLabCut.",
+        "form": "not_given"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "prompt, main, main p. 11, Figure 4.12",
+      "reason": "The picture shows the question entered as an audio clip (0:02) with its transcribed text in the 'question you entered' box, not typed into the input box; evidence note corrected."
+    },
+    {
+      "action": "corrected",
+      "item": "output, main, main p. 11, Figure 4.12",
+      "reason": "The answer text is cut off at the box edge after 0:0:13, the spoken answer is only an audio player, and the console table is the DeepLabCut behavior result, not ChatGPT output; note and coverage reason corrected."
+    },
+    {
+      "action": "added",
+      "item": "prompt, main, main p. 7, Figure 4.5",
+      "reason": "The phone screenshot inside Fig. 4.5 (p. 7 picture) shows the same app screen and question box as Fig. 4.12; one item per place and form."
+    },
+    {
+      "action": "added",
+      "item": "output, main, main p. 7, Figure 4.5",
+      "reason": "The same Fig. 4.5 screenshot shows the answer box with the four timestamped lines seen in Fig. 4.12; one item per place and form."
+    },
+    {
+      "action": "added",
+      "item": "settings, main, main p. 7, section 4.3.4 ChatGPT UI Web",
+      "reason": "Text says 'The system is integrated with Gradio, allowing seamless' connection to Google Cloud and ChatGPT; the setup is described without version or parameters, so description_only."
+    },
+    {
+      "action": "corrected",
+      "item": "settings verdict",
+      "reason": "Coverage none means never mentioned, but the paper names ChatGPT and describes its API setup (p. 7, section 4.3.4 and Fig. 4.5); changed to description_only with form not_given."
+    }
+  ]
+}

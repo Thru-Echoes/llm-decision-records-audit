@@ -1,0 +1,63 @@
+{
+ "form": {
+  "version_id": "vf81b9401a3fb",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "According to the Committee on Publication Ethics (COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publication Ethics (COPE)"
+   ]
+  },
+  "notes": "Disclosure of which tool was used and how it was used does not require identifying specific outputs or manuscript parts. Author responsibility does not require describing human oversight or name a venue action. No AI-use records, limitations discussion, or venue checks are requested."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.6,
+ "usage": {
+  "input": 2663,
+  "cached_input": 2270,
+  "output": 534,
+  "reasoning": 161
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "paper_key": "B2-041",
+ "received_date": "2024-04-11",
+ "revised_date": "2024-06-04",
+ "accepted_date": "2024-06-11",
+ "published_date": "2024-06-18",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "In some cases, the AI found a better material and suggested it to the user (Figure 10 and Table 2)."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "In other cases, the AI model did not understand the architectural design well enough and suggested replacements with a lower carbon footprint but that were incorrect in terms of building technology (Figure 11 and Table 2)."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "Using ChatGPT\u2019s OpenAI API (Application Programming Interface), the SLAD.AI website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67]."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "Suggesting alternative building materials and design optimizations to reduce carbon footprints.",
+ "tools": [
+  {
+   "name": "ChatGPT LLM gpt-3.5-turbo-instruct",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "yes",
+   "quote": "Using ChatGPT\u2019s OpenAI API (Application Programming Interface), the SLAD.AI website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67]."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "Using ChatGPT\u2019s OpenAI API (Application Programming Interface), the SLAD.AI website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67]."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "The application uses the ChatGPT LLM gpt-3.5-turbo-instruct model [67]."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "Using ChatGPT\u2019s OpenAI API (Application Programming Interface), the SLAD.AI website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67]."
+ },
+ "date_of_use_given": {
+  "value": "full",
+  "quote": "OpenAI. OpenAI GPT-3 API [gpt-3.5-turbo-instruct]. 2023. Available online: https://platform.openai.com/ (accessed on 2 April 2024)."
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "The user can also request help from AI, where the description of the selected building components is sent to the AI agent via API, a similar solution as in case study 2. The application uses the ChatGPT LLM gpt-3.5-turbo-instruct model [67]. In the last step, a suggestion is shown to the user regarding the materials that could be changed to reduce the carbon footprint of the design."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "In the example, the AI suggests fx. using straw insulation instead of mineral wool material, resulting in lowering the carbon footprint of the component (mineral wool: 33.58 kgCO2eq/m3; straw insulation: 12.31 kgCO2eq/m3) [58]. In other cases, the AI model did not understand the architectural design well enough and suggested replacements with a lower carbon footprint but that were incorrect in terms of building technology (Figure 11 and Table 2)."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The user can also request help from AI, where the description of the selected building components is sent to the AI agent via API, a similar solution as in case study 2. The application uses the ChatGPT LLM gpt-3.5-turbo-instruct model [67]. In the last step, a suggestion is shown to the user regarding the materials that could be changed to reduce the carbon footprint of the design."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "4.2. Implementing AI into the Carbon Calculator Tool",
+  "quote": "Using ChatGPT\u2019s OpenAI API (Application Programming Interface), the SLAD.AI website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67]."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "OpenAI. OpenAI GPT-3 API [gpt-3.5-turbo-instruct]. 2023. Available online: https://platform.openai.com/ (accessed on 2 April 2024)."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 10.",
+  "quote": "An example AI response provided to a user. The AI suggests replacing materials, lowering the carbon footprint of the material combination (arch. stud. Aleksandra Kijek)."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.3. Results",
+  "quote": "Using the LLM model also helped users choose better solutions. In some cases, the AI found a better material and suggested it to the user (Figure 10 and Table 2)."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Case study 1 uses conventional machine learning and CNNs and is excluded from the generative-AI profile. ChatGPT outputs in case studies 2 and 3 are evaluated as material recommendations; figures reproduce application interfaces and responses, rather than AI-generated images. The reported access date is for the OpenAI API reference; workshop evaluation periods are also reported. The case study 3 GitHub repository is referenced, but its contents are not supplied. Other AI tools mentioned in the introduction are background examples, not reported tools used in the study."
+}

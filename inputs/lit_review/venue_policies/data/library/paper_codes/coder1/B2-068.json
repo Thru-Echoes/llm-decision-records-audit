@@ -1,0 +1,163 @@
+{
+ "form": {
+  "paper_key": "B2-068",
+  "received_date": "2025-10-08",
+  "revised_date": "2025-12-22",
+  "accepted_date": "2025-12-24",
+  "published_date": "2025-12-26",
+  "use_writing_editing": {
+   "value": "yes",
+   "quote": "During the preparation of this work the authors used GPT to improve the read- ability and language of the paper."
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Then, the constructed prompts were packaged with the literature content and submitted to the LLM in batches for question-and-answer-based information extraction."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The dashed right section of Figure 6 illustrates the LLM-driven information extraction workflow designed in this study."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "We then performed the first round of classification using LLMs to analyze titles and abstracts"
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4 Turbo",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "using GPT-4 Turbo as the study model, with GPT-4o employed to supplement results for specific indicators."
+   },
+   {
+    "name": "GPT-o1",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+   },
+   {
+    "name": "DeepSeek-R1",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+   },
+   {
+    "name": "GPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "During the preparation of this work the authors used GPT to improve the read- ability and language of the paper."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "All models had a temperature setting of 0, and the output format was JSON."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "You are an expert in the field of plastics LCA. Based on the text, identify and output the primary modeling plastic types used to construct the LCA model."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "We evaluated the impact of prompt iterations on extraction performance, covering 5 sub- categories\u2014resin type, additive type, data source, uncertainty analysis, and quantitative data\u2014using GPT-4 Turbo as the study model, with GPT-4o employed to supplement results for specific indicators."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Based on this, we used multiple evaluation metrics (Precision, Recall, and F1 score) to quantify the extraction performance, following the definitions and calculation methods presented in Section S2.2.4."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We evaluated the impact of prompt iterations on extraction performance, covering 5 sub- categories\u2014resin type, additive type, data source, uncertainty analysis, and quantitative data\u2014using GPT-4 Turbo as the study model, with GPT-4o employed to supplement results for specific indicators."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "METHODS",
+   "quote": "The dashed right section of Figure 6 illustrates the LLM-driven information extraction workflow designed in this study."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "yes",
+   "section_heading": "DECLARATION OF GENERATIVE AI AND AI-ASSISTED TECHNOLOGIES IN THE WRITING PROCESS",
+   "quote": "During the preparation of this work the authors used GPT to improve the read- ability and language of the paper."
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 6. Construction of the domain knowledge base and LLM-driven framework",
+   "quote": "The framework combines literature screening, prompt design, and JSON-based data structuring to build the PLCEI database."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Knowledge-integrated prompt engineering and LLM- driven information extraction",
+   "quote": "Figure 2H and Table S8 show the accuracy of the four LLMs: 0.89 for GPT-4 Turbo, 0.89 for GPT-4o, 0.92 for GPT-o1, and 0.91 for DeepSeek-R1."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Detailed extraction and post-processing prompts are included in the supplied supplement, but writing and initial literature-screening prompts are not. The linked GitHub repository's code is not supplied. Main methods identify GPT-4 Turbo as the prompt-iteration study model with GPT-4o supplementing specific indicators; the supplement instead identifies GPT\u20114o as the prompt-iteration study model. The writing declaration gives only the generic name GPT. Writing-output review and editing are explicitly reported in the declaration. The printed publication date is December 26, 2025, although the issue footer is dated March 17, 2026."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 3,
+ "seconds": 88.2,
+ "usage": {
+  "input": 122865,
+  "cached_input": 81933,
+  "output": 5985,
+  "reasoning": 609
+ }
+}

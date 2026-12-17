@@ -1,0 +1,235 @@
+{
+ "version_id": "v0f24e216d823",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+     "operative_phrase": "should be",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "if a Methods section is not available"
+    },
+    {
+     "quote": "The use of an LLM (or other AI-tool) for \"AI assisted copy editing\" purposes does not need to be declared.",
+     "operative_phrase": "does not need to be declared",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for \"AI assisted copy editing\" purposes",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+     "operative_phrase": "should be",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "if a Methods section is not available"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Large Language Models (LLMs), such as ChatGPT , do not currently satisfy our authorship criteria .",
+     "operative_phrase": "do not currently satisfy",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs.",
+     "operative_phrase": "cannot be effectively applied",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "In all cases, there must be human accountability for the final version of the text and agreement from the authors that the edits reflect their original work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for \"AI assisted copy editing\" purposes",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "In all cases"
+    },
+    {
+     "quote": "Please check Springer\u2019s policy on generative AI images and make sure your work adheres to the principles described therein.",
+     "operative_phrase": "Please check",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "generative AI images",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Please check Springer\u2019s policy on generative AI images and make sure your work adheres to the principles described therein.",
+     "operative_phrase": "Please check",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "generative AI images",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "In all cases, there must be human accountability for the final version of the text and agreement from the authors that the edits reflect their original work."
+  },
+  "exempts_language_editing": {
+   "value": "yes",
+   "quote": "The use of an LLM (or other AI-tool) for \"AI assisted copy editing\" purposes does not need to be declared."
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Please check Springer\u2019s policy on generative AI images and make sure your work adheres to the principles described therein."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The copy-editing exemption is recorded as a separate disclose_use clause; the general documentation sentence itself contains no excluded use. The definition limits that exemption to improvements to human-generated text and excludes generative editorial work and autonomous content creation. The text defines AI-assisted copy editing, not AI generally. The authorship-accountability explanation is retained under no_ai_author because it explains why LLMs cannot satisfy the stated authorship criteria. The human-accountability instruction is read in its immediate copy-editing context and does not require disclosure of verification. The image-policy referral occurs twice and is recorded twice; no substantive image restriction is supplied in this excerpt. The excerpt ends mid-sentence in an editing-services passage."
+}

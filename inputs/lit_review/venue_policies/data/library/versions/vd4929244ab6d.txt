@@ -1,0 +1,27 @@
+in the journal's Editorial Manager site. See
+How do I find and access my submission system?
+.
+Be sure that your manuscript is in compliance with the journal-specific submission requirements. These are found in the Guide for Authors on the journal's homepage. Consult the Guide for Authors from the journal homepage directly or use
+search journals alphabetically
+.
+Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: “
+During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+”
+If the Guide for Authors indicates the journal is double anonymized, prepare your files so that any identifying details (author names, affiliations etc.) are in a separate file as directed by the Guide for Authors. Additionally be sure your file names do not reveal any author name. See
+this FAQ
+for more information.
+The steps included in the Editorial Manager submission interface may vary depending on publication configuration and the type of article being submitted. The general process is the same. A progress bar across the top of the page enables Authors to see which step is active (blue arrow), as well as which other steps have been completed (green checkmark), not started (open circle), or require attention (red exclamation point). After selecting or changing the Article Type the steps may change. Links at the bottom of each page allow you to go the next or previous page, or you can switch pages by selecting the icon on the top progress bar.
+[...]
+(
+Opens in a new tab or window
+)
+(
+Opens in a new tab or window
+)
+Copyright © 2026 Elsevier, its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Terms and Conditions
+(
+Opens in a new tab or window
+)
+Privacy Policy
+(

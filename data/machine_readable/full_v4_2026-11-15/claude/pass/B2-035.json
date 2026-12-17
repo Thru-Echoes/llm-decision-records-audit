@@ -1,0 +1,297 @@
+{
+  "paper_key": "B2-035",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/Extractor_Constant.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are a geo-information scientist and programmer proficient in JavaScript with over 20 years of experience using GEE",
+      "evidence_note": "Full entity-recognition and relation-extraction prompt templates (role, task, requirement lists, reply examples) read by main_GPT3.5.py, main_GPT4o.py and main_LLAMA-70B.py.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Both stages' role, task, requirement list and reply example are given as source strings, and the three main scripts assemble them into the prompts sent to each LLM."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS files 01 LLM_Extraction_Comparation/main_{GPT3.5,GPT4o,LLAMA-70B}-{function,theme}.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Your task: Determine which item from the following list best matches the given input",
+      "evidence_note": "Prompts for the LLM-only baselines that map extracted theme and function descriptions to the ontology list (GCMD or function dictionary) by asking the LLM to pick the best match.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Six scripts hold the full mapping prompts for all three LLMs and both dimensions, with the corpus loaded from files; the Llama variant's wording differs slightly from the GPT variants."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLAMA_Ablation/Extractor_Constant_LLAMA_RE.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Entity and Relation are not separated",
+      "evidence_note": "Single combined prompt for the ablation without the chain-of-thought split into entity then relation steps, used by main_LLAMA-70B_RE.py.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Role, task, merged requirement list and reply example for this ablation condition are given in full, and the main script that uses them is shown."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLAMA_Ablation/Extractor_Constant_LLAMA_Schema_NoE.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Entity-Schema are not include",
+      "evidence_note": "Prompt constants for the ablation without entity-schema constraints (shortened entity task, no entity requirement list); relation prompts kept.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Full entity and relation prompt constants for this ablation condition are given, and main_LLAMA-70B_Schema_NoE.py that assembles them is shown."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLAMA_Ablation/Extractor_Constant_LLAMA_Schema_NoR.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Relation-Schema are not include",
+      "evidence_note": "Prompt constants for the ablation without relation-schema constraints (full entity prompt; relation prompt without requirement list).",
+      "coverage": "likely_complete",
+      "coverage_reason": "The file holds both stage prompts for this condition; its main script (main_LLAMA-70B_Schema_NoR.py) is listed but its text was cut from the packet."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 817, Figure 4 (a) and (b)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Figure 4 shows the entity-recognition prompt structure (role, task, reply example, constraints) and 13 'exemplary' requirement lines, only as a picture; the packet text has just the caption.",
+      "coverage": "partial",
+      "coverage_reason": "Labelled 'Example guidance'; a condensed paraphrase of the requirement list, with a shorter role and task than the repository's Extractor_Constant.py."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 818, Figure 5 (a) and (b)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Figure 5 shows the relation-extraction prompt structure and 10 'exemplary' requirement lines, only as a picture; the packet text has just the caption.",
+      "coverage": "partial",
+      "coverage_reason": "Labelled 'Example guidance'; condensed relative to the repository's relation prompt, which has more requirement lines."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 816, section 3.2.2",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "entity recognition process is illustrated in Figure 4(a).",
+      "evidence_note": "Sections 3.2.2 and 3.2.3 describe in prose how the prompts are built and what they instruct, without giving prompt wording.",
+      "coverage": "description_only",
+      "coverage_reason": "The running text describes the prompt design and constraints but quotes no prompt wording; wording appears only in Figures 4 and 5 and the repository."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS folder Data (GPT3.5, GPT4o, LLAMA70B, LLAMA70B_RE, LLAMA70B_Schema_NoE, LLAMA70B_Schema_NoR), e.g. file Data/GPT3.5/function_sample.csv",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Geo-CLASS/Data/GPT3.5/function_sample.csv (text, 181827 bytes)",
+      "evidence_note": "Per-model and per-ablation CSV tables of theme, function, datasource and relation outputs, with SLM-standardised variants (_baai, _sentence-t5-large). Contents were not shown in the packet.",
+      "coverage": "likely_complete",
+      "coverage_reason": "CSV sets exist for every LLM and ablation condition reported in Figures 8-10; judged from file names and sizes only, since the packet cut the repository text before these files."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 830, section 5.4 Case study (Figures 11 and 12)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "The resulting graph contained 546,122 entities and 2,581,297 relations",
+      "evidence_note": "Outputs of Geo-CLASS on more than 180,000 scripts are described only through a Neo4j graph count and two figures; the extracted records are not given.",
+      "coverage": "description_only",
+      "coverage_reason": "Only totals and drawn subgraphs (a figure of a drawn graph, not the records) are reported; the case-study outputs themselves are not in the main text, and no repository file for them was seen."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/main_GPT3.5.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def get_completion(prompt, model=\"gpt-3.5-turbo\", temperature=0.2, messages=None):",
+      "evidence_note": "Runnable script that cleans each GEE script, then calls the OpenAI chat API for entity recognition then relation extraction and writes the output files.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole script for the GPT-3.5 extraction step, reading the prompt constants and writing results; API key comes from a .env file."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/main_GPT4o.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def get_completion(prompt, model=\"gpt-4o\", temperature=0.2, messages=None):",
+      "evidence_note": "Runnable script for the GPT-4o two-step extraction, also recording token usage.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole script for the GPT-4o extraction step."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/main_LLAMA-70B.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "resp = chat_comp.do(model=\"Meta-Llama-3-70B\", messages=[{",
+      "evidence_note": "Script calling Meta-Llama-3-70B through the Qianfan API for entity then relation extraction, skipping prompts over 20,000 characters.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole script for the Llama-3 extraction step; the credentials are placeholders."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/Script_preprocessing.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Script preprocessing: Delete the comment code in the script",
+      "evidence_note": "Comment-stripping preprocessing applied to each script before it is put into the LLM prompt (an identical copy sits in 01 LLAMA_Ablation).",
+      "coverage": "likely_complete",
+      "coverage_reason": "Complete preprocessing module imported by all extraction scripts."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS files 01 LLM_Extraction_Comparation/main_*-function.py and main_*-theme.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Use the large model GPT3.5 to run subsequent tasks (i.e., map with the corpus content)",
+      "evidence_note": "Six scripts that run the LLM-only ontology-mapping baselines in batches of five rows over the sample CSV files and write results back to the CSVs.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Scripts for all three LLMs and both dimensions are given in full; the Llama scripts use undefined credential placeholders."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS files 01 LLAMA_Ablation/main_LLAMA-70B_RE.py, main_LLAMA-70B_Schema_NoE.py and main_LLAMA-70B_Schema_NoR.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "# Calling Meta-Llama-3-70B using the Qianfan model, ablation experiment: entities and relationships are not processed step by step",
+      "evidence_note": "Scripts for the three Llama-3 ablation conditions; the first two were shown in the packet, the NoR script is listed but its text was cut.",
+      "coverage": "likely_complete",
+      "coverage_reason": "One script per ablation condition exists; two read in full, the third inferred from the listing and parallel structure."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS folder 03 SLM_Standerlization (embedder_corpus.py, func_theme_update.py, relation_update.py)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Geo-CLASS/03 SLM_Standerlization/embedder_corpus.py (text, 4937 bytes)",
+      "evidence_note": "Scripts for the SLM embedding and ontology-mapping step (bge-m3, sentence-t5-large); listed as text files, but their contents were not shown in the packet.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Embedding and update scripts are present along with saved .pth files; judged from the listing alone because the packet cut the text."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 823, section 4.2.1",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "the temperature for all LLMs was set to 0.2",
+      "evidence_note": "Temperature 0.2 for all LLMs; model names (Meta-Llama-3-70B, GPT-3.5-turbo, GPT-4o), context windows and API access are stated.",
+      "coverage": "partial",
+      "coverage_reason": "Temperature, model names and context windows are given; no dated model snapshot, max-token or other sampling settings are stated."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 823, section 4.2.2",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "bge-m3 and sentence-t5-large were chosen",
+      "evidence_note": "Names the two embedding models used for ontology mapping; the 0.8 similarity threshold for correctness is given on p. 824.",
+      "coverage": "partial",
+      "coverage_reason": "Model names only, with no exact checkpoint identifier, version or embedding settings."
+    },
+    {
+      "part": "settings",
+      "source": "repository",
+      "where": "repository github:ZPGuiGroupWhu/Geo-CLASS file 01 LLM_Extraction/main_GPT4o.py (also main_GPT3.5.py, main_LLAMA-70B.py)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def get_completion(prompt, model=\"gpt-4o\", temperature=0.2, messages=None):",
+      "evidence_note": "Model identifiers and temperature=0.2 as set in the code; the Llama script uses Meta-Llama-3-70B via Qianfan with temperature=0.2; .env files with API configuration are listed but not shown.",
+      "coverage": "partial",
+      "coverage_reason": "Model id strings and temperature appear in code; no dated snapshots or other parameters, and the .env configuration files were not shown."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:ZPGuiGroupWhu/Geo-CLASS",
+      "own_material": true,
+      "reason": "The data and codes availability statement says the data and codes supporting the findings are at this repository, authored by the paper's group."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 2 (whole page rendered)",
+    "main p. 3 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 5 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 9 (whole page rendered)",
+    "main p. 10 (whole page rendered)",
+    "main p. 11 (whole page rendered)",
+    "main p. 12 (whole page rendered)",
+    "main p. 13 (whole page rendered)",
+    "main p. 14 (whole page rendered)",
+    "main p. 15 (whole page rendered)",
+    "main p. 16 (whole page rendered)",
+    "main p. 17 (whole page rendered)",
+    "main p. 18 (whole page rendered)",
+    "main p. 19 (whole page rendered)",
+    "main p. 20 (whole page rendered)",
+    "main p. 21 (whole page rendered)",
+    "main p. 22 (whole page rendered)",
+    "main p. 23 (whole page rendered)",
+    "main p. 24 (whole page rendered)",
+    "main p. 25 (whole page rendered)",
+    "main p. 26 (whole page rendered)",
+    "main p. 27 (whole page rendered)",
+    "main p. 28 (whole page rendered)",
+    "main p. 29 (whole page rendered)",
+    "main p. 30 (whole page rendered)",
+    "main p. 31 (whole page rendered)",
+    "main p. 32 (whole page rendered)",
+    "main p. 33 (whole page rendered)",
+    "main p. 34 (whole page rendered)",
+    "main p. 35 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository text was cut at 80000 characters, so contents of the Data CSVs, 03 SLM_Standerlization scripts, 04 Estimation code, main_LLAMA-70B_Schema_NoR.py and .env files were not shown; 5031 files not listed. Model weights (.pth) are not code. Case-study outputs (180,000+ scripts) are not seen in the repository listing.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "likely_complete",
+      "reason": "Full entity and relation prompt templates, ablation variants and baseline mapping prompts are in the repository as text; Figures 4 and 5 give only condensed image versions. Per-model prompts are said to be identical.",
+      "form": "text"
+    },
+    {
+      "part": "output",
+      "coverage": "partial",
+      "reason": "Per-model and ablation output CSVs for the 237 evaluated scripts are in the repository (listed, contents not shown); outputs of the 180,000-script case study are only described by counts and figures.",
+      "form": "text"
+    },
+    {
+      "part": "code",
+      "coverage": "likely_complete",
+      "reason": "Extraction scripts for all three LLMs, preprocessing, baseline and ablation scripts are in the repository as text; SLM mapping and evaluation scripts are listed but their contents were cut from the packet.",
+      "form": "text"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Temperature 0.2, model names and context windows are in text and code; no dated model snapshots, max tokens or other parameters, no SLM checkpoint identifiers, and .env files were not shown.",
+      "form": "text"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "form": {
+  "version_id": "v3cd88e7fd005",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Disclosure in the relevant caption identifies the particular image or figure affected. General documentation of LLM use does not require records or a description of human involvement. Authors must understand risks and check content, but are not asked to report limitations or what they retained or changed. Case-by-case image review concerns publication permissibility, not detecting AI use. The image prohibition names no consequence for noncompliance. Copyright law is mentioned generically, without naming a particular law; the other cited policies are the publisher's own."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 14.0,
+ "usage": {
+  "input": 3532,
+  "cached_input": 2270,
+  "output": 715,
+  "reasoning": 318
+ }
+}

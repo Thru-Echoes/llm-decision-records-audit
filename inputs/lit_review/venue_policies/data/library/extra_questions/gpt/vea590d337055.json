@@ -1,0 +1,109 @@
+{
+ "form": {
+  "version_id": "vea590d337055",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ],
+   "records_what": [
+    "other"
+   ],
+   "records_how": [
+    "kept by authors"
+   ]
+  },
+  "limitations": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal\u2019s editor or other party responsible for the publication\u2019s editorial policy.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "For reference, please also see the STM general guidance for all stakeholders in scholarly publishing regarding the role of generative AI technologies.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Therefore\u2014in accordance with COPE\u2019s position statement on Authorship and AI tools \u2014these tools cannot fulfil the role of, nor be listed as, an author of an article.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "STM general guidance",
+    "COPE\u2019s position statement on Authorship and AI tools"
+   ]
+  },
+  "notes": "Detailed disclosure of use does not explicitly require identifying particular outputs or manuscript sections. Describing review and verification does not require reporting which outputs were retained or edited. Records are documentation of tools, purpose, impact and human review; prompts, outputs and logs are not expressly required. Limitations is yes because authors must document whether AI affected key arguments or conclusions. The possible request for missing disclosure is not an explicit verification check or request for supporting evidence. The named consequence is editorial determination of permissibility, not an explicit sanction."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 17.2,
+ "usage": {
+  "input": 4267,
+  "cached_input": 2270,
+  "output": 1152,
+  "reasoning": 425
+ }
+}

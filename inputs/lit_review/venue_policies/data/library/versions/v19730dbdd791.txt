@@ -1,0 +1,14 @@
+The ICMJE lists four conditions for authorship credit. Authors must meet all four conditions in order to be listed.
+Substantial contributions to conception and design, acquisition of data, or analysis and interpretation of data, and
+Drafting the article or revising it critically for important intellectual content, and
+Final approval of the version to be published, and
+Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+APC funding alone does not suffice to meet the authorship criteria.
+PLOS does not allow artificial intelligence (AI) tools and technologies to be listed as authors. If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected. See our
+Artificial Intelligence Tools and Technologies policy
+for more information about our requirements.
+Group Authorship
+The ICMJE recommends that group authorship adhere to the following guidelines:
+When a large, multicenter group has conducted the work, the group should identify the individuals who accept direct responsibility for the manuscript. These individuals should fully meet the criteria for authorship/contributorship defined above, and editors will ask these individuals to complete journal-specific author and conflict-of-interest disclosure forms. Acquisition of funding, collection of data, or general supervision of the research group alone does not constitute authorship.
+When submitting a manuscript authored by a group, the corresponding author should clearly indicate the preferred citation in the manuscript title page and identify all individual authors as well as the group name. Journals generally list other members of the group in the Acknowledgments.
+Please be aware that as of October 2016, the National Library of Medicine’s (NLM) policy has changed and PubMed will only index individuals and the names of consortia or group authors listed in the author byline itself. Individual consortium/group author members listed in the author byline must qualify for authorship according to our criteria.

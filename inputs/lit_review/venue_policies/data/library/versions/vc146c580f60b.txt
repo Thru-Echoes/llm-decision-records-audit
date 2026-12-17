@@ -1,0 +1,50 @@
+6
+authorship
+plagiarism
+data fabrication, falsification and sharing
+competing interest
+predatory journals and papermills
+AI: tools and technologies for content generation
+think. check. submit
+common ethical issues: faqs
+15
+how to reduce authorship-related problems?
+is it possible to submit a manuscript to two or more journals
+simultaneously?
+[...]
+organisations that sell papers and authorship spots, and predatory
+agents which dupe authors into believing they are submitting articles
+on their behalf to reputable journals.
+A spectrum of predatory behaviours for journals
+12
+publishing your research
+AI: tools and technologies for content generation
+The use of artificial intelligence (AI) tools in research and writing is an
+evolving practice. AI-based tools and technologies include but are not
+limited to large language models (LLMs), generative AI, and chatbots
+(for example, ChatGPT). Below we restate our guidance on author
+accountability and responsibilities as it relates to the use of AI tools in
+content creation. This policy will be iterated as appropriate.
+Taylor & Francis recognizes the increased use of AI tools in academic
+research. As the world’s leading publisher of human-centered science,
+we consider that such tools, where used appropriately and responsibly,
+have the potential to augment research outputs and thus foster progress
+through knowledge.
+Authors are accountable for the originality, validity and integrity of
+the content of their submissions. In choosing to use AI tools, authors
+are expected to do so responsibly and in accordance with our editorial
+policies on authorship and principles of publishing ethics.
+Authorship requires taking accountability for content, consenting to
+publication via an author publishing agreement, giving contractual
+assurances about the integrity of the work, among other principles.
+These are uniquely human responsibilities that cannot be undertaken
+by AI tools.
+Therefore, AI tools must not be listed as an author. Authors must,
+however, acknowledge all sources and contributors included in their
+work. Where AI tools are used, such use must be acknowledged and
+documented appropriately.
+13
+Publishing Ethics
+What is Think. Check. Submit?
+Think. Check. Submit. is an international and cross-sector initiative
+to educate researchers, promote integrity, and build trust in credible

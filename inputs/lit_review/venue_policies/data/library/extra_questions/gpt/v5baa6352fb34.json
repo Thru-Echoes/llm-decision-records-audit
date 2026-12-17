@@ -1,0 +1,70 @@
+{
+ "form": {
+  "version_id": "v5baa6352fb34",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "parts or sections only",
+   "quotes": [
+    {
+     "quote": "The AI system used shall be identified, and specific sections of the article that use AI-generated content shall be identified and accompanied by a brief explanation regarding the level at which the AI system was used to generate the content.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images",
+      "code"
+     ]
+    },
+    {
+     "quote": "The use of AI systems for editing and grammar enhancement is common practice and, as such, is generally outside the intent of the above policy. In this case, disclosure as noted above is recommended.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The policy asks for specific sections, not particular outputs or decisions. Explaining the level at which AI generated content does not explicitly require describing human involvement or reporting how outputs were edited or incorporated. The webinar speaker's institutional affiliation is not identified as an outside basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.0,
+ "usage": {
+  "input": 2917,
+  "cached_input": 2270,
+  "output": 545,
+  "reasoning": 117
+ }
+}

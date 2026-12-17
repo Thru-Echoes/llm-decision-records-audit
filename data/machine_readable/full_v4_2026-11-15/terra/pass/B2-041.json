@@ -1,0 +1,184 @@
+{
+ "paper_key": "B2-041",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12, Figure 10",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot shows the prompt sent by the application, including instructions to analyze material choices and a wall description.",
+   "coverage": "partial",
+   "coverage_reason": "One instantiated prompt is shown, not all prompts or the underlying template."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12, Figure 11",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot shows a different prompt asking for lower-carbon choices, followed by building-layer data.",
+   "coverage": "partial",
+   "coverage_reason": "This is one instantiated prompt from the evaluated application, not the full set of prompts or template."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Figure 10",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot displays an AI response recommending alternative plaster, insulation, slate and concrete blocks.",
+   "coverage": "example_only",
+   "coverage_reason": "It is one example response from the workshop evaluation."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Figure 11",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot displays an AI response incorrectly recommending plasterboard instead of XPS.",
+   "coverage": "example_only",
+   "coverage_reason": "It illustrates one incorrect response rather than the complete set of workshop outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Mineral Wool\nStraw insulation",
+   "evidence_note": "The table extracts individual correct and incorrect material suggestions from the example responses.",
+   "coverage": "partial",
+   "coverage_reason": "The table provides selected suggestions, not complete responses or all workshop outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 14, Figure 13",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The application screenshot shows a generated response discussing alternatives to plaster, EPS grey and porous brick.",
+   "coverage": "example_only",
+   "coverage_reason": "A single response illustrates the case study 3 application; other responses are not provided."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 11, Section 4.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The application sends the building description to the ChatGPT server and waits for a response.",
+   "evidence_note": "The paper describes the case study 2 API workflow, but this prose is not runnable code.",
+   "coverage": "description_only",
+   "coverage_reason": "No implementation of this application's LLM call is shown."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 13, Section 5.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The application was developed in an open-source way—all the code is available for",
+   "evidence_note": "The paper points to the case study 3 repository. The supplied repository text is cut before the listed AskAI.tsx file, so its LLM implementation cannot be inspected in the packet.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper describes and links the application code but the supplied snapshot does not show the LLM-step source."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 11, Section 4.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "website was connected to the ChatGPT LLM gpt-3.5-turbo-instruct [67].",
+   "evidence_note": "Names the model and OpenAI API for case study 2.",
+   "coverage": "partial",
+   "coverage_reason": "The model is identified, but generation parameters such as temperature and token limits are not reported."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 14, Section 5.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "LLM gpt-3.5-turbo-instruct model [67].",
+   "evidence_note": "Names the model used through an API in case study 3.",
+   "coverage": "partial",
+   "coverage_reason": "The model is identified, but the remaining generation settings are not given."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:Curiosit/3d-ifc-co2",
+   "own_material": true,
+   "reason": "The data availability statement identifies it as the authors' open-source code for case study 3."
+  },
+  {
+   "link": "github:Curiosit/PhD-PredictingCarbonFootprintOfBuildings",
+   "own_material": true,
+   "reason": "The data availability statement identifies it as the authors' open-source code for case study 1, the non-LLM carbon predictor."
+  },
+  {
+   "link": "github:ThatOpen/engine_components",
+   "own_material": false,
+   "reason": "Open BIM Components is a third-party library used to parse IFC files."
+  },
+  {
+   "link": "github:facebook/react",
+   "own_material": false,
+   "reason": "React is the third-party framework used to program the application."
+  },
+  {
+   "link": "github:mrdoob/three.js",
+   "own_material": false,
+   "reason": "Three.js is a third-party library underlying the IFC components."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The case study 3 repository snapshot was cut at 80,000 characters; the listed TSX files, including AskAI.tsx, are not shown. This does not establish that the repository itself is offline. The case study 1 repository and its CNN concern a non-generative predictor and are outside the LLM record.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Two instantiated prompts are visible in case study 2 screenshots; complete templates and prompts used by both applications are not established.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Three example responses are pictured and selected suggestions are transcribed in Table 2; the full workshop and application outputs are not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "The LLM API workflow and open-source application are described, but the supplied repository snapshot does not expose the LLM-step implementation; case study 2 code is not supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Both applications name gpt-3.5-turbo-instruct and an API setup, but generation parameters are not reported.",
+   "form": "text"
+  }
+ ]
+}

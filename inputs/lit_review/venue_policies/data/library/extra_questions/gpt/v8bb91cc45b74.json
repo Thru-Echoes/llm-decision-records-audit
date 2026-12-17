@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v8bb91cc45b74",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "AI is mentioned as a research topic within submission tracks, not as an author-use policy. Encouragement of critical perspectives on machine-learning solutions does not ask authors to discuss limitations of their own AI use. The AER:Insights guidelines concern paper format, not AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.2,
+ "usage": {
+  "input": 3493,
+  "cached_input": 2270,
+  "output": 356,
+  "reasoning": 72
+ }
+}

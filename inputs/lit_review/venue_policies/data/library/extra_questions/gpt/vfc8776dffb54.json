@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vfc8776dffb54",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must disclose how the AI tool was used and its product details, but are not asked to identify particular outputs or sections, describe human roles or output handling, or provide AI-use records. The discussion of AI risks does not require authors to report limitations. Disciplinary action concerns universities and plagiarism, not a named venue response to AI misuse. Advice to educators about spotting AI-generated student work is not a statement that the venue checks submissions. The linked MDPI policies are internal, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.1,
+ "usage": {
+  "input": 4675,
+  "cached_input": 2270,
+  "output": 377,
+  "reasoning": 47
+ }
+}

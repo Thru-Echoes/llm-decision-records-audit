@@ -1,0 +1,273 @@
+{
+ "papers": 92,
+ "by_pipeline_papers": {
+  "claude": 47,
+  "openai": 45
+ },
+ "coverage": {
+  "prompt": {
+   "none": 3,
+   "description_only": 17,
+   "example_only": 11,
+   "partial": 52,
+   "likely_complete": 9
+  },
+  "output": {
+   "none": 0,
+   "description_only": 24,
+   "example_only": 13,
+   "partial": 50,
+   "likely_complete": 5
+  },
+  "code": {
+   "none": 45,
+   "description_only": 19,
+   "example_only": 0,
+   "partial": 21,
+   "likely_complete": 7
+  },
+  "settings": {
+   "none": 1,
+   "description_only": 7,
+   "example_only": 0,
+   "partial": 82,
+   "likely_complete": 2
+  }
+ },
+ "given_liberal": {
+  "prompt": 72,
+  "output": 68,
+  "code": 28,
+  "settings": 84
+ },
+ "form_given_liberal": {
+  "prompt": {
+   "text": 54,
+   "image": 17,
+   "text_not_extractable": 1,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "output": {
+   "text": 46,
+   "image": 20,
+   "text_not_extractable": 2,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "code": {
+   "text": 26,
+   "image": 1,
+   "text_not_extractable": 1,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "settings": {
+   "text": 82,
+   "image": 2,
+   "text_not_extractable": 0,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  }
+ },
+ "unreadable_liberal": {
+  "prompt": 18,
+  "output": 22,
+  "code": 2,
+  "settings": 2
+ },
+ "any_part_unreadable_liberal": 30,
+ "any_part_given_liberal": 90,
+ "by_pipeline_given_liberal": {
+  "claude": {
+   "prompt": 38,
+   "output": 38,
+   "code": 18,
+   "settings": 39
+  },
+  "openai": {
+   "prompt": 34,
+   "output": 30,
+   "code": 10,
+   "settings": 45
+  }
+ },
+ "given_conservative": {
+  "prompt": 9,
+  "output": 5,
+  "code": 7,
+  "settings": 2
+ },
+ "form_given_conservative": {
+  "prompt": {
+   "text": 7,
+   "image": 2,
+   "text_not_extractable": 0,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "output": {
+   "text": 3,
+   "image": 0,
+   "text_not_extractable": 2,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "code": {
+   "text": 7,
+   "image": 0,
+   "text_not_extractable": 0,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  },
+  "settings": {
+   "text": 2,
+   "image": 0,
+   "text_not_extractable": 0,
+   "video_or_app": 0,
+   "not_retrievable": 0,
+   "not_given": 0
+  }
+ },
+ "unreadable_conservative": {
+  "prompt": 2,
+  "output": 2,
+  "code": 0,
+  "settings": 0
+ },
+ "any_part_unreadable_conservative": 4,
+ "any_part_given_conservative": 15,
+ "by_pipeline_given_conservative": {
+  "claude": {
+   "prompt": 7,
+   "output": 4,
+   "code": 6,
+   "settings": 2
+  },
+  "openai": {
+   "prompt": 2,
+   "output": 1,
+   "code": 1,
+   "settings": 0
+  }
+ },
+ "by_pipeline_fisher_liberal": {
+  "prompt": 0.6172872804949602,
+  "output": 0.15602572244920937,
+  "code": 0.11527847179295807,
+  "settings": 0.0056940872184274936
+ },
+ "narrow": 62,
+ "broad": 64,
+ "repo_text_cut": {
+  "papers": 30,
+  "papers_own_repo_cut": [
+   "B2-001",
+   "B2-006",
+   "B2-027",
+   "B2-029",
+   "B2-033",
+   "B2-035",
+   "B2-041",
+   "B2-042",
+   "B2-043",
+   "B2-044",
+   "B2-054",
+   "B2-060",
+   "B2-068",
+   "P004",
+   "P007",
+   "P013",
+   "P024",
+   "P026",
+   "P036",
+   "P041",
+   "PW02",
+   "PW06"
+  ],
+  "papers_only_cited_cut": [
+   "B2-005",
+   "B2-011",
+   "P001",
+   "P018",
+   "P020",
+   "P029",
+   "P035",
+   "PW08"
+  ]
+ },
+ "checks": {
+  "claude": {
+   "readings": 47,
+   "quotes_not_verbatim": 0,
+   "papers_with_quotes_not_verbatim": 0,
+   "papers_packet_not_read_all": 1,
+   "pictures_not_listed": 0
+  },
+  "openai": {
+   "readings": 45,
+   "quotes_not_verbatim": 2,
+   "papers_with_quotes_not_verbatim": 2,
+   "papers_packet_not_read_all": 0,
+   "pictures_not_listed": 564
+  }
+ },
+ "cross_check": {
+  "B2-058": {
+   "status_agree": 3,
+   "form_agree": 4,
+   "claude": {
+    "prompt": "partial/text",
+    "output": "partial/text",
+    "code": "none/not_given",
+    "settings": "partial/text"
+   },
+   "openai": {
+    "prompt": "partial/text",
+    "output": "partial/text",
+    "code": "description_only/not_given",
+    "settings": "partial/text"
+   }
+  },
+  "B2-061": {
+   "status_agree": 4,
+   "form_agree": 4,
+   "claude": {
+    "prompt": "partial/text",
+    "output": "description_only/not_given",
+    "code": "none/not_given",
+    "settings": "partial/text"
+   },
+   "openai": {
+    "prompt": "partial/text",
+    "output": "description_only/not_given",
+    "code": "none/not_given",
+    "settings": "partial/text"
+   }
+  },
+  "PW13": {
+   "status_agree": 4,
+   "form_agree": 4,
+   "claude": {
+    "prompt": "partial/image",
+    "output": "description_only/not_given",
+    "code": "partial/image",
+    "settings": "partial/image"
+   },
+   "openai": {
+    "prompt": "partial/image",
+    "output": "description_only/not_given",
+    "code": "partial/image",
+    "settings": "partial/image"
+   }
+  }
+ },
+ "missing": []
+}

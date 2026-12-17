@@ -1,0 +1,197 @@
+{
+ "form": {
+  "version_id": "vd4647632fd44",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Am I required to acknowledge use of Writefull in my manuscript?\nNo.",
+      "operative_phrase": "No.",
+      "phrase_form": "other",
+      "scope_quote": "clarifying meaning, improving grammar, and strengthening phrasing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors submitting manuscripts to a subset of journals will have the opportunity to get free copy-editing suggestions from a scientifically-trained language model prior to submission.",
+      "operative_phrase": "will have the opportunity",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "copy-editing suggestions",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "Authors submitting manuscripts to a subset of journals"
+     },
+     {
+      "quote": "Starting in March 2024, authors submitting their manuscript to a subset of ACS journals will have the option to receive free automated copy-editing suggestions from Writefull\u2019s scientifically trained language model system, which has been thoroughly vetted and refined by our journal production team.",
+      "operative_phrase": "will have the option",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "free automated copy-editing suggestions",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "Starting in March 2024, authors submitting their manuscript to a subset of ACS journals"
+     },
+     {
+      "quote": "Registration with Writefull is not required and the full terms and privacy notice are available at the link provided during submission.",
+      "operative_phrase": "is not required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "free automated copy-editing suggestions",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Can I use this service if I want to submit my manuscript to a different journal?\nNot yet.",
+      "operative_phrase": "Not yet.",
+      "phrase_form": "other",
+      "scope_quote": "free automated copy-editing suggestions",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if I want to submit my manuscript to a different journal"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Am I required to acknowledge use of Writefull in my manuscript?\nNo. ACS Publications\u2019 policies regarding AI tools focus on situations in which text or imagery is being created, which is not the case with Writefull\u2019s model."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "For more information, navigate to the authorship section of the\nauthor guidelines\nat your preferred ACS journal."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a news article and service FAQ about a limited pilot, not a general AI policy page. The acknowledgment exemption is specific to Writefull\u2019s non-content-generating language-editing service; it is not a blanket exemption for all AI language editing. The question and its short answer are quoted together to preserve the exemption. General manuscript wording in that question does not specify a disclosure location. Optional access, registration, and eligibility restrictions are coded as other instructions. Descriptions of pricing, system operation, storage, encryption, and inability to recall an upload are treated as service information rather than author conduct requirements. The explanation of Writefull\u2019s capabilities does not provide a general definition of AI or generative AI. The statement that ACS policies focus on creating text or imagery does not itself state a disclosure requirement or an image prohibition."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 48.0,
+ "usage": {
+  "input": 4019,
+  "cached_input": 3175,
+  "output": 2323,
+  "reasoning": 824
+ }
+}

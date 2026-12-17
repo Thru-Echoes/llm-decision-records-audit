@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vbfd50c1dd230",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use, but the text does not require identifying particular outputs or affected sections, reporting human contributions, or supplying records. The sections named are disclosure locations, not sections authors must identify as AI-assisted. The authorship prohibition names no consequence for violating it. Springer Nature is developing detection technologies, but the excerpt does not say the venue will or may use them to check submissions. Discussion of AI limitations does not ask authors to report limitations of their own use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.6,
+ "usage": {
+  "input": 3766,
+  "cached_input": 2270,
+  "output": 444,
+  "reasoning": 120
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-052",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The preprocessed text is taken as input, and the large language model is prompted to recognize and extract the \"entity-relationship-entity\" triads contained within the text."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "When the user intent is recognized as having a clear entity association, the large language model automatically generates the natural language question into a Cypher query statement."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "In this study, cutting-edge AI capabilities are integrated into this system by invoking a mature large language model through API. DeepSeek-chat model is chosen to provide key technical support for the core functions of this study with its powerful Chinese language comprehension and ability to follow instructions[6]."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "DeepSeek-chat",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "DeepSeek-chat model is chosen to provide key technical support for the core functions of this study with its powerful Chinese language comprehension and ability to follow instructions[6]."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "DeepSeek-chat model is chosen to provide key technical support for the core functions of this study with its powerful Chinese language comprehension and ability to follow instructions[6]."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The large language model returns the intent labels of user questions through human-designed sophisticated cue words. When the user intent is recognized as having a clear entity association, the large language model automatically generates the natural language question into a Cypher query statement."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "Before executing the query against the Neo4j database, the system uses a carefully designed prompt to ask the large language model to review the semantic validity of the generated Cypher statement. This validation step checks whether the Cypher query logically and accurately fulfills the user's original intent."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The preprocessed text is taken as input, and the large language model is prompted to recognize and extract the \"entity-relationship-entity\" triads contained within the text."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "III. THE DESIGN OF OVERALL SYSTEM",
+   "quote": "When a user query is identified as a graph_query intent, the system first invokes large language model to generate an initial Cypher query."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "On the one hand, for questions with clear entity relationship query intent, the system utilizes a large language model (DeepSeek) to automatically convert natural language into Cypher query statements, and performs precise structured queries in the pre-constructed ecological knowledge graph of the Sanjiangyuan to reveal the deep associations among entities."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The publication year is printed in the conference identification and copyright; no more precise publication date is given. DeepSeek-chat is named without a release or snapshot. Reported LLM uses include knowledge extraction, intent classification, Cypher generation, and Cypher self-validation. Actual prompts and LLM-specific settings are not disclosed. Verification is partial: Cypher self-validation and system-level answer evaluation are described, but checking extracted triples is not. Bi-Encoder, Sentence-Transformer, and bge-reranker-base are retrieval or embedding models, not additional generative AI tools for this profile."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.4,
+ "usage": {
+  "input": 9805,
+  "cached_input": 9802,
+  "output": 1478,
+  "reasoning": 231
+ }
+}

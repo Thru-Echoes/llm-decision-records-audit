@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vee8c9c7d7ad5",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "AIRA is the venue's AI review assistant, not author AI use. Its checks concern image recycling, modification and manipulation, not detection of AI use or AI-generated content. Requests for original images and data, investigation, rejection and possible institutional referral are linked to undeclared image modifications, not to author AI use or AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.5,
+ "usage": {
+  "input": 2764,
+  "cached_input": 2270,
+  "output": 352,
+  "reasoning": 54
+ }
+}

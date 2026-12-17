@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P047",
+  "received_date": "2025-07-31",
+  "revised_date": "2026-01-05",
+  "accepted_date": "2026-02-12",
+  "published_date": "2026-03-06",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "A large language model (LLM) was then used to extract structured information from abstracts, identifying policies, affected dimensions, and reported impacts."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "gpt-4o-mini",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "At the extraction stage, an untuned LLM (gpt-4o-mini) was used to identify policies, impacted dimensions, and correlation signs from abstracts."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Validation against 50 manually annotated papers yielded 99% accuracy for policy extraction. We reached 94% precision and 96% recall for correlation signs, with false-positive and false-negative rates of 6.6% and 3.8%."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.3. Policy extraction and impact assessment",
+   "quote": "Policies and practices were extracted from the 18,138 abstracts identified during screening using a large language model (LLM, gpt-4o-mini) without fine-tuning, following established analytical principles [45]."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5.1. Methodological scope and robustness of the evidence base",
+   "quote": "At the extraction stage, an untuned LLM (gpt-4o-mini) was used to identify policies, impacted dimensions, and correlation signs from abstracts."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Supplementary A.4 and the GitHub repository are referenced for extraction specifications and scripts; the discussion says prompts, code, and validation procedures are publicly available, but these materials are not included in the supplied text. No actual prompts or inference parameters are printed. Ordinary ML screening, SBERT embeddings, and cross-encoder models are excluded from the generative-AI tool inventory. Chat Sufficiency is described as a future platform, not an implemented LLM system evaluated here. The discussion reports 52,000 articles and more than 600 conclusions, whereas the methods describe 18,138 abstracts and 483 representative papers."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 24.4,
+ "usage": {
+  "input": 17805,
+  "cached_input": 17802,
+  "output": 1500,
+  "reasoning": 211
+ }
+}

@@ -1,0 +1,335 @@
+{
+  "settled": {
+    "paper_key": "P035",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/templates/prompt.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Analyze the aerial image from the UAV's camera and detect potential forest fires.",
+        "evidence_note": "Full prompt template smoke_detection_prompt: instruction plus all 11 questions with their answer options, as plain text in a Python file.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole template with every question and option, imported by run_single_image.py. run_eval.py reads a per-sample prompt from the Hugging Face dataset (not in the packet), and the 2.2.3 instruction to answer 'No forest fire visible' is not explicit here, so identity with the run prompt is unconfirmed."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 5-6, Table 1",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Fields, questions, and answer options for the structured output generation.",
+        "evidence_note": "Table of the 11 fields, their questions and answer options; this is the content of the prompt but not the exact instruction wording around it.",
+        "coverage": "partial",
+        "coverage_reason": "Questions and options are verbatim, but the framing instruction and the exact prompt text (526 tokens with chat template) are not given in the paper."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 7, section 2.2.3 Prompting and Structured Outputs",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "is also prompted to answer subsequent fields with",
+        "evidence_note": "Prose says the model is prompted to answer 'No forest fire visible' for later fields when there is no fire; wording not given here.",
+        "coverage": "description_only",
+        "coverage_reason": "Describes a prompt instruction without giving its wording."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 7, section 2.2.4 Datasets",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "suggestions with an off-the-shelf VLM before manually editing",
+        "evidence_note": "Annotation workflow began with preliminary VLM suggestions, then all fields were edited by hand; neither the VLM, its prompt nor its outputs are given.",
+        "coverage": "description_only",
+        "coverage_reason": "Mentioned in one clause; no model name, prompt or suggestion content."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM files tree/benchmarks/leon-se-FIgLib-Test/*.pkl and tree/benchmarks/leon-se-ForestFireInsights-Eval/*.pkl",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Pickle files with model outputs",
+        "evidence_note": "Per-model pickle files holding predictions_text and ground truth for all 11 models on Eval and 7 own-run models on FIgLib. Binary pickles (listed as 'other'); contents not shown in the packet; README shows how to load them.",
+        "coverage": "likely_complete",
+        "coverage_reason": "One file per model per dataset matches the models in Tables 5-10 that the authors ran themselves. README warns some saved model or dataset names differ from the published names."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 13, Figure 5",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Table image beside a forest photo listing ForestFireVLM-7B's 11 answers for one image (Smoke Yes, Uncontrolled Yes, Ignition Phase, Surface Fire, and so on).",
+        "coverage": "example_only",
+        "coverage_reason": "One sample output shown to illustrate; 'randomly picked' from the evaluation set."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 13, Figure 6",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Table image beside a no-fire photo listing ForestFireVLM-7B answers: 'No forest fire visible' for all dependent fields.",
+        "coverage": "example_only",
+        "coverage_reason": "A single illustrative output."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 13, Figure 7",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Table image beside a canal photo listing ForestFireVLM-7B answers (Smoke Yes, Closer investigation required, Ignition Phase, and so on).",
+        "coverage": "example_only",
+        "coverage_reason": "A single illustrative output."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/run_eval.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "predictions_text, ground_truth_dicts = create_predictions(eval_ds, vlm)",
+        "evidence_note": "Command-line script that picks a backend (Google, OpenAI, vLLM), loads the dataset, generates predictions and evaluates them.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Complete runnable entry point for the evaluation step described in section 2.2.6."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/evaluation/forestfire_evaluation.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "def eval_structured_data(",
+        "evidence_note": "Parses model outputs as JSON, scores every key against ground truth, computes accuracy, precision, recall, F1 and writes CSV and pickle results; also create_predictions loops.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole scoring module behind the reported accuracies."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/evaluation/openai_api.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "class OpenAIAPI:",
+        "evidence_note": "Client for OpenAI-compatible endpoints (also vLLM) sending the prompt and image with a strict JSON schema response format.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole client file used for GPT-4o and vLLM-served models."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/evaluation/google_api.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "class GoogleAPI:",
+        "evidence_note": "Client for the Gemini API with JSON response schema, temperature setting and retry loop.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole client file used for the Gemini runs."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/run_single_image.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "from templates.prompt import smoke_detection_prompt",
+        "evidence_note": "Script that runs the prompt and schema on one image through any backend.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Complete short script."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/batch_evaluation.ipynb",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "BATCH_SIZE = 500",
+        "evidence_note": "Notebook for batched, multi-threaded evaluation (used for FIgLib), with outputs cleared; it writes to a jsonl file not in the repository listing.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole notebook source; the paper says FIgLib runs used a thread pool of up to 64 workers while the notebook sets 16, so it is a template."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 8, Table 3",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Hyperparameters and GPUs chosen for our models using the LLaMA-Factory framework.",
+        "evidence_note": "Learning rate, epochs, batch size, gradient accumulation and GPU for the 3B and 7B fine-tunes.",
+        "coverage": "partial",
+        "coverage_reason": "Main hyperparameters given; LoRA rank, alpha, target modules, scheduler, image resolution and training config file are not."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 10, Table 4",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Version or Checkpoint",
+        "evidence_note": "Versions of the cloud models (Gemini Pro 1.5 v002, GPT-4o 2024-08-06 and others).",
+        "coverage": "likely_complete",
+        "coverage_reason": "Every closed model evaluated has a version listed."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 9-10, section 2.2.6 Evaluation",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "temperature setting of 0.0",
+        "evidence_note": "Temperature 0.0 for all evaluations, context length 4500 (Eval) and nearly 9000 (FIgLib), up to 64 parallel workers, 526 prompt tokens, vLLM guided decoding.",
+        "coverage": "partial",
+        "coverage_reason": "Temperature and context length given; max output tokens, top_p, seeds and other sampler or API parameters are not."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 10, section 2.2.7 Computing and API Checkpoints",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Evaluation runs typically used an NVIDIA RTX 3090, RTX 4090, or RTX",
+        "evidence_note": "System setup for evaluation: RTX 3090, RTX 4090 or RTX 4060 Ti for ForestFireInsights-Eval, an A100 80 GB for the parallel FIgLib runs, and closed models called through their own APIs.",
+        "coverage": "partial",
+        "coverage_reason": "Names the GPUs 'typically' used, not which run used which, and gives no serving flags or precision per model."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 14-15, section 3.4 Inference Times and Table 12",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "a maximum image size of 1M pixels using vLLM",
+        "evidence_note": "Settings of the inference-time runs: 50 Eval images, maximum image size 1M pixels, vLLM, ForestFireVLM-3B in FP16 and -7B in FP8 and FP16, on Jetson Orin NX, RTX 4060 Ti and RTX 4090.",
+        "coverage": "partial",
+        "coverage_reason": "Precision, image size and hardware are given; vLLM flags, context length and how the FP8 model was quantized are not."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/README.md",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "The corresponding evaluations were done with `vllm==0.7.3`.",
+        "evidence_note": "States vLLM version and the serve command with --max-model-len 10000 for the 7B model.",
+        "coverage": "partial",
+        "coverage_reason": "Gives serving version and one command; other models' serving flags are not listed."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/evaluation/google_api.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "def __init__(self, model_name, temperature=0.0):",
+        "evidence_note": "Default temperature 0.0 and JSON response mime type in code; OpenAI client defaults temperature 0.0 too.",
+        "coverage": "partial",
+        "coverage_reason": "Only temperature and response format are set; no other generation parameters appear."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository github:leon-seidel/ForestFireVLM file tree/templates/answer_schema.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "smoke_detection_schema = {",
+        "evidence_note": "JSON schema with required enum fields used for structured (guided) output; configuration of the response format.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole schema for all 11 fields, matching Table 1."
+      }
+    ],
+    "links": [
+      {
+        "link": "github:leon-seidel/ForestFireVLM",
+        "own_material": true,
+        "reason": "Paper says 'Our evaluation and inference code with additional data can be found on GitHub'; holds prompt, schema, evaluation code and result pickles."
+      },
+      {
+        "link": "github:unslothai/unsloth",
+        "own_material": false,
+        "reason": "Cited only as a fine-tuning framework the authors considered (ref. 28); the paper says LLaMA-Factory was used for training."
+      }
+    ],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 2 (whole page rendered)",
+      "main p. 3 (whole page rendered)",
+      "main p. 5 (whole page rendered)",
+      "main p. 6 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)",
+      "main p. 10 (whole page rendered)",
+      "main p. 11 (whole page rendered)",
+      "main p. 12 (whole page rendered)",
+      "main p. 13 (whole page rendered)",
+      "main p. 14 (whole page rendered)",
+      "main p. 15 (whole page rendered)",
+      "main p. 16 (whole page rendered)",
+      "main p. 18 (whole page rendered)",
+      "main p. 19 (whole page rendered)",
+      "main p. 20 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "unsloth snapshot (a later commit of a tool the paper only cites; listing cut after about 300 of 11031 files, text cut at 80000 chars) read in full, no items. The Hugging Face collection (models; eval datasets whose 'prompt' field run_eval.py uses) is linked in the text but not in the links list or snapshot. eval_results.csv and Tables 5-12 are aggregate scores, not outputs. Figure 8 is a flowchart, not code. Pickles are binary and unchecked. Training set private; no LLaMA-Factory config.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "partial",
+        "reason": "Full evaluation prompt template given in prompt.py; Table 1 gives questions. Missing: the prompt for the VLM that drafted annotation suggestions and the per-sample training prompts (private).",
+        "form": "text"
+      },
+      {
+        "part": "output",
+        "coverage": "partial",
+        "reason": "Pickles appear to hold the predictions of every model the authors ran on both evaluation datasets (binary, not inspected); Figures 5-7 show three examples as images. Missing: the off-the-shelf VLM's suggestions used to start the ground-truth annotations.",
+        "form": "text"
+      },
+      {
+        "part": "code",
+        "coverage": "partial",
+        "reason": "Inference, API clients, scoring and batch notebook are given as source. Missing: fine-tuning scripts or LLaMA-Factory config, dataset conversion script, annotation tooling.",
+        "form": "text"
+      },
+      {
+        "part": "settings",
+        "coverage": "partial",
+        "reason": "Given: fine-tuning hyperparameters, API model versions, temperature 0.0, context lengths, vLLM 0.7.3, JSON schema, FP8/FP16 precision and GPUs. Missing: LoRA rank and alpha, max tokens and other sampling parameters, and any name or setting for the off-the-shelf annotation VLM.",
+        "form": "text"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "prompt, repository, tree/templates/prompt.py",
+      "reason": "Coverage kept likely_complete, reason sharpened: run_eval.py takes the prompt from the dataset, and the 2.2.3 instruction to answer 'No forest fire visible' for later fields has no explicit line in prompt.py, so it may differ from the run prompt."
+    },
+    {
+      "action": "added",
+      "item": "settings, main, p. 10 section 2.2.7 Computing and API Checkpoints",
+      "reason": "Evaluation hardware is system setup the pass left out: 'Evaluation runs typically used an NVIDIA RTX 3090, RTX 4090, or RTX' 4060 Ti, and an A100 80 GB for FIgLib."
+    },
+    {
+      "action": "added",
+      "item": "settings, main, p. 14-15 section 3.4 Inference Times and Table 12",
+      "reason": "Inference-time runs state 'a maximum image size of 1M pixels using vLLM' and FP16/FP8 precision per model and GPU; the pass did not itemize them."
+    },
+    {
+      "action": "corrected",
+      "item": "output verdict (parts)",
+      "reason": "likely_complete to partial: the pass's own reason says the annotation-suggestion outputs are not given, and those VLM suggestions were used as the starting ground-truth data (p. 7), so not everything the study used is given."
+    },
+    {
+      "action": "corrected",
+      "item": "settings verdict (parts)",
+      "reason": "Reason listed quantization as missing, but FP8/FP16 precision is given (p. 14-15, Table 12). The real gap added: the off-the-shelf VLM used for annotation suggestions is never named, so it has no version or settings."
+    }
+  ]
+}

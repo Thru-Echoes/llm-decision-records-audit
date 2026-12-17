@@ -1,0 +1,156 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "P027",
+   "received_date": "2025-04-02",
+   "revised_date": "2025-04-24",
+   "accepted_date": "2025-04-25",
+   "published_date": "2025-04-28",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "To ensure the dataset contained only relevant disaster reports, GPT-3.5 Turbo API was employed for news categorization."
+   },
+   "use_content_generation_as_data": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_code_generation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_images_figures": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "yes",
+    "quote": "To assess the accuracy and generalizability of the model, a validation dataset comprising hand-labeled disaster records was used to evaluate its performance across six high-frequency classes: Earthquake, Hurricane, Flood, Wildfire, Tornado, and Drought."
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "The GPT-3.5 Turbo model was deployed to semantically classify disaster types from unstructured news articles, with outputs structured into 17 hazard categories."
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "GPT-3.5 Turbo",
+     "version_given": "yes",
+     "provider_given": "yes",
+     "date_of_use_given": "yes",
+     "quote": "To ensure the dataset contained only relevant disaster reports, GPT-3.5 Turbo API was employed for news categorization."
+    }
+   ],
+   "all_tools_named": {
+    "value": "full",
+    "quote": "To ensure the dataset contained only relevant disaster reports, GPT-3.5 Turbo API was employed for news categorization."
+   },
+   "versions_given": {
+    "value": "full",
+    "quote": "To ensure the dataset contained only relevant disaster reports, GPT-3.5 Turbo API was employed for news categorization."
+   },
+   "provider_given": {
+    "value": "full",
+    "quote": "In contrast, the current study introduces an alternative epistemological approach by systematically extracting structured metadata from over 19,000 news articles using large language models (LLMs), particularly OpenAI\u2019s GPT-3.5."
+   },
+   "date_of_use_given": {
+    "value": "full",
+    "quote": "This study generated a novel dataset by aggregating and analyzing News from 453 online portals like BBC, CNN, CNBC, NDTV, etc., from 27 September 2023 to 28 March 2025 in an autonomous, AI-driven, and sustainable manner."
+   },
+   "parameters_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "prompts_disclosed": {
+    "value": "none",
+    "quote": ""
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "The GPT model filtered out non-disaster-related content and classified disaster events into categories, such as Hurricanes, Earthquakes, Floods, Wildfires, Tornadoes, Volcanic Eruptions, and more."
+   },
+   "verification_described": {
+    "value": "partial",
+    "quote": "To assess the accuracy and generalizability of the model, a validation dataset comprising hand-labeled disaster records was used to evaluate its performance across six high-frequency classes: Earthquake, Hurricane, Flood, Wildfire, Tornado, and Drought."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "The GPT model filtered out non-disaster-related content and classified disaster events into categories, such as Hurricanes, Earthquakes, Floods, Wildfires, Tornadoes, Volcanic Eruptions, and more."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "5.1. Data Collection and Processing",
+    "quote": "To ensure the dataset contained only relevant disaster reports, GPT-3.5 Turbo API was employed for news categorization."
+   },
+   "in_acknowledgments": {
+    "value": "yes",
+    "section_heading": "Acknowledgments:",
+    "quote": "The data utilized for hypothesis validation in this study were generated through the GERA platform, developed by the Coeus Institute, USA (https://coeus.institute/gera/, accessed on 15 April 2025)."
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Figure 4.",
+    "quote": "Raw news articles were ingested from over 450 global portals and filtered using GPT-3.5 Turbo to retain disaster-relevant records."
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "7.2. GPT-Based Classification Performance Evaluation",
+    "quote": "The GPT-3.5 Turbo model was deployed to semantically classify disaster types from unstructured news articles, with outputs structured into 17 hazard categories."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "no",
+   "supplement_referenced_not_in_text": "yes",
+   "notes": "Appendix A points to Figure A1 as the engineered prompt, but the supplied text contains only its caption, not the actual prompt. The GitHub repository provides the AI-structured dataset, whose contents are not supplied. The reported use period is the autonomous AI-driven collection period, not a separate API access date. Verification describes classification testing for six classes, but not checks of all extracted metadata. GERA is acknowledged as the platform through which the study's AI-curated data were generated; it is not separately identified as a generative AI tool or model. References discuss GPT-related research but do not directly cite the model as a tool."
+  },
+  "resolutions": [
+   {
+    "slot": "tools",
+    "coder1": "gpt3.5turbo",
+    "coder2": "gera,gpt3.5turbo",
+    "final": "gpt3.5turbo",
+    "status": "coder1 correct",
+    "reason": "The methods explicitly report using the \u201cGPT-3.5 Turbo API,\u201d whereas the acknowledgments describe GERA only as a \u201cplatform\u201d through which the data were generated. The text does not independently identify GERA as another generative AI tool or model."
+   },
+   {
+    "slot": "versions_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "full",
+    "status": "coder1 correct",
+    "reason": "\u201cGPT-3.5 Turbo\u201d supplies a model version for the sole qualifying generative AI tool reported. GERA does not establish an additional qualifying tool with a missing version."
+   }
+  ],
+  "notes": "Coder 1 was used as the baseline; no agreed categorical values were changed. The acknowledgment of the platform that generated the AI-curated study data is retained as a reporting location, without treating that platform as a separately established generative AI tool."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 53.7,
+ "usage": {
+  "input": 21668,
+  "cached_input": 2473,
+  "output": 3005,
+  "reasoning": 1305
+ }
+}

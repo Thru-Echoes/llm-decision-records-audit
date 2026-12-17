@@ -1,0 +1,347 @@
+{
+ "form": {
+  "version_id": "v20d1d07571a2",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of generative AI tools (such as ChatGPT) is permitted, but all authors are responsible for the content created by these tools, and the use of the tools must be disclosed.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The use of generative AI tools and technologies to create content is permitted but must be fully disclosed in the Work.",
+      "operative_phrase": "must be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Basic word processing systems are to be considered exceptions to this disclosure requirement.",
+      "operative_phrase": "are to be considered exceptions",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Basic word processing systems",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "Basic word processing systems"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of generative AI tools and technologies to create content is permitted but must be fully disclosed in the Work.",
+      "operative_phrase": "must be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "All authors must be human beings and identified via PCS at the time of submission.",
+      "operative_phrase": "must be",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI tools, communities, and non-humans (e.g., landscapes, animals) cannot be listed as authors, but can appear in the acknowledgements.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Further, generative AI tools cannot be named as authors (see next section for further details), and human copy editors can be used, but should not be named as an author.",
+      "operative_phrase": "cannot be named",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Generative AI tools and technologies, such as ChatGPT, may not be listed as authors of an ACM published Work.",
+      "operative_phrase": "may not be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "of an ACM published Work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of generative AI tools (such as ChatGPT) is permitted, but all authors are responsible for the content created by these tools, and the use of the tools must be disclosed.",
+      "operative_phrase": "are responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "the content created by these tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban.",
+      "operative_phrase": "are responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "content and/or references by AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI tools may be safely used to copy-edit author-generated content, but caution is advised in using them for generating content.",
+      "operative_phrase": "may be safely used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to copy-edit author-generated content, but caution is advised in using them for generating content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "After significant discussion, the SIGCHI Publications Committee would like to raise attention to the requirement that while the use of generative AI tools and technologies to create content is permitted, authors will be held responsible for any plagiarized, misrepresented, or falsified content generated by an AI tool in ACM submissions.",
+      "operative_phrase": "will be held responsible",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences, as noted in the ACM Penalties for Publication Violations Policy.",
+      "operative_phrase": "agree to be held responsible and accountable",
+      "phrase_form": "declarative",
+      "scope_quote": "their submitted work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",
+      "operative_phrase": "should be careful",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "To be responsible, for SIGCHI venues, the use of generative AI tools are better served in modifying original content (e.g., shortening, copy editing) than in generating new content.",
+      "operative_phrase": "are better served",
+      "phrase_form": "declarative",
+      "scope_quote": "modifying original content (e.g., shortening, copy editing) than in generating new content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "for SIGCHI venues"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "It is important to note that all exceptions to authors being added after the point of submission are in the remit of paper chairs or technical program chairs \u2014 not steering committees or general chairs \u2014 and conflicts created by the addition of authors need to be managed by the paper chairs/editors and associate chairs/editors."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "This policy is essential reading for all chairs that intersect with publication (e.g., general, technical program, paper, late-breaking work, workshops, doctoral consortium, proceedings, publication) within our SIGCHI family of conferences; however, we also encourage all authors, reviewers, and associate chairs to familiarize themselves."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "It is important to note that all exceptions to authors being added after the point of submission are in the remit of paper chairs or technical program chairs \u2014 not steering committees or general chairs \u2014 and conflicts created by the addition of authors need to be managed by the paper chairs/editors and associate chairs/editors."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The use of generative AI tools (such as ChatGPT) is permitted, but all authors are responsible for the content created by these tools, and the use of the tools must be disclosed."
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Basic word processing systems are to be considered exceptions to this disclosure requirement."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "The FAQs go into greater detail on questions of how to disclose the use of generative AI."
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "This policy applies to all submitted, accepted, and published articles in all ACM publication venues."
+   }
+  },
+  "notes": "This is a SIGCHI explanatory blog post about ACM policy, not solely a standalone policy text. Repeated instructions in the summary and main text are retained separately. Generic authorship rules are not otherwise coded, except the explicit requirement that authors be human. The permission for AI tools to appear in acknowledgements is retained in no_ai_author with that place, but is not treated as a separate disclosure requirement. 'In the Work' is coded as an other disclosure location; no dedicated statement is specified. Content creation without a specified medium is treated as unspecified use rather than necessarily writing. The basic-word-processing exception is coded as a language-editing exemption, but it does not explicitly exempt generative-AI copy-editing; excludes writing represents only that narrow exception. ChatGPT examples and the mention of LLMs are not treated as a definition of AI. Reviewer and editor markers reflect general policy-familiarization and authorship-management passages, not AI-specific reviewer/editor rules. The all-venues statement is treated as covering all publisher journals. Discussion of fabricated references concerns falsification, not a prohibition on citing AI itself. The post says it provides sample CFP content, but the excerpt contains no example AI disclosure wording."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 59.3,
+ "usage": {
+  "input": 4696,
+  "cached_input": 4693,
+  "output": 3707,
+  "reasoning": 672
+ }
+}

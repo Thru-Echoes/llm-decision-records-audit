@@ -1,0 +1,189 @@
+{
+ "paper_key": "P025",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, BTC-LLM Algorithm",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Create the “Instructions Set 1” to extract the concern-topic categories from a given\nbatch of concerns.",
+   "evidence_note": "The algorithm describes the purposes of two instruction sets, not their actual wording.",
+   "coverage": "description_only",
+   "coverage_reason": "Neither instruction set is reproduced; prompts for extraction and summarization are also absent."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Their method uses an LLM to extract concerns and their related proposed solutions from\neach social media post.",
+   "evidence_note": "The concern-extraction task is described without the model instructions.",
+   "coverage": "description_only",
+   "coverage_reason": "No extraction prompt wording is given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "extract and summarize the narratives in different subsets of the public discussion.",
+   "evidence_note": "The PDA summarization task is described without its prompts.",
+   "coverage": "description_only",
+   "coverage_reason": "The actual summarization instructions are not provided."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Table 1; main p. 11, Table 1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The main topic is sustainable farming practices, eco-friendly solutions, and the\nintegration of technology in agriculture.",
+   "evidence_note": "Main-topic text for the three sentiment groups, associated with the LLM-based PDA summaries.",
+   "coverage": "partial",
+   "coverage_reason": "The group-level topics are given, but the underlying per-post model outputs and other study outputs are not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 13, Table 2; main p. 14, Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The negative impact of Net-Zero initiatives on farming.",
+   "evidence_note": "PDA main-topic descriptions for the 11 sub-discussions.",
+   "coverage": "partial",
+   "coverage_reason": "These give the sub-discussion topics but not all individual model outputs used by the study."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 15, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Waste Management: issues related to overflowing rubbish\nbins and waste management.",
+   "evidence_note": "The 20 concern-topic categories and descriptions produced by BTC-LLM are presented as text.",
+   "coverage": "partial",
+   "coverage_reason": "The final category list is given, but the 3898 extracted concerns and intermediate outputs are not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 19, Appendix A.1; main p. 20, Appendix A.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The conversation covers frustrations with government spending on various projects,",
+   "evidence_note": "Summaries of posts for the positive, neutral and negative sentiment groups.",
+   "coverage": "partial",
+   "coverage_reason": "The three group summaries are given, but not all underlying model outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 20, Appendix A.2; main p. 21, Appendix A.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Community 1: The conversation covers climate change, sustainable farming, and food\nsecurity.",
+   "evidence_note": "Narrative summaries of the 11 PDA sub-discussions.",
+   "coverage": "partial",
+   "coverage_reason": "The reported sub-discussion summaries are present, but other outputs used by the study are missing."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 22, Appendix A.3; main p. 23, Appendix A.3; main p. 24, Appendix A.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Concern-Topic Category 1: The concerns delve into a wide range of concerns including",
+   "evidence_note": "Summaries of concerns for each of the 20 concern-topic categories.",
+   "coverage": "partial",
+   "coverage_reason": "Category summaries are present, but individual extracted concern records are not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 14, Concerns Map Results",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Using the BTC-LLM algorithm, 3898 concerns were extracted.",
+   "evidence_note": "The paper reports the count of extracted concerns without providing the individual records.",
+   "coverage": "description_only",
+   "coverage_reason": "The count describes the outputs but does not reproduce the extracted concern records."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 14, Concerns Map Results",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "algorithm were run on 39 batches of concerns, with N = 7 iterations",
+   "evidence_note": "BTC-LLM batching and iteration configuration.",
+   "coverage": "partial",
+   "coverage_reason": "Batch and iteration counts are reported, but model parameters and other step-specific settings are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 15",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "study was the OpenAI’s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results",
+   "evidence_note": "The model is identified as GPT-3.5 Turbo; the paper also says it was called through a REST API.",
+   "coverage": "partial",
+   "coverage_reason": "The model family and access method are given, but an exact model snapshot, temperature and other parameters are not."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)",
+  "Picture: main p. 16 (whole page rendered)",
+  "Picture: main p. 24 (whole page rendered)",
+  "Picture: main p. 25 (whole page rendered)",
+  "Picture: main p. 26 (whole page rendered)",
+  "Picture: main p. 27 (whole page rendered)",
+  "Picture: main p. 28 (whole page rendered)",
+  "Picture: main p. 29 (whole page rendered)",
+  "Picture: main p. 30 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The BTC-LLM algorithm and PDA/PCD diagrams describe workflows, not runnable code. The data availability statement offers supporting data on reasonable request but does not specify whether individual model outputs are included. The links-found section lists no links.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "The paper describes two BTC-LLM instruction sets and extraction and summarization tasks, but gives no actual prompt wording.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Category labels and descriptions, discussion topics and narrative summaries are provided as text; the individual extracted concerns and other underlying outputs are not.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable AI-step code or scripts are provided or specifically pointed to; the algorithm is prose.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-3.5 Turbo, REST API access, 39 batches and seven iterations are reported; exact model snapshot, temperature and other parameters are missing.",
+   "form": "text"
+  }
+ ]
+}

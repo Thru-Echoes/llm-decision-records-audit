@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "Pensoft Publishers",
+  "pages": [
+   {
+    "url": "https://pensoft.net/editorial-policies",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide editorial policy containing an Artificial Intelligence (AI) use section and author-facing AI provisions under Responsibility of Authors. Reviewer and editor provisions appear in the same policy document. ([pensoft.net](https://pensoft.net/editorial-policies?utm_source=openai))"
+   },
+   {
+    "url": "https://bdj.pensoft.net/about",
+    "level": "journal",
+    "applies_to": [
+     "biodiversity-data-journal"
+    ],
+    "reason": "Biodiversity Data Journal's combined author-guidelines and policies page, retained as the venue-specific candidate for archive checking. External references confirm that its author instructions reside at this address; current AI wording could not be verified because the page returned HTTP 403. ([re3data.org](https://www.re3data.org/publications?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched Pensoft's editorial and general policies, author services, publisher blog announcements, BDJ author-guideline references, and ARPHA pages using AI, artificial intelligence, ChatGPT, generative AI, and disclosure terms. Confirmed the publisher-wide AI policy. BDJ's combined about/author-guidelines page was inaccessible (HTTP 403) and is included as an explicitly unverified venue-specific candidate. No separate applicable AI-policy announcement or additional platform policy page was found."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.0,
+ "usage": {
+  "input": 46760,
+  "cached_input": 5129,
+  "output": 867,
+  "reasoning": 521
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "paper_key": "B2-061",
+ "task": "review",
+ "model": "claude-opus (subagent)",
+ "started": "2026-11-16T01:59:40Z",
+ "finished": "2026-11-16T02:02:51Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 201079,
+ "subagent_tokens": 315038,
+ "tool_uses": 64,
+ "notice_matches_file": true
+}

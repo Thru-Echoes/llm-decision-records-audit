@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v89fd4274016c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt asks readers to familiarize themselves with ACM's authorship policy, which covers generative AI, but does not reproduce its requirements. Links to ACM's own policy and FAQs are not an outside source or basis for its AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.8,
+ "usage": {
+  "input": 2448,
+  "cached_input": 2270,
+  "output": 520,
+  "reasoning": 244
+ }
+}

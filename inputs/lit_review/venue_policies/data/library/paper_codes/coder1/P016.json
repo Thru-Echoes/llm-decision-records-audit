@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P016",
+  "received_date": "2025-09-19",
+  "revised_date": "2025-11-10",
+  "accepted_date": "2025-11-11",
+  "published_date": "2025-11-14",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Unlike a general chatbot system, ACQUIRE is enhanced using RAG to mine knowledge specifically from regulatory reports, steered by focused prompts and offering trustworthy, sector-aligned decision support for critical water quality events."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Empirical feedback further confirmed that, while the basic response plan was \u201cgood,\u201d it lacked value for experienced individuals whose actions were already planned or underway."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "Operational decision support: generating water-quality incident response plans and suggesting actions for control-room staff.",
+  "tools": [
+   {
+    "name": "ACQUIRE AI Assistant for Response Plans",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The implementation of the ACQUIRE AI Assistant for Response Plans"
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Generic response plans are assembled by retrieving previously effective interventions and mapping them to current context, thereby accelerating safe and consistent decision-making."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "Conversely, experienced incident response managers utilised the tool in an augmentation capacity, running \u201cin the background\u201d to double-check potential actions and compare them against their own initial responses."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "It was used to update generic response plans for incidents like a \u201cburst drinking water main\u201d and \u201cwater treatment works incident response plans\u201d."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "4.3. RAG for Generic Response Plan",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 5.",
+   "quote": "Figure 5. Using the AI assistant to generate a response plan."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Author Contributions:",
+   "quote": "S.M. primarily wrote the manuscript, conducted the review and developed Generative AI tools in the case study."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The paper names the ACQUIRE assistant but does not identify the underlying platforms or LLMs actually used. Named models, versions and providers in Section 4.3 are presented as examples, not implementation choices. Three months of control-room feedback are reported without calendar dates. Generated response plans are qualitatively evaluated; the study concerns the built decision-support system rather than the underlying language model itself. References discuss AI research and external systems, but do not identify a tool used in this study. Figure contents are not transcribed in the supplied text, so no prompt text can be extracted from Figure 5."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 48.1,
+ "usage": {
+  "input": 42746,
+  "cached_input": 22733,
+  "output": 2501,
+  "reasoning": 319
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "version_id": "v0709fa2a6ef9",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "According to the Committee on Publication Ethics (COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent.",
+     "operative_phrase": "should be",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images",
+      "research"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data"
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images",
+      "research"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data"
+    }
+   ]
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images",
+      "research"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data"
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images",
+      "research"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "According to the Committee on Publication Ethics (COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent.",
+     "operative_phrase": "are not permitted",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus responsible for any breach of publication ethics.",
+     "operative_phrase": "are fully responsible",
+     "phrase_form": "declarative",
+     "scope_quote": "the content of their manuscript, even those parts produced by an AI tool",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus responsible for any breach of publication ethics."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "For more information on our authorship, publication, and ethical policies please consult the following pages:"
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "ChatGPT is an example, not a definition of AI. The sentence about AI tools being non-legal entities explains the authorship restriction rather than adding a separate author instruction. Image use is subject to disclosure, but no separate restriction on generating or altering images is stated. Materials and Methods (or similar section) is coded as methods and other, with any-of logic, because an alternative section is expressly allowed. The plagiarism rejection/correction consequence is not explicitly tied to AI-policy noncompliance. The final referral concerns general authorship, publication, and ethical policies; endorsement by AGU Publications does not explicitly establish applicability to every publisher journal."
+}

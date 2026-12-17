@@ -1,0 +1,140 @@
+{
+ "paper_key": "B2-057",
+ "items": [
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, Section 3.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we freeze the self-attention blocks while",
+   "evidence_note": "The section identifies GPT2 as the backbone and describes fine-tuning positional embeddings and layer normalization while freezing self-attention.",
+   "coverage": "partial",
+   "coverage_reason": "It gives the backbone and training configuration but not every experimental setting."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Section 4.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The dropout ratio is set to 0.3.",
+   "evidence_note": "The section gives optimization, patching, dimension and hyperparameter search settings.",
+   "coverage": "partial",
+   "coverage_reason": "Several settings and search ranges are specified, but final settings for every dataset and ablation are not all identified."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 10, Section 4.5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "with its 137M parameters, strikes an optimal balance between model",
+   "evidence_note": "The backbone ablation identifies GPT, BERT and T5 alternatives and reports the GPT2 parameter count.",
+   "coverage": "partial",
+   "coverage_reason": "It identifies backbone alternatives and a parameter count, not their complete experimental configurations."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 11, Section 4.6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the optimal number of the GPT2 layer is 3 for the DSWE1 dataset",
+   "evidence_note": "The sensitivity analysis reports optimal input lengths and GPT2 layer counts for DSWE1 and NREL.",
+   "coverage": "partial",
+   "coverage_reason": "Dataset-specific optima are given for two datasets, not every experimental condition."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Performance of all methods.",
+   "evidence_note": "The table gives aggregate MAE, RMSE and MAPE for GLALLM and baselines, not individual forecasts or LLM embeddings.",
+   "coverage": "description_only",
+   "coverage_reason": "Performance scores are a trace of predictions, not the predictions themselves."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Figure 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Fig. 6. The prediction results of Autoformer, MTGNN, PatchTST, GPT4TS and our GLALLM against the ground truth on the DSWE1 dataset, across horizons of 1 and 12.",
+   "evidence_note": "The caption describes plotted forecast trajectories; the underlying prediction values are not supplied as text.",
+   "coverage": "description_only",
+   "coverage_reason": "A plot is a trace of the forecasts, not a machine-readable set of forecast values."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 13, Figures 7–9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Fig. 7. The prediction results of Autoformer, MTGNN, PatchTST, GPT4TS and our GLALLM against the ground truth on the DSWE2 dataset, across horizons of 1 and 12.",
+   "evidence_note": "The captions describe forecast plots for DSWE2, NREL and SDWPF; underlying prediction values are not supplied as text.",
+   "coverage": "description_only",
+   "coverage_reason": "The plots trace selected forecast trajectories but do not provide the underlying predictions."
+  }
+ ],
+ "links": [
+  {
+   "link": "huggingface:google-bert/bert-base-uncased",
+   "own_material": false,
+   "reason": "The paper links Google's BERT as a pretrained backbone used in an ablation, not as the study's own record."
+  },
+  {
+   "link": "huggingface:google-t5/t5-base",
+   "own_material": false,
+   "reason": "The paper links Google's T5 as a pretrained backbone used in an ablation, not as the study's own record."
+  },
+  {
+   "link": "huggingface:openai-community/openai-gpt",
+   "own_material": false,
+   "reason": "The paper links OpenAI GPT as a pretrained backbone used in an ablation, not as the study's own record."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The global branch takes embedded numerical wind-series patches, not a reported textual prompt. Diagrams and equations describe the workflow but are not runnable code. Forecast plots and aggregate metrics are traces, not the underlying outputs. Data are available on request, but the paper does not specify that this includes predictions or code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "none",
+   "reason": "No prompt or instruction is reported for the paper's own model; it takes embedded numerical patches.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Forecast plots and aggregate scores trace the results, but individual forecast values and the LLM's output embeddings are not supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable implementation or code listing is provided or explicitly linked; the methodology is described in prose, equations and diagrams.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "The paper gives GPT2, fine-tuning choices, training parameters, search ranges and some dataset-specific optima, but not complete final configurations for all experiments.",
+   "form": "text"
+  }
+ ]
+}

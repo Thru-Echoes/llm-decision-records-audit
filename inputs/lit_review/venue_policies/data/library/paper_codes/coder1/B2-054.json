@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "B2-054",
+  "received_date": "2025-07-16",
+  "revised_date": "2025-12-29",
+  "accepted_date": "2026-01-02",
+  "published_date": "2026-01-08",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Using the trained TyphoonKGent, we construct a TyphoonKG considering both evolution and disaster impacts."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "For each original text segment, paired with its corresponding annotated triples (formatted as < input, output>), we instruct Deepseek-R1 to generate a CoT. This process results in a production of 541 CoTs, each providing a logical reasoning sequence linking the input text and its triples."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "In this experiment, in addition to comparing LLaMA/Qwen models to analyze their relative performance, we also select the full-scale DeepSeek-R1 (671B parameters) for comparison to investigate whether fine-tuning smaller LLMs could achieve similar performance to that of larger LLMs."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "On this basis, a specialized agent called TyphoonKGent is developed by customizing CoTs and fine-tuning LLMs. This agent can integrate multiple subtasks into a unified process, and realize an end-to-end KG construction from text to triples."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Deepseek-R1",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Following the manual annotation, we employ the API of the full-scale Deepseek-R1 model to further enhance the training set, adhering to the CoT generation approach detailed in Section 3.2."
+   },
+   {
+    "name": "Deepseek-R1-distill-LLaMA",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Thus, the Deepseek-R1-distill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-Qwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+   },
+   {
+    "name": "Deepseek-R1-distill-Qwen",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Thus, the Deepseek-R1-distill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-Qwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In this experiment, in addition to comparing LLaMA/Qwen models to analyze their relative performance, we also select the full-scale DeepSeek-R1 (671B parameters) for comparison to investigate whether fine-tuning smaller LLMs could achieve similar performance to that of larger LLMs."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "Thus, the Deepseek-R1-distill-LLaMA (abbreviated as LLaMA below) and Deepseek-R1-distill-Qwen (abbreviated as Qwen below) are selected for this task, which are available on https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B and https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "The hyperparameters are set as follows: LoRA rank = 8, LoRA alpha = 16, and LoRA dropout = 0.1. Given the relatively small dataset and moderate precision requirements, fp16 (half-precision) is adopted for training."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "So, the study integrates CoT reasoning steps into the training data. By fine-tuning LLaMA/Qwen on this augmented dataset, the models learn to internalize the logic of TyphoonKG construction, transforming unstructured typhoon texts into structured triples through coherent, step-by-step reasoning."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "For the evaluation of accuracy, reliable data sources are typically considered trusted knowledge references. Thus, the expert evaluation is employed, where the content in the knowledge graph is compared against the original data source."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Following the manual annotation, we employ the API of the full-scale Deepseek-R1 model to further enhance the training set, adhering to the CoT generation approach detailed in Section 3.2."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2.1. A preliminary experiment: direct extraction vs. step-by-step extraction based on LLM",
+   "quote": "To verify whether LLMs are capable of directly extracting triplets without breaking the process into independent steps, we conduct preliminary experiments with full-scale Deepseek-R1 (Fig. 4)."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 8.",
+   "quote": "The lower right shows the extraction results of the full-scale DeepSeek-R1 with 3-shot context prompts. The lower left displays the results of zero-shot extraction by the trained TyphoonKGent."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.1. Data collection",
+   "quote": "For each original text segment, paired with its corresponding annotated triples (formatted as < input, output>), we instruct Deepseek-R1 to generate a CoT."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "TyphoonKGent denotes the authors' fine-tuned versions of the two listed distilled models, not an additional external tool. Table 1 provides example reasoning sequences, but not explicit verbatim input prompts in the supplied text. Supplementary CoT examples and repository data/code are referenced but not supplied. Human evaluation is described for extracted knowledge graphs; checking of generated training CoTs is not described. The software's first-availability date is not treated as a date of model use. Figures visualize extracted knowledge using conventional visualization software; they are not described as AI-generated images."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.6,
+ "usage": {
+  "input": 17440,
+  "cached_input": 1977,
+  "output": 2098,
+  "reasoning": 226
+ }
+}

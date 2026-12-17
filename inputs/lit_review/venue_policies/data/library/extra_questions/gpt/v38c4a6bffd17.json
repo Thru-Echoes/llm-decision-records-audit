@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "v38c4a6bffd17",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Papers violating any of the above guidelines are subject to rejection without review and cases may be referred to the ACM Publications Ethics and Plagiarism committee for further action where warranted.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Submissions that do not meet the requirements for anonymity, length, or formatting; violate dual submission policy and/or any of ACM\u2019s policies on use of AI or academic dishonesty\u2014such as plagiarism, author misrepresentation, or falsification\u2014may be rejected by the chairs without further consideration.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors must follow the ACM Policy on the use of generative AI software tools.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ACM Policy on the use of generative AI software tools"
+   ]
+  },
+  "notes": "The requirement to disclose the \u201cextent and nature\u201d of GenAI use does not expressly request particular outputs, manuscript parts, output disposition, or a description of human involvement. Responsibility for inaccuracies and biases is not a requirement to discuss limitations. Substantial human contributions are required, but authors are not asked to describe them. Automated plagiarism screening is not identified as AI detection. The consequence referring to \u201cany of the above guidelines\u201d encompasses the preceding AI policy; the separate desk-rejection rule explicitly names AI. The generic SIGCHI investigation and retraction language does not specifically link those actions to AI. Repeated identical passages are quoted once."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 16.8,
+ "usage": {
+  "input": 6582,
+  "cached_input": 2270,
+  "output": 916,
+  "reasoning": 324
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "form": {
+  "version_id": "v4aec969c4d35",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "research"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The declaration instruction appears twice; the identical supporting sentence is quoted once. Human role is yes because authors must confirm in their declaration that they reviewed and verified all content. Reporting the tool's purpose and extent of use does not identify particular outputs or sections. The warning about inaccurate, incomplete or biased responses does not require authors to discuss those limitations. The declaration mentions data analysis as an example, while the later AI policy prohibits AI analysis or interpretation of data."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.8,
+ "usage": {
+  "input": 3471,
+  "cached_input": 2270,
+  "output": 600,
+  "reasoning": 198
+ }
+}

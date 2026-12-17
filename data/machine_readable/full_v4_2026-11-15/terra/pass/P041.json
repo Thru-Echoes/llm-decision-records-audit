@@ -1,0 +1,462 @@
+{
+ "paper_key": "P041",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "请以一位资深教授的角度，基于所提供的教材内容，完成以下三个任务。",
+   "evidence_note": "Chinese system prompt and retrieved-chunk input for generating training questions, answers, and reasoning traces.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The file gives the full system instruction and the variable holding the textbook chunk for this synthesis step."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "请以一位资深教授的角度，基于所提供的教材内容，完成以下三个任务。",
+   "evidence_note": "A second repository contains the same synthesis prompt and chunk input.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The full instruction and variable input for the synthesis step are present."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/elle_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an intelligent assistant skilled in analyzing and categorizing various types of problems.",
+   "evidence_note": "Benchmark controller prompts cover task routing, direct factual answering, and self-reflection.",
+   "coverage": "partial",
+   "coverage_reason": "The controller is given, but its calculation and reasoning subgraphs are separate files not shown in the truncated snapshot."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/elle_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an environmental science expert tasked with answering questions.",
+   "evidence_note": "Benchmark controller includes routing, answering, and reflection instructions.",
+   "coverage": "partial",
+   "coverage_reason": "The calculation and reasoning subgraph prompts are in separate files not shown in the snapshot."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 10",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Overall Evaluation: Assesses alignment with reference answers, focusing on factual correctness,",
+   "evidence_note": "Five-tier scoring rubric for the LLM evaluators.",
+   "coverage": "partial",
+   "coverage_reason": "The rubric is supplied, but the surrounding evaluator instruction and input placeholders appear in the repository."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/multi_agents/elle_evaluate.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Question:${input.question}",
+   "evidence_note": "Full evaluator instruction, rubric, reference-answer and response placeholders, and structured scoring schema.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The script supplies the rubric and complete assembled prompt for its evaluation call."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/multi_agents/elle_evaluate.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Standard Answer: ${input.answer}",
+   "evidence_note": "A second repository gives the evaluator prompt and rubric.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The evaluator instruction and its variable inputs are present in the script."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 8",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“Explain the primary role of aeration in",
+   "evidence_note": "Illustrative test questions accompany the classification framework.",
+   "coverage": "example_only",
+   "coverage_reason": "The table labels these as illustrative examples rather than providing the full 328-question test set."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“Estimate the ratio of thermal NOx to",
+   "evidence_note": "Continuation of illustrative environmental test questions.",
+   "coverage": "example_only",
+   "coverage_reason": "These are labeled illustrative examples, not the full test set."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 14",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The picture shows the smoky smoke flow question above six model responses; it is absent from the page's extracted text.",
+   "coverage": "partial",
+   "coverage_reason": "One of five comparative benchmark questions is shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 15",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The picture shows the mechanical dust removal devices question above model responses.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative benchmark question is shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 16",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The picture shows the solid waste management principles question above model responses.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative benchmark question is shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 17",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The picture shows the pipe insulation layout question above model responses.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative benchmark question is shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 18",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The picture shows the bag filters versus electrostatic precipitators question above model responses.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative benchmark question is shown."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 2, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The pipeline diagram includes a small illustrative generated question and answer about degradable pollutants.",
+   "coverage": "example_only",
+   "coverage_reason": "The diagram illustrates a single Q&A rather than providing the generated corpus."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The design average voltages are 72 kV for single-phase, 80 kV for three-phase, and 85 kV for high-frequency;",
+   "evidence_note": "An extracted retained model-generated question, answer, and reasoning trace from the validation figure.",
+   "coverage": "partial",
+   "coverage_reason": "One retained record is shown from the 19,532-record training corpus."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 5, Table: Representative examples of removed data",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "A: “The text lists terminology only; no numerical values are",
+   "evidence_note": "Extractable question-answer examples from records rejected during expert validation.",
+   "coverage": "partial",
+   "coverage_reason": "The table gives selected rejected records, including a truncated answer, not all 207."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Processed data sets for this agentic pipeline are",
+   "evidence_note": "The paper cites TianGong_Env for processed generated data, but the packet supplies no dataset link or snapshot.",
+   "coverage": "description_only",
+   "coverage_reason": "The referenced corpus cannot be inspected in the packet; its full contents cannot be verified."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 14",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Six model responses to the smoky smoke flow question are shown as image-only text.",
+   "coverage": "partial",
+   "coverage_reason": "This is one of five response-comparison cases, not all benchmark outputs."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 15",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Six model responses about mechanical dust removal devices appear only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative case is shown, not the full benchmark responses."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 16",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Six model responses about solid waste management appear only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative case is shown, not the full benchmark responses."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 17",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Six model responses to the pipe insulation question appear only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative case is shown, not the full benchmark responses."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 18",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Six model responses comparing bag filters and electrostatic precipitators appear only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "One comparative case is shown, not the full benchmark responses."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_1129_supp1.pdf p. 19",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“free radical chain inhibition” not applicable here",
+   "evidence_note": "The error analysis quotes a short model-generated phrase and summarizes other response behaviors.",
+   "coverage": "partial",
+   "coverage_reason": "Only a short phrase is quoted; most error-case outputs are described rather than reproduced."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "async function analyzeChunk(state: typeof chainState.State) {",
+   "evidence_note": "TypeScript retrieval and structured LLM synthesis workflow.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The complete script and graph are shown, although running it requires external services and credentials."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "export const graph = workflow.compile({",
+   "evidence_note": "A second copy of the synthesis workflow script.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The full script is present, with external services and credentials required to run."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/elle_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "const workflow = new StateGraph(StateAnnotation)",
+   "evidence_note": "Agentic benchmark controller routes tasks and evaluates answers.",
+   "coverage": "partial",
+   "coverage_reason": "The controller is complete, but the snapshot does not show the imported calculation and reasoning subgraph files."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/elle_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "import { Calculator } from 'utils/nodes/agent_calculating';",
+   "evidence_note": "Second copy of the benchmark controller.",
+   "coverage": "partial",
+   "coverage_reason": "The imported subgraphs are listed but their contents are beyond the snapshot cutoff."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/multi_agents/elle_evaluate.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "async function evaluateResponse(input: questionElement) {",
+   "evidence_note": "Executable evaluator script with structured output and file-processing loop.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The whole evaluator script is shown; it requires response files, configuration, and API access."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/multi_agents/elle_evaluate.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "main().catch(console.error);",
+   "evidence_note": "A second copy of the evaluator script.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The complete script is shown, subject to its external inputs and API configuration."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "temperature = 0",
+   "evidence_note": "The paper identifies gpt-4o synthesis agents and deterministic decoding.",
+   "coverage": "partial",
+   "coverage_reason": "Model family and temperature are given, but not all generation parameters or an exact dated model version."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Hyperparameters were set to two batches, three epochs, and",
+   "evidence_note": "Fine-tuning model version, training settings, compared backbone versions, and reflection setup are reported.",
+   "coverage": "partial",
+   "coverage_reason": "Important training and backbone settings are provided, but inference and evaluator configurations are not fully specified."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash,",
+   "evidence_note": "The five LLM evaluator names are listed.",
+   "coverage": "partial",
+   "coverage_reason": "Evaluator models are identified, but their full versions and decoding parameters are not supplied."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:linancn/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "temperature: 0,",
+   "evidence_note": "Synthesis configuration includes temperature zero, streaming false, and an environment-selected model.",
+   "coverage": "partial",
+   "coverage_reason": "Some API settings are explicit, but the runtime model value and other parameters are not fixed in the file."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:chukeaa/tiangong-ai-langgraph-server file tree/src/data_synthesize_agent.ts",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "modelName: openai_chat_model,",
+   "evidence_note": "The second synthesis script likewise provides temperature and runtime model configuration.",
+   "coverage": "partial",
+   "coverage_reason": "The model is selected by environment variable, and not all API parameters are specified."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:chukeaa/tiangong-ai-langgraph-server",
+   "own_material": true,
+   "reason": "The supplement links its evaluator script for the study's structured output schema and verification workflow."
+  },
+  {
+   "link": "github:linancn/TianGong-AI-Unstructure",
+   "own_material": true,
+   "reason": "The paper cites it as its open-sourced textbook preprocessing pipeline."
+  },
+  {
+   "link": "github:linancn/tiangong-ai-langgraph-server",
+   "own_material": true,
+   "reason": "The paper cites its synthesis agent and agentic benchmarking workflow implementation."
+  }
+ ],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 2 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 3 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 5 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 6 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 7 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 8 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 9 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 11 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 12 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 13 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 14 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 15 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 16 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 17 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 18 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 19 (whole page rendered)",
+  "Picture: supplement record_1129_supp1.pdf p. 20 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "All three repository snapshots are cut at 80,000 characters. Listed later files, including benchmark calculation and reasoning subgraphs, cannot be inspected from the packet. The paper cites TianGong_Env without a dataset URL in the packet. Figure 1 is a workflow diagram, not code; aggregate plots are not individual model outputs.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Synthesis and evaluator templates and some benchmark controller instructions are text. Five test questions are pictured, but the full test set and calculation/reasoning subgraph instructions are not available in the shown snapshot.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "A retained generated record and rejected examples are extractable; five benchmark comparisons are image-only. The full generated training corpus, benchmark responses, and evaluator scores and rationales are not available in the packet.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "Synthesis, benchmark controller, and evaluation scripts are provided as text. Imported benchmark subgraphs are listed but their contents are cut off, and the complete fine-tuning execution is not established.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "The paper supplies model names, synthesis temperature and fine-tuning hyperparameters; scripts add configuration details. Full inference and evaluator decoding settings and exact runtime configurations are missing.",
+   "form": "text"
+  }
+ ]
+}

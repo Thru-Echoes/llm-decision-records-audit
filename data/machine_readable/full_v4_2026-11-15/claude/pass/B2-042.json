@@ -1,0 +1,114 @@
+{
+ "paper_key": "B2-042",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, Figure 2 (Example prompt for GPT 3.5 Turbo)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 2 on page 4 is a picture of the prompt template: Role, Objective, Context, sensor Metadata, optional temperature/humidity/pressure context, example Data lines and Output instruction. Its wording is not in the packet text.",
+   "coverage": "partial",
+   "coverage_reason": "A template with a placeholder (<DATE>) and three example data lines; the text calls it an example, and the full few-shot and context-augmented prompts as used are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, LLM-based annotation generation (few-shot query template)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Here are a few examples of AQI labels based on pollutant values,",
+   "evidence_note": "Verbatim opening of the few-shot query template with two exemplars, cut off by an ellipsis. The role line and the five prompt components are also given in prose.",
+   "coverage": "partial",
+   "coverage_reason": "Excerpt of the few-shot template: two exemplars then an ellipsis; the exemplar sets from clusters S10/S12 and S6/S9 are not listed."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, Figure 1 (System pipeline)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The pipeline diagram on page 3 contains a small boxed prompt (role, classify into EPA AQI bands, sample sensor values); legible only in the picture.",
+   "coverage": "example_only",
+   "coverage_reason": "A shortened illustration inside a diagram that repeats the Figure 2 idea with sample values; not the prompt as used."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 3, Figure 1 (System pipeline), output box",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The diagram on page 3 shows an output box with two sample AQI labels (Good, Moderate) for sample input vectors; image only.",
+   "coverage": "example_only",
+   "coverage_reason": "Two illustrative labels in a diagram, not the model's outputs on the study data."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5, 3.1.2 Implementation details and 3.2 Results",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we execute the same prompt in the LLM five times",
+   "evidence_note": "The LLM labels per cluster window (five runs each) are the data behind the results, but only aggregates are reported (accuracy, F1, confusion matrix); the labels themselves are not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Only summary metrics, a confusion matrix and bar charts are given; no per-window LLM labels in the paper, and none appear in the repository text shown."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, 3.1.2 Implementation details",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "fix the LLM decoding temperature at",
+   "evidence_note": "States the model (GPT-3.5 Turbo via the OpenAI API), decoding temperature T=0 and five repeated runs per sample. No dated model snapshot, top_p, max tokens or other parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Model family, temperature and run count given; the exact model snapshot and other API parameters are not stated."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:raginigupta6/AQI-LLM-Annotate2",
+   "own_material": true,
+   "reason": "Footnote 1: aggregated datasets and pre-processing code are open-sourced by the authors; snapshot shows data, clustering and baseline notebooks, no LLM code seen."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Repository text was cut at 80000 characters: README.md and the .py scripts were not shown, and notebooks 01-05 were truncated mid-output. The notebooks shown cover data, aggregation, KMeans/DBSCAN clustering and scikit-learn baselines; no OpenAI call or prompt-building code appears, so no code item is recorded. Page 7 (references) has no image.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "A template image (Figure 2) and a few-shot excerpt are given; the exemplar sets, the full context-augmented prompts and the corrupted-seed prompts are not.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Only two illustrative labels in Figure 1; the LLM labels on the study data are reported only as aggregate metrics and charts.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "The AI step (OpenAI API calls, prompting) is described in prose only; the linked repository holds pre-processing and clustering/baseline notebooks, with no LLM code in the text shown.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-3.5 Turbo, temperature 0 and five runs per sample are stated; no dated snapshot or other API parameters.",
+   "form": "text"
+  }
+ ]
+}

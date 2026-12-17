@@ -1,0 +1,14 @@
+{
+ "seed": 20261021,
+ "papers": [
+  "P025",
+  "P013",
+  "P029"
+ ],
+ "policy_versions": [
+  "v00a0f82ec0e8",
+  "vadd620e2ecc3",
+  "vf5b6269cb422"
+ ],
+ "note": "drawn before any inline coding of these items"
+}

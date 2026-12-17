@@ -1,0 +1,163 @@
+Oil (Brent) 79.40 -0.93 (-1.16%) – 01/05/2023 (Credit: Market Insider)
+SPE Review London May 2023
+5
+GO: SPE London
+NEWS ... continued
+NEWS DIGEST... NEWS DIGEST... NEWS DIGEST
+SPE Policy on AI-Generated
+Content in Publications
+The SPE Board has approved a
+new policy allowing AI-generated
+content to be used within SPE
+publications but under specific
+conditions.
+The SPE Board has approved a
+new policy for authors who use
+AI language tools to generate
+content for their papers. The
+policy states that AI- generated
+content may be used within SPE
+publications but under specific
+conditions.
+AI-assisted language tools (such
+as ChatGPT) have gained
+widespread attention recently,
+particularly for their capability to
+assist in drafting scientific papers.
+While these tools have the
+potential to enhance the
+efficiency and speed of academic
+and technical writing, the ethics
+and best practices for their use
+are still evolving. These tools may
+generate useful information and
+content but are also prone to
+errors and inconsistencies.
+• AI language tools may not be
+listed as an author. The AI tool
+cannot sign publishing
+agreements or transfers of
+copyright.
+• Any AI-generated content that
+is used within a manuscript
+should be thoroughly vetted, fact
+checked, and disclosed.
+• If AI language tools are used
+within a manuscript, their use
+should be clearly explained within
+the methodology or
+acknowledgment
+section of the paper. If AIgenerated content is included
+within a manuscript without an
+[...]
+will be held responsible for any
+errors, inconsistencies, incorrect
+references, plagiarism, or
+misleading content included from
+the AI tool.
+It is important to note that
+technology for AI language tools
+is advancing rapidly. SPE plans to
+periodically review and update
+this policy to ensure its relevance
+and effectiveness. Any
+modifications to the policy will be
+communicated transparently and
+[...]
+to students, helping them stay informed and
+engaged with the latest developments in the
+industry.
+The Chapter has organised various events in
+2022 and 2023 to engage members and boost
+networking, some of which are shared below.
+SPE ICL organised several events that focused on the role of petroleum engineers in the energy transition, AI
+applications for subsurface geoscience and nontechnical events related to interview preparation and CV
+writing.
+In addition, SPE ICL visited bp’s International Centre for Business & Technology (ICBT), in Sunbury, London,
+where students had the opportunity to network with experts within bp.
+Energy Transition technical events
+Fluid flow through porous media: Perspectives for the energy
+[...]
+of underground hydrogen storage.
+SPE Review London May 2023
+11
+GO: SPE London
+FEATURE: SPE Imperial College Student Chapter
+Energy transition, digitilisation and networking... continued
+AI and digitalisation technical events
+Applying AI for reservoir simulation presented by Professor Shahab
+Mohaghegh from West Virginia University
+Applications of machine learning in subsurface geoscience presented
+by Dr Anatoly Aseev from Intelligent System Labs, SLB
+These events helped SPE members learn how to apply their acquired
+data science skills within reservoir engineering, which can help in
+improving the accuracy and reliability of reservoir modeling and
+[...]
+SPE Review London May 2023
+13
+GO: SPE London
+FEATURE: Machine Learning Guide
+Machine Learning Guide for Petroleum
+Professionals: Part 1
+This is the first part of a four-part series focused on addressing the implementation of AI in the
+petroleum industry using a real case study.
+Written and illustrated by Saif Ur Rehman, this article was first published (February 2023) in The Way
+Ahead, which is written by and for young professionals in oil and gas, covering career development,
+along with
+The research on the application of AI in the petroleum sector has yielded promising results. PhonlamaiPhoto/Getty Images/iStockphoto
+Artificial intelligence (AI) is a rapidly growing field that is, like electricity, impacting all areas of life, and the
+petroleum industry is not exempt. Professor Andrew Ng described it as “AI is the new electricity.”
+The research on the application of AI in the petroleum sector has yielded promising results. However, as a
+petroleum professional, you may be wondering how to implement AI. This four-part series will address that
+question with a real case study.
+This first part will discuss the overview of the basics of machine learning, a subset of AI, and how it can be
+used to make predictions. By the end of this reading, you will have a clear understanding of how machine
+learning algorithms predict permeability at a given porosity value or similar parameters.
+Before diving into the content, it is recommended to allocate at least one hour for reading, as the article will
+delve into the mathematics behind machine learning. Additionally, having a pen and paper on hand is
+suggested for taking notes.
+SPE Review London May 2023
+[...]
+• Feed backward propagation
+• Feed forward back propagation
+• Linear activation function
+• Cost function
+• Gradient descent.
+Saif Ur Rehman
+Saif Ur Rehman is a deep learning mentor volunteer at DeepLearning.AI. With a
+background in petroleum engineering, he is passionate about merging machine learning
+with reservoir simulation to provide AI-driven solutions to petroleum industry
+challenges. He holds a BS in petroleum engineering from Dawood University of
+Engineering and Technology (DUET), and has been actively involved with SPE since
+2015. He is currently serving as the International PetroBowl Question Writing Volunteer
+for 2023 and held the same role in 2022. He was also an Ambassador Lecturer for SPE in
+2021 and served as president of the SPE DUET Student Chapter in 2017.
+Are you a forward-looking ,
+[...]
+Student Chapter committee members for 2022/23.
+President:
+Jakub Cebula
+Jakub holds a Bachelor of Engineering in Petroleum Engineering from the
+University of Portsmouth. He is currently pursuing a Master’s degree in Petroleum
+and Gas Engineering. He is primarily focused on the application of Data Science,
+Artificial Intelligence (AI), and Machine Learning in the oil, gas and energy sectors.
+Additionally, he has conducted research on numerical simulation and modelling of
+CO2, academic research on CCUS numerical simulations and modelling.
+His aim is to increase the Chapter’s engagement and community aspects, enabling
+its members to further develop their technical skills in the dynamically evolving
+energy industry.
+Mohamed Hassan Idris is a reservoir modelling and field development expert,
+[...]
+Gas & Oil Technology Showcase and Conference
+This is a great opportunity to connect the global oil
+& gas industry to discuss challenges and best
+practices across the oil & gas industry. Focus will be
+on the use of technologies and innovative solutions
+to address key technical topics such as well designs
+& completion, R&D in EOR, role of analytics and AI
+solutions for field development, production
+enhancement, new concepts in geoscience &
+reservoir characterisation, and polymer flooding
+and low salinity technologies.
+More information: Workshop
+For a complete listing of all events on the SPE Global Events Calendar: spe.org/en/events/calendar/

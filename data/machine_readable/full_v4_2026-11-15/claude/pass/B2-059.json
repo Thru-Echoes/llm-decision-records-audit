@@ -1,0 +1,73 @@
+{
+ "paper_key": "B2-059",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, section 2.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "training the LLM with series of prompts and Keywords which intern generates scenarios,",
+   "evidence_note": "The paper says the LLM is given a series of prompts and keywords to generate scenarios, reasons and mitigation strategies. No prompt wording is given.",
+   "coverage": "description_only",
+   "coverage_reason": "Prompts are mentioned only in general terms; no prompt text, template or example appears in the packet."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5, section 2.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Leveraging the LLM, the system explains the causal factors",
+   "evidence_note": "The LLM is said to generate scenarios, causal explanations and mitigation strategies. No generated text is shown anywhere.",
+   "coverage": "description_only",
+   "coverage_reason": "Outputs are described only; Figures 1 and 5 show a workflow and an ARIMA forecast, not LLM output."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, section 2.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "phases of OpenAI API",
+   "evidence_note": "The only setting-related statement is that the LLM was set up via OpenAI API key integration and configuration. No model name, version or parameters are given.",
+   "coverage": "description_only",
+   "coverage_reason": "Provider API is named but no model version, temperature or other parameters are stated."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 7 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet has no links found. The ARIMA grid-search listing on main p. 5 is code for a forecasting model, not for the LLM step, so it is not recorded as code. The p. 7 declaration states no AI-generated content was used in the paper, which concerns authorship, not the LLM in the system.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "Section 2.3 says the LLM was given a series of prompts and keywords; no prompt wording is given.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Scenarios, causal explanations and mitigation strategies are described; no LLM output text is shown.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code for the LLM step is given; the only listing is ARIMA grid search for forecasting, which is not the generative AI step.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "description_only",
+   "reason": "OpenAI API key integration and configuration are mentioned; no model version or parameters are stated.",
+   "form": "not_given"
+  }
+ ]
+}

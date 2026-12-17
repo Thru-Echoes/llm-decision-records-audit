@@ -1,0 +1,24 @@
+{
+  "wos_q1": 2627,
+  "scopus_q2": 3965,
+  "scopus_q2_supp": 141,
+  "identified": 6733,
+  "duplicates": 2478,
+  "unique": 4255,
+  "prescore_excluded": 915,
+  "screen_excluded": 2793,
+  "screened_in": 547,
+  "draw": {
+    "source": "investigator-reported (2026-11-16); removals reported as one total across the three reasons, by the investigator's decision",
+    "drawn_from": 547,
+    "sampled": 100,
+    "exclusion_criteria": [
+      "not environmental science",
+      "no generative language model used",
+      "not in English"
+    ],
+    "excluded_by_reason": null,
+    "final": 92,
+    "years": "2024-2026"
+  }
+}

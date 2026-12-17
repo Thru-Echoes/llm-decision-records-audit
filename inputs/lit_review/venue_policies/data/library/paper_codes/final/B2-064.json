@@ -1,0 +1,123 @@
+{
+ "paper_key": "B2-064",
+ "received_date": "2024-05-27",
+ "revised_date": "2024-08-01",
+ "accepted_date": "2024-08-29",
+ "published_date": "2024-08-30",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "It also produces a code for detecting changes in land cover between 2000 and 2020 in both the coastal range and coastal waters (Figs. 2 and 3)."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "yes",
+  "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+ },
+ "use_images_figures": {
+  "value": "yes",
+  "quote": "ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT",
+   "version_given": "no",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion. It also produces a code for detecting changes in land cover between 2000 and 2020 in both the coastal range and coastal waters (Figs. 2 and 3)."
+ },
+ "verification_described": {
+  "value": "none",
+  "quote": ""
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion. It also produces a code for detecting changes in land cover between 2000 and 2020 in both the coastal range and coastal waters (Figs. 2 and 3)."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.5. Application of ChatGPT",
+  "quote": "In the present study, ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "A B S T R A C T",
+  "quote": "ChatGPT was utilized to generate Python code that facilitates the creation of optimal distribution maps for each physical and chemical property criterion."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "yes",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "AI-assisted data processing and map creation were mediated by ChatGPT-generated Python code executed in ArcGIS, rather than direct image generation or direct analysis within ChatGPT. GeoAI is described generically, not as a separately named generative AI tool. ArcGIS 10.7.1 is the execution environment, not a ChatGPT version. The years 2000 and 2020 describe the data, not dates of AI use. Code execution is reported, but no explicit checking or validation of ChatGPT output is described. Figures 2 and 3 depict code and its execution, but their captions do not attribute the code to AI; their image contents are not transcribed in the supplied text."
+}

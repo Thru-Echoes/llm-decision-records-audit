@@ -1,0 +1,63 @@
+{
+ "form": {
+  "version_id": "v8a966a281fb9",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In line with COPE\u2019s position statement and international best practice, this policy will be reviewed and updated regularly to reflect new developments in technology and regulation.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE\u2019s position statement"
+   ]
+  },
+  "notes": "Disclosure of the tool and its purpose, and transparent description of AI used in research methodology, do not explicitly require identifying specific outputs or manuscript parts. Human supervision and author responsibility are mentioned, but authors are not asked to describe their human role. The image prohibition names no enforcement action."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.1,
+ "usage": {
+  "input": 2727,
+  "cached_input": 2270,
+  "output": 442,
+  "reasoning": 85
+ }
+}

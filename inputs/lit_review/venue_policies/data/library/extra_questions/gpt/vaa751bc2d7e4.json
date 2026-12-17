@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vaa751bc2d7e4",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt describes a webinar about AI policies but does not state the policies or give authors instructions about AI use. Opportunities and risks are webinar topics, not requested author disclosures. The STM Integrity Hub initiative appears only in a resource list, not as a stated source or basis of AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.6,
+ "usage": {
+  "input": 2950,
+  "cached_input": 2270,
+  "output": 322,
+  "reasoning": 35
+ }
+}

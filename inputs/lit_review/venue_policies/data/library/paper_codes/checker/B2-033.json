@@ -1,0 +1,177 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "B2-033",
+   "received_date": "2024-09-12",
+   "revised_date": "",
+   "accepted_date": "2025-03-19",
+   "published_date": "2025-04-07",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "we employ GPT-4o mini to perform knowledge extraction from the dataset."
+   },
+   "use_content_generation_as_data": {
+    "value": "yes",
+    "quote": "The short name represents the name of the canonicalized entity in the schema, which is synthesized by the LLM based on the descriptions of multiple similar entities."
+   },
+   "use_code_generation": {
+    "value": "yes",
+    "quote": "The assembly code in ArcPy can be generated using LLMs based on the solution graph."
+   },
+   "use_images_figures": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "yes",
+    "quote": "Different LLMs are employed to test different stages of the knowledge graph construction proposed in this study."
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "Besides, LLMs are incorporated within the framework to parse user modeling demands and to generate the modeling solutions, following the \u201cKG for LLM\u201d paradigm."
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "GPT-4o mini",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+    },
+    {
+     "name": "GPT-4",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+    },
+    {
+     "name": "Llama3-70B",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+    },
+    {
+     "name": "Llama3-8B",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+    }
+   ],
+   "all_tools_named": {
+    "value": "partial",
+    "quote": "Besides, LLMs are incorporated within the framework to parse user modeling demands and to generate the modeling solutions, following the \u201cKG for LLM\u201d paradigm."
+   },
+   "versions_given": {
+    "value": "partial",
+    "quote": "GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+   },
+   "provider_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "date_of_use_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "parameters_given": {
+    "value": "partial",
+    "quote": "For the hyperparameters of LLMs, the temperature is set to 0.2, and top_p is set to 1 to reduce output randomness, thereby increasing the likelihood that the LLMs generate results with higher predictive prob\u00adability (Xu et al. 2022)."
+   },
+   "prompts_disclosed": {
+    "value": "none",
+    "quote": ""
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "Different LLMs are employed to test different stages of the knowledge graph construction proposed in this study. Considering that LLMs should contain a certain level of geospatial modeling knowledge for under\u00adstanding geoprocessing scripts, GPT-4o mini, GPT-4, Llama3-70B and Llama3-8B are selected for knowl\u00adedge extraction and self-canonicalization."
+   },
+   "verification_described": {
+    "value": "partial",
+    "quote": "A validation set constructed by experts is used to evaluate the results of the extracted invoke relations."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "Besides, LLMs are incorporated within the framework to parse user modeling demands and to generate the modeling solutions, following the \u201cKG for LLM\u201d paradigm."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "3. Methodology",
+    "quote": "In the development stage, the LLM are used to identify code snippets, and divide them into appro\u00adpriate functional units automatically."
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Table 2.",
+    "quote": "Table 2. Precision, recall, and F-score of the experiment models in recognizing invoke relations among functional steps of each geoprocessing script."
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "6.3. Limitations and future work",
+    "quote": "Currently, we use the LLM as an agent to interpret these user demand description, which partially meets the prerequisite for retrieval."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "no",
+   "supplement_referenced_not_in_text": "yes",
+   "notes": "Four experimental LLMs are named, but the model used for prototype demand parsing and application code generation is not explicitly identified; tool naming and version reporting are therefore partial across uses. GPT-4 mini, GPT-4o mini, and GPT-4o-mini are treated as a naming inconsistency rather than separate tools. Experimental temperature and top_p settings are reported, but settings for the prototype/application uses are not explicitly supplied. LLM-synthesized canonical entity names become knowledge-graph content. BAAI/bge-m3 is used for sentence embeddings and is excluded as a non-generative embedding model. Prompt construction is described, but actual prompt text is absent from the supplied text. Supplementary material containing an example and canonicalization/augmentation pseudocode is referenced but not supplied. Verification includes expert-ground-truth evaluation of extracted invoke relations and qualitative expert review, but does not cover every generated output. References discuss LLM research rather than directly citing the experimental tools."
+  },
+  "resolutions": [
+   {
+    "slot": "parameters_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "Section 4.1 gives temperature 0.2 and top_p 1 for the LLMs selected for knowledge extraction and self-canonicalization. The prototype and application sections also report LLM use for demand parsing and solution/code generation without explicitly giving settings for those uses."
+   },
+   {
+    "slot": "use_content_generation_as_data",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The paper says canonicalized entity names are \u201csynthesized by the LLM based on the descriptions of multiple similar entities.\u201d These generated names become schema content in S-GMKG, so generated text is used as knowledge-graph data."
+   }
+  ],
+  "notes": "Used coder 2 as the base. No additional agreed categorical values were changed. Replaced the in_other_place evidence from experimental settings with an explicit LLM-use statement in the discussion, because experimental sections fall within the methods-location rule. Shortened or replaced several quotations and preserved source soft hyphens where needed for exact copying."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 92.7,
+ "usage": {
+  "input": 27225,
+  "cached_input": 2473,
+  "output": 5598,
+  "reasoning": 3624
+ }
+}

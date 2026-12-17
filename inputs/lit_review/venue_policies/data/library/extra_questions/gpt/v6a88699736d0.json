@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v6a88699736d0",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt tells authors that AI-supported alt text may be created during production and that they will be asked to edit or approve it. It does not ask them to report their edits, acceptance decisions, or human role. Production of alt text is not a compliance consequence or a check for AI use. The Poet Tool is named for general alt-text tips, not as a basis for AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.2,
+ "usage": {
+  "input": 3061,
+  "cached_input": 2270,
+  "output": 376,
+  "reasoning": 68
+ }
+}

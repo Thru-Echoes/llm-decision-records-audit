@@ -1,0 +1,269 @@
+{
+ "version_id": "v9459024b3087",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "if a Methods section is not available"
+    },
+    {
+     "quote": "The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to manipulate, combine or enhance existing images or figures",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "figure_caption"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "if a Methods section is not available"
+    },
+    {
+     "quote": "The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to manipulate, combine or enhance existing images or figures",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "figure_caption"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Large Language Models (LLMs), such as ChatGPT, do not currently satisfy our authorship criteria.",
+     "operative_phrase": "do not currently satisfy",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs.",
+     "operative_phrase": "cannot be effectively applied",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "While legal issues relating to AI-generated images and videos remain broadly unresolved, Springer Nature journals are unable to permit its use for publication.",
+     "operative_phrase": "are unable to permit",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-generated images and videos",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Exceptions are images/art obtained from agencies that we have contractual relationships with that have created images in a legally acceptable manner.",
+     "operative_phrase": "are",
+     "phrase_form": "declarative",
+     "scope_quote": "images/art",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "obtained from agencies that we have contractual relationships with that have created images in a legally acceptable manner"
+    },
+    {
+     "quote": "Other exceptions to this policy include images and video that are directly referenced in a piece that is specifically about AI and will be reviewed on a case-by-case basis.",
+     "operative_phrase": "include",
+     "phrase_form": "declarative",
+     "scope_quote": "images and video",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "that are directly referenced in a piece that is specifically about AI"
+    },
+    {
+     "quote": "The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to manipulate, combine or enhance existing images or figures",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "figure_caption"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "Other exceptions to this policy include images and video that are directly referenced in a piece that is specifically about AI and will be reviewed on a case-by-case basis."
+  },
+  "addresses_reviewers": {
+   "value": "yes",
+   "quote": "For these reasons we ask that, while Springer Nature explores providing our peer reviewers with access to safe AI tools, peer reviewers do not upload manuscripts into generative AI tools."
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "no",
+   "quote": ""
+  },
+  "covers_all_publisher_journals": {
+   "value": "yes",
+   "quote": "While legal issues relating to AI-generated images and videos remain broadly unresolved, Springer Nature journals are unable to permit its use for publication."
+  }
+ },
+ "notes": "The LLM disclosure instruction names no kind of use, so its scope is unspecified with no scope wording. The alternative disclosure location is permitted only when no Methods section is available. The authorship-accountability sentence is included because it states why LLMs cannot meet an authorship requirement; it does not explicitly make human authors responsible for AI output. Image-policy exceptions are included as separate clauses, and the non-generative image-manipulation disclosure requirement is also coded as a limit on AI-altered images. Upon submission specifies timing, not a separate submission-system disclosure location. Reviewer-only upload and disclosure rules are excluded from author topics. Statements describing editors' role in selecting reviewers are not editor-facing AI instructions. Naming LLMs and noting that not all AI tools are generative do not define AI. Publisher-wide coverage is stated for the image rule through the unqualified reference to Springer Nature journals; this does not establish publisher-wide coverage for every other provision. The separately displayed word authorship does not, from the excerpt alone, establish a reference to another policy page."
+}

@@ -1,0 +1,108 @@
+{
+ "_about": "Hand-reviewed supplement status for chapter papers whose main text mentions supplementary material but have no supplement file in lit_review/papers/fulltext, or whose mention is not a supplement. Each entry quotes the paper. Read by chapter1/machine_readable/supplements.py. Reviewed 2026-11-16 from the main-text sentences. Updated 2026-11-16 with the investigator's checks of the publisher pages: P028 and P047 have no supplementary files; supplements investigator downloaded are read from fulltext (the status here applies only while a paper has no file on file).",
+ "B2-003": {
+  "status": "cited, not on file",
+  "evidence": "Supplementary Materials: The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/land14081684/s1, Algorithm S1: Fuzzy Matching; Algorithm S2",
+  "get_from": "https://www.mdpi.com/article/10.3390/land14081684/s1"
+ },
+ "B2-004": {
+  "status": "linked folder, not retrieved",
+  "evidence": "Supplementary Materials: The complete set of data, tables, and maps can be accessed at https:// drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf The folder is public; its two files were saved as record_3614_supp_info/ on 2026-11-16.",
+  "get_from": "https://drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf"
+ },
+ "B2-007": {
+  "status": "cited, not on file",
+  "evidence": "The full text of each response is available in the Supplementary Materials (Tables S1-S15).",
+  "get_from": "https://www.mdpi.com/article/10.3390/su172310466/s1"
+ },
+ "B2-014": {
+  "status": "appendix inside the PDF",
+  "evidence": "complete memorization (Supplementary Figure A.1); Figure A.1 is printed in the main PDF",
+  "get_from": ""
+ },
+ "B2-024": {
+  "status": "cited, not on file",
+  "evidence": "The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fcomm.2026.1759296/full#s",
+  "get_from": "https://www.frontiersin.org/articles/10.3389/fcomm.2026.1759296/full#supplementary-material"
+ },
+ "B2-026": {
+  "status": "cited, not on file",
+  "evidence": "The online version contains supplementary material available at https://doi.org/10.1007/s41060-025-01017-1.",
+  "get_from": "https://doi.org/10.1007/s41060-025-01017-1"
+ },
+ "B2-029": {
+  "status": "not a supplement",
+  "evidence": "This supplementary information enhances action delivery by providing enriched contextual insights for residents.",
+  "get_from": ""
+ },
+ "B2-032": {
+  "status": "not a supplement",
+  "evidence": "images from satellites ... and supplementary data such as Digital Elevation Models",
+  "get_from": ""
+ },
+ "B2-033": {
+  "status": "cited, not on file",
+  "evidence": "View supplementary material (journal page header); pseudocode and a detailed example are referenced in the supplementary material",
+  "get_from": "https://doi.org/10.1080/10095020.2025.2483884"
+ },
+ "B2-034": {
+  "status": "not a supplement",
+  "evidence": "decisions based on such interpretations must be grounded in supplementary data sources and expert validation",
+  "get_from": ""
+ },
+ "B2-053": {
+  "status": "cited, not on file",
+  "evidence": "Appendix A. Supporting information Supplementary data associated with this article can be found in the online version at doi:10.1016/j.jhazmat.2024.135888.",
+  "get_from": "https://doi.org/10.1016/j.jhazmat.2024.135888"
+ },
+ "B2-054": {
+  "status": "cited, not on file",
+  "evidence": "Examples of generated CoTs are available for review in Supplementary Materials.",
+  "get_from": "https://doi.org/10.1016/j.envsoft.2026.106856"
+ },
+ "B2-060": {
+  "status": "cited, not on file",
+  "evidence": "Note: The full evaluation dataset is available in Supporting Information.",
+  "get_from": "https://doi.org/10.1016/j.jenvman.2026.128718"
+ },
+ "B2-067": {
+  "status": "cited, not on file",
+  "evidence": "(Supplementary Text S1), along with relevant code examples to aid in replication and extension (Supplementary Text S2)",
+  "get_from": "https://doi.org/10.1016/j.ese.2025.100608"
+ },
+ "B2-068": {
+  "status": "cited, not on file",
+  "evidence": "SUPPLEMENTAL INFORMATION Supplemental information can be found online at https://doi.org/10.1016/j.ynexs.2025.100116.",
+  "get_from": "https://doi.org/10.1016/j.ynexs.2025.100116"
+ },
+ "P001": {
+  "status": "cited, not on file",
+  "evidence": "Supplementary materials Suppl. material 1: Darwin Core Field Mapping and Descriptions",
+  "get_from": "https://doi.org/10.3897/bdj.14.e177202"
+ },
+ "P005": {
+  "status": "not a supplement",
+  "evidence": "the omission of important or supplementary information contained in the subsequent images",
+  "get_from": ""
+ },
+ "P007": {
+  "status": "none at the publisher",
+  "evidence": "'Source code, prompts and other supplementary material can be found at https://thebooort.github.io/ecodl2025-paper/'. That project site links the authors' GitHub repository thebooort/ecodl2025-paper (read as the paper's repository from 2026-11-16); its supplementary_material.pdf link returns 404 (checked 2026-11-16).",
+  "get_from": "https://github.com/thebooort/ecodl2025-paper"
+ },
+ "P028": {
+  "status": "none at the publisher",
+  "evidence": "The paper says '(S1 Appendix contains detailed answers)' and cites S1 to S5 Appendix, but the publisher's page has no supplementary files (checked by investigator, 2026-11-16).",
+  "get_from": ""
+ },
+ "P047": {
+  "status": "none at the publisher",
+  "evidence": "The paper says 'Supplementary material for this article is available online', but the publisher's page has no supplementary files (checked by investigator, 2026-11-16). The paper links the authors' GitHub repository github.com/vastuhlfauth/git_repo_sufficiency_policy, which is already in its reading packet.",
+  "get_from": "https://github.com/vastuhlfauth/git_repo_sufficiency_policy"
+ },
+ "PW11": {
+  "status": "cited, not on file",
+  "evidence": "Appendix A. Supplementary data Supplementary data to this article can be found online at https://doi.org/10.1016/j.jenvman.2025.125650.",
+  "get_from": "https://doi.org/10.1016/j.jenvman.2025.125650"
+ }
+}

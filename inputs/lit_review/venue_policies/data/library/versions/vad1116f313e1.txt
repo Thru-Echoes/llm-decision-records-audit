@@ -1,0 +1,20 @@
+Editorial policies
+These policies underpin our commitment as a leading research publisher to editorial independence and supporting research excellence.
+Advancing Discovery
+Our editorial policies (A-Z)
+Artificial Intelligence
+We believe
+in using AI responsibly and for the benefit of the research community, our authors, editors and readers, and our staff.
+We achieve this by
+being committed to adopting an ethically-focused approach while using, designing, developing, and deploying AI based solutions. We design and use solutions which contain AI or are enabled by AI responsibly, making sure that we consider and mitigate any negative impact, be it societal or environmental. We place human-centered values at the heart of our approach to the responsible use of AI, and these are reflected in our
+AI Principles
+and editorial policies. Below are links to our current editorial policies concerning the use of AI. Springer Nature is monitoring ongoing developments in this area closely and will review and update these policies as appropriate.
+SN does not attribute authorship to AI.
+SN does not allow the inclusion of generative AI images in our publications.
+SN asks peer reviewers not to upload manuscripts into generative AI tools.
+Please read full policies for context and any exclusions.
+BMC ↗
+Cureus ↗
+Macmillan Education ↗
+Nature Portfolio ↗
+Palgrave Macmillan ↗

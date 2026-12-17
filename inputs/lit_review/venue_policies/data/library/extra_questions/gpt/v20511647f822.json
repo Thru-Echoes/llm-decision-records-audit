@@ -1,0 +1,72 @@
+{
+ "form": {
+  "version_id": "v20511647f822",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and disclosed.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement to disclose any AI-generated content used in the manuscript is read as identifying that content, rather than merely disclosing tool use. Vetting, fact checking, and author responsibility do not require reporting edits, human roles, or limitations. The code of conduct review is classified as a misconduct procedure. Periodic review of the policy is not a check for AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 12.6,
+ "usage": {
+  "input": 4124,
+  "cached_input": 2270,
+  "output": 735,
+  "reasoning": 303
+ }
+}

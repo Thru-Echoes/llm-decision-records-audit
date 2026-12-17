@@ -1,0 +1,190 @@
+{
+ "form": {
+  "version_id": "vdf67dc5a413e",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Additionally, whenever an AI language tool is used on a paper, this should be clearly disclosed in the methodology or acknowledgement section of the paper.",
+      "operative_phrase": "should be",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "whenever an AI language tool is used on a paper",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "whenever an AI language tool is used on a paper"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Additionally, whenever an AI language tool is used on a paper, this should be clearly disclosed in the methodology or acknowledgement section of the paper.",
+      "operative_phrase": "should be",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "whenever an AI language tool is used on a paper",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "whenever an AI language tool is used on a paper"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In short, AI tools are allowed to help with English language, grammar, etc. to improve the overall quality of the paper, but their use does not extend to generating the substantive content of the publication.",
+      "operative_phrase": "are allowed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to help with English language, grammar, etc. to improve the overall quality of the paper, but their use does not extend to generating the substantive content of the publication",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "SPE encourages their use in the correct manner to help improve the quality of our publications but also believes that a reader of any publication should know what is human-generated and what isn\u2019t.",
+      "operative_phrase": "encourages",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to help with English language, grammar, etc. to improve the overall quality of the paper",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in the correct manner"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "SPE has adopted a policy on AI-generated content in publications that reflects this fine line."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a news column summarizing and linking to a policy, rather than the policy page itself. The permission for language assistance and prohibition on generating substantive content occur in one sentence and are retained together under other_instruction; the prohibition's operative wording is 'does not extend'. No specific ban on images is inferred from 'substantive content'. AI language tools are coded as writing use, including in the disclosure requirement. The encouragement sentence refers back to the permitted language assistance; its general reader-transparency rationale is not treated as a separate disclosure requirement. Planned AI screening and staff communication with authors do not specify a consequence for noncompliance. The EnRG-LLM passage describes a product, not author-use requirements."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.7,
+ "usage": {
+  "input": 4908,
+  "cached_input": 4905,
+  "output": 1735,
+  "reasoning": 341
+ }
+}

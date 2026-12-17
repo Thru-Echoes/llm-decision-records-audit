@@ -1,0 +1,512 @@
+{
+ "form": {
+  "version_id": "va2c214cf6ec8",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For each AI system, tool, or technology (hereafter referred to as an AI system) that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews) authors should report the following:",
+      "operative_phrase": "should report",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Provide the name, version, and developer of the AI system(s)",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Provide the name, version, and developer of the AI system(s)",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Provide the name, version, and developer of the AI system(s)",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Describe where, how, and why AI is used in the overall evidence synthesis workflow, specifying the automated or semi-automated tasks involved (e.g., for search strategy planning, screening, data extraction, critical appraisal).",
+      "operative_phrase": "Describe",
+      "phrase_form": "imperative",
+      "scope_quote": "in the overall evidence synthesis workflow, specifying the automated or semi-automated tasks involved (e.g., for search strategy planning, screening, data extraction, critical appraisal)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Report any modifications or custom parameters applied to the AI system.",
+      "operative_phrase": "Report",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For evidence synthesis reports, describe any deviations from the protocol in the use of AI and the reasons.",
+      "operative_phrase": "describe",
+      "phrase_form": "imperative",
+      "scope_quote": "in the use of AI",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "For evidence synthesis reports"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.",
+      "operative_phrase": "supply",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "For AI tools that rely on prompts"
+     }
+    ]
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Describe any validation processes conducted to evaluate the performance of the system, the accuracy and reliability of AI-generated outputs.",
+      "operative_phrase": "Describe",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Document the extent of agreement between AI-generated results and human reviewers.",
+      "operative_phrase": "Document",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Where no validation was conducted, explain the reasons for this.",
+      "operative_phrase": "explain",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "Where no validation was conducted"
+     },
+     {
+      "quote": "Report how errors or misclassifications were identified and addressed.",
+      "operative_phrase": "Report",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Include validation studies conducted to evaluate AI performance.",
+      "operative_phrase": "Include",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Include validation studies conducted to evaluate AI performance.",
+      "operative_phrase": "Include",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Provide all code and scripts, used to generate or analyse results.",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "used to generate or analyse results",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.",
+      "operative_phrase": "supply",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "For AI tools that rely on prompts"
+     },
+     {
+      "quote": "Authors may consider using this template in the Methods section; the text can be adapted for either a protocol or a report:",
+      "operative_phrase": "may consider",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, the integration of AI into evidence synthesis must be undertaken transparently, reproducibly, and ethically with appropriate human oversight and rigorous validation of AI outputs to maintain the rigor of evidence synthesis (Thomas et al. 2025).",
+      "operative_phrase": "must be undertaken",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the integration of AI into evidence synthesis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Justify use of AI system(s) and reference published validation studies if available",
+      "operative_phrase": "Justify",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if available"
+     },
+     {
+      "quote": "Disclose any known limitations of the AI system\u2019s performance and the steps taken to mitigate these.",
+      "operative_phrase": "Disclose",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Discuss any ethical considerations, such as privacy concerns or potential impacts on the integrity of the evidence synthesis process.",
+      "operative_phrase": "Discuss",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Provide all code and scripts, used to generate or analyse results.",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "used to generate or analyse results",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Disclose any funding or financial interests related to the AI systems used.",
+      "operative_phrase": "Disclose",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Report affiliations or potential conflicts of interest with AI developers or providers.",
+      "operative_phrase": "Report",
+      "phrase_form": "imperative",
+      "scope_quote": "that is planned or used in evidence syntheses (including reports and protocols of systematic reviews, systematic maps and rapid reviews)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Ensure ethical, legal and regulatory standards are adhered to as part of applying AI to your synthesis.",
+      "operative_phrase": "Ensure",
+      "phrase_form": "imperative",
+      "scope_quote": "applying AI to your synthesis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For example, be aware of issues relating to plagiarism, provenance, copyright, intellectual property, jurisdiction, licensing, and confidentiality, compliance and privacy responsibilities, including data protection laws.",
+      "operative_phrase": "be aware",
+      "phrase_form": "imperative",
+      "scope_quote": "applying AI to your synthesis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "In this context, AI use in evidence synthesis refers to the application of any predictive or generative AI systems, tools, or processes at any stage of the review process, including planning, searching, deduplication, screening, critical appraisal, data extraction, synthesis, and reporting."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "yes",
+    "quote": "We used [AI tool/system/approach name, version] developed by [organization/developer] for [specific purpose(s) in the evidence synthesis process]."
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is reporting guidance for evidence synthesis, including planned use in protocols, rather than a general publisher-wide AI policy. Evidence-synthesis activities are coded as research; reporting alone is not taken to establish a separate writing-use scope. Most list items inherit the introductory scope. The 'Additional files' heading supplies the location coded as other for validation studies, code/scripts and prompts. The funding/conflicts heading is treated as a topic heading, not an explicit manuscript location. Workflow stages are not manuscript sections, so the request to describe where AI is used does not establish disclose_sections_affected. Custom parameters and protocol deviations are coded as descriptions of how AI was used. Justifying use and citing validation studies are coded as other instructions. The validation-study attachment also supplies verification information. The optional Methods template is recorded through its author-facing introductory sentence and the template marker; its example sentences are not treated as additional independent directives. No dedicated declaration section is requested. References to alignment with the Position statement and RAISE are not instructions to consult another policy page. Human reviewers are mentioned as validation comparators, not as recipients of peer-review rules. General confidentiality and privacy language does not specifically prohibit uploading manuscripts or confidential data. Human oversight and adherence to standards do not explicitly state author accountability for AI output."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 133.0,
+ "usage": {
+  "input": 13192,
+  "cached_input": 8970,
+  "output": 8370,
+  "reasoning": 1015
+ }
+}

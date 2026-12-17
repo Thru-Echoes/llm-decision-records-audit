@@ -1,0 +1,239 @@
+{
+ "form": {
+  "version_id": "vd6923be83bd1",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+      "operative_phrase": "are no substitute for",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+      "operative_phrase": "are no substitute for",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The following formats are suggested if the author or student chooses to or is required to include AI in their list of references.",
+      "operative_phrase": "are suggested",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": "if the author or student chooses to or is required to include AI in their list of references"
+     },
+     {
+      "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+      "operative_phrase": "are no substitute for",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Researchers should check publisher guidelines on using and disclosing generative AI in manuscripts.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using and disclosing generative AI in manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The following formats are suggested if the author or student chooses to or is required to include AI in their list of references.",
+      "operative_phrase": "are suggested",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": "if the author or student chooses to or is required to include AI in their list of references"
+     },
+     {
+      "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+      "operative_phrase": "are no substitute for",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Researchers should check publisher guidelines on using and disclosing generative AI in manuscripts."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is citation-style guidance with reference examples and table-of-contents material, rather than a standalone AI policy. The student-only instruction about coursework was excluded from author-facing clauses. Suggested reference formats were coded as conditional citation-format and location guidance, not as a prohibition on citing AI. Tool names, versions, providers and access dates appear in examples, but the prose does not expressly request those disclosure details; these were not inferred as separate requirements. Citation examples are not example disclosure statements. The disclosure sentence also requests identification of generated content, coded under other_instruction rather than sections affected. 'Within the work itself' specifies only a general disclosure location. The referral to publisher guidelines was counted as pointing to other policy guidance, although no particular page or link is identified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 39.4,
+ "usage": {
+  "input": 3979,
+  "cached_input": 3175,
+  "output": 2098,
+  "reasoning": 459
+ }
+}

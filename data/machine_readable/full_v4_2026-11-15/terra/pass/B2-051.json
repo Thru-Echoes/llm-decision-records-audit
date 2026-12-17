@@ -1,0 +1,104 @@
+{
+ "paper_key": "B2-051",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 2, Table I",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“Can you do a content analysis of online news \ncontent?”",
+   "evidence_note": "The table provides English examples of nine prompting strategies. The paper says the examples were combined into a prompt, but the actual prompts were in Indonesian.",
+   "coverage": "example_only",
+   "coverage_reason": "The examples include truncated wording and do not give the actual Indonesian prompt as used."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 2, News Classification",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "A \nprompt or command was run through the Claude 3.5 chatbot \ninterface",
+   "evidence_note": "The paper describes a classification prompt without providing its wording.",
+   "coverage": "description_only",
+   "coverage_reason": "The classification objective is stated, but the instruction itself is missing."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "A prompt was generated to ask Claude 3.5 Sonnet to \nsort and take out any duplicate categories.",
+   "evidence_note": "The deduplication prompt is described but not quoted.",
+   "coverage": "description_only",
+   "coverage_reason": "The sorting and deduplication task is described without the actual prompt."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 3, News Scraping and Classification",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The text classification process identified 1,159 news reports",
+   "evidence_note": "The paper reports aggregate classification counts, not the individual model classifications.",
+   "coverage": "description_only",
+   "coverage_reason": "Counts summarize the classifications; the individual labels are not supplied."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 3, Content Analysis",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The sorting process of all categories resulted in 115 unique \ncategories.",
+   "evidence_note": "The paper summarizes the coding and deduplication results rather than providing the generated records or category list.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper reports counts and manually reviewed themes, not the underlying model output records."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 2, News Classification and Content Analysis",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Claude 3.5 Sonnet's chat interface.",
+   "evidence_note": "The paper identifies the model and chatbot interface; it also says the prompts and responses were in Indonesian.",
+   "coverage": "partial",
+   "coverage_reason": "The model version and interface are identified, but parameters such as temperature and other configuration are not reported."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. The quoted news passages are attributed to news articles and are not identified as verbatim model output; the six themes resulted from manual review. Python libraries are described for scraping, not as AI-step code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "Table I gives English prompt examples, some truncated. The actual Indonesian content-analysis prompt and the classification and deduplication prompts are not supplied.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "The paper gives aggregate classification and coding counts, but not the individual classifications, generated records or full category list.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The AI steps are described as using the chatbot interface; no AI-step code is mentioned.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Claude 3.5 Sonnet, the chatbot interface and Indonesian language are identified; generation parameters and other configuration are not reported.",
+   "form": "text"
+  }
+ ]
+}

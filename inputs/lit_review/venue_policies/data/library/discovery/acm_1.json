@@ -1,0 +1,123 @@
+{
+ "form": {
+  "setter": "ACM",
+  "pages": [
+   {
+    "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACM's general authorship policy includes a section on authors' use of artificial intelligence and expressly covers all ACM publication venues, including conference proceedings. The canonical ACM address was also linked from the listed conferences' author guidance. ([prod-www.acm.bloomreach.cloud](https://prod-www.acm.bloomreach.cloud/publications/policies/new-acm-policy-on-authorship?utm_source=openai))"
+   },
+   {
+    "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The accompanying ACM publications-policy FAQ addresses authors' use and disclosure of generative AI tools. PEARC25 and RecSys 2025 explicitly direct authors to this document. ([easychair.org](https://easychair.org/cfp/pearc25))"
+   },
+   {
+    "url": "https://sigmodrecord.org/publications/sigmodRecord/2309/pdfs/10_Announcements_Agrawal.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "September 2023 announcement from ACM introducing its new authorship policy, explicitly mentioning generative AI tools and directing readers to the policy and FAQ. Although distributed in SIGMOD Record, the announcement concerns ACM-wide publication policy. ([sigmodrecord.org](https://sigmodrecord.org/publications/sigmodRecord/2309/pdfs/10_Announcements_Agrawal.pdf))"
+   },
+   {
+    "url": "https://medium.com/sigchi/acm-publications-policy-guidance-for-sigchi-venues-87332173aad1",
+    "level": "society",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c",
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "SIGCHI Publications Committee guidance for SIGCHI venues contains an author-facing section on generative AI. CHI 2024 explicitly links authors to this guidance; COMPASS 2025 is jointly sponsored by SIGCHI. ([medium.com](https://medium.com/sigchi/acm-publications-policy-guidance-for-sigchi-venues-87332173aad1))"
+   },
+   {
+    "url": "https://archives.iw3c2.org/www2025/tutorials-track/",
+    "level": "conference",
+    "applies_to": [
+     "companion-proceedings-of-the-acm-web-conference-2025-www-co"
+    ],
+    "reason": "The Web Conference 2025 tutorial submission guidelines directly address LLM use and authorship. The page specifies that accepted tutorial summaries appear in the Companion Proceedings. This is the currently accessible conference-site copy maintained by IW3C2. ([archives.iw3c2.org](https://archives.iw3c2.org/www2025/tutorials-track/))"
+   },
+   {
+    "url": "https://archives.iw3c2.org/www2025/web4good/",
+    "level": "conference",
+    "applies_to": [
+     "companion-proceedings-of-the-acm-web-conference-2025-www-co"
+    ],
+    "reason": "The Web4Good special-track author instructions explicitly refer to ACM's authorship policy concerning generative AI tools. Submissions use the WWW25 companion submission system. ([archives.iw3c2.org](https://archives.iw3c2.org/www2025/web4good/?utm_source=openai))"
+   },
+   {
+    "url": "https://easychair.org/cfp/pearc25",
+    "level": "conference",
+    "applies_to": [
+     "practice-and-experience-in-advanced-research-computing-2025"
+    ],
+    "reason": "The official PEARC25 call for participation, posted by the conference on EasyChair, contains a dedicated Generative AI Policy section for manuscript authors and links to ACM's authorship policy and FAQ. This is conference-issued guidance rather than a general EasyChair policy. ([easychair.org](https://easychair.org/cfp/pearc25))"
+   },
+   {
+    "url": "https://chi2024.acm.org/for-authors/papers/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c"
+    ],
+    "reason": "CHI 2024's main Papers instructions directly address authors' use of LLM-generated text and link to ACM authorship policy and SIGCHI guidance. This page applies to the main papers proceedings in the input. ([chi2024.acm.org](https://chi2024.acm.org/for-authors/papers/))"
+   },
+   {
+    "url": "https://compass.acm.org/call-for-papers/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "COMPASS's reusable call-for-papers address contains author-facing guidance on generative AI. Its current contents concern a later edition, so historical captures are needed for the listed 2025 proceedings; a separate preserved 2025 copy was also located. ([compass.acm.org](https://compass.acm.org/call-for-papers/?utm_source=openai))"
+   },
+   {
+    "url": "https://2025.compass.acm.org/index.html%3Fp%3D7231.html",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "The preserved COMPASS 2025 call for papers contains an Authorship and AI section. The unusual encoded filename is the indexed address of the conference's preserved WordPress page, not a tracking parameter. ([2025.compass.acm.org](https://2025.compass.acm.org/index.html%3Fp%3D7231.html?utm_source=openai))"
+   },
+   {
+    "url": "https://compass.acm.org/call-for-late-breaking-work/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "COMPASS 2025 late-breaking-work author instructions contain an Authorship and AI section and explicitly state that accepted papers are included in the Proceedings of COMPASS 2025. ([compass.acm.org](https://compass.acm.org/call-for-late-breaking-work/))"
+   },
+   {
+    "url": "https://recsys.acm.org/recsys25/call/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-nineteenth-acm-conference-on-recommender"
+    ],
+    "reason": "RecSys 2025's call for contributions contains a dedicated Use of AI Policy for authors, alongside submission and publication policies. ([recsys.acm.org](https://recsys.acm.org/recsys25/call/?utm_source=openai))"
+   },
+   {
+    "url": "https://recsys.acm.org/recsys25/camera-ready/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-nineteenth-acm-conference-on-recommender"
+    ],
+    "reason": "RecSys 2025 camera-ready instructions address generative AI in the Originality section and direct authors to ACM's authorship policy and FAQ. ([recsys.acm.org](https://recsys.acm.org/recsys25/camera-ready/))"
+   }
+  ],
+  "notes": "Searched ACM-wide authorship policies, FAQs and policy announcements, then venue-specific author instructions using generative AI, LLM, ChatGPT, authorship and submission-policy terms. Several canonical ACM and conference pages returned access errors; linked conference guidance and indexed official content supplied corroboration. The ACM authorship policy currently carries a May 14, 2026 update, so historical captures are important for these 2024\u20132025 venues. The truncated venue names were resolved to ICAIF 2025, WWW 2025 Companion, PEARC25, CHI 2024, EdgeFM 2024, COMPASS 2025, BuildSys 2025, JCDL 2024 and RecSys 2025. No clear policy-setter mismatch was found. No explicit local author-AI rules were located in the inspected ICAIF25 call (https://icaif25.org/calls-for-papers/), EdgeFM 2024 instructions (https://edgefm.github.io/2024/CallForPaper.html), or JCDL 2024 calls (https://2024.jcdl.org/calls/); these are therefore not included as AI-policy pages. BuildSys 2025's site was access-blocked, and its discoverable call-for-papers PDF did not establish local author-AI rules. WWW 2025 pages are now accessible under IW3C2's maintained conference archive; historical archive searches should also check the corresponding original paths under https://www2025.thewebconf.org/. COMPASS uses both reusable current URLs and a preserved 2025 subdomain. Excluded CHI reviewer-only AI guidance and CHI extended-abstract track pages because the input identifies the main papers proceedings. No separate publishing-partner or platform-wide AI policy applicable to these proceedings was established."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 135.8,
+ "usage": {
+  "input": 122854,
+  "cached_input": 0,
+  "output": 4454,
+  "reasoning": 2444
+ }
+}

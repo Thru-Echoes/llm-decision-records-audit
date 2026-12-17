@@ -1,0 +1,61 @@
+Advertise
+Show Search
+Search Query
+Submit Search
+SPE News
+Energizing Tomorrow: SPE’s Scholarly Publishing
+From JPT to SPE Journal, OnePetro to technical guidance documents, SPE’s publishing portfolio is broader and more dynamic than many members may realize. In this column, I unpack the Society’s current publication options, explore how AI and open access are reshaping scholarly publishing, and share what SPE is doing to strengthen paper quality, transparency, and impact in an evolving digital landscape.
+February 1, 2026
+By
+Jennifer Miskimins
+Journal of Petroleum Technology
+Twitter
+LinkedIn
+[...]
+.)
+SPE Books
+: books developed and published by SPE that are now available digitally on OnePetro and in print through
+PennWell Books
+.
+These are the “written word” components of SPE’s publication portfolio. SPE also has a large digital library of resources, but for this article, I’m just focusing on the written options.
+Impacts of Artificial Intelligence (AI)
+I don’t mean to sound overdramatic, but AI might be the most impactful thing to hit publishing since the mechanical printing press was invented. Whether you use it daily or have avoided it since it became mainstream with ChatGPT’s release in 2022, there is no arguing about the tremendous impact that it is having on scholarly publishing. I think I could write an entire column on my personal evolution with AI over the past 3 years as one who works in the academic world. However, for now I think it will suffice to say that generative AI is here to stay, and SPE must address how it approaches the subject.
+As with any tool, AI can be very beneficial when used correctly, but also dangerous if abused. SPE has adopted a policy on
+AI-generated content in publications
+that reflects this fine line. In short, AI tools are allowed to help with English language, grammar, etc. to improve the overall quality of the paper, but their use does not extend to generating the substantive content of the publication. Additionally, whenever an AI language tool is used on a paper, this should be clearly disclosed in the methodology or acknowledgement section of the paper.
+Use of such tools is not negative! SPE encourages their use in the correct manner to help improve the quality of our publications but also believes that a reader of any publication should know what is human-generated and what isn’t. To help with identification of AI-generated content, an SPE workgroup on paper quality is currently evaluating AI tools, much like the plagiarism-checker that is currently used on all SPE papers. This tool will be rolled out later in 2026 and used on all SPE manuscripts published in the OnePetro library.
+Paper Quality Workgroup
+Speaking of paper quality, a Board-level workgroup has been hard at work over the past year developing options that can improve the quality of SPE’s paper publications. Five recommendations have been implemented that will have a positive impact on upcoming publications, including:
+Abstracts selected for publication in a conference or symposium will not be placed/ranked in the technical program as a technical presentation or alternate until the full paper is submitted and reviewed. The intent of this approach is to incentivize authors to provide quality content in the full paper, and then to order the technical program based on the full paper, not abstract, quality.
+New training videos are being created that all committee members and authors will be required to watch before proceeding with involvement in an event. These videos will relay basic expectations and create a consistent message to all those involved.
+Minimum qualifications for committee members are being established for all events to help drive improved paper quality. These qualifications will help to clarify committee responsibilities and enhance accountability for all involved.
+Implement an AI pre-checker tool (as discussed above). SPE currently publishes approximately 5,500 conference papers per year, and the AI pre-check will help immediately identify papers that do not meet certain minimum quality criteria.
+Update the policy on
+AI-generated content in publications
+.
+It will take time to implement these recommendations fully, but the overall outcome should absolutely improve overall paper quality.
+Open Access Impacts
+Over the past 20–25 years, open access (OA) publishing has had a large impact on scholarly publishing across all publishers, including SPE. OA practices allow publications to be delivered to readers free or at a reduced charge. The general push for OA arose due to a variety of reasons including the belief that many research publications are funded by government or university grants and should therefore be open to the general public. Eventually, some funding agencies and countries started requiring that any publications resulting from research be published in an OA format.
+To a reader, OA sounds like a great option—why wouldn’t somebody like free access to a paper? However, let’s face it, nothing is ever free and that is the case in OA publications also. With the advent of the internet, anybody can basically publish anything online that they want. However, this comes with the warning of “buyer beware!” If somebody wants to publish a paper through a society like SPE, complete with SPE’s stamp of approval, there are still costs involved in doing so. It takes significant staff time to maintain the quality standards such as those implemented by the workgroup mentioned above. SPE staff administer and guide the committees of the numerous SPE conferences, run the plagiarism and AI checks and communicate with authors who may be in violation, implement the formatting and uploading of the 5,500 annual SPE papers into OnePetro, and perform other related tasks. And then there is the cost of maintaining OnePetro in general.
+If you believe that SPE papers or standards should be completely free to members, I’d encourage you to think—truly think—about all the background work and associated costs that go into maintaining SPE’s publications. Those costs would need to be recouped somewhere, including what would likely be a significant increase in membership and/or conference attendance fees. An even more radical alternative is that SPE could eliminate its publishing branch entirely and allow everyone to publish their papers online in a blog format or with another publisher, but I don’t think that’s truly what any of us want to see happen. Again, quality and consistency come with a price.
+None of the above diminishes in any way the tremendous time and effort put in by the numerous authors and volunteers that write and review the papers that appear in OnePetro and
+SPEJ
+. Their efforts are critical to maintaining the quality of the works published by SPE. But it takes both volunteers and staff to run the machine that is SPE publishing and to continue to deliver and make accessible the technology transfer that SPE is known for in this area.
+As with many publishers, SPE has adopted a hybrid approach to OA publishing, which allows authors to publish in an OA format while offsetting the costs mentioned above. SPE’s
+OA policy is outlined here
+[...]
+Editorial Board is
+listed here
+. If you are interested in volunteering for the editorial board or learning more about the peer-review process, check out the
+Peer Review FAQs listed here
+.
+Current Status of ELLM
+As some of you might know, SPE has launched an energy-focused large language model, called EnRG-LLM, developed by i2k Connect, fine-tuned on SPE’s extensive library in OnePetro, and financed by Aramco Americas. The EnRG-LLM is now available for companies to license for internal use. Contact
+service@onepetro.org
+if interested. With revenue from licenses, SPE plans to roll out a chatbot to members in the near future.
+What About the Books?
+The last topic I want to address in this column is SPE’s book collection. Unfortunately, SPE had to eliminate its book publishing branch in 2021 due to increasing publication costs and expanded competition. However, if you are looking for a title, SPE books are still available digitally on OnePetro and in print via
+PennWell Books
+.
+Final Thoughts
+Ideally this column has provided insight into SPE’s scholarly publishing processes along with the “why” for many of the Society’s decisions in this space, the historical context, and where we are headed in the future. Many of these topics could have been columns in their own right, but my intent was to provide the basics (without completely boring you if you even made it this far). If you want more information on any of these topics or want to discuss them further, please reach out to me via

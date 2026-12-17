@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "Pensoft Publishers",
+  "pages": [
+   {
+    "url": "https://pensoft.net/editorial-policies",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide Editorial Policies page containing an 'Artificial Intelligence (AI) use' section and author-facing AI provisions. The same document also addresses editors and reviewers."
+   },
+   {
+    "url": "https://bdj.pensoft.net/about",
+    "level": "journal",
+    "applies_to": [
+     "biodiversity-data-journal"
+    ],
+    "reason": "Biodiversity Data Journal's combined journal policies, author guidelines, and submission guidelines page. Included as the venue-specific archival candidate following Pensoft's shared /about address pattern; its AI text could not be directly verified because the site returned HTTP 403."
+   }
+  ],
+  "notes": "Searched Pensoft's publisher policies, author services, and blog; Biodiversity Data Journal's author-guideline addresses; and ARPHA's website and blog using AI, artificial intelligence, ChatGPT, authors, and policy terms. Confirmed author-facing AI text on the publisher-wide Editorial Policies page. References identify BDJ's /about page as its author-guidelines document, but direct retrieval returned HTTP 403 and searches did not expose its AI section. Other Pensoft journals' /about pages contain a 'Use of AI' section, so BDJ's corresponding page is retained as an explicitly unverified archival candidate. No separate applicable AI-policy announcement or external hosting/co-publishing company's author AI-policy page was found. ARPHA is Pensoft's own platform, and the confirmed publisher policy explicitly covers both Pensoft and ARPHA."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 37.4,
+ "usage": {
+  "input": 46420,
+  "cached_input": 5044,
+  "output": 943,
+  "reasoning": 562
+ }
+}

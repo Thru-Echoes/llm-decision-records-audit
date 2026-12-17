@@ -1,0 +1,200 @@
+{
+ "version_id": "v19730dbdd791",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in conducting the study or preparing the manuscript",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI tools were used in conducting the study or preparing the manuscript"
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in conducting the study or preparing the manuscript",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI tools were used in conducting the study or preparing the manuscript"
+    }
+   ]
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in conducting the study or preparing the manuscript",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI tools were used in conducting the study or preparing the manuscript"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "PLOS does not allow artificial intelligence (AI) tools and technologies to be listed as authors.",
+     "operative_phrase": "does not allow",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "See our\nArtificial Intelligence Tools and Technologies policy\nfor more information about our requirements.",
+     "operative_phrase": "See",
+     "phrase_form": "imperative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "See our\nArtificial Intelligence Tools and Technologies policy\nfor more information about our requirements."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The disclosure location is Methods, with Acknowledgements permitted only for article types lacking a Methods section, not as an unrestricted choice. Conducting the study and preparing the manuscript are coded as research and writing; the latter wording is broad and does not specify particular preparation activities. The general authorship accountability criteria are not explicitly about AI output and are not coded as an AI-responsibility marker. The referral to the separate AI policy is coded as an other instruction as well as a page-reference marker."
+}

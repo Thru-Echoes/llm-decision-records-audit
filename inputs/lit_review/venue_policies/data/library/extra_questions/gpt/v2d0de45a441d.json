@@ -1,0 +1,390 @@
+{
+ "form": {
+  "version_id": "v2d0de45a441d",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "In your figure captions when AI generates or edits any visual content that appears in your manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "When disclosing AI use in your acknowledgements, we recommend sharing:\nAI Technology name and version\nDate/year of use\nThe AI Technology's role in your work (language translation, substantial editing or text generation, organization of document or argument flow, etc.)\nSpecific sections where the AI was used in the document\nThe author\u2019s role in directing or reviewing the work of the AI Technology",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "translation"
+     ]
+    },
+    {
+     "quote": "\u201cThe authors acknowledge the use of Claude 3.5 Sonnet (accessed July 2025) to support creation of the abstract and to suggest reorganization of Discussion section for clarity and flow. All AI-generated suggestions were reviewed, revised, and approved by the authors, who take full responsibility for the accuracy and integrity of the work.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "Creation of composite images:\nAI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 1. Conceptual diagram of treatment pathway. Diagram created using DALL\u00b7E 3 (accessed March 2024) to generate an initial draft, with subsequent modifications by the authors in Canva. All content was reviewed for accuracy by the clinical team.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 2. Cellular signaling pathway. Draft diagram created in BioRender with AI-assisted layout suggestions (accessed April 2025). Final image refined and annotated by the authors. All pathway details were cross-checked against experimental data.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "When disclosing AI we require that you share:\nAI Technology name and version\nDate/year of use\nThe AI Technology's role in your work\nThe author\u2019s role in directing, reviewing, or editing the AI-generated output",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Review the AI Technology's licensing terms and check if attribution is required, ensure there is no restrictive license applied to the content (such as a CC BY-SA, CC BY-NC, or other licenses with restrictions on commercial and other reuse), and include any necessary attribution or modification details in your manuscript as required",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "\u201cThe authors acknowledge the use of GPT-5 (accessed August 2024) to assist with grammar correction, sentence structure adjustments, and translation of selected phrases. All AI-assisted text was reviewed and revised by the authors to ensure accuracy and clarity of meaning.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "writing",
+      "translation"
+     ]
+    },
+    {
+     "quote": "\u201cThe authors acknowledge the use of Claude 3.5 Sonnet (accessed July 2025) to support creation of the abstract and to suggest reorganization of Discussion section for clarity and flow. All AI-generated suggestions were reviewed, revised, and approved by the authors, who take full responsibility for the accuracy and integrity of the work.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "\"Literature screening was assisted by GPT-4 (accessed March 2024) to categorize 500+ abstracts by predefined relevance criteria. AI-assisted outputs were reviewed and validated by the authors, who confirmed the final inclusion and exclusion decisions.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "\u201cAnalysis scripts for regression models were generated using Claude 3.5 Sonnet (accessed June 2025). All AI-generated code was reviewed, tested, and revised by the authors, who confirmed accuracy and reproducibility of results.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research",
+      "code"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 1. Conceptual diagram of treatment pathway. Diagram created using DALL\u00b7E 3 (accessed March 2024) to generate an initial draft, with subsequent modifications by the authors in Canva. All content was reviewed for accuracy by the clinical team.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 2. Cellular signaling pathway. Draft diagram created in BioRender with AI-assisted layout suggestions (accessed April 2025). Final image refined and annotated by the authors. All pathway details were cross-checked against experimental data.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    },
+    {
+     "quote": "When disclosing AI use in your acknowledgements, we recommend sharing:\nAI Technology name and version\nDate/year of use\nThe AI Technology's role in your work (language translation, substantial editing or text generation, organization of document or argument flow, etc.)\nSpecific sections where the AI was used in the document\nThe author\u2019s role in directing or reviewing the work of the AI Technology",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "translation"
+     ]
+    },
+    {
+     "quote": "\u201cThe authors acknowledge the use of GPT-5 (accessed August 2024) to assist with grammar correction, sentence structure adjustments, and translation of selected phrases. All AI-assisted text was reviewed and revised by the authors to ensure accuracy and clarity of meaning.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "writing",
+      "translation"
+     ]
+    },
+    {
+     "quote": "\u201cThe authors acknowledge the use of Claude 3.5 Sonnet (accessed July 2025) to support creation of the abstract and to suggest reorganization of Discussion section for clarity and flow. All AI-generated suggestions were reviewed, revised, and approved by the authors, who take full responsibility for the accuracy and integrity of the work.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "When disclosing AI use in your methods, we require that you share:\nAI Technology name and version\nDate/year of use\nThe AI Technology\u2019s role in your work (image processing, code development, statistical analysis, etc.)\nThe author\u2019s role in directing or reviewing the work of the AI Technology\nFor sensitive, proprietary, or human subject data describe how privacy and compliance requirements were maintained",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "code",
+      "images"
+     ]
+    },
+    {
+     "quote": "\"Literature screening was assisted by GPT-4 (accessed March 2024) to categorize 500+ abstracts by predefined relevance criteria. AI-assisted outputs were reviewed and validated by the authors, who confirmed the final inclusion and exclusion decisions.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "\u201cAnalysis scripts for regression models were generated using Claude 3.5 Sonnet (accessed June 2025). All AI-generated code was reviewed, tested, and revised by the authors, who confirmed accuracy and reproducibility of results.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research",
+      "code"
+     ]
+    },
+    {
+     "quote": "\u201cAI-assisted analysis was conducted using LLaMA 3 (accessed May 2025) to extract themes from qualitative interview data. All AI-generated outputs were reviewed and validated by the authors, who confirmed the accuracy of the interpretations. Prompts and system settings are included in Supplementary File S2 for reproducibility. All data were de-identified in compliance with institutional privacy standards prior to analysis.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "When disclosing AI we require that you share:\nAI Technology name and version\nDate/year of use\nThe AI Technology's role in your work\nThe author\u2019s role in directing, reviewing, or editing the AI-generated output",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 1. Conceptual diagram of treatment pathway. Diagram created using DALL\u00b7E 3 (accessed March 2024) to generate an initial draft, with subsequent modifications by the authors in Canva. All content was reviewed for accuracy by the clinical team.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "\u201cFigure 2. Cellular signaling pathway. Draft diagram created in BioRender with AI-assisted layout suggestions (accessed April 2025). Final image refined and annotated by the authors. All pathway details were cross-checked against experimental data.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Your methodology, analysis, and conclusion must demonstrate that you directed the work using your expertise, made final decisions about content, and maintained intellectual control throughout the research process.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Your manuscript must demonstrate that the substance and expression of the work are yours, with AI serving only as assistant at your direction.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content. Authors must disclose the use of AI Technologies when submitting their Material to a Wiley-published journal. If not provided, the journal may request this documentation.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    },
+    {
+     "quote": "\u201cAI-assisted analysis was conducted using LLaMA 3 (accessed May 2025) to extract themes from qualitative interview data. All AI-generated outputs were reviewed and validated by the authors, who confirmed the accuracy of the interpretations. Prompts and system settings are included in Supplementary File S2 for reproducibility. All data were de-identified in compliance with institutional privacy standards prior to analysis.\u201d",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:\nPrompts or parameters used\nAI settings or configurations\nCode repository\nData protection approach\nCompliance with institutional requirements",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "code"
+     ]
+    },
+    {
+     "quote": "Creation of composite images:\nAI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Maintaining clear records of your AI use allows you to adapt disclosures to meet different journal, funder, or institutional requirements without compromising integrity.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Document your AI use consistently throughout your project so you can adapt disclosures as needed (AI Technology and version, month accessed, why it was used)",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Keep track of your results (optional):\nSome researchers find it useful to keep notes on what they tested, how Technologies performed, and which prompts or settings produced strong results. This can be especially valuable if you\u2019re comparing several tools or need to document your methodology. However, many researchers quickly develop preferences through regular use without maintaining a detailed log",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "inputs",
+    "settings or parameters",
+    "other"
+   ],
+   "records_how": [
+    "supplementary material",
+    "repository",
+    "on request",
+    "kept by authors"
+   ]
+  },
+  "limitations": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Wiley's agreements include AI-specific terms that hold authors responsible for the accuracy of any AI-assisted content and give journal editors final authority over whether AI use is appropriate.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "AI Technologies may inadvertently reproduce copyrighted material owned by third parties when generating text or images because they are often trained on copyrighted content. This creates a higher risk of copyright infringement and plagiarism than when AI is used to edit your existing work. Potential copyright infringement can be difficult to detect because the original source material may not be easily identifiable in AI outputs. Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    },
+    {
+     "quote": "Editorial policies vary in what types of AI use they permit. If your use of AI does not align with a journal\u2019s policy, you may be asked to revise your manuscript to remove or rewrite AI-assisted sections.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "retract",
+    "editor decides",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content. Authors must disclose the use of AI Technologies when submitting their Material to a Wiley-published journal. If not provided, the journal may request this documentation.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    },
+    {
+     "quote": "If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:\nPrompts or parameters used\nAI settings or configurations\nCode repository\nData protection approach\nCompliance with institutional requirements",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "code"
+     ]
+    },
+    {
+     "quote": "Creation of composite images:\nAI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Rather than asking \u201cwas AI used here?\u201d, the more important questions are: \u201cDoes this manuscript meet the editorial policies of my journal and the expectations of its readers? and \u201cAre the disclosures regarding AI use consistent with what\u2019s presented in the manuscript?\u201d",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Therefore\u2014in accordance with\nCOPE\u2019s position statement on authorship and AI tools\n\u2014these tools cannot fulfil the role of, nor be listed as, an author of an article.\u201d",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE\u2019s position statement on authorship and AI tools"
+   ]
+  },
+  "notes": "Specific-output identification is required for visual content through individual captions; the writing disclosure rule asks only for sections. Fate of outputs is supported by the request to disclose the author's editing role and, conditionally, modification details; review obligations alone were not counted. Limitations is yes narrowly because authors must document whether AI impacted key arguments or conclusions, not because of general bias warnings. Records include original image inputs and optional testing notes; no general requirement to retain all outputs or conversation logs is stated. Consequence 'other' covers mandatory revisions, removal or rewriting, and publication delays. General integrity procedures were not counted as a separate AI-rule consequence. HIPAA and FERPA are examples of data-protection regulations, not stated sources of these AI rules. The publisher's own account of developing this guidance and reviewer-use disclosures were not treated as author instructions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 60.2,
+ "usage": {
+  "input": 17929,
+  "cached_input": 2270,
+  "output": 5158,
+  "reasoning": 1273
+ }
+}

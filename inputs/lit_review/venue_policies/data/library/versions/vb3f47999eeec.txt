@@ -1,0 +1,73 @@
+Plagiarism
+Confidentiality
+Anonymity
+Submission and Publication of Related Studies
+Manipulation of the Publication Process
+Concerns About Data or Figures
+Artificial Intelligence Tools and Technologies
+Biosecurity and Dual Use Research of Concern
+Standards for Professional Conduct
+Research Conducted by PLOS
+Ethical Publishing Practice
+The following policies apply to all PLOS journals, unless otherwise noted.
+Overview
+[...]
+Reviewers and editors are responsible for the contents of their reviews and decision letter comments, respectively. Reviewer and editor comments should reflect their own personal assessment of the content, including whether the submission meets the journal’s requirements and complies with PLOS policies.
+Reviewers must declare on the review form if they obtained any third-party support for their review; the name(s) of anyone providing such support must be provided. Unpublished submissions should not be shared (including within one’s research group) with anyone who is not declared as a contributor to peer review. All relevant sources should be cited in the review or decision letter comments. Everyone who contributes to peer review is expected to abide by PLOS policies and the journal’s
+best practices for reviewers
+.
+Authors, editors, and reviewers must not attempt to influence others’ contributions to peer review, and editors and reviewers must not attempt to use or manipulate the peer review process for personal gain.
+Editorial board members must not alter review content. Concerns about comments in reviews or decision letters should be referred to the journal office and PLOS staff will intervene or follow-up as needed. However, editors are welcome to use the body of the decision letter to inform authors if a reviewer’s request does not need to be addressed in revisions, for example if the editor considers the request as optional or out of line with PLOS policies, or if the editor disagrees with the reviewer’s comment.
+Artificial intelligence (AI) tools in peer review
+Peer review feedback and decision letters should reflect reviewers’ and editors’ personal assessments of submitted content. AI tools cannot serve as reviewers or as decision-issuing editors.
+Any use of AI tools in peer review (e.g. for data assessment, translation, or language editing) must be clearly disclosed to authors in the review form (reviewers) or decision letter (editors).
+As is noted in our
+Confidentiality policy
+, unpublished submission content must be held as strictly confidential. Editorial board members and reviewers should not upload submissions to web platforms, databases, generative AI tools, or other services.
+Please email the
+journal office
+and cc
+pub-ethics@plos.org
+if you have questions or concerns about AI tool usage in peer review.
+Protection of reviewer identity and the use of pseudonyms or false names
+PLOS gives reviewers the option of signing their names to reviews. Under no circumstances should editorial board members disclose a reviewer’s identity to the authors or to other third parties (except in the context of discussions between the editor and PLOS journal staff or Editors-in-Chief). Editorial board members should escalate to PLOS any requests about reviewer identity.
+Likewise, PLOS staff protect reviewer confidentiality where possible. However, PLOS staff may disclose a reviewer’s identity under select circumstances, which include but are not limited to:
+disclosing a reviewer’s name and involvement in a submission’s prior review to an editor handling a resubmission or appeal,
+providing information about a publication ethics case to an institutional official, and
+situations where PLOS is required by law to disclose such information (e.g. a subpoena to produce documents).
+[...]
+Confidentiality of unpublished submissions that are not shared on preprint servers
+If authors have not elected to share their unpublished work on a public preprint server, the submitted material should be treated as strictly confidential until published.
+We expect that editors and reviewers will not make use of any material or take advantage of any information they gain through the peer review process.
+Editors and reviewers should not share information about unpublished PLOS submissions with anyone who is not directly involved in the submission’s peer review process without explicit permission from PLOS.
+As is stated in our
+Ethical Peer Review policy
+, submission content may not be uploaded by handling editors or reviewers to generative AI platforms, websites, databases, or other tools; this is essential for protecting the confidentiality of unpublished work.
+Confidentiality and peer review
+PLOS requires editors to sign their decision letters, and we list handling editors’ names on PLOS primary research publications, with very rare exceptions.
+Reviewers have the option of disclosing their identities to authors by signing their reviews. If reviewers choose not to sign their reviews, PLOS maintains their confidentiality during and after* a manuscript’s/article’s review, and we expect handling editors to do the same. (*See Sharing of unpublished content by PLOS section, below, for exceptions.)
+PLOS offers authors the opportunity to publish peer review history (decision letters and reviews) alongside accepted articles. See
+here
+for more information. Unpublished peer review details should be held as confidential.
+[...]
+reporting blot and gel data and uploading original image files
+and on
+preparing figures from image files
+.
+When concerns are raised about reported results, PLOS requests the original underlying data for the experiment(s) in question. If the original data are not available or are not provided in a timely manner, we may take editorial action on the article based on our review of the materials in hand.
+We recognize that some institutions and funding agencies only require retention of research data for a finite period after a project’s completion or publication. However, there are no such limits specified within the PLOS Data Availability Policy. Furthermore, in cases involving image issues or other data concerns, the original underlying data are instrumental in clarifying the issues raised and the reliability of the reported results. The unavailability of original data in such cases may impact editorial outcomes.
+Artificial Intelligence Tools and Technologies
+PLOS expects that articles should report the listed authors’ own work and ideas. Any contributions made by other sources must be clearly and correctly attributed.
+Contributions by artificial intelligence (AI) tools and technologies to a study or to an article’s contents must be clearly reported in a dedicated section of the Methods, or in the Acknowledgements section for article types lacking a Methods section. This section should include the name(s) of any tools used, a description of how the authors used the tool(s) and evaluated the validity of the tool’s outputs, and a clear statement of which aspects of the study, article contents, data, or supporting files were affected/generated by AI tool usage.
+In cases where Large Language Model (LLM) AI tools or technologies contribute to generating text content for a PLOS submission, the article’s authors are responsible for ensuring that:
+the content is accurate and valid,
+there are no concerns about potential plagiarism,
+all relevant sources are cited,
+all statements in the article reporting hypotheses, interpretations, results, conclusions, limitations, and implications of the study represent the authors’ own ideas.
+The use of AI tools and technologies to fabricate or otherwise misrepresent primary research data is unacceptable.
+Noncompliance with any aspect of this policy will be considered misrepresentation of methods, contributions, and/or results.
+If concerns arise about noncompliance with this policy, PLOS may notify the authors’ institution(s) and the journal may reject (pre-publication), retract (post-publication), or publish an editorial notice on the article.
+Biosecurity and Dual Use Research of Concern
+PLOS staff and Editorial Boards are committed to the widespread dissemination of research while being sensitive to the issues of responsible publication standards. In this context, we assess the risks and benefits of publishing the research. If the risks outweigh the benefits, we will not publish it.
+Author requirements
+Authors are obligated to disclose potential bioethics/dual use concerns to the journal office at the time of initial submission.

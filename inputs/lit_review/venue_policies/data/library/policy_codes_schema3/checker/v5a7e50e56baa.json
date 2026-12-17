@@ -1,0 +1,171 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v5a7e50e56baa",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Though there is clear value and uses for AI in the editing process, there are many things authors need to be wary of.",
+       "operative_phrase": "need to be wary of",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "It is thus good practice to go back over an edit by an AI editor to ensure that none of these problems arise.",
+       "operative_phrase": "is thus good practice",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "any"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies. Read more here ."
+    }
+   },
+   "notes": "This is an advisory blog post, not a standalone policy page. General descriptions of AI capabilities and limitations were not treated as instructions; the explicit caution to authors was included. Reviewing AI edits and ensuring compliance are instructions to verify content, not to disclose verification. The reference to publication ethics policies followed by Read more here was treated as a referral to another policy page, although its destination is not shown. The wording through carefully review is preserved exactly."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "any,writing",
+    "coder2": "unspecified,writing",
+    "final": "any,writing",
+    "status": "coder1 correct",
+    "reason": "The responsibility and review requirement expressly covers \u201cany material contributed by AI or AI-assisted tools,\u201d giving it general scope across AI contributions rather than leaving its scope unspecified. The two clauses about the editing process remain coded as writing."
+   }
+  ],
+  "notes": "Retained coder 1\u2019s form. No agreed slots were changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.6,
+ "usage": {
+  "input": 6561,
+  "cached_input": 3204,
+  "output": 1603,
+  "reasoning": 323
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v5190e3a73160",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and disclosed.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Any AI-generated content that is used within a manuscript",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "If AI language tools are used within a manuscript, their use should be clearly explained within the methodology or acknowledgment section of the paper.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI language tools are used within a manuscript",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If AI language tools are used within a manuscript"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If AI language tools are used within a manuscript, their use should be clearly explained within the methodology or acknowledgment section of the paper.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI language tools are used within a manuscript",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If AI language tools are used within a manuscript"
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If AI language tools are used within a manuscript, their use should be clearly explained within the methodology or acknowledgment section of the paper.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI language tools are used within a manuscript",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If AI language tools are used within a manuscript"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "AI language tools may not be listed as an author.",
+       "operative_phrase": "may not be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI language tools",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "The AI tool cannot sign publishing agreements or transfers of copyright.",
+       "operative_phrase": "cannot",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI language tools",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The SPE Board has approved a new policy allowing AI-generated content to be used within SPE publications under specific conditions.",
+       "operative_phrase": "allowing",
+       "phrase_form": "other",
+       "scope_quote": "AI-generated content to be used within SPE publications",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "under specific conditions"
+      },
+      {
+       "quote": "The policy states that AI-generated content may be used within SPE publications but under specific conditions.",
+       "operative_phrase": "may",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated content may be used within SPE publications",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "under specific conditions"
+      },
+      {
+       "quote": "Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and disclosed.",
+       "operative_phrase": "should be",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Any AI-generated content that is used within a manuscript",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references, plagiarism, or misleading content included from the AI tool.",
+       "operative_phrase": "will be held responsible",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "content included from the AI tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "yes",
+     "quote": "If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review."
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review."
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references, plagiarism, or misleading content included from the AI tool."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The excerpt is a newsletter reproducing an SPE policy; the contents listing and biographical ChatGPT mention are not author instructions. AI language tools are treated as writing-related scope, supported by the discussion of drafting scientific papers and academic and technical writing. The second authorship sentence refers back to AI language tools. Clauses referring generally to AI-generated content within manuscripts retain unspecified use. Explaining the tools' use is coded as disclosure of use and purpose, not tool identification. Vetting and fact checking are actions, not requirements to disclose verification. The inability to sign publishing agreements is treated as supporting the authorship restriction. Both general permission sentences are retained. The rejection sentence is captured in the consequence and discretion markers. Describing capabilities and giving ChatGPT as an example does not define AI, and mentioning SPE publications does not explicitly establish coverage of every publisher journal."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_purpose.applies_to",
+    "coder1": "writing",
+    "coder2": "unspecified",
+    "final": "writing",
+    "status": "coder1 correct",
+    "reason": "The condition explicitly names \u201cAI language tools,\u201d rather than AI tools generally. The surrounding text describes their use in \u201cdrafting scientific papers\u201d and \u201cacademic and technical writing,\u201d supporting writing scope."
+   },
+   {
+    "slot": "disclose_use.applies_to",
+    "coder1": "unspecified,writing",
+    "coder2": "unspecified",
+    "final": "unspecified,writing",
+    "status": "coder1 correct",
+    "reason": "The first clause refers generally to \u201cAI-generated content\u201d used within a manuscript, leaving the use unspecified. The second expressly names \u201cAI language tools,\u201d supporting writing scope."
+   },
+   {
+    "slot": "disclosure_location.applies_to",
+    "coder1": "writing",
+    "coder2": "unspecified",
+    "final": "writing",
+    "status": "coder1 correct",
+    "reason": "The location instruction applies when \u201cAI language tools are used within a manuscript.\u201d That language-specific scope supports writing rather than unspecified use."
+   },
+   {
+    "slot": "no_ai_author.applies_to",
+    "coder1": "writing",
+    "coder2": "unspecified",
+    "final": "writing",
+    "status": "coder1 correct",
+    "reason": "The prohibition expressly concerns \u201cAI language tools,\u201d which the preceding discussion associates with drafting and writing papers. \u201cThe AI tool\u201d in the following sentence refers back to those tools."
+   },
+   {
+    "slot": "no_ai_author.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no scope wording",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "\u201cAI language tools\u201d provides language-related scope rather than leaving scope unstated. The second sentence inherits that scope through \u201cThe AI tool.\u201d"
+   }
+  ],
+  "notes": "Started from coder 1. Also changed the agreed scope_names_uses value from no to yes for the language-tool clause in disclose_use, disclose_purpose, and disclosure_location: the retained scope quote explicitly includes \u201cAI language tools,\u201d so it is not limited to manuscript-level wording. No other agreed slots were changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9409.1,
+ "usage": {
+  "input": 8083,
+  "cached_input": 3672,
+  "output": 3434,
+  "reasoning": 816
+ }
+}

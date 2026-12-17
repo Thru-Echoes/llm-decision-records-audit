@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vc70514929951",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use in an appropriate manuscript section, but the excerpt does not require identifying particular AI-produced content or supplying records of that use. Asking researchers to consider transparency is not a requirement to discuss AI limitations. The publisher is developing detection technologies, but the excerpt does not say it will or may screen submissions. Prohibiting LLM authorship does not specify an action for author noncompliance. The linked author guide is the publisher's own guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.6,
+ "usage": {
+  "input": 3854,
+  "cached_input": 2270,
+  "output": 374,
+  "reasoning": 54
+ }
+}

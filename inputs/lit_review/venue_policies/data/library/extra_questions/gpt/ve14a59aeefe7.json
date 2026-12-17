@@ -1,0 +1,77 @@
+{
+ "form": {
+  "version_id": "ve14a59aeefe7",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "EDP Sciences aligns with COPE's position on AI and authorship in research publications",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "The Committee on Publication Ethics (COPE) has presented an overview of the current debates on its website and has recently published a position statement regarding the use of AI in research papers.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "EDP Sciences, as a member of COPE, supports this position on authorship and AI tools, while also acknowledging that its stance may evolve as AI tools and practices continue to develop.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publication Ethics (COPE)"
+   ]
+  },
+  "notes": "Disclosing if and how AI tools were used does not require identifying particular outputs or manuscript sections. Responsibility for AI-produced content does not require reporting human oversight or what was done with outputs. Being liable for breaches of publication ethics names no venue action. The repeated title is quoted once."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.6,
+ "usage": {
+  "input": 2651,
+  "cached_input": 2270,
+  "output": 701,
+  "reasoning": 237
+ }
+}

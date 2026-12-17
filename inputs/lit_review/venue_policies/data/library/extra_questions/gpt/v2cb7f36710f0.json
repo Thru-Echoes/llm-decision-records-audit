@@ -1,0 +1,73 @@
+{
+ "form": {
+  "version_id": "v2cb7f36710f0",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Submissions that do not meet the requirements for anonymity, length, or formatting; violate dual submission policy and/or any of ACM\u2019s policies on use of AI or academic dishonesty\u2014such as plagiarism, author misrepresentation, or falsification\u2014may be rejected by the chairs without further consideration.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors must follow the ACM Policy on the use of generative AI software tools.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ACM Policy on the use of generative AI software tools"
+   ]
+  },
+  "notes": "Repeated passages are quoted once. Disclosure of the \u201cextent and nature\u201d of use does not explicitly require identifying particular outputs or sections, reporting output handling, or describing human roles. Responsibility for inaccuracies and biases is not a request to discuss limitations. Automated plagiarism checking is not explicitly AI detection. General referral, investigation and retraction provisions are not explicitly linked to AI; the desk-rejection provision is."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.5,
+ "usage": {
+  "input": 6572,
+  "cached_input": 2270,
+  "output": 622,
+  "reasoning": 149
+ }
+}

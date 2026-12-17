@@ -1,0 +1,78 @@
+{
+  "paper_key": "P009",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 8, section 4.4 Experimental Results",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Then, we inputted text",
+      "evidence_note": "The paper says behavior timestamp text files were fed to its ChatGPT UI web system; no system prompt, instruction or template wording is given.",
+      "coverage": "description_only",
+      "coverage_reason": "Only describes giving text files to ChatGPT; no instructions or prompt template to the model are shown anywhere in the main text."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 11, Figure 4.12",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Screenshot of the Gradio web UI showing one user question typed in Chinese (roughly, 'when is the abnormal behavior') in the input box, only inside the picture.",
+      "coverage": "example_only",
+      "coverage_reason": "A single illustrative user query in a screenshot; it is not the instructions or system prompt the application sends to the model."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 11, Figure 4.12",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Screenshot showing one ChatGPT answer in Chinese listing times of grinding-wall behavior (0:0:3, 0:0:5, 0:0:6, 0:0:13), plus a console table of detected behaviors; text only inside the image.",
+      "coverage": "example_only",
+      "coverage_reason": "One sample answer to one question shown to illustrate the interface; the other model outputs are not given."
+    }
+  ],
+  "links": [],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 5 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 9 (whole page rendered)",
+    "main p. 10 (whole page rendered)",
+    "main p. 11 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The packet's 'links found' section is empty, so no repository snapshots exist and links is empty. The system is built with Gradio, Google Cloud and the ChatGPT API (main p. 7, Fig. 4.5), but no code, model version or parameters are given. Fig. 4.7 lists the DeepLabCut environment, not ChatGPT settings.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "example_only",
+      "reason": "Only one example user question appears, in a screenshot (Fig. 4.12). The text says timestamp files were input to ChatGPT, but no system prompt or instructions are given.",
+      "form": "image"
+    },
+    {
+      "part": "output",
+      "coverage": "example_only",
+      "reason": "One sample ChatGPT answer is shown in a screenshot (Fig. 4.12); the other answers are not given. The 92.5% accuracy rests on the DeepLabCut pipeline, not on ChatGPT outputs.",
+      "form": "image"
+    },
+    {
+      "part": "code",
+      "coverage": "none",
+      "reason": "The paper mentions Gradio integration and the ChatGPT API in prose and a diagram but gives no code, notebook or link to one for the AI step.",
+      "form": "not_given"
+    },
+    {
+      "part": "settings",
+      "coverage": "none",
+      "reason": "No ChatGPT model version, temperature or other parameters are stated; the environment and training parameters given concern DeepLabCut only.",
+      "form": "not_given"
+    }
+  ]
+}

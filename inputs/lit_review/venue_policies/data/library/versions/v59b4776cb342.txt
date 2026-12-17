@@ -1,0 +1,54 @@
+Using AI responsibly in scientific publishing | Nature Methods
+Skip to main content
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Advertisement
+[...]
+Sign up for alerts
+RSS feed
+nature
+nature methods
+editorials
+article
+Using AI responsibly in scientific publishing
+Download PDF
+Download PDF
+Editorial
+Published:
+11 February 2026
+Using AI responsibly in scientific publishing
+Nature Methods
+(
+2026
+)
+Cite this article
+Subjects
+Publishing
+Technology
+Generative AI technology is having substantial impacts across society, and scientific publishing is by no means immune. We highlight journal policies around the use of generative AI and discuss its responsible use in writing, peer reviewing and publishing scientific research.
+Generative AI refers to the use of machine learning algorithms such as large language models to generate novel text or images based on training on vast datasets. The risks of biased or inaccurate training of such models and their tendencies to hallucinate plausible-sounding information such as made-up research paper titles have been written about many times over. Those who tread cautiously before embracing new technologies will take the time to educate themselves about their risks and limitations, and may even conclude that the risks are too great to adopt generative AI tools at this time.
+However, despite their many problems, generative AI also has many benefits. For scientists who struggle with language or writing, generative AI may serve as an equalizer, allowing them to polish their manuscripts and improve their communications. Tedious tasks such as writing routine code can also be automated, freeing up time for more interesting scientific pursuits.
+At
+Nature Methods
+, part of the broader Nature Portfolio, we realize that we can’t hold back the oncoming tide that is generative AI, but we can set some guidelines for its use in the publishing process. The key to responsible use, in our view, is transparency.
+Nature Portfolio’s
+policies
+do allow authors to use generative AI tools to help write sections of their manuscript or edit their manuscripts for readability, but they must declare this use in the Methods section. We advise our authors to not take AI-generated text at face value, but carefully check and edit such text for accuracy. Note that a generative AI tool cannot be listed as an author, as, being non-human, it cannot take accountability for the content of a manuscript.
+Nature Portfolio does draw the line at some uses of generative AI. We do not allow AI-generated artwork, including on our covers, mainly because of copyright issues and the legal murkiness around image creation that remains unresolved at this time. We do not use AI tools to write news pieces, editorials or other content, and expect that our freelancers and academic authors will also follow this rule. Some Nature Portfolio journals have explored using AI to write short pieces such as
+Research Highlights
+. However, the use of AI will always be declared, and such content is carefully edited and fact-checked by human editors.
+It is also important that peer reviewers be aware of our AI policies. In particular, uploading manuscripts into generative AI tools is not allowed during the peer review process. Not only is this unfair to authors who trust that we will provide them with feedback from a human expert in their field, but feeding an unpublished manuscript to a large-language model also potentially compromises the confidentiality of the peer review process. Reviewers who use any AI tools to assist in writing a review should first ask the editor about whether their plans fall under an acceptable use case.
+There is no doubt that Nature Portfolio’s AI policies will be continually reviewed and modified as the landscape of generative AI rapidly changes.
+Rights and permissions
+Reprints and permissions
+About this article
+Cite this article
+Using AI responsibly in scientific publishing.
+Nat Methods
+(2026). https://doi.org/10.1038/s41592-026-03020-1
+Download citation
+Published
+:
+11 February 2026

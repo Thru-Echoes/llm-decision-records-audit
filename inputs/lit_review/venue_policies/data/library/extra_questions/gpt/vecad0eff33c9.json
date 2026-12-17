@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vecad0eff33c9",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The author-facing AI text concerns alt text created by an AI-supported production tool. Authors will be asked to edit or approve it, but are not asked to report their edits, approval, or human role. Providing AI-supported alt text when authors do not create it is a production service, not a consequence for violating AI rules. The series title mentioning Artificial Intelligence and the Poet Tool link do not establish AI-use rules or outside guidance for them."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.3,
+ "usage": {
+  "input": 2863,
+  "cached_input": 2270,
+  "output": 490,
+  "reasoning": 173
+ }
+}

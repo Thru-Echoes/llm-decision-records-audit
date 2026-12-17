@@ -1,0 +1,398 @@
+{
+ "form": {
+  "version_id": "vffa3fb5bce58",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Please use the methods or acknowledgements section, as appropriate.",
+      "operative_phrase": "Please use",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "as appropriate"
+     },
+     {
+      "quote": "Acknowledge the limitations of language models in the manuscript, including the potential for bias, errors, and gaps in knowledge.",
+      "operative_phrase": "Acknowledge",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please note that AI bots such as ChatGPT should not be listed as an author on your submission.",
+      "operative_phrase": "should not be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on your submission",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Human intervention with these tools is essential to ensure that content presented is accurate and appropriate to the reader.",
+      "operative_phrase": "is essential",
+      "phrase_form": "declarative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Sage therefore requires authors to be aware of the limitations of language models and to consider these in any use of LLMs in their submissions:",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in any use of LLMs in their submissions",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models and correct any errors or inconsistencies.",
+      "operative_phrase": "Verify",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Provide a list of sources used to generate content and citations, including those generated by language models.",
+      "operative_phrase": "Provide",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Double-check citations to ensure they are accurate, and are properly referenced.",
+      "operative_phrase": "Double-check",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Be conscious of the potential for plagiarism where the LLM may have reproduced substantial text from other sources.",
+      "operative_phrase": "Be conscious",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where the LLM may have reproduced substantial text from other sources"
+     },
+     {
+      "quote": "Check the original sources to be sure you are not plagiarising someone else\u2019s work.",
+      "operative_phrase": "Check",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Acknowledge the limitations of language models in the manuscript, including the potential for bias, errors, and gaps in knowledge.",
+      "operative_phrase": "Acknowledge",
+      "phrase_form": "imperative",
+      "scope_quote": "in writing your submission",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors should check the guidelines of the journal they are submitting to for any specific policies that may be in place on that journal.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Please see the World Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts and the Committee on Publication Ethics (COPE)\u2019s position statement on Authorship and AI tools.",
+      "operative_phrase": "Please see",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Please check back to this page for the latest information.",
+      "operative_phrase": "Please check",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "We will take appropriate corrective action where we identify published articles with undisclosed use of such tools."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Editors and reviewers should evaluate the appropriateness of the use of LLMs and ensure that the generated content is accurate and valid."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers must not use artificial intelligence tools to generate review reports, including but not limited to ChatGPT."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors must not share information about submitted manuscripts or peer review reports with generative AI or LLMs such a ChatGPT."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models and correct any errors or inconsistencies."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Please see the World Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts and the Committee on Publication Ethics (COPE)\u2019s position statement on Authorship and AI tools."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The writing heading supplies the scope for the ensuing author guidance; the separate instruction concerning 'any use' is coded with that explicit broader wording. The imperative author-list items fall under 'Authors are required to:'. Verification and citation checking are required actions, not requirements to disclose that verification occurred. 'Which model' identifies the tool but does not explicitly request a version. Listing sources and checking citations do not explicitly prohibit citing AI as a source. The instruction to acknowledge limitations in the manuscript is coded as both an other instruction and a disclosure location; no dedicated declaration is required. Confidentiality and review-report restrictions address editors and reviewers only. Editor discretion is coded from their evaluation of appropriateness. Examples and descriptions of LLM limitations are not treated as a definition of AI. Corrective action is stated but not specified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 3561.5,
+ "usage": {
+  "input": 4151,
+  "cached_input": 0,
+  "output": 3552,
+  "reasoning": 651
+ }
+}

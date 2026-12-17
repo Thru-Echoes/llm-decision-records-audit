@@ -1,0 +1,99 @@
+{
+ "paper_key": "B2-064",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, section 2.5 Application of ChatGPT",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT was utilized to generate Python",
+   "evidence_note": "The paper says ChatGPT was used to generate Python code for the maps; the wording of the prompts given to ChatGPT is not given anywhere.",
+   "coverage": "description_only",
+   "coverage_reason": "Only a prose statement that ChatGPT generated code; no prompt text appears in the packet text or in the viewed pages."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Figure 2 (ChatGPT screenshot of Python code)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Page 4 picture shows a dark ChatGPT-style code block (with a Copy button) holding the generated arcpy weighted-overlay script with placeholder paths; the packet text for p. 4 holds only the caption.",
+   "coverage": "partial",
+   "coverage_reason": "One generated script for the chemical parameters is shown; the paper says a second script for land cover change was also generated, and the physical parameter code is not shown."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 4, Figure 2 (Python code for the optimum distribution of chemical parameters)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of an arcpy script (raster inputs, weights 0.2/0.15/0.1, weighted overlay, normalise, save) on page 4; not in the packet text, which has only the caption.",
+   "coverage": "partial",
+   "coverage_reason": "Runs the chemical weighted overlay with placeholder paths; no code shown for the physical parameters or the land cover change detection the paper also mentions."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 4, Figure 3 (code in Python IDLE within ArcGIS)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of IDLE with the script as run (real D:\\ paths, 2020 rasters) and shell output 'Optimum map generated successfully!'; the last lines are cut off at the window edge; not in packet text.",
+   "coverage": "partial",
+   "coverage_reason": "Shows the executed chemical-parameter script for 2020, partly cut by the window width; other scripts the paper implies (physical, land cover, 2000 run) are not shown."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 3, section 2.5 and 2.6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "detecting changes in land cover between 2000 and 2020",
+   "evidence_note": "Text says a code for land cover change detection was also produced; the code is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "The land cover change code is mentioned in one sentence with no wording or listing."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's 'links found' section is empty, so there are no links and no repository. Figures 5 to 15 are maps drawn from the generated code's results and are not recorded as outputs. No ChatGPT version or settings are stated; ArcGIS 10.7.1 and Python 2.7.16 are tooling, not model settings.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "The paper says ChatGPT generated the Python code but gives no prompt wording.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "One ChatGPT-generated script is shown as a screenshot (Fig. 2); other generated code (physical, land cover) is not shown.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "The chemical-parameter script is given only as screenshots (Figs. 2 and 3), partly cut off; scripts for physical parameters and land cover change are not given.",
+   "form": "image"
+  },
+  {
+   "part": "settings",
+   "coverage": "none",
+   "reason": "No ChatGPT model version, date or parameters are stated.",
+   "form": "not_given"
+  }
+ ]
+}

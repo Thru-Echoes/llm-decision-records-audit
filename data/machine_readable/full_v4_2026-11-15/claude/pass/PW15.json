@@ -1,0 +1,29 @@
+{
+ "paper_key": "PW15",
+ "items": [
+  {"part":"prompt","source":"main","where":"main p. 3, Product Type Classification bullet","form":"text","own_material":true,
+   "evidence_quote":"validates this suggestion using","evidence_note":"A chain-of-thought prompt for product type validation is described; its wording is not given.","coverage":"description_only","coverage_reason":"The paper says a CoT prompt analyses the document and assigns product groups and trades, but never prints the prompt."},
+  {"part":"prompt","source":"main","where":"main p. 3, Variant Identification bullet","form":"text","own_material":true,
+   "evidence_quote":"A specialized CoT prompt is employed to systematically capture these","evidence_note":"A specialised CoT prompt for variant extraction is described in prose only.","coverage":"description_only","coverage_reason":"Only the task and the JSON array output shape are described; no instruction wording."},
+  {"part":"prompt","source":"main","where":"main p. 3, Validation Loop bullet","form":"text","own_material":true,
+   "evidence_quote":"The LLM confirms whether the values are correct","evidence_note":"Validation loop prompt behaviour described: reply OK or a corrected value|unit.","coverage":"description_only","coverage_reason":"Reply format is stated but the prompt text is not given."},
+  {"part":"prompt","source":"main","where":"main p. 5, Figure 2 WebUI","form":"image","own_material":true,
+   "evidence_quote":"","evidence_note":"Screenshot shows example user queries typed into the WebUI (e.g. compressive strength, GWP, VOC content); only inside the image, small print. Not the system prompts.","coverage":"example_only","coverage_reason":"A handful of illustrative user questions in a screenshot, not the prompts used for evaluation."},
+  {"part":"output","source":"main","where":"main p. 3, lime-sand brick CoT analysis (i)-(iii)","form":"text","own_material":true,
+   "evidence_quote":"Keyword Identification:","evidence_note":"One example of the model's chain-of-thought classification for the lime-sand brick, in the text.","coverage":"example_only","coverage_reason":"A single worked example; outputs for the other products and the extracted records are not given."},
+  {"part":"output","source":"main","where":"main p. 5, Figure 2 WebUI","form":"image","own_material":true,
+   "evidence_quote":"","evidence_note":"Screenshot shows the system's generated answers to example queries (e.g. 13.8 N/mm2, GWP value, VOC 0.0 g/l); only inside the image.","coverage":"example_only","coverage_reason":"Illustrative answers to a few queries; not the outputs the quantitative results rest on."},
+  {"part":"settings","source":"main","where":"main p. 3, Product Type Classification bullet","form":"text","own_material":true,
+   "evidence_quote":"GPT-4-based model (internal","evidence_note":"Model named as an internal 'GPT 4o-mini' plus an OpenAI embedding model; no temperature or other parameters.","coverage":"partial","coverage_reason":"Model name is given but the embedding model version, temperature and other parameters are not."}
+ ],
+ "links": [],
+ "images_viewed": ["main p. 1 (whole page rendered)","main p. 2 (whole page rendered)","main p. 3 (whole page rendered)","main p. 4 (whole page rendered)","main p. 5 (whole page rendered)","main p. 6 (whole page rendered)"],
+ "packet_read": "all",
+ "notes": "The packet's 'links found' section is empty; the paper says the tool will be released open source later. Python libraries re and openpyxl are mentioned only for EPD parsing; no code is given. Table 1 holds aggregated results, not outputs.",
+ "parts": [
+  {"part":"prompt","coverage":"description_only","reason":"Three prompt steps are described in prose; no wording is given. Only example user queries appear in the Figure 2 screenshot.","form":"not_given"},
+  {"part":"output","coverage":"example_only","reason":"One CoT classification example in text and a few answers in a screenshot; extracted records for the eight products are not given.","form":"text"},
+  {"part":"code","coverage":"none","reason":"No code or repository is given; the tool is to be open-sourced later.","form":"not_given"},
+  {"part":"settings","coverage":"partial","reason":"Model name (internal GPT 4o-mini) and an OpenAI embedding model are named; parameters such as temperature are missing.","form":"text"}
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "form": {
+  "setter": "Wiley",
+  "pages": [
+   {
+    "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s Best Practice Guidelines on Research Integrity and Publishing Ethics include an Artificial Intelligence section addressed to authors across Wiley journals. The same document also covers editors and reviewers."
+   },
+   {
+    "url": "https://authorservices.wiley.com/ethics-guidelines/index.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical address of Wiley\u2019s publisher-wide ethics guidelines containing author-facing AI policy; it currently redirects to authors.wiley.com and is retained for archive discovery."
+   },
+   {
+    "url": "https://www.wiley.com/en-us/publish/article/ai-guidelines/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s Using AI Tools in Your Research guide explicitly applies to journal authors, editors, and peer reviewers and includes detailed author guidance and FAQs."
+   },
+   {
+    "url": "https://authors.wiley.com/author-resources/Journal-Authors/Prepare/publishing-ethics.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s journal-author publishing ethics page includes author-facing guidance concerning disclosure of generative AI use."
+   },
+   {
+    "url": "https://authorservices.wiley.com/author-resources/Journal-Authors/Prepare/publishing-ethics.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical Author Services address of the journal-author publishing ethics page; retained for archived versions and currently redirects to authors.wiley.com."
+   },
+   {
+    "url": "https://www.wiley.com/en-us/insights/position-on-ai-generated-content",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s announcement of its position on AI-generated content reproduces guidance governing authors\u2019 use of AI tools, although its introduction addresses editorial teams."
+   },
+   {
+    "url": "https://newsroom.wiley.com/press-releases/press-release-details/2025/New-Wiley-Guidelines-Give-Researchers-Clear-Path-Forward-in-Responsible-AI-Use/default.aspx",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Announcement dated October 28, 2025 introducing AI guidance specifically for research authors, journal editors, and peer reviewers, with author-facing provisions."
+   },
+   {
+    "url": "https://www.wiley.com/en-se/publish/ai-insights/using-ai-in-research-guidelines-disclosure-tips/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s explanation of its research AI guidelines addresses researchers and authors and describes the framework for manuscript preparation and disclosure."
+   },
+   {
+    "url": "https://ngwa.onlinelibrary.wiley.com/hub/journal/17456584/forauthors.html",
+    "level": "journal",
+    "applies_to": [
+     "groundwater"
+    ],
+    "reason": "Groundwater\u2019s current Author Guidelines page, included as the venue-specific instructions requested for archive review; the indexed current text did not expose an explicit AI section."
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/page/journal/17456584/homepage/forauthors.html",
+    "level": "journal",
+    "applies_to": [
+     "groundwater"
+    ],
+    "reason": "Legacy Wiley journal-address pattern for Groundwater\u2019s author instructions, included as an archive-discovery candidate; its current contents could not be retrieved."
+   }
+  ],
+  "notes": "Searched Wiley\u2019s ethics guidelines, journal-author resources, AI guidance and announcements, Groundwater author-instruction addresses, and NGWA pages using AI, artificial intelligence, ChatGPT, and submission-guideline terms. Wiley\u2019s migration from authorservices.wiley.com to authors.wiley.com makes both addresses useful for historical retrieval. Groundwater uses an NGWA-branded Wiley Online Library site; NGWA is associated with the journal, so Wiley is not its only institutional stakeholder. No separate hosting or co-publishing company page with author-facing AI rules was found. Excluded book-specific AI guidelines and standalone editor-only FAQs. Some Wiley and NGWA pages blocked direct retrieval; indexed text supplied evidence where available. The legacy Groundwater URL remains an unverified archive candidate."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 40.2,
+ "usage": {
+  "input": 46716,
+  "cached_input": 5044,
+  "output": 1618,
+  "reasoning": 628
+ }
+}

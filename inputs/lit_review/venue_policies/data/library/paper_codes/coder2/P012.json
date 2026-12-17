@@ -1,0 +1,170 @@
+{
+ "form": {
+  "paper_key": "P012",
+  "received_date": "2025-12-12",
+  "revised_date": "2026-01-02",
+  "accepted_date": "2026-01-05",
+  "published_date": "2026-01-15",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Using LLMs, the agent can perform sentiment analysis to uncover patterns; for example, from a textual description, an agent can turn the results into actionable intelligence, such as occupancy trend or equipment status."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "ChatGPT-4 Turbo, which formulates a series of well-structured questions derived from the content of the ASHRAE corpus."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "we conducted an evaluation of five large language models, namely Qwen2.5, Gemma2, Phi4, Mistral, and Llama3.3."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The proposed LLM-powered multi-agent system in Figure 12 is designed to predict demand peaks and generate intelligent policy suggestions specific to smart campuses."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "Generating context-aware energy policy recommendations, including load shifting, HVAC adjustments, and energy storage deployment.",
+  "tools": [
+   {
+    "name": "ChatGPT-4 Turbo",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "ChatGPT-4 Turbo, which formulates a series of well-structured questions derived from the content of the ASHRAE corpus."
+   },
+   {
+    "name": "Qwen2.5",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "we conducted an evaluation of five large language models, namely Qwen2.5, Gemma2, Phi4, Mistral, and Llama3.3."
+   },
+   {
+    "name": "Gemma2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "we conducted an evaluation of five large language models, namely Qwen2.5, Gemma2, Phi4, Mistral, and Llama3.3."
+   },
+   {
+    "name": "Phi4",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "we conducted an evaluation of five large language models, namely Qwen2.5, Gemma2, Phi4, Mistral, and Llama3.3."
+   },
+   {
+    "name": "Mistral",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "We also tested Mistral-3, which is a model with 36 billion parameters with a sliding window close-attention, which substantially minimizes computation costs and still achieves high quality in text generation and summarization tasks, thus being suitable for low-latency applications."
+   },
+   {
+    "name": "Llama3.3",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "we conducted an evaluation of five large language models, namely Qwen2.5, Gemma2, Phi4, Mistral, and Llama3.3."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "These retrieved segments are then supplied as input to multiple LLMs, including Llama3.3 [25], Phi4 [38], Gemma2 [39], Mistral [40], and Qwen2.5 [41], which process the contextual data to generate corresponding responses."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We also tested Mistral-3, which is a model with 36 billion parameters with a sliding window close-attention, which substantially minimizes computation costs and still achieves high quality in text generation and summarization tasks, thus being suitable for low-latency applications."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "ChatGPT-4 Turbo, which formulates a series of well-structured questions derived from the content of the ASHRAE corpus."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "The final phase of the evaluation involves systematically comparing the LLM-generated responses against ground-truth answers and the retrieved contextual information."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "These retrieved segments are then supplied as input to multiple LLMs, including Llama3.3 [25], Phi4 [38], Gemma2 [39], Mistral [40], and Qwen2.5 [41], which process the contextual data to generate corresponding responses."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "6.2. Evaluation Approach",
+   "quote": "ChatGPT-4 Turbo, which formulates a series of well-structured questions derived from the content of the ASHRAE corpus."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Gemma 2: Improving Open Language Models at a Practical Size. arXiv 2024, arXiv:2408.00118."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 13.",
+   "quote": "Figure 13. LLM-driven multi-agent architecture for context-aware energy policy recommendation."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "We also compare LLMs (Qwen-2.5, Gemma-2, Phi-4, Mistral, Llama-3.3) in terms of context accuracy, response relevance, semantic similarity, and retrieval/recall accuracy and fidelity, with Llama-3.3 achieving the best overall results."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "AI use concerns the research system and evaluation dataset, not manuscript preparation. Actual prompts, generation settings, and dates of AI use are not supplied. Benchmark testing is described for the five evaluated models, but independent checking of the ChatGPT-generated test questions and associated reference answers is not described. Mistral is called Mistral-3 in Results; its cited reference is a 1993 paper titled 'Mistral-3: Parallel Solid Modelling'. The Llama3.3 citation points to a paper about Llama3 rather than an explicitly identified 3.3 release. Providers are not explicitly identified for the tools used; 'Meta AI' occurs only within that Llama3 reference title."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 77.6,
+ "usage": {
+  "input": 44255,
+  "cached_input": 41740,
+  "output": 4261,
+  "reasoning": 726
+ }
+}

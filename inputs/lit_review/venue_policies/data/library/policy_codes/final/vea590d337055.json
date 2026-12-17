@@ -1,0 +1,600 @@
+{
+ "version_id": "vea590d337055",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors must also disclose use of AI Technologies upon submission to a Wiley journal.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "If not provided, this may be requested during the submission and peer review process, or after publication.",
+     "operative_phrase": "may be requested",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "If not provided"
+    },
+    {
+     "quote": "If an author has used AI Technology to develop any portion of a manuscript, its use must be described, transparently and in detail, in the Methods section (or via a disclosure or within the Acknowledgements section, as applicable).",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to develop any portion of a manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [
+      "writing"
+     ],
+     "places": [
+      "methods",
+      "other",
+      "acknowledgments"
+     ],
+     "place_logic": "any of",
+     "condition": "If an author has used AI Technology to develop any portion of a manuscript"
+    },
+    {
+     "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these disclosure guidelines.",
+     "operative_phrase": "are not included",
+     "phrase_form": "declarative",
+     "scope_quote": "to improve spelling, grammar, and general editing",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "writing"
+     ],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors must also disclose use of AI Technologies upon submission to a Wiley journal.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "If an author has used AI Technology to develop any portion of a manuscript, its use must be described, transparently and in detail, in the Methods section (or via a disclosure or within the Acknowledgements section, as applicable).",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to develop any portion of a manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [
+      "writing"
+     ],
+     "places": [
+      "methods",
+      "other",
+      "acknowledgments"
+     ],
+     "place_logic": "any of",
+     "condition": "If an author has used AI Technology to develop any portion of a manuscript"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "AI Technology cannot be considered capable of initiating an original piece of research without direction by humans.",
+     "operative_phrase": "cannot be considered",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "initiating an original piece of research",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "without direction by humans"
+    },
+    {
+     "quote": "Tools cannot be accountable for a published work or for research design, which is a generally held requirement of authorship (as discussed in the Authorship section in these guidelines), nor does it have legal standing or the ability to hold or assign copyright.",
+     "operative_phrase": "cannot be accountable",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for a published work or for research design",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "unspecified",
+      "research"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Therefore\u2014in accordance with COPE\u2019s position statement on Authorship and AI tools \u2014these tools cannot fulfil the role of, nor be listed as, an author of an article.",
+     "operative_phrase": "cannot fulfil the role of, nor be listed as",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors must use AI Technology in a manner that aligns with privacy, confidentiality, and compliance obligations.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "When inputting sensitive or unpublished content, authors should use tools with appropriate privacy controls to protect confidentiality.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "inputting sensitive or unpublished content",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "When inputting sensitive or unpublished content"
+    }
+   ]
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors may wish to use artificial intelligence tools or technologies (\u201cAI Technology\u201d) when preparing a manuscript for submission to a Wiley journal.",
+     "operative_phrase": "may",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when preparing a manuscript for submission to a Wiley journal",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "While authors remain fully accountable for their submission, published articles, and any tools or sources they use in its creation, Wiley recognizes AI Technology\u2019s growing role in the research process and manuscript preparation and provides the following guidance.",
+     "operative_phrase": "remain fully accountable",
+     "phrase_form": "declarative",
+     "scope_quote": "their submission, published articles, and any tools or sources they use in its creation",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors should carefully review the terms and conditions, terms of use, or any other conditions or licenses associated with their chosen AI Technology.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors must confirm that the AI Technology does not claim ownership of their content or impose limitations on its use, as this could interfere with the author\u2019s rights or Wiley's rights, including Wiley\u2019s ability to publish a submission following acceptance.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors should periodically revisit the AI Technology terms to ensure continued compliance.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors may only use AI Technology as a companion to their writing process, not a replacement.",
+     "operative_phrase": "may only",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "as a companion to their writing process, not a replacement",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "As always, authors must take full responsibility for the accuracy of all content, and verify that all claims, citations, and analyses align with their expertise and research.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "all content",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "any"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Before including AI-generated content in a journal submission, authors must carefully review it to ensure the final work reflects their expertise, voice, and originality while adhering to Wiley's ethical and editorial standards.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-generated content in a journal submission",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "Before including AI-generated content in a journal submission"
+    },
+    {
+     "quote": "Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "all AI Technology used",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "any"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "(Please see the additional, specific guidance regarding authorship and disclosure below.)",
+     "operative_phrase": "Please see",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors must not use any AI Technology that restricts their own, Wiley\u2019s, or any other party\u2019s use of the submission.",
+     "operative_phrase": "must not",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "that restricts their own, Wiley\u2019s, or any other party\u2019s use of the submission"
+    },
+    {
+     "quote": "This includes ensuring that the AI Technology used and the provider of that AI Technology does not gain any rights over the author\u2019s underlying content, including the right to \u201ctrain\u201d their AI Technology on the content, besides the limited right to access and use the submission to perform the service.",
+     "operative_phrase": "includes ensuring",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "besides the limited right to access and use the submission to perform the service"
+    },
+    {
+     "quote": "By reviewing an AI Technology\u2019s terms and conditions for clauses such as \u201cownership,\u201d \u201cdata reuse,\u201d or \u201copt out\u201d among others, authors can prevent unintended rights transfers.",
+     "operative_phrase": "can prevent",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors must use AI Technology in a manner that aligns with privacy, confidentiality, and compliance obligations.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "This includes respecting data protection laws, avoiding the use of AI to replicate unique styles or voices of others, and fact-checking AI-generated content for accuracy and neutrality.",
+     "operative_phrase": "includes",
+     "phrase_form": "declarative",
+     "scope_quote": "replicate unique styles or voices of others, and fact-checking AI-generated content",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors should be aware of potential biases in AI outputs and take steps to mitigate stereotypes or misinformation.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors must adhere to the terms and conditions of their publishing agreement with Wiley.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors remain responsible for upholding the warranties in those agreements, such as ensuring their submission is original, not previously published, and that they have the right to grant the necessary permissions to Wiley as set forth in their agreement.",
+     "operative_phrase": "remain responsible",
+     "phrase_form": "declarative",
+     "scope_quote": "their submission",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "For reference, please also see the STM general guidance for all stakeholders in scholarly publishing regarding the role of generative AI technologies.",
+     "operative_phrase": "please also see",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends.",
+     "operative_phrase": "is fully responsible",
+     "phrase_form": "declarative",
+     "scope_quote": "to develop any portion of a manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "GenAI tools must not be used to create, alter, or manipulate original research data and results.",
+     "operative_phrase": "must not",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to create, alter, or manipulate original research data and results",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal\u2019s editor or other party responsible for the publication\u2019s editorial policy.",
+     "operative_phrase": "lies with",
+     "phrase_form": "declarative",
+     "scope_quote": "in the circumstances of a submitted manuscript or a published article",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "yes",
+   "quote": "If not provided, this may be requested during the submission and peer review process, or after publication."
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal\u2019s editor or other party responsible for the publication\u2019s editorial policy."
+  },
+  "addresses_reviewers": {
+   "value": "yes",
+   "quote": "Independent of this limited use case, editors or peer reviewers should not upload manuscripts (or any parts of manuscripts including figures and tables) into AI Technology."
+  },
+  "addresses_editors": {
+   "value": "yes",
+   "quote": "Independent of this limited use case, editors or peer reviewers should not upload manuscripts (or any parts of manuscripts including figures and tables) into AI Technology."
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends."
+  },
+  "exempts_language_editing": {
+   "value": "yes",
+   "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these disclosure guidelines."
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Wiley welcomes the thoughtful use of AI tools and our guidelines for researchers regarding AI use are available here ."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The excerpt is part of broader publishing-ethics guidelines. Introducing the label \u201cAI Technology\u201d is not a substantive definition of AI. Maintaining documentation of purpose, effects on arguments or conclusions, and verification is recordkeeping, not an express requirement to disclose those details. Instructions to review or fact-check output likewise do not require reporting that review. \u201cTransparently and in detail\u201d does not specify particular disclosure fields. \u201cVia a disclosure\u201d does not expressly identify a dedicated declaration section or form and is coded as other. The spelling, grammar, and general-editing exemption belongs to disclose_use; its writing exclusion covers those activities, not all writing. It is applied to the specific disclosure guidelines, without assuming an exemption from the earlier general submission requirement. The possible request for an omitted disclosure is a procedural consequence, although no rejection or other sanction is specified. The authorship rationale sentences are retained alongside the explicit authorship prohibition. Inputting sensitive or unpublished content names a specific activity, but does not identify one of the applies_to use categories. The research-data/results prohibition does not expressly prohibit images. General publishing-agreement duties remain included because they occur within author-facing AI guidance. Reviewer/editor upload restrictions are reflected only in markers. References to a Wiley journal do not expressly establish coverage of every publisher journal."
+}

@@ -1,0 +1,248 @@
+{
+ "settled": {
+  "paper_key": "B2-003",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "constructing input prompts that define the role of the model",
+    "evidence_note": "The paper describes prompts containing a model role and PDF-extracted text, but does not give their wording.",
+    "coverage": "description_only",
+    "coverage_reason": "No full instruction, system prompt, or template is transcribed."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6, Figure 3",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The flowchart describes setting the role as a botanical expert and using PDF-extracted text as content; it does not show an actual prompt.",
+    "coverage": "description_only",
+    "coverage_reason": "The figure summarizes prompt construction rather than giving the instruction as sent."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the specified LLM “moonshot-v1-32k”",
+    "evidence_note": "The specified API model and its maximum context length are reported.",
+    "coverage": "partial",
+    "coverage_reason": "The model is named, but the actual temperature, output token limit and other invocation values are not supplied."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the Kimi large language model K1.5 (Kimi LLM K1.5) API interface",
+    "evidence_note": "The paper also identifies the model as Kimi LLM K1.5.",
+    "coverage": "partial",
+    "coverage_reason": "A model designation is given but invocation parameters are absent."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, Figure 2",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The flowchart on page 5 names the moonshot-v1-32k connection and API and URL configuration.",
+    "coverage": "partial",
+    "coverage_reason": "It identifies the model and connection setup but does not give the parameter values."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "parameters such as temperature and maximum token length",
+    "evidence_note": "The invocation parameters and retry configuration are described without their actual values.",
+    "coverage": "description_only",
+    "coverage_reason": "The paper names configurable parameters but does not report their values here."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6, Figure 3",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The page 6 flowchart names the moonshot-v1-32k connection and shows API, URL, temperature, token-limit and retry configuration.",
+    "coverage": "partial",
+    "coverage_reason": "The model name is given, but the actual temperature, token limit and retry values are not."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 9",
+    "form": "not_retrievable",
+    "own_material": true,
+    "evidence_quote": "The dataset can be found in the Zenodo repository.",
+    "evidence_note": "The paper describes CSVs derived from the extractions, but gives no Zenodo locator in the packet and no dataset snapshot is supplied.",
+    "coverage": "description_only",
+    "coverage_reason": "The referenced files cannot be inspected here, and their relationship to the original individual model responses is unclear."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 9, Figure 8",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The page 9 figure charts counts by plant family and genus after taxonomy matching of the extracted plant names.",
+    "coverage": "description_only",
+    "coverage_reason": "The aggregate chart is a trace of the extracted data, not individual model outputs."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 10, Figure 9",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The page 10 figure charts totals of trees, shrubs and ground covers derived from the plant dataset.",
+    "coverage": "description_only",
+    "coverage_reason": "The counts summarize processed extractions rather than providing model output records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Figure 10",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The page 11 figure charts counts of three plant types for ten cities.",
+    "coverage": "description_only",
+    "coverage_reason": "The chart aggregates processed plant and city extractions; it does not show individual outputs."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Table 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Plant Name (Number of Occurrences)",
+    "evidence_note": "The table summarizes frequently occurring plants by city and counts, rather than showing individual model responses.",
+    "coverage": "description_only",
+    "coverage_reason": "This aggregate is a trace of the extracted data, not the underlying outputs."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12, Figure 11",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The page 12 chart shows the ten most frequently occurring plant species and their counts.",
+    "coverage": "description_only",
+    "coverage_reason": "Frequency totals summarize the extracted data but do not give individual model outputs."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:hhyaaassss/kimitest",
+    "form": "not_retrievable",
+    "own_material": true,
+    "evidence_quote": "the corresponding code for executing this method is available on the GitHub platform",
+    "evidence_note": "The linked repository snapshot contains only a 10-byte README heading and no extraction script.",
+    "coverage": "description_only",
+    "coverage_reason": "The paper points to code, but the snapshot does not contain it."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:hhyaaassss/kimitest",
+    "own_material": true,
+    "reason": "The data availability statement identifies it as the authors' code for the Kimi extraction method."
+   }
+  ],
+  "images_viewed": [
+   "Picture: main p. 1 (whole page rendered)",
+   "Picture: main p. 4 (whole page rendered)",
+   "Picture: main p. 5 (whole page rendered)",
+   "Picture: main p. 6 (whole page rendered)",
+   "Picture: main p. 7 (whole page rendered)",
+   "Picture: main p. 8 (whole page rendered)",
+   "Picture: main p. 9 (whole page rendered)",
+   "Picture: main p. 10 (whole page rendered)",
+   "Picture: main p. 11 (whole page rendered)",
+   "Picture: main p. 12 (whole page rendered)",
+   "Picture: main p. 13 (whole page rendered)",
+   "Picture: main p. 14 (whole page rendered)",
+   "Picture: supplement record_3673_supp_info.pdf p. 1 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The paper names both Kimi K1.5 and moonshot-v1-32k without explaining their relationship. Supplementary algorithms concern fuzzy matching and graph queries, not the LLM step. The Zenodo dataset is mentioned without a locator or snapshot; its contents cannot be checked.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "description_only",
+    "reason": "The text and flowchart describe a botanical-expert role and PDF text, but no actual prompt wording is given.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "The paper gives aggregate plant statistics and describes CSVs, but individual model outputs are not available in the packet.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "The extraction workflow is described and code is linked, but the repository snapshot contains only a README heading.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model designations and context capacity are reported; temperature, maximum output tokens and other actual configuration values are missing.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "settings, main, main p. 5, Figure 2",
+   "reason": "The flowchart names the moonshot-v1-32k connection and shows API and URL configuration, information visible in the picture."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 6",
+   "reason": "The text describes invocation settings, including “parameters such as temperature and maximum token length”, without their values."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 6, Figure 3",
+   "reason": "The flowchart names the model and depicts connection, parameter and retry configuration, without numerical parameter values."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 9, Figure 8",
+   "reason": "The figure summarizes family and genus counts derived from the extracted plant data; the individual model outputs are unavailable."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 10, Figure 9",
+   "reason": "The figure summarizes plant-type counts derived from the extracted dataset, rather than showing individual outputs."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 11, Figure 10",
+   "reason": "The figure summarizes plant-type counts by city from processed extractions; individual outputs are unavailable."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 12, Figure 11",
+   "reason": "The figure shows species-frequency totals derived from the extractions, not individual model output records."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "form": {
+  "version_id": "v229502417f58",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "AI Tools & Technology policy\n\u2013 explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "retract",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The publishing industry and research communities are grappling with numerous large-scale integrity threats, including paper mills, authorship-for-sale, peer review manipulation, and problematic usage of AI-generated content. These issues can evade publishers\u2019 checks and be damaging on multiple levels if published: they can quickly litter the published record with high volumes of unreliable content, fracture researchers\u2019 trust in peer review and publishing processes, and diminish public trust in science.\nPLOS and other publishers are taking multi-pronged approaches to detect and address large-scale integrity issues.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "This work includes cross-industry efforts such as the ongoing\nUnited2Act\nand\nSTM Integrity Hub\nprojects, as well as internal publisher-level efforts to improve detection and pre-publication resolution of large-scale issues. At a practical level, policies can be powerful tools in supporting these efforts and enabling editors to take decisive action in response to integrity concerns, particularly for cases involving concerns about paper mill involvement, peer review integrity, authorship manipulation, and AI-generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt summarizes an AI policy but requires only general transparent disclosure, not identification of particular outputs or reporting of human involvement, records, or limitations. Detection is discussed broadly for integrity threats explicitly including AI-generated content; no AI-specific screening method is named. United2Act and STM Integrity Hub are described as collaborative projects, not sources or bases of the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 16.9,
+ "usage": {
+  "input": 3062,
+  "cached_input": 2270,
+  "output": 946,
+  "reasoning": 304
+ }
+}

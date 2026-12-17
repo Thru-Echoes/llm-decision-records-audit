@@ -1,0 +1,15 @@
+order,pattern,level,label
+1,"\b(not required|not mandatory|optional),? but (is |are )?(strongly )?(recommended|encouraged|advised)\b",1,request (after exemption)
+2,"\b(not (be )?required|not mandatory|not necessary|not obliged|not obligatory|(do|does|did) not (need|require|have to)|need not|no need to|no requirement to|non-mandatory|optional)\b",0,exemption
+3,"\b(may|might|could|will|can) (\w+ )?(lead|result) (to|in)\b",0,consequence statement
+4,"\b(may|might|could) (also |still |sometimes |potentially )?(be )?(asked|requested|invited)\b",0,contingent request
+5,"\b(may|might|could) (also |still |sometimes |potentially )?(be )?(required|need|needs|have to|must)\b",2,hedged obligation
+6,"\b(must not|shall not|may not|are not permitted|is not permitted|not allowed|prohibited|does not allow|do not allow|will not be accepted|not acceptable|must never|cannot be (listed|named|credited|cited|included|attributed|considered|recognised|recognized|used as)|cannot (fulfil|fulfill|serve|take on))\b",3,obligation (prohibition)
+7,"\b(may only|can only|only be used)\b",3,obligation (restriction)
+8,"\b(must|shall|required|requires|require|mandatory|need to|needs to|have to|has to|obliged|obligated|obligation)\b",3,obligation
+9,"\b(should not|ought not|should never)\b",2,expectation (prohibition)
+10,"\b(should|expected|expect|expects|ought to)\b",2,expectation
+11,"\bplease (also )?(see|visit|refer to|read more|find)\b",0,navigation
+12,"\b(please|we ask|are asked|is asked|asks)\b",2,polite directive
+13,"\b(encourage|encouraged|encourages|recommend|recommended|recommends|suggest|suggested|advise|advised|consider|invite|invited|urge|good practice|best practice)\b",1,request
+14,"\b(may|might|can be used|could be used|can use|can be employed|permit|permits|permitted|permissible|allow|allows|allowed|acceptable|is fine|are free to)\b",0,permission

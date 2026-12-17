@@ -1,0 +1,444 @@
+{
+ "settled": {
+  "paper_key": "PW10",
+  "items": [
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12, Figure 9",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "and the imputed data using Transformer, SAITS, OFA, and LLM4HRS.",
+    "evidence_note": "The caption describes Chl-a reconstructions shown as maps; the numerical imputed values are not provided.",
+    "coverage": "description_only",
+    "coverage_reason": "The maps visualize two sample reconstructions, not the underlying output records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 13, Figure 12",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "and the imputed data by Transformer, SAITS, OFA, and LLM4HRS.",
+    "evidence_note": "The caption describes SST reconstructions shown as maps; the numerical imputed values are not provided.",
+    "coverage": "description_only",
+    "coverage_reason": "The maps visualize two sample reconstructions, not the underlying output records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Figure 15",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the corresponding masked data with cloud mask, and the imputed data by Transformer, SAITS, OFA,",
+    "evidence_note": "The caption describes Chl-a reconstructions under cloud masking; the map does not provide the numerical output records.",
+    "coverage": "description_only",
+    "coverage_reason": "The map visualizes a sample reconstruction rather than the generated values themselves."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Figure 16",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Raw SST data sample (January 31, 2023), the corresponding masked data with cloud mask, and the imputed data by Transformer, SAITS, OFA,",
+    "evidence_note": "The caption describes SST reconstructions under cloud masking; the map does not provide numerical output records.",
+    "coverage": "description_only",
+    "coverage_reason": "The map visualizes a sample reconstruction rather than the generated values themselves."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 8, Table I",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "RESULTS OF LLM4HRSAND BASELINE DATA IMPUTATION MODELS ON THE TWO CHL-A DATASETS, I.E., EAST-CHA AND YRE-CHA, WHILE",
+    "evidence_note": "Aggregate Chl-a imputation metrics trace outputs across datasets and masking rates without supplying individual predictions.",
+    "coverage": "description_only",
+    "coverage_reason": "The table reports performance scores, not the generated records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 9, Table II",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "RESULTS OF LLM4HRSAND BASELINE DATA IMPUTATION MODELS ON THE TWO SST DATASETS, I.E., EAST-SST AND YRE-SST, WHILE VARYING",
+    "evidence_note": "Aggregate SST imputation metrics trace outputs across datasets and masking rates without supplying individual predictions.",
+    "coverage": "description_only",
+    "coverage_reason": "The table reports performance scores, not the generated records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 10, Figure 7",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "RMSE and MAE of LLM4HRS on all datasets while varying",
+    "evidence_note": "Performance curves trace the layer-count experiments, not their individual predictions.",
+    "coverage": "description_only",
+    "coverage_reason": "Only aggregate errors for these model-layer runs are shown."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Figure 8",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "(a) RMSE and (b) MAE of LLM4HRS and its variants after removing certain components.",
+    "evidence_note": "Ablation performance plots trace outputs from model variants without giving individual predictions.",
+    "coverage": "description_only",
+    "coverage_reason": "The figure gives aggregate error scores, not the generated records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Table IV",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "RESULTS OF LLM4HRSAND THREE COMPETITIVE DATA IMPUTATION MODELS WITH CLOUD MASK ON THE YRE STUDY AREA, I.E., YRE-CHA AND",
+    "evidence_note": "Cloud-mask aggregate scores trace experiment outputs beyond the visualized samples.",
+    "coverage": "description_only",
+    "coverage_reason": "The table supplies performance metrics rather than individual reconstructed values."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Figure 17",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Comparison of the reconstructed SST data from the four recon-",
+    "evidence_note": "A scatter plot compares reconstructions with in situ SST measurements; underlying prediction records are not supplied.",
+    "coverage": "description_only",
+    "coverage_reason": "The plot traces the in situ comparison but does not supply the numerical predictions."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 15, Table VI",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "RESULTS OF LLM4HRSAND THREE COMPETITIVE DATA IMPUTATION MODELS ON THE PAR DATASET, I.E., SOUTH-PAR, WHILE VARYING THE",
+    "evidence_note": "Aggregate SOUTH-PAR performance scores are the available trace of predictions for that dataset.",
+    "coverage": "description_only",
+    "coverage_reason": "The table gives aggregate metrics, not individual generated values."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/models/LLM4HRSI.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "self.gpt2 = GPT2Model.from_pretrained('gpt2', output_attentions=True, output_hidden_states=True)",
+    "evidence_note": "Model implementation loads GPT-2 and uses it for temporal and spatial imputation.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete model class and its forward and imputation methods are present."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/exp/exp_imputation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "class Exp_Imputation(Exp_Basic):",
+    "evidence_note": "Training, validation and testing implementation, including saving predictions.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The file contains the experiment class with training and testing methods."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/run.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "from exp.exp_imputation import Exp_Imputation",
+    "evidence_note": "Experiment entry point defines arguments and launches training and testing.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The entry-point script is provided in full, although data and other files are needed to run it."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/scripts/CHL-A1.sh",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "model_name=LLM4HRSI",
+    "evidence_note": "Shell script invokes the imputation experiment for one Chl-a configuration.",
+    "coverage": "partial",
+    "coverage_reason": "A full launch script is present, but it covers only one configuration rather than all reported conditions."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/data_provider/data_loader.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "class Dataset_Custom(Dataset):",
+    "evidence_note": "Dataset loading, normalization, masking and splitting code for the imputation experiment.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The dataset and masking implementation is provided as a complete source file."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/data_provider/data_factory.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def data_provider(args, flag):",
+    "evidence_note": "Creates the dataset and data loader used by the imputation experiment.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The data-provider source file is present in full."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/exp/exp_basic.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "'LLM4HRSI': LLM4HRSI,",
+    "evidence_note": "Base experiment class registers the model and selects the device.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The base experiment source file is present in full."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/utils/tools.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def adjust_learning_rate(optimizer, epoch, args):",
+    "evidence_note": "Utilities imported by the imputation experiment implement learning-rate adjustment, early stopping and visualization.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The source file containing these experiment utilities is provided in full."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/utils/utils.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def normalization_grud (data, parameters=None):",
+    "evidence_note": "Normalization and renormalization utilities are imported by the data loader and imputation experiment.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The source file containing the used normalization utilities is provided in full."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/utils/metrics.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def metric(pred, true):",
+    "evidence_note": "The experiment imports these functions to evaluate imputation predictions.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The metric implementation used by the repository experiment is supplied in full."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, Section IV.C",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "We choose the GPT-2 model [52] as the pretrained LLM",
+    "evidence_note": "Identifies GPT-2 and describes freezing attention and feedforward layers while fine-tuning positional embeddings and layer normalization.",
+    "coverage": "partial",
+    "coverage_reason": "The model and fine-tuning strategy are specified, but not every implementation setting or experimental configuration."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 8, Section V.B.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The dimension of GPT2 is 768.",
+    "evidence_note": "Gives training environment, batch and window sizes, epoch limit, loss, optimizer and learning-rate schedule.",
+    "coverage": "partial",
+    "coverage_reason": "Important training parameters are given, but not all settings for every experimental condition."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 10, Section V.B.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "layers are set to 2, 4, and 3, respectively, for all datasets.",
+    "evidence_note": "The preceding text identifies the third value as the layer count for the GPT-2-based OFA baseline.",
+    "coverage": "partial",
+    "coverage_reason": "The OFA layer count is specified, but its full experimental configuration is not."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 10, Section V.B.5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "3 for all datasets.",
+    "evidence_note": "The preceding sentence specifies three GPT-2 layers for all datasets.",
+    "coverage": "partial",
+    "coverage_reason": "The selected layer count is supplied, not the complete configuration."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/models/LLM4HRSI.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "self.gpt2.h = self.gpt2.h[:configs.gpt_layers]",
+    "evidence_note": "Code records the pretrained model identifier, configurable layer count, freezing rules and dropout.",
+    "coverage": "partial",
+    "coverage_reason": "The file supplies model configuration and rules but not the exact settings for all reported runs."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/run.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "parser.add_argument('--gpt_layers', type=int, default=6)",
+    "evidence_note": "Defines command-line defaults, random seed and training configuration options.",
+    "coverage": "partial",
+    "coverage_reason": "Defaults can be overridden and do not establish all settings actually used in the paper."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/scripts/CHL-A1.sh",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "for gpt_layer in 1",
+    "evidence_note": "Provides a Chl-a launch configuration, including one GPT layer and a 24-step sequence.",
+    "coverage": "partial",
+    "coverage_reason": "This one configuration differs from the paper's reported three layers and 90-step window; other run configurations are absent."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:ssyuwang/LLM4HRS-master file tree/requirements.txt",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "transformers==4.30.1",
+    "evidence_note": "Lists software dependencies and versions, including PyTorch and Transformers.",
+    "coverage": "partial",
+    "coverage_reason": "Dependency versions are provided but are only part of the system and model configuration."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:ssyuwang/LLM4HRS-master",
+    "own_material": true,
+    "reason": "The paper identifies this repository as the publicly available code for LLM4HRS."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 15 (whole page rendered)",
+   "main p. 17 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The model receives numerical embeddings, not a reported prompt. Architecture diagrams and equations are not code. Maps and aggregate metrics are not numerical output records. The repository saves predictions when run but lists no saved predictions or dataset. Its launch settings differ from the paper's reported layer count and window size.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "none",
+    "reason": "No study prompt or instruction template is reported; GPT-2 processes embedded numerical data.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "Maps and performance summaries describe reconstructed values, but the underlying generated numerical records are not supplied.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "The repository supplies model, training and data-processing code and one launch script, but not code or configurations for all baselines, ablations and reported conditions.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "GPT-2, fine-tuning rules and key training settings are given, along with repository defaults; the supplied launch script conflicts with reported layer and window settings, and not all run configurations are present.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "output, main, main p. 14, Figures 15 and 16",
+   "reason": "Split the combined item by figure: Figure 15 describes the Chl-a cloud-mask reconstruction, while Figure 16 describes a separate SST reconstruction."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 14, Figure 16",
+   "reason": "The separate SST cloud-mask reconstruction is described as “the imputed data by Transformer, SAITS, OFA,”; the map does not supply individual numerical records."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 8, Table I",
+   "reason": "Chl-a results across datasets and masking rates are traced by aggregate metrics, not output records: “RESULTS OF LLM4HRSAND BASELINE DATA IMPUTATION MODELS ON THE TWO CHL-A DATASETS”."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 9, Table II",
+   "reason": "The SST experiments are also traced by aggregate metrics: “RESULTS OF LLM4HRSAND BASELINE DATA IMPUTATION MODELS ON THE TWO SST DATASETS”."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 10, Figure 7",
+   "reason": "Layer-count experiments have an aggregate-only trace: “RMSE and MAE of LLM4HRS on all datasets while varying”."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 11, Figure 8",
+   "reason": "Ablation outputs are traced by aggregate errors: “MAE of LLM4HRS and its variants after removing certain components.”"
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 14, Table IV",
+   "reason": "Cloud-mask experiment results are reported as aggregate scores: “DATA IMPUTATION MODELS WITH CLOUD MASK ON THE YRE STUDY AREA”."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 14, Figure 17",
+   "reason": "The in situ comparison plots reconstructed SST outputs without providing their numerical records: “Comparison of the reconstructed SST data from the four recon-”."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 15, Table VI",
+   "reason": "SOUTH-PAR predictions are traced by aggregate metrics: “DATA IMPUTATION MODELS ON THE PAR DATASET, I.E., SOUTH-PAR”."
+  },
+  {
+   "action": "added",
+   "item": "code, repository, repository github:ssyuwang/LLM4HRS-master file tree/utils/tools.py",
+   "reason": "The experiment imports utilities including “adjust_learning_rate” and “EarlyStopping”; their implementation is provided in this file."
+  },
+  {
+   "action": "added",
+   "item": "code, repository, repository github:ssyuwang/LLM4HRS-master file tree/utils/utils.py",
+   "reason": "The experiment and data loader import normalization utilities; the file includes “def normalization_grud (data, parameters=None):”."
+  },
+  {
+   "action": "added",
+   "item": "code, repository, repository github:ssyuwang/LLM4HRS-master file tree/utils/metrics.py",
+   "reason": "The imputation experiment imports metric evaluation code, supplied here as “def metric(pred, true):”."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 10, Section V.B.3",
+   "reason": "The GPT-2-based OFA baseline uses three layers: “layers are set to 2, 4, and 3, respectively, for all datasets.”"
+  }
+ ]
+}

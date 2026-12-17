@@ -1,0 +1,302 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v472004615cf3",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Publishers permit the use of generative AI at varying degrees, provided it is noted in the Acknowledgements or Materials and Methods sections.",
+       "operative_phrase": "permit",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments",
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "provided it is noted in the Acknowledgements or Materials and Methods sections"
+      },
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used, this must be declared with sufficient details via the cover letter, with transparency about their use in the Materials and Methods section and product details provided in the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission",
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": "In situations where AI or AI-assisted tools have been used"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used, this must be declared with sufficient details via the cover letter, with transparency about their use in the Materials and Methods section and product details provided in the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission",
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": "In situations where AI or AI-assisted tools have been used"
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Publishers permit the use of generative AI at varying degrees, provided it is noted in the Acknowledgements or Materials and Methods sections.",
+       "operative_phrase": "permit",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments",
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "provided it is noted in the Acknowledgements or Materials and Methods sections"
+      },
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used, this must be declared with sufficient details via the cover letter, with transparency about their use in the Materials and Methods section and product details provided in the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission",
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": "In situations where AI or AI-assisted tools have been used"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Tools such as ChatGPT and other large language models do not meet authorship criteria, primarily because they cannot be held accountable for what they write, and thus cannot be listed as authors on manuscripts.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in manuscript preparation",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Publishers permit the use of generative AI at varying degrees, provided it is noted in the Acknowledgements or Materials and Methods sections.",
+       "operative_phrase": "permit",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments",
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "provided it is noted in the Acknowledgements or Materials and Methods sections"
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "Put simply, AI is a field that applies computer science to robust datasets for problem solving. This can come in the form of organising and sorting data, generating new data, and recognising patterns, among many other things."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "For review reports, the use of AI tools is generally not permitted."
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Regarding AI tools in manuscript preparation, MDPI follows the Committee on Publications Ethics (COPE) position statement."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is an explanatory blog article, not a standalone policy page. The general statement about publishers is coded separately from the MDPI-specific requirement: the former offers alternative disclosure locations, whereas the latter names three locations together. Its conditional permission is also recorded under other_instruction, with 'permit' treated as a declarative verb. The general permission names no particular use or manuscript-preparation scope. The MDPI manuscript-preparation scope is carried forward to its authorship and disclosure clauses. 'Product details' is coded as tool identification, without inferring a version or provider. 'Sufficient details' and 'transparency about their use' do not explicitly specify purpose, affected sections, or verification. Declaring use in existing manuscript sections and a cover letter does not explicitly require a dedicated AI declaration section or form. Descriptions of possible AI applications and advantages are informational rather than author instructions. The confidentiality discussion concerns reviewers only. The statement that AI cannot be accountable does not explicitly state authors' responsibility for AI output."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no,no scope wording",
+    "coder2": "no",
+    "final": "no,no scope wording",
+    "status": "coder1 correct",
+    "reason": "The general statement about 'the use of generative AI' supplies no wording delimiting uses or manuscript scope, so its scope_quote is empty and its label is 'no scope wording'. The MDPI clause inherits 'in manuscript preparation', which receives 'no'."
+   },
+   {
+    "slot": "disclosure_location.scope_names_uses",
+    "coder1": "no,no scope wording",
+    "coder2": "no",
+    "final": "no,no scope wording",
+    "status": "coder1 correct",
+    "reason": "The publishers sentence specifies disclosure locations but no scope wording identifying covered uses or manuscript preparation. Only the MDPI-specific clause inherits the general manuscript scope 'in manuscript preparation'."
+   },
+   {
+    "slot": "other_instruction.addressed",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The words 'Publishers permit the use of generative AI at varying degrees' convey conditional permission to authors, in addition to the disclosure instruction. That permission is retained under other_instruction."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "unspecified",
+    "coder2": "",
+    "final": "unspecified",
+    "status": "coder1 correct",
+    "reason": "The retained permission refers to 'the use of generative AI' without naming writing, research, images, or another particular use. It also does not expressly say all or any uses, so applies_to is unspecified."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no scope wording",
+    "coder2": "",
+    "final": "no scope wording",
+    "status": "coder1 correct",
+    "reason": "The permission sentence contains no wording setting a particular use or manuscript scope. Its scope_quote is therefore empty, requiring 'no scope wording'."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "0",
+    "coder2": "none",
+    "final": "0",
+    "status": "coder1 correct",
+    "reason": "The 'Publishers permit' clause is retained, so other_instruction is populated rather than absent. The supplied derived value is retained without independently assessing how binding 'permit' is."
+   }
+  ],
+  "notes": "Started from coder 1; no agreed substantive slots were changed. The strength_max comparison is a derived slot absent from the required final-form schema, so its value is reported only in resolutions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 56.5,
+ "usage": {
+  "input": 9213,
+  "cached_input": 3672,
+  "output": 3575,
+  "reasoning": 1034
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "B2-047",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2024-06-11",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The benchmarking goal is to evaluate LLMs\u2019 capability to generate adjusted ATE given a data table input to answer a causal reasoning question."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "We investigate model responses to understand their behav- ior and identify two main issues contributing to low perfor- mance: ignorance of provided information and the quality of reasoning."
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "PoT prompting instructs models to program a self-contained Python code, which allows mod- els to utilize data analysis libraries [3]."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We benchmark the LLMs\u2019 capabilities of conducting causal reasoning over real-world sensing and socioe- conomic data."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-3.5-turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+   },
+   {
+    "name": "GPT-4-turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+   },
+   {
+    "name": "Gemini-1.0-pro",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "We conduct experiments on various LLMs, including GPT-3.5-turbo (model version: gpt-3.5-turbo-0125) and GPT-4-turbo (version: gpt-4-0125-preview) from Ope- nAI and the Gemini-1.0-pro model from Google DeepMind, accessed via their respective APIs."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Question: What is the average treatment effect of the poverty rate on PM 2.5? A hint for you is you need to first use the provided propensity score to conduct the propensity score matching then calculate the average treatment effect."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The benchmarking goal is to evaluate LLMs\u2019 capability to generate adjusted ATE given a data table input to answer a causal reasoning question."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "For each data table, we calculate the adjusted ATE with Propensity Score Matching (PSM) as the ground truth in the evaluation."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The benchmarking goal is to evaluate LLMs\u2019 capability to generate adjusted ATE given a data table input to answer a causal reasoning question."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3 BENCHMARK DESIGN",
+   "quote": "The benchmarking goal is to evaluate LLMs\u2019 capability to generate adjusted ATE given a data table input to answer a causal reasoning question."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 1",
+   "quote": "Figure 1: Prompt scaffolding chart. Common prompt- ing strategies probe low-order thoughts. We propose the \u201cOrder-of-Thought\" evaluation framework (de- tailed in Section 3.4) to understand the skills needed to answer such causal reasoning questions."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1 INTRODUCTION",
+   "quote": "We benchmark the LLMs\u2019 capabilities of conducting causal reasoning over real-world sensing and socioe- conomic data."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "AI use is the subject of the benchmark, not disclosed manuscript-writing assistance. Generated numerical answers, reasoning and executable Python code are evaluated. Prompt templates and hint text are provided, but placeholders and missing solution templates prevent complete prompt disclosure. Model snapshot identifiers are not dates of use. References discuss LLM research but do not directly cite the evaluated tools."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 49.8,
+ "usage": {
+  "input": 20070,
+  "cached_input": 18460,
+  "output": 3314,
+  "reasoning": 230
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "v472004615cf3",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI\u2019s AI team are developing and deploying a range of tools to help address concerns about detecting AI-generated content and dealing with the large volume of articles being produced.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Regarding AI tools in manuscript preparation, MDPI follows the Committee on Publications Ethics (COPE) position statement.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publications Ethics (COPE) position statement"
+   ]
+  },
+  "notes": "The disclosure rule requires sufficient details, transparency about use, and product details, but does not explicitly request specific outputs, affected sections, output handling, human roles, or records. Discussion of AI biases and hallucinations does not ask authors to discuss these in their work. Venue checks is yes because MDPI describes developing and deploying tools to address detection of AI-generated content, although no specific screening procedure is stated."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.7,
+ "usage": {
+  "input": 4441,
+  "cached_input": 2270,
+  "output": 553,
+  "reasoning": 113
+ }
+}

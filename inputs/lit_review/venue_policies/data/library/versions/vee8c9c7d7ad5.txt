@@ -1,0 +1,13 @@
+Statistics should/must be applied for independent experiments. The number of independent samples and the deviation parameters (such as standard error of the mean, standard deviation, confidence intervals) should be clearly stated in the Methods or the
+Figure legends. In general, technical replicates within a single experiment are not considered to be independent samples. Where multiple comparisons are employed (such as microarray data or genome-wide association studies), any analysis should correct for false positive results. Descriptions of statistical procedures should include the software and analysis used, and must be sufficiently detailed to be reproduced.
+Experiments
+Authors are required to specifically state in their legends how many times experiments were performed (in general we require n=3 as a minimum) and what specific statistical analysis was performed.
+Image manipulation
+Frontiers takes concerns regarding image manipulation seriously. We do not accept that individual features within an image are modified (including enhanced, obscured, moved, recycled, removed, or added). Image processing methods (such as changes to the brightness, contrast, or color balance) must be applied to every pixel in the image and the changes should not alter the information illustrated in the figure. Cropped images should be avoided where possible for gels and blots. Where cropped images are shown in figures, a full scan of the entire original gel(s) must be submitted as part of the supplementary material. Where control images are re-used for illustrative purposes, this must be clearly declared in the figure legend. If any form of image processing is legitimately required for the interpretation of the data, the software and the enhancement technique must be declared in the methods section of the manuscript. Image grouping and splicing must be clearly stated in the manuscript and the figure text.
+Our artificial intelligence review assistant (AIRA) is trained to detect specific types of recycling, modifications and manipulation. Any concerns raised over undeclared image modifications will be investigated and the authors will be asked to provide the original images and data. Failure by authors to adequately address such concerns will result in rejection of the manuscript, and the issue may be raised with the authors' institutions.
+Support
+In our commitment to continuously improve our user experience and support to the research communities, we welcome your feedback, questions and suggestions. Please visit our
+help center
+to find guidance on our platform or contact us at
+support@frontiersin.org
+.

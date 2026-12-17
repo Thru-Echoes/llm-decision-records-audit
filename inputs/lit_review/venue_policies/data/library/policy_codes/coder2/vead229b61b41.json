@@ -1,0 +1,273 @@
+{
+ "form": {
+  "version_id": "vead229b61b41",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should disclose the use of AI and AI-assisted technologies with sufficient details at submission via the cover letter.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Furthermore, authors should declare the use of these tools or technology and disclose details of how the AI tool was used within Method, Acknowledgement or other related sections.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments",
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Furthermore, authors should declare the use of these tools or technology and disclose details of how the AI tool was used within Method, Acknowledgement or other related sections.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments",
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should disclose the use of AI and AI-assisted technologies with sufficient details at submission via the cover letter.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Furthermore, authors should declare the use of these tools or technology and disclose details of how the AI tool was used within Method, Acknowledgement or other related sections.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments",
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI or AI-assisted technology should not be listed as an author.",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author.",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author.",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should carefully review and edit the AI generative materials, and be responsible for any submitted materials containing AI technologies.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Editors can directly reject the manuscript if it is not in accordance with the requirement of a specific journal in the theme, breadth, depth, and English expression."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers and editors should not upload the manuscript or any part of it to a public generative AI platform."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Reviewers and editors should not upload the manuscript or any part of it to a public generative AI platform."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors should carefully review and edit the AI generative materials, and be responsible for any submitted materials containing AI technologies."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "SciOpen follows the COPE position statement when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The main author-facing AI section supplies the general scope of manuscript preparation without naming particular uses. 'With sufficient details' does not explicitly request identifying details of the tool, so tool-name disclosure is not coded. Reviewing and editing AI materials is an instruction to perform checks, not to disclose those checks. 'Declare the use' does not require a dedicated declaration section. The citation restriction is specifically against citing AI as an author, not a blanket prohibition on mentioning or citing tools. The upload prohibition addresses only reviewers and editors. The editor-discretion marker reflects a general editorial rule; the stated plagiarism consequences are not presented as consequences of AI-policy noncompliance. References to SciOpen journals do not expressly establish coverage of every journal published by TUP."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 33.3,
+ "usage": {
+  "input": 4842,
+  "cached_input": 4839,
+  "output": 2085,
+  "reasoning": 132
+ }
+}

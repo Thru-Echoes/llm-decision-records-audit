@@ -1,0 +1,244 @@
+{
+ "version_id": "vf5b6269cb422",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data, authors are required to declare this during the submission process.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data"
+    },
+    {
+     "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "all of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "all of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "all of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data, authors are required to declare this during the submission process.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": "Where GenAI has been used for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data"
+    },
+    {
+     "quote": "Furthermore, for transparency, authors are required to disclose details on how the GenAI tool was used in the Materials and Methods section and provide the GenAI tool\u2019s product details in the Acknowledgments section.",
+     "operative_phrase": "are required to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for purposes such as generating text, data, graphics, and a study design, or for data collection, analysis, or the interpretation of data",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods",
+      "acknowledgments"
+     ],
+     "place_logic": "all of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "GenAI tools and other large language models (LLMs) cannot be listed as authors, as these tools do not meet MDPI\u2019s requirements for authorship.",
+     "operative_phrase": "cannot be listed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions."
+  },
+  "addresses_reviewers": {
+   "value": "yes",
+   "quote": "GenAI tools and other large language models (LLMs) should not be used by reviewers in the preparation of review reports."
+  },
+  "addresses_editors": {
+   "value": "yes",
+   "quote": "Given this significant responsibility, Academic Editors must not use GenAI tools during the editorial review or decision-making process."
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The second disclosure sentence inherits the preceding sentence's scope. Its two locations serve different requirements: how the tool was used goes in Materials and Methods, while product details go in Acknowledgments. Product details identifies the tool but does not explicitly request a version or provider. Declaring use during submission does not expressly require a dedicated AI declaration section or form. Reviewer and editor restrictions are represented only in markers; discarding a review report is not a stated consequence for authors or manuscripts. The language-editing allowance applies only to reviewers and still requires disclosure. GenAI examples are given without a definition. MDPI's reservation of the right to request information is editorial discretion, not a separate instruction to authors. General authorship-dispute and plagiarism passages are not AI-specific instructions."
+}

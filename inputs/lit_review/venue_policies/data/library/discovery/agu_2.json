@@ -1,0 +1,130 @@
+{
+ "form": {
+  "setter": "AGU",
+  "pages": [
+   {
+    "url": "https://www.agu.org/publications/authors/policies",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "AGU's consolidated author-policy document contains an 'Authorship and AI Tools' section applicable to AGU journals, including Water Resources Research. ([agu.org](https://www.agu.org/publications/authors/policies?utm_source=openai))"
+   },
+   {
+    "url": "https://www.agu.org/Publish-with-AGU/Publish/AGU-Publications-Policies",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical AGU publications-policy address retained for archive discovery. It now redirects to the consolidated author-policy document containing author-facing AI guidance. ([agu.org](https://www.agu.org/Publish-with-AGU/Publish/AGU-Publications-Policies))"
+   },
+   {
+    "url": "https://www.agu.org/Publish-with-AGU/Publish/AGU-Publications-Scientific-Ethics-and-Integrity",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical AGU publication-ethics address retained for archive discovery. It now redirects to the consolidated author-policy document containing author-facing AI guidance. ([agu.org](https://www.agu.org/Publish-with-AGU/Publish/AGU-Publications-Scientific-Ethics-and-Integrity))"
+   },
+   {
+    "url": "https://www.agu.org/publications/authors/journals/text-graphics-requirements",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "AGU's journal-manuscript preparation instructions contain an explicit 'Authorship and AI Tools' section. ([agu.org](https://www.agu.org/publications/authors/journals/text-graphics-requirements?utm_source=openai))"
+   },
+   {
+    "url": "https://www.agu.org/publications/editors/policies",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Although presented as editor policies, this shared policy document includes an author-facing 'Authorship and AI Tools' section, not solely instructions for editors. ([agu.org](https://www.agu.org/publications/editors/policies))"
+   },
+   {
+    "url": "https://www.agu.org/publications/reviewers/policies",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Although presented as reviewer policies, this shared policy document also contains the author-facing 'Authorship and AI Tools' section. ([agu.org](https://www.agu.org/publications/reviewers/policies))"
+   },
+   {
+    "url": "https://agupubs.onlinelibrary.wiley.com/hub/journal/19447973/author-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "water-resources-research"
+    ],
+    "reason": "Input-supplied journal-specific author-guidelines address retained as an archival candidate. The live fetch returned 404, so its AI text could not be independently confirmed. ([]())"
+   },
+   {
+    "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Current destination of Wiley's Best Practice Guidelines on Research Integrity and Publishing Ethics, with an author-facing Artificial Intelligence section. AGU's author policies explicitly direct authors to these guidelines. ([authorservices.wiley.com](https://authorservices.wiley.com/ethics-guidelines/index.html))"
+   },
+   {
+    "url": "https://authorservices.wiley.com/ethics-guidelines/index.html",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical address of the Wiley ethics guidelines referenced by AGU; retained separately for archived versions. It currently redirects to authors.wiley.com. ([authorservices.wiley.com](https://authorservices.wiley.com/ethics-guidelines/index.html))"
+   },
+   {
+    "url": "https://www.wiley.com/publishing/article/ai-guidelines",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley's 'Using AI tools in your research' document explicitly addresses journal authors and contains author guidance and FAQs about AI use in research and manuscript preparation. ([wiley.com](https://www.wiley.com/publishing/article/ai-guidelines?utm_source=openai))"
+   },
+   {
+    "url": "https://www.wiley.com/en-gb/publish/article/ai-guidelines/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Input-supplied Wiley journal-AI-guidelines address retained as a historical archival candidate. Its current text could not be fetched because access returned 403. ([]())"
+   },
+   {
+    "url": "https://www.wiley.com/en-gb/publishing/article/ai-guidelines/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Input-supplied alternate Wiley journal-AI-guidelines address retained for archival discovery. Its current text could not be fetched because access returned 403. ([]())"
+   },
+   {
+    "url": "https://www.wiley.com/en-us/insights/position-on-ai-generated-content",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley's announcement of its position on AI-generated content discusses authors and identifies the addition of AI policy to its publishing-ethics guidelines. ([wiley.com](https://www.wiley.com/en-us/insights/position-on-ai-generated-content?utm_source=openai))"
+   },
+   {
+    "url": "https://www.wiley.com/en-us/insights/research-publishing-faq",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley's research-publishing FAQ includes author-facing questions and guidance about AI tools, content ownership, privacy, and manuscript preparation. ([wiley.com](https://www.wiley.com/en-us/insights/research-publishing-faq?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched AGU author, publication-ethics, manuscript-preparation, editor and reviewer policies; Water Resources Research author-guideline addresses and journal-site links; AGU/Eos announcements; and Wiley journal-author AI policies, ethics guidelines, position statements and FAQs. Historical addresses supplied in the input were retained separately where useful for archive retrieval, even when they now redirect or could not be fetched. The journal-specific author-guidelines URL returned 404; no independently verifiable replacement journal-specific AI-policy page was found. The journal homepage contained no confirmed author-facing AI policy, and the old author-resource-center address now leads to AGU's general publications page, so neither was included as a policy-text page. AGU editor and reviewer policy pages were included because they also contain author-facing AI policy. Excluded Eos-specific and meeting-abstract instructions because they do not govern Water Resources Research, and excluded Wiley's book-only AI guidance. No policy-setter mismatch was identified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 68.8,
+ "usage": {
+  "input": 72853,
+  "cached_input": 5539,
+  "output": 3063,
+  "reasoning": 1527
+ }
+}

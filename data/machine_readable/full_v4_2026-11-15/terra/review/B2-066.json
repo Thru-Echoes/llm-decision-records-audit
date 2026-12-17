@@ -1,0 +1,243 @@
+{
+ "settled": {
+  "paper_key": "B2-066",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the information produced for the last impact table",
+    "evidence_note": "Describes predefined or custom questions composed with the last impact table.",
+    "coverage": "description_only",
+    "coverage_reason": "The composition is described, but this passage does not give the prompt wording or table."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 8",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "advisor specializing in sustainable materials and processes for 3D models designed in",
+    "evidence_note": "The common prompt initiation is printed in extractable text.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The supplement quotes the prompt initiation for all three models, but it is only one component of the composed queries."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc1.pdf pp. 1–23",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "User: Please perform an ABC (priority-based) analysis of the environmental aspects of",
+    "evidence_note": "The chat histories provide the actual user questions for the case study and demonstration.",
+    "coverage": "partial",
+    "coverage_reason": "Several actual questions are given, but the automatically appended impact tables and complete composed prompts are not included. The paper also describes other case studies."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf pp. 9–10",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "All these questions retrieve the impacts information of the selected part or parts and",
+    "evidence_note": "The UI description explains predefined and custom questions and the impact information included with them.",
+    "coverage": "description_only",
+    "coverage_reason": "The passage describes the questions and their composition without providing their full wording or impact data."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 9, Figure 13",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The screenshot shows general-advice and ABC-analysis questions in the EcoAdvisor chat history.",
+    "coverage": "partial",
+    "coverage_reason": "The screenshot shows only two questions, without the complete composed prompts or appended impact data."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main pp. 6–8",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "summaries of the information provided for the first query",
+    "evidence_note": "The main text summarizes model advice and diagnoses rather than quoting the responses.",
+    "coverage": "description_only",
+    "coverage_reason": "The paper's summaries describe the models' advice but are not the generated responses themselves."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc1.pdf pp. 1–23",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Response from GPT4:",
+    "evidence_note": "The extractable chat histories contain GPT-4, Claude and local-model responses, including demonstration responses.",
+    "coverage": "partial",
+    "coverage_reason": "Many responses are supplied, but some end mid-sentence, the local-model ABC response described in the main text is not apparent, and other case studies are mentioned."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 10, Figure 15",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The screenshot shows a local-model response suggesting alternative materials and sustainability measures; the same response is in the chat-history supplement.",
+    "coverage": "partial",
+    "coverage_reason": "The screenshot reproduces a reported response, but not the other outputs used in the study."
+   },
+   {
+    "part": "code",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The add-on has been programmed entirely in Python",
+    "evidence_note": "The paper describes the add-on implementation but does not provide an EcoAdvisor code listing.",
+    "coverage": "description_only",
+    "coverage_reason": "The language and module structure are described; the study's runnable AI-step source is not supplied in the packet."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "cases GPT-4 and Claude 3 Sonnet have been used.",
+    "evidence_note": "The case-study paragraph names GPT-4, Claude 3 Sonnet and the local model as printed, and identifies LM Studio.",
+    "coverage": "partial",
+    "coverage_reason": "The models and access setup are named, but exact model identifiers and other generation parameters are not fully specified."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 8",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Blender\" and an answer temperature of 0.7.",
+    "evidence_note": "The supplement states a hardcoded temperature of 0.7 for all three model connections and describes local and API access.",
+    "coverage": "partial",
+    "coverage_reason": "Temperature and connection configuration are given, but other generation settings and precise model identifiers are not fully documented."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 9, Figure 13",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The EcoAdvisor screenshot shows GPT-4 selected for the coffee-maker interface.",
+    "coverage": "partial",
+    "coverage_reason": "The selected model is visible, but the screenshot does not give the full configuration."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 10, Figure 14",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The prompt-options screenshot also shows GPT-4 selected in the model field.",
+    "coverage": "partial",
+    "coverage_reason": "The model selection is visible, but other settings are not shown."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:gd3kr/BlenderGPT",
+    "own_material": false,
+    "reason": "The paper says EcoAdvisor's interface emulates this separate free Blender add-on."
+   },
+   {
+    "link": "github:ggerganov/llama.cpp",
+    "own_material": false,
+    "reason": "The supplement cites llama.cpp as the outside library underlying LM Studio."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 16 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc1.pdf p. 23 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 1 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 2 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 3 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 4 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 5 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 6 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 7 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 8 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 9 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 10 (whole page rendered)",
+   "supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 11 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Both external repository listings are cut and are not the authors' EcoBlend code. The video is supplied without a transcript; its contents cannot be established from the packet. Figure 14 lists prompt-option names, not full prompt wording. The paper describes an AI workflow and diagram, neither of which is runnable code.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "The common initiation and many actual chat questions are text, but appended impact tables, full composed queries and prompts from other case studies are not fully supplied.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "The chat supplement gives many actual responses, but some are truncated and not all responses described in the paper are apparent; other case studies are also mentioned.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "The paper describes a Python add-on and its workflow, but provides no runnable EcoAdvisor source in the packet. The linked repositories are external tools.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "The paper names the models and access setup, and the supplement gives temperature 0.7; exact model identifiers and other generation parameters remain unspecified.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 6",
+   "reason": "The passage describes composed prompts and automatically included impact data: \"the information produced for the last impact table\"."
+  },
+  {
+   "action": "added",
+   "item": "prompt, supplement, supplement 1-s2.0-S0959652625019390-mmc2.pdf pp. 9–10",
+   "reason": "The UI description also explains query composition: \"All these questions retrieve the impacts information of the selected part or parts and\"."
+  },
+  {
+   "action": "corrected",
+   "item": "output, supplement, supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 10, Figure 15",
+   "reason": "Changed coverage to partial: the pictured response is also a reported local-model response in the chat history, not merely a hypothetical example."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 9, Figure 13",
+   "reason": "The screenshot shows GPT-4 selected in the model field."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, supplement 1-s2.0-S0959652625019390-mmc2.pdf p. 10, Figure 14",
+   "reason": "The prompt-options screenshot also shows GPT-4 selected in the model field."
+  }
+ ]
+}

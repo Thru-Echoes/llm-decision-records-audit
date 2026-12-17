@@ -1,0 +1,177 @@
+{
+ "form": {
+  "paper_key": "B2-014",
+  "received_date": "2025-07-28",
+  "revised_date": "",
+  "accepted_date": "2025-09-09",
+  "published_date": "2025-09-18",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "From these materials, we curated a dataset of approximately 8,800 question\u2013answer (QA) pairs using advanced prompting techniques with GPT-4o-mini."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We systematically evaluated three base model architectures: the Qwen 1.5B and 14B variants, and the Llama-8B variant."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "We applied LoRA \ufb01ne-tuning to all models to maintain methodological consistency."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4o-mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "A smaller, computationally ef\ufb01cient variant of the GPT-4 large language model by OpenAI, used in this study for generating domain-aligned question\u2013answer data."
+   },
+   {
+    "name": "DeepSeek-R1-Distill-Qwen 32B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+   },
+   {
+    "name": "DeepSeek-R1-Distill-Qwen-14B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The DeepSeek-R1-Distill-Qwen-14B model showed excellent performance on structured question formats, achieving the highest individual scores on book-derived questions with 96.1% MCQ accuracy and 88.0% true/false accuracy."
+   },
+   {
+    "name": "DeepSeek-R1-Distill-Qwen 1.5B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Contrary to expectations based on training stability, the DeepSeek-R1-Distill-Qwen 1.5B model demonstrated the weakest overall performance despite successfully avoiding over\ufb01tting."
+   },
+   {
+    "name": "DeepSeek-R1-Distill-Llama-8B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The DeepSeek-R1-Distill-Llama-8B model showed particularly strong performance on book-derived FITB questions (55.7%) while maintaining solid article performance (43.7%)."
+   },
+   {
+    "name": "Llama-2-7b-chat-hf",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To test this hypothesis, we \ufb01ne-tuned several instruction-tuned models \u2013 including Meta\u2019s Llama-2-7b-chat-hf and Qwen\u2019s Qwen1.5-1.8B-Chat \u2013 under identical dataset and training conditions as our base model experiments."
+   },
+   {
+    "name": "Qwen1.5-1.8B-Chat",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To test this hypothesis, we \ufb01ne-tuned several instruction-tuned models \u2013 including Meta\u2019s Llama-2-7b-chat-hf and Qwen\u2019s Qwen1.5-1.8B-Chat \u2013 under identical dataset and training conditions as our base model experiments."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "To evaluate the effectiveness of \ufb01ne-tuning on our hydrology dataset, we selected a diverse suite of language models varying in size and architecture (e.g., \u2018DeepSeek-R1-Distill-Qwen 32B, 14B, 1.5B, DeepSeek-R1-Distill-Llama-8B, Llama-2-7b-chat-hf, and Qwen1.5-1.8B-Chat\u2019)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "These models, pre-trained with instruction-following objectives, provided a useful contrast to DeepSeek\u2019s distilled variants and allowed us to assess whether prior exposure to instructional formatting would enhance domain adaptation in hydrology-speci\ufb01c tasks."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "con\ufb01guration (rank r \u00bc 8, \u03b1 \u00bc 16, dropout p \u00bc 0.05) to be a stable and representative choice across models, applied to the attention projection matrices."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Using GPT-4o-mini and a series of carefully constructed prompts, we generated question\u2013answer pairs aligned with hydrological learning objectives. These QA pairs served as the basis for \ufb01ne-tuning a diverse set of LLMs."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "To verify quality, we conducted random spot checks on approximately 5% of the dataset, which con\ufb01rmed that generated items were faithful to the source passages."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Using GPT-4o-mini and a series of carefully constructed prompts, we generated question\u2013answer pairs aligned with hydrological learning objectives. These QA pairs served as the basis for \ufb01ne-tuning a diverse set of LLMs."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2. Data collection and experimental setup",
+   "quote": "From these materials, we curated a dataset of approximately 8,800 question\u2013answer (QA) pairs using advanced prompting techniques with GPT-4o-mini."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "Llama 2: open foundation and \ufb01ne-tuned chat models. arXiv preprint arXiv:2307.09288."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 2",
+   "quote": "Figure 2 | Overview of the HydroLLM experiment pipeline."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "ABSTRACT",
+   "quote": "This work presents an initial step toward the development of HydroLLM, a domain-speci\ufb01c LLM for hydrology."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The paper reports initial HydroLLM development through fine-tuning, not a finalized deployed system. GPT-4o-mini generated training data; six other model variants were fine-tuned and evaluated. Output verification also includes accuracy against reference labels, semantic similarity scoring, and training/validation loss diagnostics. The non-generative sentence-transformer embedding model is not counted as a generative AI tool. Actual prompt text is absent from the supplied text despite references to prompt templates and a workflow figure. Supplementary Figure A.1, containing 32B training/validation diagnostics, is referenced but not supplied. Provider identification is distributed across the glossary and methods, including OpenAI, Meta, Alibaba for Qwen, and DeepSeek. The acceptance date is printed as 'accepted in revised form'; no separate revision date is printed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 3,
+ "seconds": 105.5,
+ "usage": {
+  "input": 60643,
+  "cached_input": 55447,
+  "output": 6860,
+  "reasoning": 803
+ }
+}

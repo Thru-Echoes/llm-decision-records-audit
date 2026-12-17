@@ -1,0 +1,151 @@
+{
+ "paper_key": "PW01",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, Research Methodology of this First Step in the Road Map",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Based on a series of 19 questions organized in 4 themes",
+   "evidence_note": "The paper describes the questions, follow-ups and chatbot prompting, but does not give the full question set or configuration instructions here.",
+   "coverage": "description_only",
+   "coverage_reason": "The study describes 19 questions and additional follow-ups without reproducing them in this passage."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot shows a researcher's Creole question alongside the chatbot's response.",
+   "coverage": "partial",
+   "coverage_reason": "One study question is shown, not the full set of questions and follow-ups."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot shows a chatbot response with language errors highlighted.",
+   "coverage": "partial",
+   "coverage_reason": "The response is an excerpt from conversations that generated 9,070 words."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Problems in Language (Variety) Identification and Table I",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“chanjman klima” (2)",
+   "evidence_note": "The prose and table reproduce individual generated words and phrases, alongside corrections and occurrence counts.",
+   "coverage": "partial",
+   "coverage_reason": "The quoted words and phrases are selected fragments, not the full conversations."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Grammar and speech register",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Be mo nek 11 mem mwa. Mo pena ni hilux ni picanto!",
+   "evidence_note": "The paper quotes a slang-containing prompt actually used by the researcher.",
+   "coverage": "partial",
+   "coverage_reason": "This is one prompt from a larger set of questions and follow-ups."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5, Table II",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“inondasyon” (69)",
+   "evidence_note": "The table reports generated spelling forms and their counts, alongside correct forms.",
+   "coverage": "partial",
+   "coverage_reason": "Individual output words are reproduced, but their full responses are not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5, Grammar and speech register",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Pou protez ou kont inondasion, to",
+   "evidence_note": "The prose quotes a generated sentence illustrating inconsistent pronouns, as well as shorter generated phrases.",
+   "coverage": "partial",
+   "coverage_reason": "These are selected language-error excerpts, not all generated responses."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The conversation screenshot shows researcher follow-up questions about lentils, clothes and dragons.",
+   "coverage": "partial",
+   "coverage_reason": "Only a small portion of the study's questions and follow-ups is shown."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot shows chatbot responses discussing the meaning of ‘lenz’ and dragons.",
+   "coverage": "partial",
+   "coverage_reason": "The figure reproduces part of one conversation, not the complete output corpus."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3, Research Methodology of this First Step in the Road Map",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "chatbot which accesses GPT-4 using the REST API.",
+   "evidence_note": "The paper identifies GPT-4 and the REST API setup.",
+   "coverage": "partial",
+   "coverage_reason": "The model family and access method are given, but an exact model identifier and generation parameters are not."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's links-found section contains no entries; the bibliography contains background URLs. No runnable AI-step code is given: the web chatbot and REST API workflow are described only in prose.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "One used prompt is quoted in text and several questions appear in screenshots. The full set of questions, follow-ups and chatbot configuration instructions is missing.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Conversation excerpts appear in screenshots, and generated words and sentences are quoted in text. The full 9,070-word output corpus is not given.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The chatbot's API workflow is described, but no code or script is provided or specifically pointed to.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-4 and REST API access are identified, but the exact model identifier and generation parameters are not reported.",
+   "form": "text"
+  }
+ ]
+}

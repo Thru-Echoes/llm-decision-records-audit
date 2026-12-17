@@ -1,0 +1,3 @@
+pattern,from_topic,implied_topic,reason
+"\bproduct details\b",disclose_tool_name,disclose_version,"'product details' is undefined; the name-plus-version reading counts the version among them"
+"\bdetails of the (ai |genai )?tool\b",disclose_tool_name,disclose_version,"undefined tool details; the name-plus-version reading counts the version among them"

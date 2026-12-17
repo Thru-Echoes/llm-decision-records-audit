@@ -1,0 +1,74 @@
+{
+ "form": {
+  "version_id": "v4d484f31958a",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "outputs"
+   ],
+   "records_how": [
+    "in the manuscript"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The request to identify prompts and resulting generated content supports both specific-output disclosure and records within the work. It does not ask authors to report how outputs were edited or incorporated. The generic reference to publisher guidelines names no outside body or guideline."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.8,
+ "usage": {
+  "input": 2982,
+  "cached_input": 2270,
+  "output": 572,
+  "reasoning": 172
+ }
+}

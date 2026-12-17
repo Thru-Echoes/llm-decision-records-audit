@@ -1,0 +1,9 @@
+completes 53
+AI users 44
+Q2 Which AI/LLM tools have you used for research in the past 12 months? (Check all that apply -> (21, 'distinct')
+Q3 Which of the following research tasks have you used AI/LLM tools for? (Check all that appl -> (34, 'distinct')
+Q4 Which of the following activities have you ever done in a research workflow? (Check all th -> (26, 'distinct')
+Q9 If you have ever chosen not to disclose AI use in a manuscript or report, what were your r -> (13, 'distinct')
+Q6 {'Never - I don’t distinguish AI-generated from my own work in my records': 10, 'Sometimes - I note major AI contributions but not every instance': 12, 'Always - I systematically log which parts are AI-generated': 8, 'Rarely - I occasionally make a note but don’t track systematically': 14}
+Q7 {'I wasn’t aware this was something I could or should do': 5, 'Sometimes - I save particularly useful or importaant ones': 12, 'Yes - I save most or all conversations/prompts': 18, 'No - I don’t save AI interaction logs': 9}
+Q8 {'Yes - mentioned in Acknowledgments or an AI Disclosure statement': 7, 'No - I did not disclose AI use in the manuscript': 5, 'Not applicable - I have not yet written up work that involved AI': 29, '': 1, 'Yes - described in the Methods section': 2}

@@ -1,0 +1,243 @@
+{
+ "paper_key": "PW10",
+ "items": [
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Figure 9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "and the imputed data using Transformer, SAITS, OFA, and LLM4HRS.",
+   "evidence_note": "The caption describes Chl-a reconstructions shown as maps; the numerical imputed values are not provided.",
+   "coverage": "description_only",
+   "coverage_reason": "The maps visualize two sample reconstructions, not the underlying output records."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 13, Figure 12",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "and the imputed data by Transformer, SAITS, OFA, and LLM4HRS.",
+   "evidence_note": "The caption describes SST reconstructions shown as maps; the numerical imputed values are not provided.",
+   "coverage": "description_only",
+   "coverage_reason": "The maps visualize two sample reconstructions, not the underlying output records."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 14, Figures 15 and 16",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the corresponding masked data with cloud mask, and the imputed data by Transformer, SAITS, OFA,",
+   "evidence_note": "The figures visualize Chl-a and SST reconstructions under cloud masking, without providing numerical output records.",
+   "coverage": "description_only",
+   "coverage_reason": "Maps are visual summaries of sample reconstructions rather than the generated values themselves."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/models/LLM4HRSI.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "self.gpt2 = GPT2Model.from_pretrained('gpt2', output_attentions=True, output_hidden_states=True)",
+   "evidence_note": "Model implementation loads GPT-2 and uses it for temporal and spatial imputation.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The complete model class and its forward and imputation methods are present."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/exp/exp_imputation.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "class Exp_Imputation(Exp_Basic):",
+   "evidence_note": "Training, validation and testing implementation, including saving predictions.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The file contains the experiment class with training and testing methods."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/run.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "from exp.exp_imputation import Exp_Imputation",
+   "evidence_note": "Experiment entry point defines arguments and launches training and testing.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The entry-point script is provided in full, although data and other files are needed to run it."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/scripts/CHL-A1.sh",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "model_name=LLM4HRSI",
+   "evidence_note": "Shell script invokes the imputation experiment for one Chl-a configuration.",
+   "coverage": "partial",
+   "coverage_reason": "A full launch script is present, but it covers only one configuration rather than all reported conditions."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/data_provider/data_loader.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "class Dataset_Custom(Dataset):",
+   "evidence_note": "Dataset loading, normalization, masking and splitting code for the imputation experiment.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The dataset and masking implementation is provided as a complete source file."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/data_provider/data_factory.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def data_provider(args, flag):",
+   "evidence_note": "Creates the dataset and data loader used by the imputation experiment.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The data-provider source file is present in full."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/exp/exp_basic.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "'LLM4HRSI': LLM4HRSI,",
+   "evidence_note": "Base experiment class registers the model and selects the device.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The base experiment source file is present in full."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, Section IV.C",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "We choose the GPT-2 model [52] as the pretrained LLM",
+   "evidence_note": "Identifies GPT-2 and describes freezing attention and feedforward layers while fine-tuning positional embeddings and layer normalization.",
+   "coverage": "partial",
+   "coverage_reason": "The model and fine-tuning strategy are specified, but not every implementation setting or experimental configuration."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Section V.B.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The dimension of GPT2 is 768.",
+   "evidence_note": "Gives training environment, batch and window sizes, epoch limit, loss, optimizer and learning-rate schedule.",
+   "coverage": "partial",
+   "coverage_reason": "Important training parameters are given, but not all settings for every experimental condition."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 10, Section V.B.5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "3 for all datasets.",
+   "evidence_note": "The preceding sentence specifies three GPT-2 layers for all datasets.",
+   "coverage": "partial",
+   "coverage_reason": "The selected layer count is supplied, not the complete configuration."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/models/LLM4HRSI.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "self.gpt2.h = self.gpt2.h[:configs.gpt_layers]",
+   "evidence_note": "Code records the pretrained model identifier, configurable layer count, freezing rules and dropout.",
+   "coverage": "partial",
+   "coverage_reason": "The file supplies model configuration and rules but not the exact settings for all reported runs."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/run.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "parser.add_argument('--gpt_layers', type=int, default=6)",
+   "evidence_note": "Defines command-line defaults, random seed and training configuration options.",
+   "coverage": "partial",
+   "coverage_reason": "Defaults can be overridden and do not establish all settings actually used in the paper."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/scripts/CHL-A1.sh",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "for gpt_layer in 1",
+   "evidence_note": "Provides a Chl-a launch configuration, including one GPT layer and a 24-step sequence.",
+   "coverage": "partial",
+   "coverage_reason": "This one configuration differs from the paper's reported three layers and 90-step window; other run configurations are absent."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:ssyuwang/LLM4HRS-master file tree/requirements.txt",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "transformers==4.30.1",
+   "evidence_note": "Lists software dependencies and versions, including PyTorch and Transformers.",
+   "coverage": "partial",
+   "coverage_reason": "Dependency versions are provided but are only part of the system and model configuration."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:ssyuwang/LLM4HRS-master",
+   "own_material": true,
+   "reason": "The paper identifies this repository as the publicly available code for LLM4HRS."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The method feeds numerical embeddings to GPT-2; the generic discussion of prompt engineering does not establish that prompts were used. Architecture diagrams and equations are not code. Maps and aggregate metrics are not the numerical outputs. The repository saves predictions when run but contains no saved predictions or dataset in its listed files.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "none",
+   "reason": "No study prompt or instruction template is reported; GPT-2 processes embedded numerical data.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Maps and performance summaries describe reconstructed values, but the underlying generated numerical records are not supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "The repository supplies model, training and data-processing code and one launch script, but not code or configurations for all baselines, ablations and reported conditions.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-2, fine-tuning rules and key training settings are given, along with repository defaults; the supplied launch script conflicts with reported layer and window settings, and not all run configurations are present.",
+   "form": "text"
+  }
+ ]
+}

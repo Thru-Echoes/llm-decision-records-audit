@@ -1,0 +1,13 @@
+Front Matter
+These sections should appear in all manuscript types
+Title:
+The title of your manuscript should be concise, specific and relevant. It should identify if the study reports (human or animal) trial data, or is a systematic review, meta-analysis or replication study.
+When gene or protein names are included, the abbreviated name rather than full name should be used. Please do not include abbreviated or short forms of the title, such as a running title or head. These will be removed by our Editorial Office.
+Author List and Affiliations:
+Authors' full first and last names must be provided. The initials of any middle names can be added. The PubMed/MEDLINE standard format is used for affiliations: complete address information including city, zip code, state/province, and country. At least one author should be designated as the corresponding author. The email addresses of all authors will be displayed on published papers. It is the responsibility of the corresponding author to ensure that consent for the display of email addresses is obtained from all authors. If an author (other than the corresponding author) does not wish to have their email addresses displayed in this way, the corresponding author must indicate as such during proofreading. After acceptance, updates to author names or affiliations may not be permitted. Equal Contributions: authors who have contributed equally should be marked with a superscript symbol (†). The symbol must be included below the affiliations, and the following statement added: “These authors contributed equally to this work”. The equal roles of authors should also be adequately disclosed in the author contributions statement. Generative artificial intelligence (GenAI) tools and other large language models (LLMs) cannot be listed as authors as these tools do not meet MDPI’s requirements for
+authorship
+. Please read the criteria to qualify for authorship.
+Highlights:
+This is an obligatory section in “Smart Cities”, whose goal is to increase the discoverability and readability of the article via search engines and other scholars. Highlights should not be a copy of the abstract, but a simple text allowing the reader to quickly and simplified find out what the article is about and what can be cited from it. Each of these parts should be devoted up to 2 bullet points.
+What are the main findings?
+First bullet.

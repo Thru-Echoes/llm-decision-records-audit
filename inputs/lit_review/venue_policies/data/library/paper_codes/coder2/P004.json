@@ -1,0 +1,156 @@
+{
+ "form": {
+  "paper_key": "P004",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "For each question, the LLM is then asked to return the unique identi\ufb01ers of the relevant rows in structured JSON format."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We evaluate four recent large language models (LLMs) on retrieving rows that contain the relevant rules to answer the fact-pattern questions."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Both pipelines follow a zero-shot Chain-of-Instructions (CoI) [3] strategy."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Gemini 2.5 Pro",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+   },
+   {
+    "name": "GPT-5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+   },
+   {
+    "name": "Claude Sonnet 4",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+   },
+   {
+    "name": "Kimi K2",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "All models were run in a zero-shot setting, with temperature set to 0 (except GPT-5 which does not support the temperature parameter), a \ufb01xed seed, and response format as JSON. For the three reasoning models (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4), the effort parameter was set to high so that the model allocates a large portion of tokens for internal reasoning."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "For each question, the LLM is then asked to return the unique identi\ufb01ers of the relevant rows in structured JSON format."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "For each of the 15 fact-pattern questions, the predicted unique identi\ufb01ers (for rows) by the LLM are compared against the gold-standard rows. We utilise standard information retrieval metrics: precision, recall, and F1-score. Macro-averaged precision, recall, and F1-scores are computed across all 15 questions, ensuring each question contributes equally to the overall results."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "For each question, the LLM is then asked to return the unique identi\ufb01ers of the relevant rows in structured JSON format."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "4. Experimental design",
+   "quote": "The pipeline is run with four different LLMs (Gemini 2.5 Pro, GPT-5, Claude Sonnet 4, and Kimi K2) accessed via the OpenRouter2API."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5. Results and Discussion",
+   "quote": "In the full-scope retrieval (see Table 1), GPT-5 attains the best performance, indicating strong selectivity with moderate recall."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Provider reporting refers to OpenRouter, the named API access provider; the model developers are not separately named. Prompt strategies are described, but actual prompt text is not supplied. The paper links a GitHub repository containing the dataset, code, and prompt; repository contents are not included in the supplied text. The publication year is printed in the copyright notice."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 46.8,
+ "usage": {
+  "input": 14773,
+  "cached_input": 13084,
+  "output": 3193,
+  "reasoning": 292
+ }
+}

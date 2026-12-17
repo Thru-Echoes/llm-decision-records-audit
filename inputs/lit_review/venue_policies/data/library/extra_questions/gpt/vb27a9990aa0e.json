@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vb27a9990aa0e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires disclosure of whether and how AI tools were used, but does not request identification of particular outputs or manuscript sections. The general Author Contributions section does not ask authors to describe their role relative to AI. Allowing editors and readers to assess AI's role does not state that the venue will check for AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.2,
+ "usage": {
+  "input": 2533,
+  "cached_input": 2270,
+  "output": 352,
+  "reasoning": 58
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "settled": {
+  "paper_key": "P018",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 8, Section 3.5 Prompting and parameter tuning",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Each BlueGAP agent uses a set of custom-designed prompts",
+    "evidence_note": "Five prompt categories (information extraction, semantic role, local data, planning, statistical) are described in prose; no prompt wording is given.",
+    "coverage": "description_only",
+    "coverage_reason": "The section names categories and purposes of prompts per agent but never prints a prompt, system prompt or template."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 14, Section 5 Discussion",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Agents are instructed to engage with users at the level of their queries",
+    "evidence_note": "One sentence describing what the agents are instructed to do; the instruction text itself is not given.",
+    "coverage": "description_only",
+    "coverage_reason": "Paraphrase of agent instructions (avoid jargon, simplify) with no verbatim wording."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 9, Figure 3",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Figure 3 diagram of prompt structure. Only the caption's three tier names are in the packet text; the nine box labels (persona definition, etiquette description, expertise blueprint, style guidelines, etc.) are only in the picture. No prompt wording.",
+    "coverage": "description_only",
+    "coverage_reason": "The diagram names components of the prompt structure but gives no actual instructions or text."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 12, Section 4.2 Evaluation",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "reviewers were given a diverse set of questions",
+    "evidence_note": "The five referees were given a set of typical water quality questions to put to the agents; Table 2 lists them only as Question 1-5 for one agent.",
+    "coverage": "description_only",
+    "coverage_reason": "The question set used in the evaluation is described, but no question's wording is given."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 10, Figure 5 (Virtual Champion screenshots a and b)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "User questions typed to the Virtual Champion (Iowa: how to get involved in WQ advocacy; Tampa: boat traffic and the marine ecosystem), visible only in the screenshots on p. 10.",
+    "coverage": "example_only",
+    "coverage_reason": "Illustrative questions a user might type into the app, not the questions used in the evaluation."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 10, Figure 6 (Nitrogen Expert and Local WQ Expert screenshots)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "User questions to the Nitrogen Expert (explain nitrogen eutrophication) and the Water Quality Expert (consequences of algae blooms in the Iowa River Lagoon), visible only in the screenshots on p. 10.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative user question per agent, shown to demonstrate the interface."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 11, Figure 7 (Action Planner screenshots a and b)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "User questions to the Action Planner (resources to write a letter about the Farm Bill; activities to support water quality in a community), visible only in the screenshots on p. 11.",
+    "coverage": "example_only",
+    "coverage_reason": "Illustrative user questions, not the evaluated question set."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 11, Figure 8 (Data Expert in English, Nitrogen Expert in Spanish)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "User questions to the Data Expert (public drinking water data for the Cedar Rapids area) and, in Spanish, to the Nitrogen Expert (nitrate and discharge in the Iowa River), visible only in the screenshots on p. 11.",
+    "coverage": "example_only",
+    "coverage_reason": "Two illustrative user questions showing data access and multilingual use."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 10, Figure 5 (Virtual Champion screenshots a and b)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshots of two chat exchanges (Iowa, Tampa) with agent replies; text visible only in the picture, and the replies are cut off at the screenshot edge.",
+    "coverage": "example_only",
+    "coverage_reason": "Two illustrative exchanges truncated in the screenshot; not the set of responses the evaluation rests on."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 10, Figure 6 (Nitrogen Expert and Local WQ Expert screenshots)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshots of two chat exchanges with agent replies on nitrogen eutrophication and algal blooms; text only in the picture and cut off at the bottom.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative exchange per agent, truncated, shown to demonstrate the interface."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Figure 7 (Action Planner screenshots a and b)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshots of two chat exchanges (Farm Bill letter, community activities) with agent replies; text only in the picture, truncated.",
+    "coverage": "example_only",
+    "coverage_reason": "Illustrative screenshots of single exchanges, cut off, not the evaluated responses."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Figure 8 (Data Expert in English, Nitrogen Expert in Spanish)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshots of a Data Expert reply with nitrate observations and a Spanish Nitrogen Expert reply; text only in the picture, truncated.",
+    "coverage": "example_only",
+    "coverage_reason": "Two illustrative exchanges demonstrating data access and multilingual support, truncated."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12, Section 4.2 Evaluation",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "agents were assessed using a standardized Quality Likert Scale",
+    "evidence_note": "The responses each agent generated to the referees' questions, which the evaluation rates, are described; Tables 2-3 and Figure 9 give only ratings.",
+    "coverage": "description_only",
+    "coverage_reason": "None of the rated responses is reproduced; only Likert ratings and aggregate scores are reported."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 8, Section 3.5 Prompting and parameter tuning",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "temperature settings are adjusted for each agent",
+    "evidence_note": "Temperature is said to be lower for the Nitrogen Expert and higher for the Virtual Champion; no values are given.",
+    "coverage": "description_only",
+    "coverage_reason": "Qualitative statement only; no temperature values and no other generation parameters."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 9, Section 3.5 (continued)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "such as with the Nitrogen Expert. In contrast, higher settings are",
+    "evidence_note": "Repeats the p. 8 statement that temperature is lower for the Nitrogen Expert and higher for the Virtual Champion; no values.",
+    "coverage": "description_only",
+    "coverage_reason": "Qualitative only; no temperature values or other parameters."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, Section 3.2 Agent design and workflow",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The agents are deployed using the ChatGPT API",
+    "evidence_note": "Says the agents run on the ChatGPT API, that each agent was tuned with domain-specific prompts and datasets, and that memory spans interactions; no model version, tuning data or parameters.",
+    "coverage": "description_only",
+    "coverage_reason": "Describes model access and tuning without naming a model version or giving any setting value."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 7, Section 3.4 System architecture",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "text-embedding-3-small model and stored as",
+    "evidence_note": "Names the embedding model used for ChromaDB retrieval. The chat model is only called ChatGPT API, with no version.",
+    "coverage": "partial",
+    "coverage_reason": "Embedding model named verbatim, but the chat model version, temperature values and other parameters are not given."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3617_supp1.docx, Appendix: Implementation Context",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "agents interact with the BlueGAP IS and other components of the BlueGAP initiative through dedicated APIs",
+    "evidence_note": "Appendix S1 describes the agents' shared backend and in-house data APIs and says the endpoints are not publicly available; no configuration or values.",
+    "coverage": "description_only",
+    "coverage_reason": "Prose description of the system setup only."
+   },
+   {
+    "part": "code",
+    "source": "main",
+    "where": "main p. 2, Software availability",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "JavaScript, HTML, Python",
+    "evidence_note": "Languages of the BlueGAP software are listed and the software is said to be usable at a web address; no source code, repository or listing is given.",
+    "coverage": "description_only",
+    "coverage_reason": "Only the languages and an application URL are given; the AI-step code is neither printed nor linked."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:facebook/react",
+    "own_material": false,
+    "reason": "Cited as the public ReactJS library used for the frontend (Facebook n.d.); not the paper's own code, prompts or outputs."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 15 (whole page rendered)",
+   "main p. 16 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Only repository is facebook/react (cited library, own_material false); its listing was cut (6975 files not listed) and its text cut at 80000 characters; every shown line read. Figures 1-2 are workflow diagrams (stack, flowchart), not code or settings items. Tables 2-3 and Figure 9 are referee ratings, not outputs. The app https://app.blue-gap.org/ai/ is not in the links-found list; no system prompt is given anywhere. Supplement docx read in full.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "example_only",
+    "reason": "Example user questions appear only in screenshots (Figures 5-8). The agents' system prompts (Section 3.5, Figure 3) and the referees' evaluation questions are only described; no wording is given.",
+    "form": "image"
+   },
+   {
+    "part": "output",
+    "coverage": "example_only",
+    "reason": "Eight truncated screenshot exchanges (Figures 5-8) are shown as illustrations; the responses the five-expert evaluation rated are not given.",
+    "form": "image"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "Languages and an application URL are given; no source code or repository of the paper's own code is provided, and the data statement says data are on request.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "The embedding model name is given verbatim; the chat model version and temperature values are not (only that temperature differs by agent).",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, main, main p. 9, Figure 3",
+   "reason": "The caption with the three tier names is in the packet text (p. 9); only the nine box labels are image-only, so 'Not in the packet text' was inexact. Form image and description_only kept."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 12, Section 4.2 Evaluation",
+   "reason": "'reviewers were given a diverse set of questions' describes the evaluation prompts without wording; the pass had no item for them."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 10, Figure 5",
+   "reason": "The screenshots show the user questions typed to the Virtual Champion (Iowa, Tampa); the definitions treat such questions as example_only prompts. Visible only in the picture on p. 10."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 10, Figure 6",
+   "reason": "The screenshots show user questions to the Nitrogen Expert and Water Quality Expert (eutrophication; Iowa River Lagoon algae blooms); example_only prompts, image only."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 11, Figure 7",
+   "reason": "The screenshots show user questions to the Action Planner (Farm Bill letter; community activities); example_only prompts, image only."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 11, Figure 8",
+   "reason": "The screenshots show user questions to the Data Expert (Cedar Rapids drinking water data) and in Spanish to the Nitrogen Expert; example_only prompts, image only."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 12, Section 4.2 Evaluation",
+   "reason": "'Responses generated by each of the five agents were assessed' describes the rated outputs, which are not given; the pass covered this only in its verdict, with no item."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 9, Section 3.5 (continued)",
+   "reason": "p. 9 repeats the temperature paragraph ('In contrast, higher settings are applied'); one item per place."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 5, Section 3.2 Agent design and workflow",
+   "reason": "'The agents are deployed using the ChatGPT API' with per-agent tuning on domain-specific prompts and datasets is a settings description the pass did not record."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, record_3617_supp1.docx Appendix: Implementation Context",
+   "reason": "Appendix S1 describes the backend and in-house APIs the agents run on and says the endpoints are not publicly available; the pass recorded nothing from the supplement."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict: prompt",
+   "reason": "Example user questions are given in the Figure 5-8 screenshots, so the most complete version is example_only in image form, not description_only / not_given."
+  }
+ ]
+}

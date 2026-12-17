@@ -1,0 +1,33 @@
+§
+Familiarize yourself with IEEE Policies
+For more information on publishing ethics:
+34
+https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics
+Ethics
+Ethical publishing – Use of AI
+Guidelines for Artificial Intelligence (AI)-Generated Text
+The use of artificial intelligence (AI)–generated text in an
+article shall be disclosed in the acknowledgements section
+of any paper submitted to an IEEE Conference or Periodical.
+The sections of the paper that use AI-generated text shall
+have a citation to the AI system used to generate the text.
+For more information on publishing ethics:
+35
+https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics
+Ethics
+Duplicate submissions
+§ Submit to only one journal at a time
+[...]
+Los últimos estudios refuerzan que el IEEE tiene las publicaciones más citadas y más
+publicaciones del cuartil superior que cualquier otro editor en los campos de IEEE.
+Citation Ranking by Journal Impact Factor:*
+§ 15 of the top 20 journals in Electrical and Electronic Engineering
+§ 10 of the top 10 journals in Telecommunications
+§ 3 of the top 5 journals in Automation and Control Systems
+§ 5 of the top 10 journals in Computer Science, Artificial Intelligence
+§ 3 of the top 5 journals in Computer Science, Hardware & Architecture
+§ The top 3 journals in Computer Science, Cybernetics
+§ 3 of the top 5 journals in Computer Science, Information Systems
+§ 2 of the top 5 journals in Computer Science, Software Engineering
+§ 3 of the top 5 journals in Imaging Science and Photographic Technology
+Citations from Technology Patents**

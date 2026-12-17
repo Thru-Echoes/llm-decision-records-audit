@@ -1,0 +1,114 @@
+{
+ "form": {
+  "setter": "ACS",
+  "pages": [
+   {
+    "url": "https://researcher-resources.acs.org/publish/aipolicy",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS Publications' dedicated AI policy addresses authors' use of AI tools in manuscripts and graphics, and also contains editor and reviewer provisions."
+   },
+   {
+    "url": "https://researcher-resources.acs.org/publish/ethical_guidelines",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS publication ethics guidelines expressly address AI use in authoring activities. Editor and reviewer provisions are part of the same policy document."
+   },
+   {
+    "url": "https://researcher-resources.acs.org/publish/authorship_guidance_policies",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS Authorship Guidance includes an Artificial Intelligence Tools section addressing authorship and manuscript preparation."
+   },
+   {
+    "url": "https://pubs.acs.org/pages/authors_integrity",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS author-facing research integrity page includes a Responsible Use of Artificial Intelligence Tools section applying to ACS submissions."
+   },
+   {
+    "url": "https://axial.acs.org/publishing/ai-in-publishing-the-ghost-writer-in-the-machine",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS Axial's February 16, 2023 article communicates ACS Author Guidelines concerning AI-assisted text and image generation."
+   },
+   {
+    "url": "https://axial.acs.org/chemistry-education/chatgpt-in-research-and-education-continuing-the-conversation",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACS Axial's May 22, 2023 article restates ACS guidance for manuscript authors using AI tools."
+   },
+   {
+    "url": "https://pubs.acs.org/doi/full/10.1021/acsguide.40303",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The ACS Style Quick Guide includes author-facing guidance on citing and disclosing generative AI use."
+   },
+   {
+    "url": "https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-technology"
+    ],
+    "reason": "Environmental Science & Technology's Author Guidelines contain AI-related text in the authorship and cover-art instructions."
+   },
+   {
+    "url": "https://researcher-resources.acs.org/publish/author_guidelines/pdf?coden=esthag",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-technology"
+    ],
+    "reason": "Separate PDF version of Environmental Science & Technology's Author Guidelines, including the author-facing AI provisions."
+   },
+   {
+    "url": "https://pubs.acs.org/esthag/pages/info-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-technology"
+    ],
+    "reason": "The journal's Information for Authors page expressly directs authors using AI tools to ACS AI guidance."
+   },
+   {
+    "url": "https://pubs.acs.org/doi/10.1021/acs.est.3c01818",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-technology"
+    ],
+    "reason": "The journal Viewpoint ChatGPT and Environmental Research explicitly restates ACS guidance concerning AI authorship and disclosure; it is contextual guidance rather than a standalone policy."
+   },
+   {
+    "url": "https://pubs.acs.org/esthag/article/56/14/9827/382379/Data-Science-for-Advancing-Environmental-Science",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-technology"
+    ],
+    "reason": "Journal editorial announcing a special issue gives submitting authors instructions concerning AI and machine-learning analysis, computational rigor, and availability of models and datasets."
+   }
+  ],
+  "notes": "Searched ACS Publications, ACS Researcher Resources, ACS Axial, and the journal's author pages for AI policies, authorship guidance, ethics guidance, announcements, and AI-analysis submission instructions. ACS is consistent with the listed venue's publisher. Older references use publish.acs.org/publish/ paths; direct attempts to fetch the legacy author-guidelines and AI-policy addresses failed, so the current researcher-resources.acs.org canonical addresses are listed. Archive retrieval should also consider those legacy host paths. Several pubs.acs.org pages returned HTTP 403 on direct fetch, but their author-facing AI text was available in search results. Excluded ChemRxiv-only policies and editor/reviewer-only material. No separate hosting or co-publishing company's applicable author AI policy was identified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 46.8,
+ "usage": {
+  "input": 47035,
+  "cached_input": 5125,
+  "output": 1689,
+  "reasoning": 592
+ }
+}

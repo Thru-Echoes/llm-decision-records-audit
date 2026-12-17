@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v56a3b0bc7eb1",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt prohibits AI authorship and generative AI images but requests no author reporting and names no enforcement action. The peer-reviewer upload restriction is not a venue check. AI Principles and linked editorial policies are the publisher's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.8,
+ "usage": {
+  "input": 2545,
+  "cached_input": 2270,
+  "output": 335,
+  "reasoning": 53
+ }
+}

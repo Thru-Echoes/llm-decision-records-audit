@@ -1,0 +1,163 @@
+{
+ "form": {
+  "paper_key": "B2-057",
+  "received_date": "2025-02-10",
+  "revised_date": "2025-04-09",
+  "accepted_date": "2025-05-08",
+  "published_date": "2025-05-26",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Specifically, we employ GPT2 [51], serving as the backbone model in the global branch, to extract the long-term temporal patterns in wind speed data."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "To investigate the impacts of various backbone models of the global branch on the final performance, we choose several prominent LLMs, including GPT,1 BERT,2 and T5,3 for our experiments."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Specifically, we employ GPT2 [51], serving as the backbone model in the global branch, to extract the long-term temporal patterns in wind speed data."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT2",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Specifically, we employ GPT2 [51], serving as the backbone model in the global branch, to extract the long-term temporal patterns in wind speed data."
+   },
+   {
+    "name": "GPT",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To investigate the impacts of various backbone models of the global branch on the final performance, we choose several prominent LLMs, including GPT,1 BERT,2 and T5,3 for our experiments."
+   },
+   {
+    "name": "BERT",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "BERT: Bidirectional Encoder Representations from Transformers (BERT) released by Google."
+   },
+   {
+    "name": "T5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "T5: Text-To-Text Transfer Transformer (T5) released by Google."
+   },
+   {
+    "name": "GPT4TS",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT4TS, utilizing the GPT2 backbone, brings the strength of pre-trained transformers to process the long-range time series and can be further fine-tuned on our forecasting task."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To investigate the impacts of various backbone models of the global branch on the final performance, we choose several prominent LLMs, including GPT,1 BERT,2 and T5,3 for our experiments."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "GPT4TS, utilizing the GPT2 backbone, brings the strength of pre-trained transformers to process the long-range time series and can be further fine-tuned on our forecasting task."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "BERT: Bidirectional Encoder Representations from Transformers (BERT) released by Google."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "The model is optimized by Adam optimizer, the learning rate is set to 0.001 and the batch size is set to 64. The dropout ratio is set to 0.3."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "To investigate the impacts of various backbone models of the global branch on the final performance, we choose several prominent LLMs, including GPT,1 BERT,2 and T5,3 for our experiments."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "All datasets are split by the ratio of 7:1:2 in chronological order for training, validation, and testing."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Specifically, we employ GPT2 [51], serving as the backbone model in the global branch, to extract the long-term temporal patterns in wind speed data."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.3. Global branch: Pre-trained LLMs",
+   "quote": "Specifically, we employ GPT2 [51], serving as the backbone model in the global branch, to extract the long-term temporal patterns in wind speed data."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "[51] A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, I. Sutskever, et al., Language models are unsupervised multitask learners, OpenAI Blog 1 (8) (2019) 9."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 1.",
+   "quote": "Fig. 1. Global branch architecture: long-term temporal modeling via a pre-trained LLM."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1. Introduction",
+   "quote": "Specifically, the global branch of GLALLM uses a pre-trained LLM (such as GPT-2) to process the longer historical wind speed data."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "AI use is methodological: GLALLM incorporates a GPT2 backbone for numerical wind-speed forecasting, with GPT, BERT and T5 tested as alternative backbones and GPT4TS used as a baseline. No manuscript-writing assistance is reported. BERT and T5 checkpoints are identified in Hugging Face footnotes as bert-base-uncased and t5-base. GPT4TS's version is identified through its stated GPT2 backbone. OpenAI attribution for GPT2, and consequently its use within GPT4TS, appears in reference [51]. Training settings are reported for GLALLM, but equivalent settings are not comprehensively specified for every alternative backbone and baseline. Forecast plots are not described as AI-generated images. Dataset collection periods and cited model-publication years are not dates of AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 55.2,
+ "usage": {
+  "input": 54875,
+  "cached_input": 28514,
+  "output": 3526,
+  "reasoning": 444
+ }
+}

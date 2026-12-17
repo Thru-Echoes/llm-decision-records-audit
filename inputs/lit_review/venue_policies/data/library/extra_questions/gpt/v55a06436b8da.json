@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v55a06436b8da",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt lists an AI policy title and mentions AI use in peer review, but gives no substantive instruction about authors' AI use. The general investigation statement is not expressly linked to AI misuse or AI rules. COPE is named for general ethical publishing, and ICMJE for authorship, not as a stated basis for AI rules. The excerpt begins and ends mid-context."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.7,
+ "usage": {
+  "input": 2472,
+  "cached_input": 2270,
+  "output": 481,
+  "reasoning": 176
+ }
+}

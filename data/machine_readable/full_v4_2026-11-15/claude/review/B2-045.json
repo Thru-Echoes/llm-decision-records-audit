@@ -1,0 +1,206 @@
+{
+  "settled": {
+    "paper_key": "B2-045",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 9, Figure 3 (RetClean data cleaning screenshot)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Screenshot of the RetClean interface with the entity description and target-column context text given to the model (salinity value is influenced by time, temperature, air pressure, GPS; goal is to detect and repair anomalous readings). Text is only in the picture.",
+        "coverage": "partial",
+        "coverage_reason": "The context text entered in the RetClean interface is shown for one column, but RetClean's underlying prompt template and any metadata-generation prompts are not given."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 6, section 4.1 AI Data Agent and Automated Workflow",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "automates critical tasks including data cleaning, cataloging, for-",
+        "evidence_note": "The AI data agent is said to clean, catalog, format and create metadata, but no prompt or instruction wording is given for the cataloging or metadata-creation steps.",
+        "coverage": "description_only",
+        "coverage_reason": "Tasks are described only in prose; no prompt wording for the agent or metadata generation appears anywhere in the text."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 8, section 5.2 Buoy Data Cleaning",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "to identify and repair anomalies such as out-of-range",
+        "evidence_note": "Describes the cleaning task given to the model through RetClean in the case study (identify and repair out-of-range sensor values and inconsistent formatting, using location and time); no prompt wording.",
+        "coverage": "description_only",
+        "coverage_reason": "The task is stated in prose only; the wording sent to the model is not given in the text."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 9, Figure 3 (GPT Response boxes and RetClean Results column)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Screenshot of RetClean on Water_Quality_Sample2.csv: Results column gives repaired salinity values 35, 34.43, 30 and 25, and two GPT Response boxes (Inland Area, Bay Area) give the model's reasoning. Text only in the picture.",
+        "coverage": "partial",
+        "coverage_reason": "These are the real GPT-4 repairs from the case-study run, verbatim, but only the visible rows of one sample file; repairs for the rest of the 496,292 rows are not given."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 9, section 5.2 bullets (Inland Area, Bay Area)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "correctly recognized this as an invalid input and estimated",
+        "evidence_note": "Prose reports two RetClean repairs (0 ppt estimated 30 ppt; missing value inferred 35 ppt) from the case-study run, with the model's reasoning paraphrased.",
+        "coverage": "partial",
+        "coverage_reason": "Two of the real repaired values are given ('we highlight two examples'); the other repairs and the metadata outputs are not reported."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 8, section 5.1.2 and 5.1.3 (generated metadata)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "The pipeline also generates metadata and URLs",
+        "evidence_note": "The pipeline's GenAI-generated metadata is described, but no generated metadata record is shown.",
+        "coverage": "description_only",
+        "coverage_reason": "Metadata generation is claimed in prose; no metadata content is given."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 8, section 5.1.5 AI and Computational Resources (cleaned buoy dataset)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "dataset is made available to OSPool through the Pelican",
+        "evidence_note": "The buoy dataset cleaned and formatted by the AI-driven pipeline is said to be published through Pelican via a URL endpoint, with a DOI, but no URL, DOI or data is given and the packet lists no links.",
+        "coverage": "description_only",
+        "coverage_reason": "The cleaned dataset is described as published; none of its content or address appears in the paper."
+      },
+      {
+        "part": "code",
+        "source": "main",
+        "where": "main p. 7, section 5.1 Buoy Data Workflow",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "in this case uses OpenAI API,",
+        "evidence_note": "Text states the pipeline uses OpenAI API, LangChain and Python scripts for cleaning, formatting and metadata; no script, listing or repository link is provided. Figure 2 on p. 8 is a workflow diagram, not code.",
+        "coverage": "description_only",
+        "coverage_reason": "Scripts are named but none is shown or linked; the packet lists no links."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 9, Figure 3 (RetClean model dropdown)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "The RetClean interface screenshot shows the model selector set to GPT-4, with target column SAL-ppt and 6 pivot columns selected. Visible only in the picture.",
+        "coverage": "partial",
+        "coverage_reason": "Model name appears in the screenshot; no temperature, parameters or API model version for the OpenAI-based pipeline are given."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 8, section 5.1.5 AI and Computational Resources",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "aging Python scripts, OpenAI API, and LangChain, automates the",
+        "evidence_note": "Names OpenAI API and LangChain only; no model version or configuration.",
+        "coverage": "description_only",
+        "coverage_reason": "Tools are named without model version, parameters or system setup."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 8, section 5.2 Buoy Data Cleaning",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "baseline LLM-powered clean",
+        "evidence_note": "States that RetClean's baseline LLM-powered cleaning function was run through its native user interface; the conclusion says the vector database for retrieval is still to be completed. No model, version or parameters in the text.",
+        "coverage": "description_only",
+        "coverage_reason": "The mode and interface are named, but no configuration values are given in the text."
+      }
+    ],
+    "links": [],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 4 (whole page rendered)",
+      "main p. 5 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "The packet's links section is empty, so links is empty. GPT-4 appears only in Figure 3; the packet text names no GPT model. Figure 3 Results column reads 35, 34.43, 30, 25: the Inland Area row (0 ppt) is repaired to 30 and the Bay Area row (!!) to 35, matching the text. Figure 2 (p. 8) is a workflow diagram, not code. Table 1 lists project codes stored in the system, not shared. RetClean is a cited tool with no link.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "partial",
+        "reason": "Only the column/context description typed into RetClean is visible, in a screenshot; no prompt template or wording for the agent and metadata-generation steps is given.",
+        "form": "image"
+      },
+      {
+        "part": "output",
+        "coverage": "partial",
+        "reason": "Figure 3 shows real GPT-4 repairs for the visible rows of one sample file and two GPT responses; the text gives two values. Repairs for the rest of the 496,292 rows, the cleaned dataset and the generated metadata are not given.",
+        "form": "image"
+      },
+      {
+        "part": "code",
+        "coverage": "description_only",
+        "reason": "Python scripts, LangChain and OpenAI API are named; no code or repository is provided.",
+        "form": "not_given"
+      },
+      {
+        "part": "settings",
+        "coverage": "partial",
+        "reason": "GPT-4 shown in the RetClean screenshot only; no version, temperature or parameters for the pipeline's OpenAI calls.",
+        "form": "image"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "prompt, main, section 4.1 AI Data Agent and Automated Workflow",
+      "reason": "where changed from main p. 7 to main p. 6: section 4.1 and the quoted line (packet line 670) sit under [main p. 6]."
+    },
+    {
+      "action": "added",
+      "item": "prompt, main, main p. 8, section 5.2 Buoy Data Cleaning",
+      "reason": "Section 5.2 describes the cleaning task given to the model in the case study: \"to identify and repair anomalies such as out-of-range\". Description only."
+    },
+    {
+      "action": "corrected",
+      "item": "output, main, main p. 9, Figure 3 (GPT Response boxes and RetClean Results column)",
+      "reason": "Coverage example_only to partial: the screenshot shows the real GPT-4 repairs from the case-study run (Results 35, 34.43, 30, 25; two GPT responses), the outputs as used but only some rows."
+    },
+    {
+      "action": "corrected",
+      "item": "output, main, main p. 9, section 5.2 bullets (Inland Area, Bay Area)",
+      "reason": "Coverage example_only to partial: the bullets report two real repairs from the run (30 ppt, 35 ppt), outputs as used, only two of them, with reasoning paraphrased."
+    },
+    {
+      "action": "added",
+      "item": "output, main, main p. 8, section 5.1.5 (cleaned buoy dataset)",
+      "reason": "The AI-cleaned dataset is described as published: \"dataset is made available to OSPool through the Pelican\"; no URL, DOI or data given. Description only."
+    },
+    {
+      "action": "added",
+      "item": "settings, main, main p. 8, section 5.2 Buoy Data Cleaning",
+      "reason": "Section 5.2 names the configuration used: RetClean's baseline LLM-powered cleaning function through its native user interface (quote \"baseline LLM-powered clean\"). No values given. Description only."
+    },
+    {
+      "action": "corrected",
+      "item": "parts verdict, output",
+      "reason": "example_only to partial, form image kept: Figure 3 gives real repairs verbatim for some rows; the rest of the repairs, the cleaned dataset and the metadata are missing."
+    },
+    {
+      "action": "corrected",
+      "item": "notes",
+      "reason": "Figure 3 viewed zoomed: Results read 35, 34.43, 30, 25; the Inland Area row (0 ppt) is repaired to 30 and its GPT response says about 35 but slightly lower, so no conflict with the text's 30 ppt."
+    }
+  ]
+}

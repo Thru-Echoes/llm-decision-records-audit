@@ -1,0 +1,294 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v96cda68a7471",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+       "operative_phrase": "shall be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "sections of the paper that use AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "sections of the paper that use AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "sections of the paper that use AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+       "operative_phrase": "shall be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "sections of the paper that use AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "no",
+     "clauses": []
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "For more information on publishing ethics: 35 https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics"
+    },
+    "covers_all_publisher_journals": {
+     "value": "yes",
+     "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical."
+    }
+   },
+   "notes": "The excerpt appears to contain presentation slides. Requiring citations in the sections using AI-generated text identifies the affected sections locally; the coding rule does not require a separate list of sections. The same sentence identifies the AI system and discloses its use, so it is captured by the specific disclosure topics rather than other_instruction. The location is other because the sentence specifies affected paper sections, not a reference list. It requires citation rather than prohibiting AI as a cited source. The all-journals marker follows the wording 'any paper submitted to an IEEE Conference or Periodical.' The later Artificial Intelligence journal-ranking category is not an author instruction."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_sections_affected.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The instruction that sections using AI-generated text 'shall have a citation' requires those affected sections to be marked locally. The topic definition does not require a separate statement listing them."
+   },
+   {
+    "slot": "disclose_sections_affected.applies_to",
+    "coder1": "",
+    "coder2": "writing",
+    "final": "writing",
+    "status": "coder2 correct",
+    "reason": "The clause expressly concerns 'AI-generated text', which falls under writing."
+   },
+   {
+    "slot": "disclose_sections_affected.scope_names_uses",
+    "coder1": "",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The scope wording 'sections of the paper that use AI-generated text' names text generation, not merely the paper in general."
+   },
+   {
+    "slot": "disclose_sections_affected.strength_max",
+    "coder1": "none",
+    "coder2": "3",
+    "final": "Not scored; operative_phrase is 'shall have'.",
+    "status": "unresolved",
+    "reason": "The retained clause supplies the exact operative phrase 'shall have', but the supplied coding rules provide no numerical strength scale and reserve binding-strength computation for a later stage."
+   },
+   {
+    "slot": "other_instruction.addressed",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The citation sentence is captured by the specific topics for disclosure of use, tool identification, affected sections, and location. It contains no additional instruction outside those topics."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "writing",
+    "coder2": "",
+    "final": "",
+    "status": "coder2 correct",
+    "reason": "No residual other_instruction clause remains after coding the citation sentence under its specific disclosure topics, so this slot has no scope value."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "",
+    "final": "",
+    "status": "coder2 correct",
+    "reason": "The wording about 'AI-generated text' belongs to the retained disclosure clauses; there is no separate other_instruction clause to receive a scope classification."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "3",
+    "coder2": "none",
+    "final": "none",
+    "status": "coder2 correct",
+    "reason": "There is no clause in other_instruction, so there is no operative phrase to score in that topic."
+   }
+  ],
+  "notes": "Started from coder 2's form. An additional difference not listed is coder 2's inclusion of the citation sentence in disclose_use; this is retained because citing the AI system in affected sections communicates that AI was used. No slots on which both coders agreed were changed. Numerical strength fields are absent from the required final-form schema: the retained operative phrase is copied exactly for downstream computation, and the numerical disagreement for disclose_sections_affected is therefore left unscored."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9409.1,
+ "usage": {
+  "input": 6859,
+  "cached_input": 3672,
+  "output": 4298,
+  "reasoning": 1967
+ }
+}

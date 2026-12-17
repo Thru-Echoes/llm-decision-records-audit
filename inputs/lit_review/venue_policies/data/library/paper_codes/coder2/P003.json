@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P003",
+  "received_date": "2024-09-27",
+  "revised_date": "",
+  "accepted_date": "2025-03-31",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "GPT then identified the presence or absence of themes across responses, assigning multiple themes when necessary"
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We validated GPT\u2019s capacity to thematically code responses by assessing intercoder reliability between GPT and two human coders."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "gpt-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To enhance accuracy, we used one of the more advanced models available to the public as of January 2025: gpt-4o."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To enhance accuracy, we used one of the more advanced models available to the public as of January 2025: gpt-4o."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "To enhance accuracy, we used one of the more advanced models available to the public as of January 2025: gpt-4o."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "We first used OpenAI\u2019s GPT to identify the presence or absence of the themes assessed by human coders in the previous step."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "I want you to label these responses with themes that correspond to those responses, labelling each response with a number ONLY - \u20181\u2019 for Nothing, \u20182\u2019 for Evidence and information, \u20183\u2019 for Trusted sources, \u20184\u2019 for Action, \u20185\u2019 for Unsure, and \u20186\u2019 for N/A. I only want the number associated with the theme as the output."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "This process was then repeated to identify the presence or absence of subthemes across responses coded to Evidence and Information, Trusted Sources, and Action (see Table 1)."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The human coders and GPT used the codebook to independently analyze a random sample of 400 responses (8.2% of responses), including the 322 responses initially analyzed to develop the codebook."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "After sufficient reliability was established in these initial responses (described below), GPT assigned themes for all remaining participant responses. This process was then repeated to identify the presence or absence of subthemes across responses coded to Evidence and Information, Trusted Sources, and Action (see Table 1)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "GPT thematic coding",
+   "quote": "We first used OpenAI\u2019s GPT to identify the presence or absence of the themes assessed by human coders in the previous step."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI. GPT-4 Technical Report. https://cdn.openai.com/papers/gpt-4.pdf (2023)."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 1.",
+   "quote": "Codebook of dominant themes. Definitions have been shortened to streamline the table. Complete definitions fed to GPT are available in the Supplementary Materials."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "RQ 2: GPT as a tool for thematic analyses",
+   "quote": "Additionally, GPT-4o was highly cost-effective and time-saving: data was processed in a few hours, costing less than US$0.01 per response."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Only the main text was supplied. Supplementary materials contain complete theme definitions and discussion of misclassification; the OSF repository contains API-access code. The main text provides a theme-coding prompt but not the subtheme prompts. January 2025 describes model availability rather than explicitly dating use. Reliability was assessed for major themes before extending coding to subthemes. GPT-3.5 and GPT-4 are discussed as background alternatives, not reported as used. No specific publication date is printed beyond 2025."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 23.8,
+ "usage": {
+  "input": 21265,
+  "cached_input": 21262,
+  "output": 1474,
+  "reasoning": 152
+ }
+}

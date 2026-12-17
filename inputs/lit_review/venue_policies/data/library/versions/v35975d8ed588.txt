@@ -1,0 +1,48 @@
+Open Science
+Authorship Guidance: Who to Include and Who to Acknowledge
+15,025
+is the new record of co-authors listed on a published paper as of March 2025. This type of development raises several authorship concerns regarding the growing number of authors being listed in published articles and brings into question who precisely should be listed as an author.
+Being an author of a research paper is not only rewarding but can also be significant for the professional development of academics. Therefore, authors discussing authorship lists and being aware of publication norms can be extremely important for reducing the likelihood of disputes and other post-publication issues.
+From a publisher perspective, having clear guidance preempts any potential disagreements and ensures accountability and transparency.
+Here, we discuss the general criteria that need to be fulfilled to be considered as an author on a research paper and provide guidance on avoiding disputes and the use of AI.
+Who to include as an author?
+As researchers try to address complex problems, they rely on collaborations across diverse fields such as medicine, chemistry, physics and engineering. This interdisciplinary approach to science results in an increasingly larger and diverse group of authorship.
+Medical research has a longstanding history as a collaborative environment with clinicians working closely with pharmacologists, biologists and statisticians. The
+International Committee of Medical Journal Editors
+(ICMJE) provides recommendations regarding best practice and ethical standards for publishing biomedical research. Their guidance is now being adopted by publishers even outside the biomedical field.
+The ICMJE
+[...]
+Within the field of medicine, professional medical writers may be employed to assist the team with the communication of their research results. Medical writers have extensive knowledge of ethical publication guidelines and ensure that the authors are aware and adhere to the best publication practices. The medical writer’s contribution should be included in Acknowledgements following the
+template
+:
+“The authors thank [name and qualifications] of [company, city, country] for providing medical writing support/editorial support [specify and/or expand as appropriate], which was funded by [sponsor, city, country] in accordance with
+Good Publication Practice (GPP3) guidelines
+.”
+Authors who use artificial intelligence (AI) for assistance with writing must also declare it within the Acknowledgements section. Details of the tools used and how they were used should be included.
+Ethical use of generative artificial intelligence
+The emergence of generative AI (GenAI) provides many opportunities as well as challenges within scholarly publishing. As authors explore and leverage these tools, it is important to establish best practices to maintain transparency and ensure ethical use.
+The
+International Association of Scientific, Technical & Medical Publishers
+(STM) released a white paper that includes ethical and practical guidelines for the use of GenAI. According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.
+Learn more about how to use AI tools for editing your paper in our article
+Can Artificial Intelligence Be Used To Edit Your Paper?
+here
+.
+Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section. The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis. Creating, altering or manipulating original data using GenAI tools is not permitted.
+COPE has also published a
+position statement
+stressing the need for transparent reporting on the use of GenAI tools. Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI. This is largely because GenAI tools can introduce ethical issues into papers,
+[...]
+Authorship section
+.
+Related posts
+Open Science
+,
+Academic Resources
+Research Integrity Team: AI Ethics and Industry News
+Open Access
+,
+Open Science
+What are Open Access Repositories?
+Open Science
+Insights from MDPI Top Pick Articles: October 2025

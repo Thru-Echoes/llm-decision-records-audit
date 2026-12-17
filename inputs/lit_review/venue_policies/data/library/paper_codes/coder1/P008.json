@@ -1,0 +1,170 @@
+{
+ "form": {
+  "paper_key": "P008",
+  "received_date": "2025-11-17",
+  "revised_date": "2025-12-23",
+  "accepted_date": "2025-12-26",
+  "published_date": "2025-12-31",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Finally, the generative LLM produces the answer, any residual prompt tokens are removed, and a citation (\u201cSource: NIBR Bioinformatics\u201d or \u201cSource: Generative AI Result\u201d) is appended according to the selected path."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Meta-Llama-3.1-8B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Meta-Llama-3.1-8B-Instruct [22] Meta Platforms 8B Multilingual 4-bit BnB"
+   },
+   {
+    "name": "Qwen-2.5-7B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Qwen-2.5-7B-Instruct [23] Alibaba Cloud 7B Multilingual 4-bit BnB"
+   },
+   {
+    "name": "Gemma-2-9B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemma-2-9B-Instruct [21] Google DeepMind 9B Multilingual 4-bit BnB"
+   },
+   {
+    "name": "EXAONE-3.5-7.8B-Instruct",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "EXAONE-3.5-7.8B-Instruct LG AI Research 7.8B Korean + English 4-bit BnB"
+   },
+   {
+    "name": "Mistral-7B-Instruct-v0.3",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Mistral-7B-Instruct-v0.3 Mistral AI 7B Multilingual 4-bit BnB"
+   },
+   {
+    "name": "KoAlpaca-Polyglot-12.8B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "KoAlpaca-Polyglot-12.8B Eleuther 12.8B Korean 4-bit BnB"
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "EXAONE-3.5-7.8B-Instruct LG AI Research 7.8B Korean + English 4-bit BnB Gemma-2-9B-Instruct [21] Google DeepMind 9B Multilingual 4-bit BnB KoAlpaca-Polyglot-12.8B Eleuther 12.8B Korean 4-bit BnB Meta-Llama-3.1-8B-Instruct [22] Meta Platforms 8B Multilingual 4-bit BnB Mistral-7B-Instruct-v0.3 Mistral AI 7B Multilingual 4-bit BnB Qwen-2.5-7B-Instruct [23] Alibaba Cloud 7B Multilingual 4-bit BnB"
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "EXAONE-3.5-7.8B-Instruct LG AI Research 7.8B Korean + English 4-bit BnB Gemma-2-9B-Instruct [21] Google DeepMind 9B Multilingual 4-bit BnB KoAlpaca-Polyglot-12.8B Eleuther 12.8B Korean 4-bit BnB Meta-Llama-3.1-8B-Instruct [22] Meta Platforms 8B Multilingual 4-bit BnB Mistral-7B-Instruct-v0.3 Mistral AI 7B Multilingual 4-bit BnB Qwen-2.5-7B-Instruct [23] Alibaba Cloud 7B Multilingual 4-bit BnB"
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "EXAONE-3.5-7.8B-Instruct LG AI Research 7.8B Korean + English 4-bit BnB Gemma-2-9B-Instruct [21] Google DeepMind 9B Multilingual 4-bit BnB KoAlpaca-Polyglot-12.8B Eleuther 12.8B Korean 4-bit BnB Meta-Llama-3.1-8B-Instruct [22] Meta Platforms 8B Multilingual 4-bit BnB Mistral-7B-Instruct-v0.3 Mistral AI 7B Multilingual 4-bit BnB Qwen-2.5-7B-Instruct [23] Alibaba Cloud 7B Multilingual 4-bit BnB"
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "Each model was run locally using 4-bit bitsandbytes (BnB) quantization [20] to ensure consistent inference speed and memory efficiency under a 32-GB VRAM environment."
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "Type A template (RAG): System: \u201cYou are a biodiversity expert AI assistant using verified NIBR data.\u201d User: \u201c{{question}}\u201d Type B template (Fallback): System: \u201cYou are a general-purpose assistant.\u201d User: \u201c{{question}}\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Two biodiversity experts annotated all model-generated answers using a standardized guideline."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs. All answers were manually annotated for factual accuracy and hallucination rate."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2.3. Selection of Generative Language Models",
+   "quote": "All models were executed locally under identical conditions to ensure fair comparison."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Gemma 2: Improving Open Language Models at a Practical Size. arXiv 2024, arXiv:2408.00118."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 3",
+   "quote": "Table 3. Specifications and configurations of the evaluated Large Language Models (LLMs)."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.3. Experiment 3: LLM Model Comparison",
+   "quote": "Using the optimized proposed RAG pipeline (Reranker + Threshold = 0.02), we evaluated six different LLMs."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The six generative models are consolidated across naming variants. Qwen is identified as Qwen2.5-7B-Instruct/Qwen-2.5-7B-Instruct in Methods/Table 3 but Qwen2-7B-Instruct in Results. KoAlpaca's developer is Kakao Brain in the prose and Eleuther in Table 3. Embedding models and the cross-encoder reranker are not counted as generative AI tools. Appendix A supplies both prompt templates, but not the explicit context-only constraint described in the pipeline; generation temperature and token limits are not reported. The paper promises a project repository URL, and the full evaluation queries and annotation dataset are available only upon request. The feedback mechanism is described as implemented in Methods but as future work in Limitations."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 52.1,
+ "usage": {
+  "input": 14996,
+  "cached_input": 1977,
+  "output": 2695,
+  "reasoning": 465
+ }
+}

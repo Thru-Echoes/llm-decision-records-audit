@@ -1,0 +1,243 @@
+{
+ "paper_key": "B2-060",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479726001787-mmc2.docx, S7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an expert assistant specializing in environmental regulation and pollution control policy.",
+   "evidence_note": "System instruction, question-generation and answer-generation templates, and output constraints for QA dataset construction.",
+   "coverage": "likely_complete",
+   "coverage_reason": "S7 presents the templates and constraints for QA generation, including the policy-clause placeholder; it says these were not used at evaluation."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/text segmentation workflow.yml",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "需要处理的文档内容为：",
+   "evidence_note": "Dify workflow contains a Chinese system prompt for regulatory document outlines and a user template containing the document context.",
+   "coverage": "partial",
+   "coverage_reason": "The visible workflow includes one LLM node's prompt; the snapshot cuts off before the other LLM nodes."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, section 3.3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "formatted via a prompt template before being",
+   "evidence_note": "The paper describes a RAG inference template combining retrieved documents and the original query but does not give its wording here.",
+   "coverage": "description_only",
+   "coverage_reason": "The template's actual instructions and placeholders are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479726001787-mmc2.docx, S7.G",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "All models evaluated in this study were tested using a unified task instruction without chain-of-thought prompting or self-consistency decoding, ensuring fair comparison across systems.",
+   "evidence_note": "Describes the evaluation-time instruction but does not reproduce it.",
+   "coverage": "description_only",
+   "coverage_reason": "The unified instruction's wording is not provided."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, section 3.5.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "In VOC emissions control, how are total VOCs and non-",
+   "evidence_note": "An evaluation question is printed as an example from the test set.",
+   "coverage": "partial",
+   "coverage_reason": "One test question is shown, not the complete set or evaluation instruction."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479726001787-mmc1.docx, questions 1–20",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "题目：催化燃烧技术（CO）为何不适用于含有硫化物或卤化物的废气处理？",
+   "evidence_note": "The expert questionnaire gives the 20 evaluation questions associated with the model responses.",
+   "coverage": "partial",
+   "coverage_reason": "The expert subset contains 20 questions; the paper reports a 100-item test set."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/Evaluation Dataset .json",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "\"question\": \"根据HJ944要求，企业在建立VOCs废气收集处理环境管理台账时需要记录哪些具体内容？\"",
+   "evidence_note": "Evaluation questions are stored in JSON alongside reference answers.",
+   "coverage": "partial",
+   "coverage_reason": "The dataset file is listed, but its contents in the packet are cut off; the full test set cannot be verified from the snapshot."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/fine-tune datasets--alpaca--.json",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "\"instruction\": \"含酚废水在煤气发生炉内采用何种方式实现密闭循环利用？\"",
+   "evidence_note": "The Alpaca-format training corpus contains generated questions and answers, including reasoning text in output fields.",
+   "coverage": "partial",
+   "coverage_reason": "The paper reports 3,954 generated QA pairs, but the packet truncates the JSON file, preventing verification of the whole corpus."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479726001787-mmc1.docx, questions 1–20",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "模型3生成：",
+   "evidence_note": "The expert questionnaire contains five anonymized model responses for each of 20 questions.",
+   "coverage": "partial",
+   "coverage_reason": "These are responses used in expert assessment, but the automated evaluation covers 100 test items across models."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479726001787-mmc2.docx, S6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "RAG + Fine-Tuned Output (Translation):",
+   "evidence_note": "Chinese responses and English translations are provided for five models on the lead-acid battery question.",
+   "coverage": "example_only",
+   "coverage_reason": "The section explicitly presents outputs for one illustrative question, not the complete evaluation outputs."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/evaluate.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def batch_generate(questions):",
+   "evidence_note": "Python source loads a local model, generates responses, and calculates evaluation metrics.",
+   "coverage": "partial",
+   "coverage_reason": "The full script is shown, but it covers only one local model path and not the full multi-model RAG and training pipeline; it also refers to an undefined semantic_model."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/text segmentation workflow.yml",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "code_language: python3",
+   "evidence_note": "A Dify-importable workflow contains LLM nodes and Python code nodes for document segmentation.",
+   "coverage": "partial",
+   "coverage_reason": "The workflow file is listed, but the packet cuts its contents before all nodes are shown; other study steps are not covered."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4, section 3.2.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "These child chunks serve",
+   "evidence_note": "Describes QwenMax preprocessing and parent and child chunk limits of 4,000 and 500 tokens, with 20% child overlap.",
+   "coverage": "partial",
+   "coverage_reason": "Retrieval and preprocessing configuration is given, but not all LLM and inference parameters."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main pp. 6–7, section 3.3.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Initial Learning Rate: 5e-5.",
+   "evidence_note": "Reports Qwen3-8B LoRA training settings, optimizer, scheduler, epochs, batch sizes, and seed.",
+   "coverage": "partial",
+   "coverage_reason": "Several training parameters are stated, but LoRA rank and other configurations and generation settings are not fully specified."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/text segmentation workflow.yml",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "name: qwen-max-latest",
+   "evidence_note": "The visible Dify LLM node specifies qwen-max-latest, temperature 0 and max_tokens 8192.",
+   "coverage": "partial",
+   "coverage_reason": "Only part of the workflow is visible in the truncated snapshot and settings for other study stages are not covered."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:18756619952/Pollution-prevention-and-control-technology file tree/evaluate.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "MAX_NEW_TOKENS = 2048",
+   "evidence_note": "The script specifies a local model path, generation limit, batch setting, seed and five-fold evaluation configuration.",
+   "coverage": "partial",
+   "coverage_reason": "The script does not establish complete generation settings for every model or condition."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:18756619952/Pollution-prevention-and-control-technology",
+   "own_material": true,
+   "reason": "The paper identifies this as its repository for datasets, evaluation code, fine-tuned model and segmentation workflow."
+  },
+  {
+   "link": "github:QwenLM/Qwen3",
+   "own_material": false,
+   "reason": "This is the cited external Qwen model project, not the authors' study record."
+  },
+  {
+   "link": "github:langgenius/dify",
+   "own_material": false,
+   "reason": "Dify is an external open-source framework used for the authors' workflow."
+  },
+  {
+   "link": "huggingface:Qwen/Qwen3-8B",
+   "own_material": false,
+   "reason": "This is the external base-model release, not the study's fine-tuned model or configuration record."
+  }
+ ],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: supplement 1-s2.0-S0301479726001787-mmc2.docx, embedded image media/image1.png"
+ ],
+ "packet_read": "all",
+ "notes": "Repository text and listings are cut in the packet, including the authors' dataset and workflow; unseen contents are not inferred. Main-paper diagrams describe workflows rather than provide code. The main table summarizes translated responses; fuller examples appear in the supplements. The two supplements' lead-acid examples differ in some response wording.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "QA-generation templates, one segmentation prompt and some test questions are readable; other segmentation nodes are cut, and the RAG and unified evaluation instructions are not given verbatim.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Training QA samples and 20 sets of expert-evaluation responses are readable, along with one labeled example; the complete training and 100-question multi-model output records are not established in the packet.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "An evaluation-generation script and part of a Dify segmentation workflow are readable, but complete training, QA generation and multi-model RAG inference implementations are not established.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Training hyperparameters, chunking, one QwenMax node and some evaluation settings are given; LoRA details and generation parameters across all models and conditions are incomplete.",
+   "form": "text"
+  }
+ ]
+}

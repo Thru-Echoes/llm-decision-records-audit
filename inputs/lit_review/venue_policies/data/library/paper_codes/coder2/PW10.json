@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "PW10",
+  "received_date": "2024-08-23",
+  "revised_date": "2025-02-28",
+  "accepted_date": "2025-03-25",
+  "published_date": "2025-03-28",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "We choose the GPT-2 model [52] as the pretrained LLM model."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "to generate data, which is then used to replace missing values in highly sparse remote sensing data, thereby achieving data imputation."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "yes",
+   "quote": "To evaluate the effectiveness of LLM4HRS when applied to actual remote sensing image completion, we adopt the block missing patterns from general time series data imputation [56] and design a hybrid masking strategy that combines random discrete masking and continuous region masking to simulate cloud masks."
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "To better balance imputation performance and computational efficiency, we test the performance of LLM4HRS while using different numbers of model layers."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Specifically, the LLM-based bidirectional temporal representation learning uses two frozen pretrained LLM blocks to separately learn forward and backward temporal dependencies in remote sensing data."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-2",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We choose the GPT-2 model [52] as the pretrained LLM model."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "We choose the GPT-2 model [52] as the pretrained LLM model."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We choose the GPT-2 model [52] as the pretrained LLM model."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, and I. Sutskever, \u201cLanguage models are unsupervised multitask learners,\u201d OpenAI blog, vol. 1, no. 8, p. 9, 2019."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "In Crossformer, SAITS, and OFA, the numbers of layers are set to 2, 4, and 3, respectively, for all datasets."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Since GPT-2 is an LLM model designed for NLP, fine-tuning positional embedding and layer normalization is conducted to adapt GPT-2 to the remote sensing data imputation task."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "For all experiments, each dataset is divided chronologically into training, validation, and testing datasets. Concretely, we use 80% of each dataset for training, and the remaining 20% is equally divided into validation and testing datasets."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "to generate data, which is then used to replace missing values in highly sparse remote sensing data, thereby achieving data imputation."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "IV. METHOD",
+   "quote": "We choose the GPT-2 model [52] as the pretrained LLM model."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, and I. Sutskever, \u201cLanguage models are unsupervised multitask learners,\u201d OpenAI blog, vol. 1, no. 8, p. 9, 2019."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 6.",
+   "quote": "Framework of the GPT-2 model."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "VII. CONCLUSION",
+   "quote": "Furthermore, leveraging the LLM-based spatial representation learning, we address the deficiency issue of existing LLM-based models in effectively learning spatial correlations."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "yes",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "GPT-2 is the underlying LLM in the proposed LLM4HRS system and the OFA baseline; these systems are not listed as separate underlying AI tools. OpenAI is named in reference [52]. Image generation concerns scientific reconstruction of missing satellite-image values, not illustrative artwork. Inputs are numerical embeddings rather than disclosed natural-language prompts. A public code repository is linked, but its contents are not supplied. The current-version date is 2025-04-14, distinct from the publication date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 46.6,
+ "usage": {
+  "input": 46413,
+  "cached_input": 44852,
+  "output": 3010,
+  "reasoning": 488
+ }
+}

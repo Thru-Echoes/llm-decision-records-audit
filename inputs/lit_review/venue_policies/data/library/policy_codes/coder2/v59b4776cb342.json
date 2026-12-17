@@ -1,0 +1,234 @@
+{
+ "form": {
+  "version_id": "v59b4776cb342",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Nature Portfolio\u2019s policies do allow authors to use generative AI tools to help write sections of their manuscript or edit their manuscripts for readability, but they must declare this use in the Methods section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to help write sections of their manuscript or edit their manuscripts for readability",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Nature Portfolio\u2019s policies do allow authors to use generative AI tools to help write sections of their manuscript or edit their manuscripts for readability, but they must declare this use in the Methods section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to help write sections of their manuscript or edit their manuscripts for readability",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Note that a generative AI tool cannot be listed as an author, as, being non-human, it cannot take accountability for the content of a manuscript.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "We do not allow AI-generated artwork, including on our covers, mainly because of copyright issues and the legal murkiness around image creation that remains unresolved at this time.",
+      "operative_phrase": "do not allow",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated artwork, including on our covers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Nature Portfolio\u2019s policies do allow authors to use generative AI tools to help write sections of their manuscript or edit their manuscripts for readability, but they must declare this use in the Methods section.",
+      "operative_phrase": "do allow",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to help write sections of their manuscript or edit their manuscripts for readability",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "We advise our authors to not take AI-generated text at face value, but carefully check and edit such text for accuracy.",
+      "operative_phrase": "advise",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "We do not use AI tools to write news pieces, editorials or other content, and expect that our freelancers and academic authors will also follow this rule.",
+      "operative_phrase": "expect",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to write news pieces, editorials or other content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "Generative AI refers to the use of machine learning algorithms such as large language models to generate novel text or images based on training on vast datasets."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Reviewers who use any AI tools to assist in writing a review should first ask the editor about whether their plans fall under an acceptable use case."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "In particular, uploading manuscripts into generative AI tools is not allowed during the peer review process."
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Nature Portfolio\u2019s policies do allow authors to use generative AI tools to help write sections of their manuscript or edit their manuscripts for readability, but they must declare this use in the Methods section."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is an editorial summarizing policies, rather than the linked policy page itself. The permission to use AI for manuscript writing/editing is also coded as other_instruction. Checking and editing AI text is an instruction to verify output, not to disclose verification. The artwork prohibition is treated as author-facing in the surrounding discussion of author policies; covers are not a disclosure location. The prohibition on writing news pieces, editorials or other content expressly includes academic authors, whereas the discussion of Research Highlights and human editorial checking describes publisher practices and is not coded as an author disclosure requirement. The manuscript-upload prohibition is reviewer-only. Asking an editor to assess a reviewer's proposed use establishes editor discretion but does not itself instruct editors. The authorship sentence says AI cannot take accountability, without expressly stating authors' responsibility for AI output. References to Nature Portfolio policies do not explicitly establish coverage of every journal published by the publisher."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 38.9,
+ "usage": {
+  "input": 4042,
+  "cached_input": 4039,
+  "output": 2159,
+  "reasoning": 341
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v95b699368528",
+  "has_author_ai_text": "no",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt lists a \u201cChatGPT and Generative AI\u201d policy link but gives no substantive AI rules. Adoption of Sage\u2019s Ethics Policy is stated generally, not explicitly as the basis of AI rules. The listed corrections and retractions policy is not linked to AI misuse."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.8,
+ "usage": {
+  "input": 2391,
+  "cached_input": 2270,
+  "output": 387,
+  "reasoning": 105
+ }
+}

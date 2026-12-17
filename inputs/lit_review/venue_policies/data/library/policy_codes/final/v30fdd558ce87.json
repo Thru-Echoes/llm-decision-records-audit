@@ -1,0 +1,164 @@
+{
+ "version_id": "v30fdd558ce87",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The ACS Author Guidelines state that AI tools do not qualify for authorship \u2014and that any such tools used to produce text or images should be disclosed within the manuscript.",
+     "operative_phrase": "should be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "used to produce text or images",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The ACS Author Guidelines state that AI tools do not qualify for authorship \u2014and that any such tools used to produce text or images should be disclosed within the manuscript.",
+     "operative_phrase": "should be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "used to produce text or images",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The ACS Author Guidelines state that AI tools do not qualify for authorship \u2014and that any such tools used to produce text or images should be disclosed within the manuscript.",
+     "operative_phrase": "do not qualify",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "yes",
+   "quote": "Artificial Intelligence (AI) uses computer power to fulfill complex tasks that traditionally require human understanding."
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "View the ACS Author Guidelines on Using AI Tools"
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "This is an ACS Axial article reporting author-guideline requirements, rather than the guidelines page itself. The reported sentence is coded for authorship, disclosure of use, and disclosure location. Disclosure within the manuscript is coded as other because no specific section is named. Disclosing tools is not treated as an explicit request for tool names or identifying details. The image wording requires disclosure, not a prohibition on AI images. The general observation about acknowledging editorial and writing support does not explicitly concern AI. Speculative benefits, risks, and rhetorical questions are not coded as author instructions."
+}

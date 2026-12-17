@@ -1,0 +1,212 @@
+{
+ "form": {
+  "paper_key": "P035",
+  "received_date": "2025-03-18",
+  "revised_date": "2025-04-17",
+  "accepted_date": "2025-04-30",
+  "published_date": "2025-05-03",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "First, text predictions from the model were generated on the samples of the evaluation dataset."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Closed-source VLMs serve as benchmarks for the current state of the art, while fine-tunable open-source models were of primary interest to our study."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Unlike previous approaches, our system provides actionable intelligence in a structured format, ready for integration into real-world emergency response workflows."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ForestFireVLM-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "ForestFireVLM-7B and ForestFireVLM-3B, fine-tuned versions of their Qwen2.5-VL counterparts, publicly available for research and practical applications."
+   },
+   {
+    "name": "ForestFireVLM-3B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "ForestFireVLM-7B and ForestFireVLM-3B, fine-tuned versions of their Qwen2.5-VL counterparts, publicly available for research and practical applications."
+   },
+   {
+    "name": "Gemini Pro 1.5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Pro 1.5\nVersion 002\nGemini Flash 2.0\nVersion 001"
+   },
+   {
+    "name": "Gemini Flash 2.0",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Flash 2.0\nVersion 001"
+   },
+   {
+    "name": "Gemini Flash 2.0 Lite",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Flash 2.0 Lite\nVersion 001"
+   },
+   {
+    "name": "Gemini Pro 2.0",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Pro 2.0\nExperimental 2025-02-05"
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o\n2024-08-06\nGPT-4o mini\n2024-07-18"
+   },
+   {
+    "name": "GPT-4o mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o\n2024-08-06\nGPT-4o mini\n2024-07-18"
+   },
+   {
+    "name": "Qwen2.5-VL-3B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-VL-3B\n74.9\n44.0\n37.5\n40.3\n50.2"
+   },
+   {
+    "name": "Qwen2.5-VL-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-VL-7B\n68.2\n5.6\n23.3\n39.0\n35.0"
+   },
+   {
+    "name": "Qwen2.5-VL-72B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-VL-72B\n70.5\n24.0\n38.4\n51.9\n46.9"
+   },
+   {
+    "name": "off-the-shelf VLM",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Gemini Pro 1.5\nVersion 002\nGemini Flash 2.0\nVersion 001\nGemini Flash 2.0 Lite\nVersion 001\nGemini Pro 2.0\nExperimental 2025-02-05\nGPT-4o\n2024-08-06\nGPT-4o mini\n2024-07-18"
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "Based on these criteria, we selected Google DeepMind\u2019s Gemini 2.0 models and OpenAI\u2019s GPT-4o family as closed-source references."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "All evaluations across inference methods and providers were made with a temperature setting of 0.0, which should improve the reproducibility of our results."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Describe the vitality of the trees around the fire."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Closed-source VLMs serve as benchmarks for the current state of the art, while fine-tunable open-source models were of primary interest to our study."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "After all predictions had been generated, we validated the structured output, converted the text to a Python dictionary, and compared all keys to the human-annotated groundings from the evaluation dataset."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2. Materials and Methods",
+   "quote": "Closed-source VLMs serve as benchmarks for the current state of the art, while fine-tunable open-source models were of primary interest to our study."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "GPT-4 Technical Report. arXiv 2023, arXiv:2303.08774."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "3.2. Examples",
+   "quote": "Figure 5. Answers from ForestFireVLM-7B for an image of a real forest fire in 2022."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.1. Key Takeaways",
+   "quote": "We tested closed, cloud-based VLMs from OpenAI and Google Deepmind, and Qwen2.5-VL open-weight models on our evaluation dataset."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The VLM used to suggest initial annotations is not identified. Table 1 discloses task questions and answer options, but the complete 526-token prompt and chat template are not printed. Repository links point to evaluation and inference code and additional data not supplied here. Checkpoint dates and repository access dates are not treated as dates of experimental use. The paper builds and evaluates a VLM-based description framework; integration into the operational UAV detection pipeline is proposed rather than demonstrated. Models reported only as prior-work comparisons, including PaliGemma, Phi3 and LLaVA, are not counted as tools used by these authors."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 74.9,
+ "usage": {
+  "input": 37457,
+  "cached_input": 35374,
+  "output": 4242,
+  "reasoning": 326
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v4a67ddd547ba",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt gives authors AI-use precautions and asks them to acknowledge and share generative AI use, but does not request specific outputs, output handling, human-role descriptions, records, or discussion of limitations. Restrictions on uploading articles and allowing reuse of inputs are not recordkeeping requirements. References to Taylor & Francis policies are internal, and schema.org is not cited as a basis for AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.5,
+ "usage": {
+  "input": 2924,
+  "cached_input": 2270,
+  "output": 344,
+  "reasoning": 38
+ }
+}

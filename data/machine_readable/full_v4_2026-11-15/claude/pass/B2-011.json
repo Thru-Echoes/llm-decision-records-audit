@@ -1,0 +1,169 @@
+{
+ "paper_key": "B2-011",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, section 2.5.2 Geocoding process",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the system instructs ChatGPT to estimate coordinates and",
+   "evidence_note": "The geocoding/NER prompt is described in prose (estimate coordinates, county FIPS code, type of water data); its wording is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "The text says what the prompt asks the model to do but never prints its wording, placeholders or instructions."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 13, section 4.2 Limitations (potential for hallucination)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "in the prompt aim to reduce hallucination by instructing the model to only output information it locates verbatim from the",
+   "evidence_note": "A single instruction in the data-interpretation prompt is paraphrased; the prompt itself is not shown.",
+   "coverage": "description_only",
+   "coverage_reason": "Only the gist of one prompt instruction is described; no verbatim prompt text appears."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, section 2.5.1 Chat controls",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Brief (30 words or less), Concise",
+   "evidence_note": "Chat controls (response length word limits, tone as high-school vs professional) map to backend prompt instructions, described in prose only.",
+   "coverage": "description_only",
+   "coverage_reason": "Word limits and tone options are listed, but the instruction wording sent to the model is not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 3 is a diagram of one geocoding output for the user input 'public water quality in Des Moines' (source, coordinates, location, county FIPS 19153), not in the packet text.",
+   "coverage": "example_only",
+   "coverage_reason": "One illustrative example of the model's geocoding output, not the outputs used as data."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Figure 5(a),(b)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of the chat showing the model's summary of nitrate data for a site and the interpretation-mode greeting; text visible only in the picture, and the reply is cut off at the bottom.",
+   "coverage": "example_only",
+   "coverage_reason": "A single illustrative chat response, truncated in the screenshot."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Figure 6(a),(b)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of site-level and county-level answers by the model (nitrate increase periods; county averages); text only in the picture and cut off at the bottom of (a).",
+   "coverage": "example_only",
+   "coverage_reason": "Two illustrative answers shown to demonstrate features; no evaluation set of outputs is reported."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Figure 7(a),(b)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots: exit of interpretation mode with a fixed system message, and a model answer in Spanish about farmers and nutrient runoff (Nitrogen Expert), cut off at the bottom.",
+   "coverage": "example_only",
+   "coverage_reason": "Illustrative multilingual example from another agent of the platform; not outputs used as data."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, section 3 Results (opening paragraph)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "temperature setting of 0 and a low top-p",
+   "evidence_note": "States the fixed parameters: temperature 0 and top-p 0.1.",
+   "coverage": "partial",
+   "coverage_reason": "Temperature and top-p are given, but no dated model version, max tokens or the embedding settings."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, section 2.5.1 Chat controls (Response speed)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "either gpt-4o mini (Fastest) or gpt-4o (Most Detailed)",
+   "evidence_note": "Names the two models used for responses depending on the user's speed choice.",
+   "coverage": "partial",
+   "coverage_reason": "Model families are named without version snapshots; Figure 1 lists different models (see next item)."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Architecture figure lists 'text-embedding-3-small' and 'ChatGPT-3.5 & 4 Turbo' under Model Development, in the picture only; differs from gpt-4o/gpt-4o mini named in text.",
+   "coverage": "partial",
+   "coverage_reason": "Gives model names only, no parameters; inconsistent with the text's models."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:langchain-ai/langchain",
+   "own_material": false,
+   "reason": "Cited in the references (Chase 2022) as the public LangChain library used to manage context-aware responses; not the paper's own code."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Page numbers in where follow the packet's [main p. N] markers. The only link is the public LangChain repository, whose files (a bundled library, not the paper's record) were read by listing and file headers; the packet cuts the listing and later text files. The paper's own application (app.blue-gap.org) is offered, but no source code, prompts or expert-interview embeddings are given. The ChatGPT writing-assistance declaration is not part of the study's AI step.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "Geocoding/NER, chat-control and anti-hallucination instructions are described in prose; no prompt or system prompt wording is printed anywhere.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Only illustrative screenshots and one geocoding diagram (Figures 3, 5, 6, 7), as images and truncated; no set of outputs the results rest on.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No source code is given; the software is offered only as a running web app, and the architecture is described in prose and figures. The langchain repository is a cited library.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Temperature 0, top-p 0.1 and model names (gpt-4o, gpt-4o mini) are given in text; Figure 1 names other models; no versions or other parameters.",
+   "form": "text"
+  }
+ ]
+}

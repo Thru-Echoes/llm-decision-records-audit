@@ -1,0 +1,92 @@
+{
+ "form": {
+  "version_id": "vf9e8ad6b9852",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors are also encouraged to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "other"
+   ],
+   "records_how": [
+    "kept by authors"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "IOP Publishing follows the Committee on Publication Ethics (COPE) position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "In cases where text in a manuscript has been generated, authors must ensure that they have critically revised this work for important intellectual content in order to meet the authorship criteria followed by IOP Publishing and set out by the International Council of Medical Journal Editors (ICMJE).",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publication Ethics (COPE)",
+    "International Council of Medical Journal Editors (ICMJE)"
+   ]
+  },
+  "notes": "Listing tools in individual figure captions identifies specific AI-created figures. Requirements to check content and critically revise generated text do not ask authors to report edits or describe their human role. Previous drafts are classified as other records, since the text does not identify them specifically as AI outputs. The ICMJE name is reproduced as written."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.9,
+ "usage": {
+  "input": 2792,
+  "cached_input": 2270,
+  "output": 791,
+  "reasoning": 208
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "form": {
+  "version_id": "ve48df8bcb6ab",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In order to provide transparency to the academic community, MDPI has developed the following policies based on the general guidance provided by STM and the Committee on Publication Ethics (COPE) in their position statement .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "STM",
+    "Committee on Publication Ethics (COPE)"
+   ]
+  },
+  "notes": "Requiring details on how GenAI was used does not explicitly require identification of particular outputs or sections, reporting output handling, describing human contributions, supplying records, or discussing limitations. The right to request further information appears in the AI manuscript-preparation section and counts as a possible venue inquiry. The statement about editorial decisions does not specify an action triggered by authors' misuse or noncompliance. Discarding an AI-assisted review report concerns reviewer conduct, not author conduct. Text is omitted immediately before the further-information passage."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.0,
+ "usage": {
+  "input": 3054,
+  "cached_input": 2270,
+  "output": 630,
+  "reasoning": 148
+ }
+}

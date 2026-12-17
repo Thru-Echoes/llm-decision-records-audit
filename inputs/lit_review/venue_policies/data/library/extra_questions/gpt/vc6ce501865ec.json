@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vc6ce501865ec",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires disclosure of AI use but does not specify identifying affected parts or particular outputs. Active human supervision is required, but authors are not asked to describe that supervision. Warnings about inaccurate, incomplete or biased responses do not ask authors to discuss limitations. The linked declaration form's contents are not included. Turnitin checking is described for plagiarism, not AI detection. No action for violating the AI rules or outside basis for those rules is named."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.9,
+ "usage": {
+  "input": 3105,
+  "cached_input": 2270,
+  "output": 362,
+  "reasoning": 45
+ }
+}

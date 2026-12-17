@@ -1,0 +1,16 @@
+taxonomy. This is used to describe the specific contributions of each coauthor to the paper, to learn more please visit
+https://credit.niso.org/
+. A CRediT Taxonomy is required for the following journals:
+AGU Advances, Earth and Space Science,
+and
+JGR-Solid Earth.
+Authorship and AI Tools
+According to the
+Committee on Publication Ethics
+(COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent. As non-legal entities AI tools cannot assert the presence or absence of conflicts of interest nor manage copyright and license agreements. Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper. Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus responsible for any breach of publication ethics.
+Group Authorship Policy
+A group or team of authors should only be listed as a coauthor if they meet the criteria above. The group must have contributed significantly to research and preparation of the paper. Otherwise, the group should be appropriately acknowledged in the Acknowledgements Section.
+If the group meets the co-author criteria, add a list of each person in the group and institutional affiliations as an appendix at the end of the manuscript. A copy of an email sent to all individuals in the group notifying them of co-authorship status must also be submitted.
+JGR Biogeosciences
+Global Research Collaboration Pilot
+The Editorial Board of

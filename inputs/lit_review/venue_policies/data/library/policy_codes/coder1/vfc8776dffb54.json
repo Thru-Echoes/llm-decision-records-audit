@@ -1,0 +1,228 @@
+{
+ "form": {
+  "version_id": "vfc8776dffb54",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are required to be transparent about the use of these tools.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Details of how the AI tool was used must be disclosed in addition to providing the AI tool\u2019s product details.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Large language models (LLMs) such as ChatGPT do not meet authorship criteria.",
+      "operative_phrase": "do not meet",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Thus, they cannot be listed as authors on manuscripts.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are responsible for ensuring that their manuscripts comply with MDPI\u2019s publication ethics policies.",
+      "operative_phrase": "are responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "their manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Read more about Authorship and AI at MDPI here.",
+      "operative_phrase": "Read",
+      "phrase_form": "imperative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "LLM AI models\u2014such as ChatGPT\u2014use natural language processing to analyse and learn patterns in human-created texts."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Read more about Authorship and AI at MDPI here."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a blog article, with author-facing policy concentrated in the 'Authorship and AI at MDPI' section. Disclosure scope is taken from the preceding reference to manuscript preparation; no specific kind of use is named there. 'Product details' identifies the tool but does not explicitly request a version or provider. The responsibility sentence concerns compliance with publication ethics policies, not explicit responsibility for AI output, so it is coded as other_instruction rather than the authors_responsible marker. The linked-policy reading instruction is also coded as other_instruction. General discussion of plagiarism, misinformation, educators, and future regulation is not treated as author-facing AI instructions. The general plagiarism consequence is not an explicit consequence for noncompliance with the AI policy. The explanatory description of LLM mechanisms is counted as defining AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.0,
+ "usage": {
+  "input": 5580,
+  "cached_input": 3175,
+  "output": 1687,
+  "reasoning": 132
+ }
+}

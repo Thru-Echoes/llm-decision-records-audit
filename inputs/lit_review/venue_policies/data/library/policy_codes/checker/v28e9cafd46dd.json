@@ -1,0 +1,847 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v28e9cafd46dd",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "You are not required to disclose the use of assistive AI tools in your submission, but all content, including AI-assisted content, must undergo rigorous human review prior to submission.",
+       "operative_phrase": "are not required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of assistive AI tools in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "You are required to inform us of any AI-generated content appearing in your work (including text, images, or translations) when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals.",
+       "operative_phrase": "are required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals."
+      },
+      {
+       "quote": "As outlined above you must clearly reveal any AI-generated content within your submission.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Name of the Generative AI tool used:",
+       "operative_phrase": "Name of the Generative AI tool used:",
+       "phrase_form": "other",
+       "scope_quote": "Generative AI tool used",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "The name of the Generative AI Tool(s) used in your submission:",
+       "operative_phrase": "The name of the Generative AI Tool(s)",
+       "phrase_form": "other",
+       "scope_quote": "used in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Brief description of how the tool was used in your writing process:",
+       "operative_phrase": "Brief description",
+       "phrase_form": "other",
+       "scope_quote": "in your writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Rationale for AI use:",
+       "operative_phrase": "Rationale",
+       "phrase_form": "other",
+       "scope_quote": "AI use",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Explain your reasoning for using AI and the tool(s) you selected.",
+       "operative_phrase": "Explain",
+       "phrase_form": "imperative",
+       "scope_quote": "using AI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "How it was used?",
+       "operative_phrase": "How it was used?",
+       "phrase_form": "other",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "What did you use AI to do?",
+       "operative_phrase": "What did you use AI to do?",
+       "phrase_form": "other",
+       "scope_quote": "use AI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Final prompt given: Final response generated:",
+       "operative_phrase": "Final prompt given:",
+       "phrase_form": "other",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.",
+       "operative_phrase": "Please include",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "used in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",
+       "operative_phrase": "Detail",
+       "phrase_form": "imperative",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.",
+       "operative_phrase": "indicate",
+       "phrase_form": "imperative",
+       "scope_quote": "in your submission the AI generated content",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "You are not required to disclose the use of assistive AI tools in your submission, but all content, including AI-assisted content, must undergo rigorous human review prior to submission.",
+       "operative_phrase": "are not required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of assistive AI tools in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "You are required to inform us of any AI-generated content appearing in your work (including text, images, or translations) when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals.",
+       "operative_phrase": "are required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals."
+      },
+      {
+       "quote": "Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",
+       "operative_phrase": "provide",
+       "phrase_form": "imperative",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "In your submission, if you have included AI-generated content, you should appropriately acknowledge the constraints of LLMs, including the potential for bias, inaccuracies, and knowledge gaps.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated content",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "if you have included AI-generated content"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",
+       "operative_phrase": "using the disclosure template",
+       "phrase_form": "other",
+       "scope_quote": "any AI-generated content appearing in your work (including text, images, or translations)",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images",
+        "translation"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Large Language Models (LLMs) cannot be listed as an author of a work, nor take responsibility for the text they generate.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "AI tools like ChatGPT cannot be recognized as a co-author in your submission.",
+       "operative_phrase": "cannot be recognized",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Never share any sensitive personal or proprietary information on an AI platform like ChatGPT as this may expose sensitive information or intellectual property to others.",
+       "operative_phrase": "Never share",
+       "phrase_form": "imperative",
+       "scope_quote": "share any sensitive personal or proprietary information on an AI platform like ChatGPT",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "While these tools can offer enhanced efficiency, it's also important to understand their limitations and to use them in ways which adhere to principles of academic and scientific integrity.",
+       "operative_phrase": "it's also important",
+       "phrase_form": "declarative",
+       "scope_quote": "the writing and research process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "As such, human oversight, intervention and accountability is essential to ensure the accuracy and integrity of the content we publish.",
+       "operative_phrase": "is essential",
+       "phrase_form": "declarative",
+       "scope_quote": "the text they generate",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "You are not required to disclose the use of assistive AI tools in your submission, but all content, including AI-assisted content, must undergo rigorous human review prior to submission.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "all content, including AI-assisted content",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "If you do decide to use AI to generate content or images in your submission, you must follow these guidelines prior to submitting your work to Sage or Corwin.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate content or images in your submission",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified",
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "If you do decide to use AI to generate content or images in your submission"
+      },
+      {
+       "quote": "Carefully verify the accuracy, validity, and appropriateness of AI-generated content or AI-produced citations",
+       "operative_phrase": "Carefully verify",
+       "phrase_form": "imperative",
+       "scope_quote": "AI-generated content or AI-produced citations",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Remember, some LLMs might only have been trained on data up to a specific year, potentially resulting in incorrect or incomplete knowledge of a topic.",
+       "operative_phrase": "Remember",
+       "phrase_form": "imperative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Carefully check sources & citations : Offer a comprehensive list of resources utilized for content and citations, including those produced by AI.",
+       "operative_phrase": "Offer",
+       "phrase_form": "imperative",
+       "scope_quote": "content and citations, including those produced by AI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Meticulously cross-check citations for their accuracy to ensure proper referencing.",
+       "operative_phrase": "Meticulously cross-check",
+       "phrase_form": "imperative",
+       "scope_quote": "content and citations, including those produced by AI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Appropriately cite AI-generated content : Where you are including content generated by AI, appropriate citation should be included following the appropriate referencing convention.",
+       "operative_phrase": "should be included",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "content generated by AI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "Where you are including content generated by AI"
+      },
+      {
+       "quote": "Avoid plagiarism and copyright infringement",
+       "operative_phrase": "Avoid",
+       "phrase_form": "imperative",
+       "scope_quote": "LLMs could inadvertently reproduce significant text chunks from existing sources without due citation",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "As the work's author, you bear responsibility for confirming that there is no plagiarized content in your submission.",
+       "operative_phrase": "bear responsibility",
+       "phrase_form": "declarative",
+       "scope_quote": "in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Be aware of bias",
+       "operative_phrase": "Be aware",
+       "phrase_form": "imperative",
+       "scope_quote": "AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Relying on LLMs to generate text or images can inadvertently propagate these biases so you should carefully review all AI-generated content to ensure it\u2019s inclusive, impartial, and appeals to a broad readership.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate text or images",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "In your submission, if you have included AI-generated content, you should appropriately acknowledge the constraints of LLMs, including the potential for bias, inaccuracies, and knowledge gaps.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated content",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "if you have included AI-generated content"
+      },
+      {
+       "quote": "As the author, you (and any co-authors) are entirely responsible for the work you submit.",
+       "operative_phrase": "are entirely responsible",
+       "phrase_form": "declarative",
+       "scope_quote": "the work you submit",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Check for specific guidelines : If you are submitting an article to a Sage Journal, check the submission guidelines of your targeted journal, ensuring compliance with any AI-related policies they might have in place, as they may differ from these guidelines.",
+       "operative_phrase": "check",
+       "phrase_form": "imperative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "If you are submitting an article to a Sage Journal"
+      },
+      {
+       "quote": "Stay updated : Follow the latest developments in the debates around AI-generated content to ensure you understand the possible ramifications and ethical challenges of using AI-generated content in your submission.",
+       "operative_phrase": "Follow",
+       "phrase_form": "imperative",
+       "scope_quote": "using AI-generated content in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Do not use generative AI to artificially create or modify core research data.",
+       "operative_phrase": "Do not use",
+       "phrase_form": "imperative",
+       "scope_quote": "to artificially create or modify core research data",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "If you have questions on these guidelines or would like to discuss how you plan to use AI in your writing, please reach out to your Sage or Corwin editor or contact.",
+       "operative_phrase": "please reach out",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "use AI in your writing",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "If you have questions on these guidelines or would like to discuss how you plan to use AI in your writing"
+      },
+      {
+       "quote": "Final prompt given: Final response generated:",
+       "operative_phrase": "Final response generated:",
+       "phrase_form": "other",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.",
+       "operative_phrase": "Please include",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "used in your submission",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "Assistive AI tools make suggestions, corrections, and improvements to content you\u2019ve authored yourself."
+    },
+    "consequence_stated": {
+     "value": "yes",
+     "quote": "Where we identify published articles or content with undisclosed use of generative AI tools for content generation, we will take appropriate corrective action."
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "This will allow the editorial team to make an informed publishing decision regarding your submission."
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "Reviewers must not use AI tools, including but not limited to ChatGPT, to generate review reports."
+    },
+    "addresses_editors": {
+     "value": "yes",
+     "quote": "Editors must not share information about submitted manuscripts or peer review reports in generative AI tools such a ChatGPT."
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "As the author, you (and any co-authors) are entirely responsible for the work you submit."
+    },
+    "exempts_language_editing": {
+     "value": "yes",
+     "quote": "You are not required to disclose the use of assistive AI tools in your submission, but all content, including AI-assisted content, must undergo rigorous human review prior to submission."
+    },
+    "template_wording_given": {
+     "value": "yes",
+     "quote": "Template for disclosure of the use of Generative AI tools in your submission\nFull title of your submission:\nType of submission (e.g., research article, book chapter):\nName of the Generative AI tool used:\nBrief description of how the tool was used in your writing process:"
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Check for specific guidelines : If you are submitting an article to a Sage Journal, check the submission guidelines of your targeted journal, ensuring compliance with any AI-related policies they might have in place, as they may differ from these guidelines."
+    },
+    "covers_all_publisher_journals": {
+     "value": "yes",
+     "quote": "We have developed these guidelines to support authors submitting articles for Sage Journals, publishing books with Sage or Corwin, or working with us to create content for our Learning Resources products."
+    }
+   },
+   "notes": "The assistive-tool exemption concerns refinement of author-created writing, not all AI-assisted writing. It is represented by the negative operative phrase and its writing scope, rather than by excluding writing from the exemption clause itself. The explicit reference 'As outlined above', and the immediately following instruction to detail where 'the AI-generated content' appears, inherit the earlier disclosure scope naming text, images and translations; the earlier scope wording is quoted in those clauses. Other generic content instructions are not automatically assigned every use mentioned in the definition of generative AI. The confidentiality prohibition names sharing sensitive information as a kind of use, but does not identify a use category such as research, so applies_to remains unspecified. Verification instructions require checking, not reporting the checking. Positive citation instructions are other_instruction, not restrictions on citing AI as a source. The core-research-data prohibition does not expressly identify images. Template field labels requesting AI-use information are coded; personal and submission-identification fields are administrative and omitted. Adjacent final-prompt and final-response labels are grouped to meet the minimum quote length. 'Within your submission' identifies the content to reveal rather than prescribing a disclosure location; providing disclosure 'along with your submission' supplies the location. The disclosure template supports declaration_statement without specifying a dedicated manuscript section. The unqualified reference to authors submitting articles for Sage Journals supports publisher-journal-wide coverage, while the text also permits differing journal-specific policies. The contact invitation ends with the unusual wording 'or contact.'"
+  },
+  "resolutions": [
+   {
+    "slot": "declaration_statement.applies_to",
+    "coder1": "images,translation,writing",
+    "coder2": "unspecified",
+    "final": "images,translation,writing",
+    "status": "coder1 correct",
+    "reason": "The template instruction immediately follows 'As outlined above' and refers to 'the AI-generated content'. Its antecedent is the disclosure requirement expressly covering 'text, images, or translations'."
+   },
+   {
+    "slot": "declaration_statement.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "Not assigned; operative_phrase is 'using the disclosure template' and phrase_form is 'other'.",
+    "status": "unresolved",
+    "reason": "No strength scale is supplied, and the coding rules require recording operative words rather than judging binding force. The final form therefore records 'using the disclosure template' and leaves strength_max to downstream computation."
+   },
+   {
+    "slot": "disclose_sections_affected.applies_to",
+    "coder1": "images,translation,unspecified,writing",
+    "coder2": "unspecified",
+    "final": "images,translation,unspecified,writing",
+    "status": "coder1 correct",
+    "reason": "The first clause's 'the AI-generated content' continues the explicit backward reference to the disclosure requirement covering text, images and translations. The separate template instruction names only content in the submission, so its scope remains unspecified."
+   },
+   {
+    "slot": "disclose_use.applies_to",
+    "coder1": "images,translation,writing",
+    "coder2": "images,translation,unspecified,writing",
+    "final": "images,translation,writing",
+    "status": "coder1 correct",
+    "reason": "'As outlined above' explicitly refers back to the disclosure requirement naming 'text, images, or translations'. That clause therefore does not add an unspecified scope to the topic."
+   },
+   {
+    "slot": "disclose_use.excludes",
+    "coder1": "writing",
+    "coder2": "",
+    "final": "",
+    "status": "coder2 correct",
+    "reason": "The exemption clause itself concerns assistive writing, as captured by applies_to and 'are not required'. It does not exclude writing from its own scope or exempt writing generally."
+   },
+   {
+    "slot": "disclosure_location.excludes",
+    "coder1": "writing",
+    "coder2": "",
+    "final": "",
+    "status": "coder2 correct",
+    "reason": "'You are not required to disclose the use of assistive AI tools in your submission' states an exemption for the assistive-tool use it covers. The negative operative phrase records that exemption without treating writing as outside the clause's scope."
+   },
+   {
+    "slot": "markers.covers_all_publisher_journals",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The stated audience includes 'authors submitting articles for Sage Journals' without restricting that journal category. The warning that individual journal policies 'may differ' does not withdraw this general coverage."
+   },
+   {
+    "slot": "no_confidential_upload.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no scope wording",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "'share any sensitive personal or proprietary information on an AI platform like ChatGPT' identifies the sharing/uploading use covered by the prohibition. It is substantive scope wording, although it does not identify one of the available specific applies_to categories."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "images,research,translation,unspecified,writing",
+    "coder2": "images,research,unspecified,writing",
+    "final": "images,research,unspecified,writing",
+    "status": "coder2 correct",
+    "reason": "These instructions name writing and research, text or images, and core research data, or use general content wording. They do not expressly name translation or make the explicit backward reference that supplies translation scope to the disclosure clauses."
+   }
+  ],
+  "notes": "Used coder 2 as the base, with coder 1's explicit disclosure-scope inheritance and the corrections described in the resolutions. Beyond the listed differences, corrected the inherited scope_quote and scope_names_uses fields to quote the earlier text/images/translations wording, as the backward-reference rule requires. Removed the reveal-content sentence from disclosure_location because 'within your submission' modifies the content being identified rather than clearly prescribing where disclosure goes. Retained coder 1's omitted 'Remember' instruction and its more specific local text scopes for the plagiarism and bias headings. Both coders omitted the AI-specific template field 'Rationale for AI use:'; added it to disclose_purpose. Both classified 'Do not' as a modal/directive phrase; corrected the negative command to operative_phrase 'Do not use' and phrase_form 'imperative'. Administrative template fields remain omitted because they do not request information about AI use. Some clause quotes omit optional heading prefixes while preserving the complete instructional sentence."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 239.3,
+ "usage": {
+  "input": 16809,
+  "cached_input": 3672,
+  "output": 12417,
+  "reasoning": 5077
+ }
+}

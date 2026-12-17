@@ -1,0 +1,185 @@
+{
+ "paper_key": "B2-026",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the generic classification prompt template ('You are a data extraction tool...', with {class name} and {class description} placeholders). Text is not in the packet text for p. 6.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template with placeholders and all instructions, but it is the generic workflow template; the case study used the Fig. 7 binary prompt."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, Figure 4",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the system prompt for data extraction ('You are a data extraction tool... return (not enough information)'). Not in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole system prompt shown; the matching content prompt is only given as a format with a placeholder question, so the generic extraction prompt pair is not wholly given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, section 3 (OpenAI data analysis and extraction module), content prompt format",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "News: {extracted news title}, {extracted news text}.",
+   "evidence_note": "Content prompt template given inline as text with placeholders for title, text and question.",
+   "coverage": "partial",
+   "coverage_reason": "Template wording given verbatim, but the question placeholder is not filled for the generic workflow; concrete questions appear only in Figs. 7-10."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 11, Figure 7 (Spanish binary filter prompt, system and content)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the Spanish system prompt and content prompt for the yes/no road-impact filter, the original used in the case study. Not in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Text says these are the original prompts used in the case study; both system and content parts are shown in full."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 11, Figure 8 (Spanish extraction prompt for road names)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the full Spanish JSON extraction prompt (roads array, unnamed_streets rule, rivers instruction), original case-study prompt. Not in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Stated as the original prompt used; complete instructions shown. Earlier tuning iterations are described but not given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12, Figure 9 (English translation of the binary filter prompt)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the English translation of the system and content prompts for the binary filter. Not in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full translation of the Fig. 7 prompt; a translation, not the wording actually sent."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12, Figure 10 (English translation of the extraction prompt)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of the English translation of the road-name extraction prompt. Not in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full translation of the Fig. 8 prompt; a translation, not the wording actually sent."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 41060_2025_1017_MOESM1_ESM.xlsx Sheet1 (columns affects_transportation, affected_infrastructures)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "article_index\ttitle\tgoogle_link",
+   "evidence_note": "Spreadsheet of the scraped articles with the model's binary answer, extracted infrastructure names and used_tokens for each article, readable as text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "One row per scraped article (about 22 rows, matching the 21 articles) with the model's answers; the packet shows only 40000 of 63785 characters."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 41060_2025_1017_MOESM2_ESM.xlsx Sheet1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "index\tTitle\tfull_article\taffects_transportation\taffected_infrastructures",
+   "evidence_note": "Second spreadsheet with article text and the model's affects_transportation and affected_infrastructures columns, readable as text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Same articles as the first file; packet text is cut at 40000 of 46821 characters, so the tail was not seen."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 17-18, Appendix 1 table",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Impacted infrastructures",
+   "evidence_note": "Appendix table of 17 articles with the infrastructure names the model extracted (not always the exact model output; some names are normalised).",
+   "coverage": "partial",
+   "coverage_reason": "Lists extracted infrastructures only for the 17 articles judged to concern transport; the 4 negative articles and raw binary answers are not in the table."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 15, Section 4.2 (examples of model outputs)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT returns “unnamed_streets” as instructed",
+   "evidence_note": "Quoted individual model outputs (\"Autovía GR-30\", unnamed_streets plus A-400, A-317) used to illustrate errors.",
+   "coverage": "example_only",
+   "coverage_reason": "A few illustrative outputs quoted to show failure modes."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, section 3 (OpenAI data analysis and extraction module)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT version 3.5-turbo, setting the temperature to zero",
+   "evidence_note": "Model name and temperature stated in running text; p. 10 also says GPT-3.5 turbo in two stages.",
+   "coverage": "partial",
+   "coverage_reason": "Model family and temperature given; no dated snapshot, other API parameters, or API call code."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:openai/openai-python",
+   "own_material": false,
+   "reason": "Footnote 6 cites it as the OpenAI Python library used for LLM calls; a public library, not the authors' code."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 21 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Repository snapshot github:openai/openai-python is a cited library (about 2,686 files, listing cut), read by listing and README opening only, not the paper's own record. Paper says its script was written in Python but gives no code. Supplement text was cut in the packet. Prompts in Figs. 3, 4, 7-10 exist only as pictures.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "likely_complete",
+   "reason": "Both case-study prompts (binary filter, road extraction) are given in Spanish and English, plus the generic classification and system prompts; earlier tuned versions are not given.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "likely_complete",
+   "reason": "Supplement spreadsheets give the model's binary answer and extracted infrastructures per article (about 21 articles); packet text for them is cut, and the main text only shows the 17 positive ones.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "The Python workflow (query generation, scraping, extraction, MySQL builder) is described in prose and diagrams only; no script, notebook or own repository is given.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-3.5 turbo and temperature zero are stated; no dated model snapshot, token limits or other parameters, and no configuration file.",
+   "form": "text"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "form": {
+  "setter": "Elsevier",
+  "pages": [
+   {
+    "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier's publisher-wide policy document contains author-facing guidance and FAQs on AI use in manuscript preparation, research methods, and images. Reviewer and editor policies are included in the same document. ([elsevier.com](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals))"
+   },
+   {
+    "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The Duties of Authors section explicitly addresses generative AI in scientific writing and figures, images, and artwork, and links to the dedicated AI policy. This is also a historically important policy location. ([elsevier.com](https://www.elsevier.com/about/policies-and-standards/publishing-ethics))"
+   },
+   {
+    "url": "https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier's author-facing announcement of updated journal AI policies, dated August 18, 2026. ([elsevier.com](https://www.elsevier.com/connect))"
+   },
+   {
+    "url": "https://scientific-publishing.webshop.elsevier.com/research-process/the-dangers-of-ai-assisted-academic-writing/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier Author Services guidance addresses authors directly and describes Elsevier's expectations concerning AI-assisted writing, disclosure, and author responsibility. ([scientific-publishing.webshop.elsevier.com](https://scientific-publishing.webshop.elsevier.com/research-process/the-dangers-of-ai-assisted-academic-writing/))"
+   },
+   {
+    "url": "https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/using-generative-ai-manuscript-preparation",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier Researcher Academy's author-facing module describes guidance on manuscript preparation, figures and data visualizations, AI disclosure, and author accountability. ([researcheracademy.elsevier.com](https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/using-generative-ai-manuscript-preparation?trk=article-ssr-frontend-pulse_little-text-block))"
+   },
+   {
+    "url": "https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/generative-ai-new-policies-opportunities-risks",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Author-facing policy explanation accompanying an Elsevier webinar; its page explicitly identifies Elsevier's policies for authors using generative AI in scientific writing. Reviewer and editor policies are covered in the same resource. ([researcheracademy.elsevier.com](https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/generative-ai-new-policies-opportunities-risks?utm_source=openai))"
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/ecological-indicators/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "ecological-indicators"
+    ],
+    "reason": "Ecological Indicators' journal-specific Guide for Authors. Search evidence identifies an author-facing generative-AI declaration section; direct retrieval was blocked."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/environmental-modelling-and-software/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "environmental-modelling-and-software"
+    ],
+    "reason": "Environmental Modelling & Software's journal-specific Guide for Authors. Search evidence identifies an author-facing generative-AI declaration section; direct retrieval was blocked."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/environmental-science-and-ecotechnology/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-ecotechnology"
+    ],
+    "reason": "Environmental Science and Ecotechnology's journal-specific Guide for Authors. Discovered reproductions identify a declaration-of-generative-AI section and references to Elsevier's author AI policy; direct retrieval was blocked."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/expert-systems-with-applications/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "expert-systems-with-applications"
+    ],
+    "reason": "Expert Systems with Applications' journal-specific Guide for Authors. Search evidence associates this address with author AI-disclosure guidance; direct retrieval was blocked."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-african-earth-sciences/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-african-earth-sciences"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard ScienceDirect address. Included as an archive-discovery candidate for the journal's author AI-policy sections; direct retrieval was blocked and AI text was not independently confirmed."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-cleaner-production/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-cleaner-production"
+    ],
+    "reason": "Journal of Cleaner Production's Guide for Authors. Discovered reproductions identify author-facing sections on generative-AI declarations and AI use in figures, images, and artwork; direct retrieval was blocked."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-environmental-management/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-environmental-management"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard ScienceDirect address. Included as an archive-discovery candidate for author AI guidance; direct retrieval was blocked and the page's AI text was not independently confirmed."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-hazardous-materials"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard ScienceDirect address. Included as an archive-discovery candidate for author AI guidance; direct retrieval was blocked and the page's AI text was not independently confirmed."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/knowledge-based-systems/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "knowledge-based-systems"
+    ],
+    "reason": "Knowledge-Based Systems' journal-specific Guide for Authors. Discovered author-guide resources identify generative-AI disclosure guidance, but direct retrieval of the official page was blocked."
+   },
+   {
+    "url": "https://www.cell.com/nexus/authors",
+    "level": "journal",
+    "applies_to": [
+     "nexus"
+    ],
+    "reason": "Nexus author-instructions address explicitly recorded in journal-directory metadata. Retained for historical archive discovery; direct retrieval was blocked, so its AI-policy text and current redirect behavior could not be confirmed."
+   },
+   {
+    "url": "https://www.cell.com/nexus/information-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "nexus"
+    ],
+    "reason": "Candidate Nexus Information for Authors address following the Cell Press journal-specific author-guidance pattern. Included for archive checking; direct retrieval was unavailable and this candidate was not independently confirmed."
+   }
+  ],
+  "notes": "Searched Elsevier's central AI and publishing-ethics policies, policy announcements, author-services and Researcher Academy guidance, and venue-specific author instructions for all ten venues. ScienceDirect returned HTTP 403 for the journal guides, and Cell Press pages were also inaccessible. Several guide URLs and AI sections were corroborated through indexed reproductions or directory records; weaker pattern-based candidates are explicitly marked in their reasons. These access limits mean the list is not a verified exhaustive inventory. The historical Elsevier address https://www.elsevier.com/about/policies/publishing-ethics redirects to the listed policies-and-standards address; historical archive retrieval should also consider that older route. Nexus was identified as the Cell Press journal published in partnership with The Hong Kong Polytechnic University, not PNAS Nexus or Energy Nexus. The Nexus /authors address was independently located, whereas /information-for-authors remains a pattern-based candidate. No applicable separate-company hosting or co-publishing AI-policy page was confirmed. Book-only policies, reviewer-only resources, and unrelated journals were excluded. Current policy text was not used to infer requirements at the requested historical dates."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 152.5,
+ "usage": {
+  "input": 114566,
+  "cached_input": 5594,
+  "output": 4375,
+  "reasoning": 2471
+ }
+}

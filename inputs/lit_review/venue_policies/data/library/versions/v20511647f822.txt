@@ -1,0 +1,177 @@
+SPE Review London
+The official e-magazine of the SPE London branch
+SPE Grand Challenge Update
+on Geothermal Energy
+Also in this issue:
+C-Level Talk: Dr Renu Gupta
+SPE DSEA AI 4 Energy Workshop
+Road to Well Completions
+SPE Regional Awards – Europe
+Innovative Approach to Future Assets
+News, and Upcoming Events
+SPE Review London August 2024
+SPE Review London
+[...]
+08
+SPE Regional Awards – Europe
+09
+C-Level Success Stories: Dr Renu Gupta
+11
+Registration open:
+SPE DSEA AI 4 Energy One-Day Workshop
+12
+Innovative Approach: Geo2Watts sees
+Abandoned Oil Wells as Future Energy Assets
+17
+Road to Well Completions Electrification to
+Support Sustainable Field Development
+29
+SPE Grand Challenge Update on
+Geothermal Energy
+35
+SPE events, local and international
+37
+SPE policy on AI-generated content in
+publications
+https://www.spe-london.org/
+2
+GO: SPE London
+ADMINISTRATIVE
+Behind the Scenes: SPE Review Editorial Board
+[...]
+of SPE Imperial College Chapter and the President of SPE Leeds Chapter. She
+was the SPE London Board Chair in 2022/23.
+Ffion Llwyd-Jones
+Credit Benjamin Davies
+Ffion is a business editor and writer, with a BA Honours in Environmental
+Studies / Language, and a Business/Corporate Communications degree from
+York University in Toronto, Canada. She is also edX certified for ChatGPT.
+Ffion has extensive writing and editing experience in the technology, health,
+automotive and environmental sectors.
+Malvika Nagarkoti
+Malvika currently leads the Global Brownfields Development and Production
+Enhancement segment at Baker Hughes. Previously, she was responsible for
+reservoir management in E&P companies and a petroleum economist in a
+[...]
+the new SPE Year, and we welcome Adam Borushek as the new Chair of the SPE London Section.
+On page 9, we recognize the 2024 SPE Regional Awards – Europe recipients, who have been acknowledged
+by their peers for their contributions to the Society.
+Page 10 features our C-Level Success Story with Dr. Renu Gupta. Dr. Gupta’s career journey from
+operational roles to corporate strategy provides valuable insights for professionals at all stages of their
+careers.
+For those interested in the latest advancements in AI, don’t miss the opportunity to register for the SPE
+DSEA AI 4 Energy Workshop highlighted on page 12. This event, taking place in Aberdeen on 3 October, will
+explore practical AI applications in our day-to-day jobs, offering insights from industry leaders.
+On page 13, we explore how Geo2Watts is turning abandoned oil wells into energy assets. This article,
+originally published in the Journal of Petroleum Technology, sheds light on the transformative potential of
+their ‘borehole battery’ technology.
+The Road to Well Completions Electrification to Support Sustainable Field Development on page 18 explores
+the results of the electrification road map implemented to evaluate the reduction of carbon emissions
+through electric wells.
+[...]
+evolving regulatory landscape. I am now interested
+in pursuing non-executive and advisory board
+member roles. Currently, I sit on the Advisory Board
+of a medium-sized UK company providing water
+treatment solutions to clients globally, including the
+oil and gas industry.
+You applied Artificial Intelligence (Al) solutions
+more than 20 years ago at Schlumberger. How have
+you seen AI developments change the energy (oil &
+gas) industry?
+When I led the application of Al technology at
+Schlumberger to develop an operations monitoring
+solution for an underground gas storage reservoir, it
+was the first time we applied AI (specifically Machine
+Learning) in a commercial project for a client to
+overcome the challenge of disparate data.
+Today, AI technology is at the forefront, playing a
+crucial role in improving efficiency and productivity
+in day-to-day operations across the entire spectrum
+of businesses.
+AI is a powerful enabler for extracting significant
+insights from complex data, enhancing operational
+and customer data productivity. To my knowledge,
+10
+GO: SPE London
+FEATURE: C-Level Success Sstories: Dr Renu Gupta
+Adaptation, understanding and appreciation... continued
+oil and gas companies, especially large organisations,
+are leveraging AI technology in operations such as
+drilling and exploration, and gaining customer
+insights.
+As SPE London Board Chair in 2012-13, you focused
+on increasing investment in students and Young
+Professionals. What are you most proud of
+achieving in that role?
+[...]
+geographies and sectors.
+Be adaptive to the changing external environment,
+and always consider the broader context of your role
+while staying focused on the task at hand.
+11
+GO: SPE London
+EVENT: SPE DSEA AI 4 Energy Workshop – hosted by the SPE Aberdeen Section in collaboration with SPE London Section
+SPE DSEA AI 4 Energy One-Day Workshop
+Everyone is talking about AI, yet how can we use it today?
+We are leaping forward into the new technological era with the rise of AI as the centrepiece supporting our
+operations. With numerous claims being made, how can you navigate the uncertainties surrounding the
+technology? What tools are available to help you do your job today?
+As Society of Petroleum Engineers, we recognise the opportunities brought to our industry by the new
+technologies that are able to analyse large volumes of data, streamline complex processes and suggest
+decisions. During this event, we will explore those options as they are available today.
+No noise, no grand promises, no hot air. Join us for an event designed to share best practices, explore the
+do’s and don'ts and bring practical examples! We want to ignite the conversation around the game-changing
+potential of Artificial Intelligence in the realm of Data Science and Engineering Analytics!
+Why Attend? Expert Insights: Engage with leading energy professionals, data scientists, engineers, academics
+and researchers as they share their real-world experiences, successes, and even the occasional stumble on
+the path to AI integration.
+Maximise ROI: Discuss practical solutions that deliver
+tangible benefits to your organisation. From optimised
+decision-making to cost savings, see how AI can improve
+productivity.
+Location: Ardoe House Hotel, Aberdeen
+Date: Thursday, 3 October.
+Real-Life Examples: Experience the tangible impact of AI in
+action as we showcase real-life examples of its
+transformative role in empowering energy efficiency,
+optimization, and sustainability.
+Networking: An opportunity for professionals to network
+across the value chain.
+SPE Review London August 2024
+[...]
+Inter Soc/Industry: Carolina Coll
+WiE Chair: Isabel Arsenio
+Digital Transformation Chair: TBD
+SPE Review London August 2024
+37
+GO: SPE London
+SPE policy on AI-generated content
+SPE policy on AI-generated content in publications
+SPE Policy on AI-Generated Content in Publications
+The SPE Board has approved a new policy allowing AI-generated content to be used within SPE publications
+but under specific conditions.
+AI-assisted language tools (such as ChatGPT) have gained widespread attention recently, particularly for their
+capability to assist in drafting scientific papers. While these tools have the potential to enhance the efficiency
+and speed of academic and technical writing, the ethics and best practices for their use are still evolving.
+These tools may generate useful information and content but are also prone to errors and inconsistencies.
+The SPE Board has approved a new policy for authors who use AI language tools to generate content for
+their papers. The policy states that AI-generated content may be used within SPE publications but under
+specific conditions.
+• AI language tools may not be listed as an author. The AI tool cannot sign publishing agreements or transfers
+of copyright.
+• Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and
+disclosed.
+• If AI language tools are used within a manuscript, their use should be clearly explained within the
+methodology or acknowledgment section of the paper. If AI-generated content is included within a
+manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and
+may result in a code of conduct review.
+• The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references,
+plagiarism, or misleading content included from the AI tool.
+It is important to note that technology for AI language tools is advancing rapidly. SPE plans to periodically
+review and update this policy to ensure its relevance and effectiveness. Any modifications to the policy will be
+communicated transparently and in a timely manner.
+Userba011d64_201/Getty Images/iStockphoto
+SPE Review London August 2024
+38
+GO: SPE London

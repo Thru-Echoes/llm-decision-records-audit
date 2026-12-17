@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-032",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2024",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "In this research, Microsoft Copilot was employed to generate relevant JavaScript programming code, streamlining data processing in GEE and addressing challenges associated with local satellite data computation and manual coding."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The evaluation of Microsoft Copilot in mangrove mapping using GEE demonstrates significant potential for improving analysis efficiency and accuracy."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Microsoft Copilot",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "In this research, Microsoft Copilot was employed to generate relevant JavaScript programming code, streamlining data processing in GEE and addressing challenges associated with local satellite data computation and manual coding."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In this research, Microsoft Copilot was employed to generate relevant JavaScript programming code, streamlining data processing in GEE and addressing challenges associated with local satellite data computation and manual coding."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "Microsoft Copilot is an evolution of the language model ChatGPT developed by the technology giant Microsoft [13]."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "In this research, Microsoft Copilot was employed to generate relevant JavaScript programming code, streamlining data processing in GEE and addressing challenges associated with local satellite data computation and manual coding."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Code Review and Modification: The generated code is reviewed, and adjustments are made if necessary, particularly in hyperparameter tuning, where Copilot may provide generic suggestions."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Copilot showcases the ability to generate comprehensive JavaScript code covering various analysis stages, from data preparation to result evaluation."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2.2. Google Earth Engine",
+   "quote": "In this research, Microsoft Copilot was employed to generate relevant JavaScript programming code, streamlining data processing in GEE and addressing challenges associated with local satellite data computation and manual coding."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "B. Yetistiren, I. Ozsoy, E. Tuzun, Assessing the quality of GitHub copilot's code generation, in Proceedings of the 18th International Conference on Predictive Models and Data Analytics in Software Engineering, Singapore, Singapore (2022), pp. 62\u201371."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig 2.",
+   "quote": "Fig 2. A snippet of JavaScript code filters through Earth's imagery for clear, insightful observations created by Copilot"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract.",
+   "quote": "The methodology leverages Copilot's natural language processing capabilities to generate GEE JavaScript code, streamlining the process of Sentinel-2 imagery processing and land cover classification using the Random Forest algorithm."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "Copilot generates code that is reviewed and executed in GEE; direct LLM processing of satellite data or incorporation into a built software system is not reported. The paper describes Microsoft Copilot but cites GitHub Copilot studies and describes a 2021 launch, leaving the precise product/model unclear. ChatGPT 3.5 is mentioned as a comparison, not as a tool used. June 2024 dates field observations, not Copilot use. A task example is paraphrased, but actual prompt text is not disclosed in the supplied text. Figure 2 displays generated code rather than an AI-generated image."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.2,
+ "usage": {
+  "input": 12879,
+  "cached_input": 1977,
+  "output": 1448,
+  "reasoning": 191
+ }
+}

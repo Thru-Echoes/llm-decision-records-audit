@@ -1,0 +1,31 @@
+Scientific Reports
+does not support graphical abstracts.
+Keywords
+We allow the use of up to 6 keywords/key phrases that can be used for indexing purposes. These should represent the main content of the submission.
+Manuscript
+Your manuscript text file should start with a title page that shows author affiliations and contact information, identifying the corresponding author with an asterisk. We recommend that each section includes an introduction of referenced text that expands on the background of the work. Some overlap with the Abstract is acceptable.
+Large Language Models (LLMs), such as
+ChatGPT
+, do not currently satisfy our
+authorship criteria
+. Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs. Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript. In response to emerging information, advice, guidance and policy around artificial intelligence (AI), we have created a dedicated AI section in our
+Editorial Policy page
+. Please familiarize yourself with this content and comply with relevant policies.
+For the main body of the text, there are no specific requirements. You can organise it in a way that best suits your research. However, the following structure will be suitable in many cases:
+Introduction
+Results (with subheadings)
+Discussion (without subheadings)
+[...]
+digital images integrity and standards
+section of our
+Editorial and Publishing Policies
+. When possible, we prefer to use original digital figures to ensure the highest-quality reproduction in the journal. When creating and submitting digital files, please follow the guidelines below. Failure to do so, or to adhere to the following guidelines, can significantly delay publication of your work.
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+1. Line art, graphs, charts and schematics
+For optimal results, you should supply all line art, graphs, charts and schematics in vector format, such as EPS or AI. Please save or export it directly from the application in which it was made, making sure that data points and axis labels are clearly legible.
+2. Photographic and bitmap images
+Please supply all photographic and bitmap images in a bitmap image format such as tiff, jpg, or psd. If saving tiff files, please ensure that the compression option is selected to avoid very large file sizes. Please do not supply Word or Powerpoint files with placed images. Images can be supplied as RGB or CMYK (note: we will not convert image colour modes).
+Figures that do not meet these standards will not reproduce well and may delay publication until we receive high-resolution images.
+3. Chemical structures
+Please produce Chemical structures using ChemDraw or a similar program. All chemical compounds must be assigned a bold, Arabic numeral in the order in which the compounds are presented in the manuscript text. Structures should then be exported into a 300 dpi RGB tiff file before being submitted.
+4. Stereo images

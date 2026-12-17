@@ -1,0 +1,5 @@
+{
+  "typeCheckingMode": "basic",
+  "extraPaths": ["scripts"],
+  "executionEnvironments": [{"root": ".", "extraPaths": ["scripts"]}]
+}

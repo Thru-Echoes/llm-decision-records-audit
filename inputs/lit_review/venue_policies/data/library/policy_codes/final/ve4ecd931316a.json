@@ -1,0 +1,251 @@
+{
+ "version_id": "ve4ecd931316a",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where AI tools are used in content generation, they must be acknowledged and documented appropriately in the authored work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "Where AI tools are used in content generation"
+    },
+    {
+     "quote": "Any assistance from AI tools for content generation (e.g. large language models) and other similar types of technical tools which generate article content, must be clearly acknowledged within the article.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where AI tools are used in content generation, they must be acknowledged and documented appropriately in the authored work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "Where AI tools are used in content generation"
+    },
+    {
+     "quote": "Any assistance from AI tools for content generation (e.g. large language models) and other similar types of technical tools which generate article content, must be clearly acknowledged within the article.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors must be aware that using AI-based tools and technologies for article content generation, e.g. large language models (LLMs), generative AI, and chatbots (e.g. ChatGPT), is not in line with our authorship criteria.",
+     "operative_phrase": "must be aware",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for article content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Therefore, LLMs and other similar types of tools do not meet the criteria for authorship.",
+     "operative_phrase": "do not meet",
+     "phrase_form": "declarative",
+     "scope_quote": "for article content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "All authors are wholly responsible for the originality, validity and integrity of the content of their submissions.",
+     "operative_phrase": "are wholly responsible",
+     "phrase_form": "declarative",
+     "scope_quote": "the content of their submissions",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "It is the responsibility of authors to ensure the validity, originality and integrity of their article content.",
+     "operative_phrase": "is the responsibility of authors",
+     "phrase_form": "declarative",
+     "scope_quote": "their article content",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors are expected to use these types of tools responsibly and in accordance with our editorial policies on authorship and principles of publishing ethics.",
+     "operative_phrase": "are expected to",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for content generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "It is the responsibility of authors to ensure the validity, originality and integrity of their article content."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Authors are expected to use these types of tools responsibly and in accordance with our editorial policies on authorship and principles of publishing ethics."
+  },
+  "covers_all_publisher_journals": {
+   "value": "yes",
+   "quote": "The following instructions (part of our Editorial Policies ) apply to all Taylor & Francis Group journals."
+  }
+ },
+ "notes": "Content generation is coded as writing; no explicit extension to research, code or images is inferred. The two responsibility statements refer generally to submission or article content and do not specify a kind of AI use; their inclusion as AI-related instructions follows their context, without importing a writing-only scope. The instruction referring to these types of tools inherits the preceding content-generation scope. The first authorship sentence is awkwardly phrased as saying AI content generation is not in line with authorship criteria; it is retained under no_ai_author alongside the explicit statement that LLMs do not meet those criteria. Disclosure locations are coded as other because the AI sentences specify the authored work or article generally. Although the second disclosure sentence appears under Acknowledgments, it does not explicitly require that section. Examples of AI tools are not treated as a definition. The reference to editorial policies on authorship and publishing ethics is treated as pointing to other policy material. General authorship-change consequences are not treated as AI-specific consequences."
+}

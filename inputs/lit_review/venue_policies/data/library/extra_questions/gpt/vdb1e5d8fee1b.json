@@ -1,0 +1,96 @@
+{
+ "form": {
+  "version_id": "vdb1e5d8fee1b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Reviewers should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "investigate",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Reviewers should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE\u2019s position on AI"
+   ]
+  },
+  "notes": "Disclosure of how AI was used and sufficient details does not expressly require identifying particular outputs, reporting their disposition, describing human roles, retaining records, or discussing limitations. Full responsibility alone does not establish human-role reporting. Following up suspected misuse with authors is counted as investigation and a venue check; reporting it to the publisher is the other consequence. General desk-rejection provisions are not explicitly linked to AI. Consequences concerning AI-generated reviews concern reviewers, not authors, and are excluded."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.5,
+ "usage": {
+  "input": 6076,
+  "cached_input": 2270,
+  "output": 699,
+  "reasoning": 100
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "paper_key": "B2-012",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Figure 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Query: In what ways does the typhoon affect public mental health?",
+   "evidence_note": "One enhanced RAG prompt (query plus three retrieved context passages) shown in the Figure 4 flowchart; text is extractable from the packet.",
+   "coverage": "example_only",
+   "coverage_reason": "A single illustrative enhanced prompt for one question; no template wording, placeholders or fixed instructions for the prompt used across the test set are given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 14, Section 4.3.2 Intelligent Evaluation",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT is prompted to return similarity scores",
+   "evidence_note": "ChatGPT is used as a scorer of generated vs standard answers; the prompt wording is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Only a one-sentence description of the evaluation prompt; no wording, scale or instructions."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12, Section 4.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we designed a series of questions related to typhoon disasters from",
+   "evidence_note": "Questions were designed by the authors and sent to a ChatGPT-style model via a GitHub tool to obtain answers; the questions and prompts are not listed.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper describes designing questions at different levels and perspectives but gives none of their wording."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 17, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "A tropical depression is the initial stage of typhoon",
+   "evidence_note": "Four Typhoon-T5 generated answers for two questions at min_length 128 and 64.",
+   "coverage": "partial",
+   "coverage_reason": "Verbatim outputs, but only four answers out of the test-set responses the results rest on."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 14, Section 4.3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "which causes the deaths of 302 people",
+   "evidence_note": "One generated answer quoted to illustrate why Jaccard scores stay low, with its reference answer.",
+   "coverage": "example_only",
+   "coverage_reason": "A single sample output quoted to illustrate a metric limitation."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Figure 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Psychological assistance and community support are needed",
+   "evidence_note": "The model answer shown at the end of the Figure 4 flowchart for the illustrative query.",
+   "coverage": "example_only",
+   "coverage_reason": "One illustrative answer in a method diagram, not the outputs used as results."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 12, Section 4.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "which built a data set of 2204 typhoon-related",
+   "evidence_note": "The 2204 Q&A pairs, whose answers were extracted with a ChatGPT-style tool, are described and counted but not reproduced.",
+   "coverage": "description_only",
+   "coverage_reason": "Count and sources are given; none of the pairs appear in the paper or a linked own repository."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 19, Data Availability Statement",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "available on request from the corresponding author",
+   "evidence_note": "Study data (including the Q&A data) are available only on request, so software cannot retrieve them.",
+   "coverage": "description_only",
+   "coverage_reason": "The statement does not say what the data contain; contents cannot be judged."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 10, Section 4.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we conducted 20 epochs of training with a batch size of 4",
+   "evidence_note": "Training settings: 20 epochs, batch size 4, AdaFactor, learning rate 1e-3, scale_parameter/relative_step/warmup_init False, RTX 4090.",
+   "coverage": "partial",
+   "coverage_reason": "Training hyperparameters are given, but decoding settings (other than min_length), random seeds and model checkpoints for the ChatGPT use are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 17, Section 5.3 and Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "min_length = 64",
+   "evidence_note": "Generation min_length of 128 and 64 compared for two questions.",
+   "coverage": "partial",
+   "coverage_reason": "Only one generation parameter is reported; the min_length used for the main evaluation is not stated."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Figure 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Top K=3",
+   "evidence_note": "Retrieval setting: top three passages from ColBERTv2 are added as context.",
+   "coverage": "partial",
+   "coverage_reason": "Gives top-k only; chunking and retrieval configuration are not stated."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 17, Section 5.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT (gpt-3.5-turbo-0613)",
+   "evidence_note": "A ChatGPT version is named only in a comparison of resource use; it is not stated that this version was used for answer extraction or scoring.",
+   "coverage": "partial",
+   "coverage_reason": "A version string appears but its link to the ChatGPT steps of the study is not stated."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:SupritYoung/free-self-instruct",
+   "own_material": false,
+   "reason": "A third-party open-source tool the authors used to extract answers; its templates are for Chinese medicine text, not the paper's own record."
+  },
+  {
+   "link": "huggingface:colbert-ir/colbertv2.0",
+   "own_material": false,
+   "reason": "Public ColBERTv2 retrieval model the paper cites and uses to build the vector database."
+  },
+  {
+   "link": "huggingface:sentence-transformers/all-MiniLM-L6-v2",
+   "own_material": false,
+   "reason": "Public embedding model used to compute cosine similarity for evaluation."
+  },
+  {
+   "link": "huggingface:sentence-transformers/sentence-t5-base",
+   "own_material": false,
+   "reason": "Public T5-base model page cited as a variant of T5."
+  },
+  {
+   "link": "huggingface:sentence-transformers/sentence-t5-large",
+   "own_material": false,
+   "reason": "Public T5-large model page cited as a variant of T5."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "No supplement. No own repository: the only GitHub link is a third-party tool whose prompt templates (Chinese medicine) and automation scripts are not the paper's own record, so no code item is recorded. Figures 6-9 and Table 2 are aggregated charts of scores, not outputs, so not recorded as outputs.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "One illustrative enhanced RAG prompt in Figure 4 is given; the question-generation prompts and the ChatGPT scoring prompt are only described.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Four answers in Table 3 and a few examples are given verbatim; the 2204 Q&A pairs and test-set outputs are not given and data are on request only.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code for the study's AI steps is given; the linked repository is a third-party tool and the workflow is described in prose and diagrams.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Training hyperparameters, model sizes, top-k and min_length examples are given; decoding settings for the main runs and ChatGPT configuration are missing.",
+   "form": "text"
+  }
+ ]
+}

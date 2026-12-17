@@ -1,0 +1,104 @@
+{
+ "paper_key": "B2-065",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the inundated extent of the 2016 flood in Ayutthaya",
+   "evidence_note": "The paper gives a natural-language query for the 2016 Ayutthaya flood as an example.",
+   "coverage": "example_only",
+   "coverage_reason": "The query is explicitly introduced as an example; the paper does not provide the actual queries for all five years."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The DOWNLOAD GEE CODE option allows users",
+   "evidence_note": "The paper describes a result panel and downloadable generated GEE script, but does not reproduce their contents.",
+   "coverage": "description_only",
+   "coverage_reason": "The generated script and result-panel content used in the study are not supplied."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Figure 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Outputs included composite layers",
+   "evidence_note": "The paper describes SATGPT-derived flood layers and shows maps for 2016–2020; the underlying generated records or rasters are not supplied.",
+   "coverage": "description_only",
+   "coverage_reason": "The maps and narrative summarize the results rather than provide the underlying outputs."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, section 2.2.4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "integrates a large language model (LLM) with",
+   "evidence_note": "SATGPT is described as a transformer-based LLM integrated with GEE and using a retrieval-augmented generation paradigm.",
+   "coverage": "partial",
+   "coverage_reason": "The system architecture is described, but the underlying model version and inference parameters are not specified."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, Figure 4",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The workflow diagram specifies choosing the Single Inundation Event mode.",
+   "coverage": "partial",
+   "coverage_reason": "The diagram supplies an application mode, not the underlying model version or inference configuration."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section is empty. Figure 6 contains maps derived from outputs, not the outputs themselves. The described downloadable GEE scripts are model-generated outputs; no AI-step source code is supplied. The workflow diagrams are not code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "One example query for 2016 is given, but the actual queries for all study years and any system prompts are missing.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "The paper describes result panels, generated GEE scripts and flood layers and shows derived maps, but supplies no underlying generated content or rasters.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable code for the AI step is provided or identified; the workflow diagrams and prose are not code.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "The paper describes SATGPT's architecture and depicts Single Inundation Event mode, but does not specify the LLM version or inference parameters.",
+   "form": "text"
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "form": {
+  "version_id": "v43d28685cdd7",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors who use AI tools in the writing of manuscripts or for producing graphics or images should be listed in the materials and methods section of the manuscript.",
+      "operative_phrase": "should be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+      "operative_phrase": "should be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+      "operative_phrase": "should be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+      "operative_phrase": "should be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors who use AI tools in the writing of manuscripts or for producing graphics or images should be listed in the materials and methods section of the manuscript.",
+      "operative_phrase": "should be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+      "operative_phrase": "should be fully disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing of manuscripts or for producing graphics or images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools cannot be listed as authors.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "They do not meet the authorship guidelines as they cannot meet the requirements because they cannot take responsibility for the submitted work.",
+      "operative_phrase": "do not meet",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s editorial process and our terms and conditions ."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Further information regarding authorship can be found on the MDPI research and publication ethics guidelines or the ICMJE website ."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt appears to be an explanatory authorship article rather than a standalone AI policy. The first disclosure sentence literally says that authors, rather than AI tools or their use, should be listed in Methods; this wording is preserved and coded as a disclosure instruction in light of the immediately following sentence. 'Where' in 'Where and how the AI tool was used' is coded as identifying the parts affected; 'how' is coded as purpose or manner of use. The second disclosure sentence inherits the writing and graphics/images scope of the preceding sentence. The rejection warning is recorded as a consequence marker, and the reservation of further-information requests and editorial decisions as an editor-discretion marker, rather than additional author instructions. The explanation that AI cannot take responsibility does not explicitly state authors' responsibility for AI output. The other-page marker concerns the explicit referral to authorship and publication-ethics guidance; the AI-related article links are informational reading rather than policy referrals. No prohibition on AI images is stated."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 34.6,
+ "usage": {
+  "input": 4501,
+  "cached_input": 4498,
+  "output": 2117,
+  "reasoning": 257
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vedca6cd8b2bf",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Where AI tools are used, such use must be acknowledged and documented appropriately.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "Where AI tools are used"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authorship requires taking accountability for content, consenting to publication via an author publishing agreement, giving contractual assurances about the integrity of the work, among other principles. These are uniquely human responsibilities that cannot be undertaken by AI tools.",
+       "operative_phrase": "cannot be undertaken",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Therefore, AI tools must not be listed as an author.",
+       "operative_phrase": "must not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors are accountable for the originality, validity and integrity of the content of their submissions.",
+       "operative_phrase": "are accountable",
+       "phrase_form": "declarative",
+       "scope_quote": "the content of their submissions",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "In choosing to use AI tools, authors are expected to do so responsibly and in accordance with our editorial policies on authorship and principles of publishing ethics.",
+       "operative_phrase": "are expected to",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "In choosing to use AI tools"
+      },
+      {
+       "quote": "Authors must, however, acknowledge all sources and contributors included in their work.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "included in their work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "For full guidance outlining the expectations of authors, editors, and reviewers who use AI tools in their work, please read the Taylor & Francis AI Policy .",
+       "operative_phrase": "please read",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in their work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "AI-based tools and technologies include but are not limited to large language models (LLMs), generative AI, and chatbots (for example, ChatGPT)."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "Authors are accountable for the originality, validity and integrity of the content of their submissions."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "For full guidance outlining the expectations of authors, editors, and reviewers who use AI tools in their work, please read the Taylor & Francis AI Policy ."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is a newsroom announcement restating guidance and linking to a separate AI policy; no content from the linked policy was inferred. Editors and reviewers are mentioned as audiences for that guidance, but no substantive rules for them appear here. The general accountability and source-acknowledgment sentences are included because they form part of the stated guidance on AI use. The authorship-responsibilities sentences are grouped to preserve the referent of 'These'. Generic conditions about using AI do not specify a use scope. No disclosure details or location were inferred from 'documented appropriately'."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no scope wording",
+    "final": "no scope wording",
+    "status": "coder2 correct",
+    "reason": "'Where AI tools are used' supplies the condition for disclosure but specifies neither a kind of AI use nor a manuscript-level scope. It belongs in condition, leaving scope_quote empty."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no,no scope wording",
+    "final": "no,no scope wording",
+    "status": "coder2 correct",
+    "reason": "'In choosing to use AI tools' is a generic condition, not wording specifying which uses are covered, so that clause has 'no scope wording'. The other clauses retain 'no' because their scope wording refers generally to submissions or work."
+   }
+  ],
+  "notes": "Started from coder2's form and preserved the source's whitespace-separated terminal period in both quotations referring readers to the Taylor & Francis AI Policy. No substantive slot on which the coders agreed was changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 38.5,
+ "usage": {
+  "input": 7113,
+  "cached_input": 3672,
+  "output": 2245,
+  "reasoning": 344
+ }
+}

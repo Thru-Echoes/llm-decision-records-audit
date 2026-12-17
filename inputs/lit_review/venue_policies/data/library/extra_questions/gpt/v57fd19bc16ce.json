@@ -1,0 +1,86 @@
+{
+ "form": {
+  "version_id": "v57fd19bc16ce",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The declaration must include:\n\uf0b7 Name of the AI tool(s) used\n\uf0b7 Purpose and scope of use\n\uf0b7 Level of human oversight and verification\n\uf0b7 A statement confirming author responsibility for all content",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "The authors declare that an AI-based tool was used solely for language editing and grammatical refinement. All scientific content, interpretations, and conclusions were developed and verified by the authors.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "The authors declare that AI-based methods were used for data analysis in this study. Model design, parameter selection, validation, and interpretation of results were conducted by the authors.",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Failure to provide a clear declaration may result in desk rejection or requests for revision prior to peer review.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Purpose and scope of use do not explicitly require identifying particular outputs or manuscript sections. Human verification is required, but authors are not asked to report which outputs they retained or changed. The modeling template mentions parameter selection, not disclosure or retention of parameter records. The other consequence is requests for revision prior to peer review. Generic references to copyright, licensing, and data protection regulations do not name an outside source or guideline."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.3,
+ "usage": {
+  "input": 3026,
+  "cached_input": 2270,
+  "output": 820,
+  "reasoning": 267
+ }
+}

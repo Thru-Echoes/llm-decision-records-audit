@@ -1,0 +1,85 @@
+{
+ "form": {
+  "version_id": "vdf67dc5a413e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "SPE staff administer and guide the committees of the numerous SPE conferences, run the plagiarism and AI checks and communicate with authors who may be in violation, implement the formatting and uploading of the 5,500 annual SPE papers into OnePetro, and perform other related tasks.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "To help with identification of AI-generated content, an SPE workgroup on paper quality is currently evaluating AI tools, much like the plagiarism-checker that is currently used on all SPE papers. This tool will be rolled out later in 2026 and used on all SPE manuscripts published in the OnePetro library.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Implement an AI pre-checker tool (as discussed above). SPE currently publishes approximately 5,500 conference papers per year, and the AI pre-check will help immediately identify papers that do not meet certain minimum quality criteria.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "SPE staff administer and guide the committees of the numerous SPE conferences, run the plagiarism and AI checks and communicate with authors who may be in violation, implement the formatting and uploading of the 5,500 annual SPE papers into OnePetro, and perform other related tasks.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires disclosure of AI language-tool use, but does not ask authors to identify particular outputs or sections. The statement that readers should know what is human-generated is not a specific reporting requirement. The only named action for possible violations is communication with authors, counted as 'other'; no rejection, correction, retraction or sanction is stated. The linked AI policy is SPE's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.8,
+ "usage": {
+  "input": 4003,
+  "cached_input": 2270,
+  "output": 725,
+  "reasoning": 68
+ }
+}

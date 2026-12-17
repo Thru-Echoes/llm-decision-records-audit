@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "unclassified wording",
+  "venue_id": "water-resources-research",
+  "target": "B2-025:accepted",
+  "item": "v30702742e6b7",
+  "detail": "disclose_use: 'are not included' (declarative) in: Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these disclosure guidelines."
+ },
+ {
+  "kind": "unclassified wording",
+  "venue_id": "water-resources-research",
+  "target": "B2-025:published",
+  "item": "v2d0de45a441d",
+  "detail": "disclose_use: 'In your Methods' (other) in: In your Methods when AI is used to assist with your research methodology, data collection or analysis, or literature review processes."
+ },
+ {
+  "kind": "unclassified wording",
+  "venue_id": "water-resources-research",
+  "target": "B2-025:published",
+  "item": "v2d0de45a441d",
+  "detail": "disclose_use: 'In your figure captions' (other) in: In your figure captions when AI generates or edits any visual content that appears in your manuscript."
+ },
+ {
+  "kind": "exemption in a disclosure topic",
+  "venue_id": "water-resources-research",
+  "target": "B2-025:published",
+  "item": "v2d0de45a441d",
+  "detail": "disclose_use: 'typically do not require' (modal or directive word) in: Simple grammar correction, formatting, and word choice suggestions typically do not require disclosure."
+ },
+ {
+  "kind": "unclassified wording",
+  "venue_id": "water-resources-research",
+  "target": "R2026",
+  "item": "vea590d337055",
+  "detail": "disclose_use: 'are not included' (declarative) in: Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these disclosure guidelines."
+ },
+ {
+  "kind": "unclear status",
+  "venue_id": "atmosphere",
+  "target": "published",
+  "item": "B2-021",
+  "detail": "disclosure_location"
+ }
+]

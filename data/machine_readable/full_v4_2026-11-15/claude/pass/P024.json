@@ -1,0 +1,224 @@
+{
+  "paper_key": "P024",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 15, A.4 GPT-based analysis (boxed prompt template)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Boxed full prompt template (Imagine you are a political scientist..., article title/text placeholders, JSON answer instructions, placeholder for the numbered question list). Packet text for p. 15 has the heading only; wording visible in the page picture.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole template with placeholders and all instructions is shown; the question list is a placeholder filled by the per-question boxes. A footnote says 20 questions were asked but only 18 are listed."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main pp. 16-26, Appendix A.4.1 to A.4.17 (boxed question wordings)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Seventeen boxed question wordings (proper article, type, content, broadly/mainly activism, broadly/mainly climate change, threat, risks, solutions, disruption, peaceful vs violent, helpful, polarising, quoted actors, motivation vs disruption, focus group). Packet text says 'The exact wording of the prompt was:' then nothing; wording only in pictures.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Each question is given as 'the exact wording of the prompt'. Two further question variants that were asked but dropped from analysis are not shown (footnote on p. 15)."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 27, A.4.18 100 word summary (boxed prompt)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Boxed prompt 'Summarize the article in at most 100 words.' Wording appears only in the page picture, not in the packet text.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Single short instruction given as the exact wording; nothing else appears to be needed for this question."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 32, A.8 Scraping press releases for actions (boxed full prompt)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Boxed full prompt used on activist press releases (type, number, date, location questions with JSON response). Packet text has the lead-in sentence but not the box contents.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Introduced as 'the text of the full prompt we used', with placeholder for the press release text and all four questions."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/Data_from_SQL/results_GPT.RDS",
+      "form": "text_not_extractable",
+      "own_material": true,
+      "evidence_quote": "tree/Data_from_SQL/results_GPT.RDS (other, 1878502 bytes)",
+      "evidence_note": "Binary R serialisation file holding GPT-4 raw JSON responses per article (1_GetData_from_SQL.R saves url, response, keyword, newspaper). Listed only; contents not in packet and not plain text. Processed versions: Data/results_GPT_processed.RDS, data_GPT_analysis.RDS.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Scripts save the response column for all ai_responses rows of the study version, and the paper says all data except article texts are shared; I could not inspect the file and cannot tell whether the summaries are included."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/human_validation_full_with_AI.csv",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Validation/human_validation_full_with_AI.csv (text, 373819 bytes)",
+      "evidence_note": "Text CSV pairing GPT-4 responses (response column parsed in validation.ipynb) with three human raters for 60 articles. File content not shown in the packet (repository text cut).",
+      "coverage": "partial",
+      "coverage_reason": "Covers only the 60-article validation sample, not all analysed articles."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/Data_Actions/responses_1.json",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Data_Actions/responses_1.json (text, 22129 bytes)",
+      "evidence_note": "JSON files (with responses_2_3.json) holding GPT-4 answers on Last Generation press releases, read by 3_Process_Actions.R. Contents not shown in packet, inferred from the script.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Two files together appear to cover the press releases used for the action markers (about 400 releases); contents not inspected."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main pp. 16-26, Appendix A.4 (per-question descriptions of GPT-4 answers)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "In the filtered data (see Section A.5), GPT-4 responded with",
+      "evidence_note": "Paper reports answer distributions and describes example articles per question but gives no per-article answers. Tables and figures show aggregated proportions only.",
+      "coverage": "description_only",
+      "coverage_reason": "Only summary statistics and prose descriptions of selected answers; no actual outputs are printed."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 27, A.4.18 100 word summary",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "article, which we can share. The exact wording of the prompt was:",
+      "evidence_note": "Paper says the 100-word GPT-4 summaries can be shared, but none are printed and no location is stated.",
+      "coverage": "description_only",
+      "coverage_reason": "Summaries are mentioned as shareable; no content or link is given in the text."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/2_Process_JSON.R",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "for(i in 1:N) l_data_from_JSON[[i]] <- fromJSON(txt=as.character(results_cmb$response[i]))",
+      "evidence_note": "R script that parses the raw GPT-4 JSON responses into question columns and repairs a shifted row. It handles the outputs; no script that calls the GPT-4 API appears in the listing.",
+      "coverage": "partial",
+      "coverage_reason": "Complete script for processing outputs, but the code that sends articles to the model is not among the 75 listed files."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/1_GetData_from_SQL.R",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "SELECT * FROM ai_responses WHERE version LIKE '1.5.0%'",
+      "evidence_note": "R script querying the project database table of AI responses; credentials removed, database itself not shared. Part of the AI-output pipeline, not the model call.",
+      "coverage": "partial",
+      "coverage_reason": "Runs only against a private database; shows how responses were pulled, not how they were generated."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 4, Section 2.3 GPT-based analyses",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "GPT-4 Turbo (gpt-4-1106-preview)",
+      "evidence_note": "Model name and version given, with zero-shot use and an enforced JSON answer format. No temperature, token limit or other parameters stated.",
+      "coverage": "partial",
+      "coverage_reason": "Model identifier is exact, but sampling parameters and API configuration are not reported."
+    },
+    {
+      "part": "settings",
+      "source": "repository",
+      "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/helpers.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "where t2.version like '1.5.0-gpt-4-turbo'",
+      "evidence_note": "SQL filter in helpers.py selects responses by version tag '1.5.0-gpt-4-turbo', i.e. the prompt/model version label; no parameters.",
+      "coverage": "partial",
+      "coverage_reason": "Only a version label of the run, not the model settings themselves."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:jmbh/ClimateActivistCoverage",
+      "own_material": true,
+      "reason": "Data and Materials availability statements: code to reproduce all results and all data except full article texts."
+    },
+    {
+      "link": "osf:m6dpg",
+      "own_material": false,
+      "reason": "DOI in the reference list for Valentim (2023), a cited paper; the repository fetch also failed (not found)."
+    },
+    {
+      "link": "osf:r2qhn",
+      "own_material": false,
+      "reason": "Reference list entry for Davis et al. (2023) public opinion on climate protest, a cited third-party dataset on UK protest polls."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 9 (whole page rendered)",
+    "main p. 15 (whole page rendered)",
+    "main p. 16 (whole page rendered)",
+    "main p. 17 (whole page rendered)",
+    "main p. 18 (whole page rendered)",
+    "main p. 19 (whole page rendered)",
+    "main p. 20 (whole page rendered)",
+    "main p. 21 (whole page rendered)",
+    "main p. 22 (whole page rendered)",
+    "main p. 24 (whole page rendered)",
+    "main p. 25 (whole page rendered)",
+    "main p. 26 (whole page rendered)",
+    "main p. 27 (whole page rendered)",
+    "main p. 29 (whole page rendered)",
+    "main p. 32 (whole page rendered)",
+    "main p. 33 (whole page rendered)",
+    "main p. 34 (whole page rendered)",
+    "main p. 35 (whole page rendered)",
+    "main p. 36 (whole page rendered)",
+    "main p. 37 (whole page rendered)",
+    "main p. 38 (whole page rendered)",
+    "main p. 39 (whole page rendered)",
+    "main p. 40 (whole page rendered)",
+    "main p. 41 (whole page rendered)",
+    "main p. 42 (whole page rendered)",
+    "main p. 43 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository text was cut at 80000 characters (README, SQL_query_keywords.txt, validation.ipynb outputs not shown); 7_Analysis_GPT.R and 8_Analysis_Additional.R are cut mid-file. RDS outputs are binary R files, form text_not_extractable is a judgment. Frequency-analysis regex (p. 15) is not an AI part. The osf:r2qhn files (UK polls, interviews) belong to a cited third-party dataset and were checked by listing and skim only (poll tables and media counts); none concerns generative AI.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "partial",
+      "reason": "Full template (p. 15), 17 question wordings (pp. 16-26), summary prompt (p. 27) and press-release prompt (p. 32) given verbatim, all in images; two dropped question variants are not shown.",
+      "form": "image"
+    },
+    {
+      "part": "output",
+      "coverage": "likely_complete",
+      "reason": "Raw GPT-4 responses per article appear to be shared as RDS files plus press-release JSON and a 60-article validation CSV; contents not inspected and the RDS format is not plain text; summaries' location unclear.",
+      "form": "text_not_extractable"
+    },
+    {
+      "part": "code",
+      "coverage": "partial",
+      "reason": "R scripts for pulling, parsing and analysing responses and a validation notebook are given as text; the code that sends articles to GPT-4 and the scraper are not in the listing.",
+      "form": "text"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Model gpt-4-1106-preview named, zero-shot and enforced JSON output stated; temperature and other parameters not given.",
+      "form": "text"
+    }
+  ]
+}

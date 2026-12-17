@@ -1,0 +1,534 @@
+{
+ "form": {
+  "version_id": "v4aec969c4d35",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are required to include a clear Artificial Intelligence (AI) Use Declaration in their manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     },
+     {
+      "quote": "If no AI tools were used, this must be explicitly stated.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If no AI tools were used"
+     },
+     {
+      "quote": "Authors are required to include a clear \"Artificial Intelligence (AI) Use Declaration\" in the manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If AI is used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI is used"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     }
+    ]
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are required to include a clear Artificial Intelligence (AI) Use Declaration in their manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     },
+     {
+      "quote": "The declaration form must be submitted along with the manuscript. The form can be downloaded from\nAI usage declaration form",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are required to include a clear \"Artificial Intelligence (AI) Use Declaration\" in the manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If AI is used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI is used"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are required to include a clear Artificial Intelligence (AI) Use Declaration in their manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration form must be submitted along with the manuscript. The form can be downloaded from\nAI usage declaration form",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are required to include a clear \"Artificial Intelligence (AI) Use Declaration\" in the manuscript to ensure transparency and compliance with publication ethics.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools must not be listed as authors, and authors remain fully responsible for the accuracy, originality, and integrity of the manuscript.",
+      "operative_phrase": "must not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Specifically, AI cannot be used to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams.",
+      "operative_phrase": "cannot",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "if so"
+     },
+     {
+      "quote": "AI tools must not be listed as authors, and authors remain fully responsible for the accuracy, originality, and integrity of the manuscript.",
+      "operative_phrase": "remain fully responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The utilization of AI and AI-assisted tools during manuscript preparation is permitted strictly for enhancing language and readability.",
+      "operative_phrase": "is permitted",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "strictly for enhancing language and readability"
+     },
+     {
+      "quote": "These technologies must not substitute fundamental research responsibilities.",
+      "operative_phrase": "must not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "fundamental research responsibilities",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Specifically, AI cannot be used to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams.",
+      "operative_phrase": "cannot",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "If AI is used",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI is used"
+     },
+     {
+      "quote": "Authors should remain vigilant, as AI systems can produce responses that seem authoritative but are actually inaccurate, incomplete, or biased.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Ultimately, the authors bear full responsibility and accountability for all content and outcomes presented in the manuscript.",
+      "operative_phrase": "bear full responsibility and accountability",
+      "phrase_form": "declarative",
+      "scope_quote": "for all content and outcomes presented in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "AI tools must not be listed as authors, and authors remain fully responsible for the accuracy, originality, and integrity of the manuscript."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The declaration-content sentence, no-use statement, and authorship/responsibility sentence each occur twice verbatim; each identical sentence is listed once per applicable topic. The two declaration-requirement sentences differ in wording and quotation marks and are both retained. 'The extent of its use' is coded as an additional instruction, not as an explicit request to identify sections affected. Language editing and data analysis are examples of disclosure purposes, not restrictions on the declaration's scope. The later policy permits AI strictly for language/readability and prohibits research uses, although the earlier declaration instructions give data analysis as an example purpose. The declaration form is identified by its immediately following download text; its contents are not provided. The form link and general author-guidelines link are not treated as links to another AI policy page. General peer-review procedures and editor approval for more than six authors are not AI-specific rules. 'In the work' is coded as an other disclosure location, while the named AI declaration is coded as a declaration section."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 65.0,
+ "usage": {
+  "input": 4376,
+  "cached_input": 4373,
+  "output": 4310,
+  "reasoning": 319
+ }
+}

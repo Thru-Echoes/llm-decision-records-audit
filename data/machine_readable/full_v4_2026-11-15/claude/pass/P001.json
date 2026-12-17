@@ -1,0 +1,198 @@
+{
+ "paper_key": "P001",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, Domain-Specific Prompt Engineering (five principles)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Converts all date expressions to ISO format",
+   "evidence_note": "Five prompt design principles (alias normalization, field segmentation, date format, units, contextual association) described in prose; no prompt wording given.",
+   "coverage": "description_only",
+   "coverage_reason": "Paper lists principles the prompts follow and says a 'carefully designed prompt template' was used, but never prints the prompt text or placeholders."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:JW135/herbarium-OCR-LLM-pipeline file tree/docs/prompt_design_principles.md",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the complete prompt templates are also withheld",
+   "evidence_note": "Markdown document restating the principles (plus JSON-only output constraint); states the full templates are withheld for licence/IP reasons.",
+   "coverage": "description_only",
+   "coverage_reason": "Conceptual framework only; the file itself says the complete prompt templates are withheld."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:JW135/herbarium-OCR-LLM-pipeline file tree/scripts/main_pipeline.py (extract_info_with_deepseek)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Extract structured herbarium label information from the following text:",
+   "evidence_note": "One-sentence f-string prompt plus OCR text, in a script whose header says the full prompt design is a simplified placeholder.",
+   "coverage": "example_only",
+   "coverage_reason": "Header says 'full prompt design are simplified placeholders'; this one-liner has no field list, alias rules or format rules, so it is not the prompt used in the study."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement oo_1458097.png (Suppl. material 1: Darwin Core Field Mapping and Descriptions)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Table image listing the 16 target fields, Darwin Core definitions and example Chinese/English label aliases that the prompt normalizes; no instruction wording.",
+   "coverage": "partial",
+   "coverage_reason": "Gives the target schema and example aliases the prompt maps, but only as example aliases ('Example Field Aliases') and not the instructions given to the model."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement oo_1502299.xlsx (Suppl. material 3, Sheet1, 360 rows)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "IBSC 0771021.jpg",
+   "evidence_note": "Per-image DeepSeek-extracted fields (16 Darwin Core fields) plus OCR statistics for the printed-label images, as tab-separated text rows.",
+   "coverage": "partial",
+   "coverage_reason": "Covers printed labels only (359 of 600 images); no handwritten-label outputs, and the packet showed only about half the rows (cut at 40000 of 74291 characters)."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Figure 4",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of the Excel batch output sheet with extracted fields per image; rows too small to read, shown to illustrate the output file.",
+   "coverage": "example_only",
+   "coverage_reason": "Small screenshot of a few dozen rows of the output spreadsheet; illustrates the output, the full outputs are in Suppl. material 3."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Structured Field Extraction Performance",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "1982-08-24",
+   "evidence_note": "A few model outputs quoted in running text: split recordedBy/recordNumber and date normalized to 1982-08-24.",
+   "coverage": "example_only",
+   "coverage_reason": "Isolated illustrative examples of what the model produced, not the outputs the results rest on."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:JW135/herbarium-OCR-LLM-pipeline file tree/scripts/main_pipeline.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Minimal pipeline for automated plant specimen label processing",
+   "evidence_note": "Runnable Python script: PaddleOCR, DeepSeek API call, JSON parsing, confidence flag, Excel output with resume support.",
+   "coverage": "partial",
+   "coverage_reason": "Described as a demonstrative minimal pipeline with simplified placeholders; lacks the real prompt, the 0.95/0.9 tiering columns and the accuracy-scoring step, so it does not reproduce the study run."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:JW135/herbarium-OCR-LLM-pipeline file tree/scripts/main_pipeline.py (payload)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "\"temperature\": 0.1,",
+   "evidence_note": "DeepSeek request payload: model deepseek-chat, temperature 0.1, seed 420, 30 s timeout; PaddleOCR PP-OCRv3 model directories.",
+   "coverage": "partial",
+   "coverage_reason": "Model alias and sampling settings appear only in the demonstration script, not in the paper; no model snapshot or date, max tokens or system prompt, and the script is a simplified demo."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, Research Environment Configuration",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The processing pipeline was implemented in Python 3.10.",
+   "evidence_note": "Names Python 3.10, PaddleOCR PP-OCRv3, 'DeepSeek LLM API' and the macOS/Apple M2 machine; no LLM version or parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Gives the software and hardware setup but not the DeepSeek model version, temperature or other parameters."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:JW135/herbarium-OCR-LLM-pipeline file tree/scripts/requirements.txt",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "paddleocr>=2.7.0",
+   "evidence_note": "Dependency list with lower-bound versions for paddleocr, paddlepaddle, pandas, numpy, openpyxl, requests.",
+   "coverage": "partial",
+   "coverage_reason": "Only minimum versions, not pinned; says nothing about the LLM configuration."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:JW135/herbarium-OCR-LLM-pipeline",
+   "own_material": true,
+   "reason": "Author's own repository holding the demonstrative pipeline code, benchmark data, ground truth and documentation, per Availability of data and materials."
+  },
+  {
+   "link": "github:PaddlePaddle/PaddleOCR",
+   "own_material": false,
+   "reason": "Third-party open-source OCR engine the paper cites and uses; not the paper's own record and not the generative model."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)",
+  "supplement a.png (picture file)",
+  "supplement b.png (picture file)",
+  "supplement c.png (picture file)",
+  "supplement d.png (picture file)",
+  "supplement e.png (picture file)",
+  "supplement f.png (picture file)",
+  "supplement g.png (picture file)",
+  "supplement h.png (picture file)",
+  "supplement i.png (picture file)",
+  "supplement j.png (picture file)",
+  "supplement k.png (picture file)",
+  "supplement l.png (picture file)",
+  "supplement m.png (picture file)",
+  "supplement n.png (picture file)",
+  "supplement o.png (picture file)",
+  "supplement oo_1458097.png (picture file)",
+  "supplement p.png (picture file)"
+ ],
+ "packet_read": "all",
+ "notes": "Packet cut the xlsx at 40000 of 74291 chars, the PaddleOCR listing and text at 80000 chars. Repo data/*.xlsx (benchmark, evaluation, ground truth) were listed as 'other' with no content shown, so not judged. sample_ocr_output.json is PaddleOCR output, not LLM output. Fig. 2 is a workflow diagram, Figs 3, 5-7 are OCR or accuracy plots: none counted. Supplement a-p pictures are input labels. PaddleOCR repo is third-party, no LLM record in it.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "Five principles are described in prose and a field/alias table is given; the only literal prompt is a simplified one-line placeholder in the demo script, and the full templates are stated to be withheld.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Per-image DeepSeek outputs for the printed-label images are in a text spreadsheet (Suppl. material 3); handwritten-label outputs behind the 64.7% result are not given, and the packet showed only part of the sheet.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "A demonstrative main_pipeline.py with the OCR and DeepSeek call and resume logic is given as text; it uses a placeholder prompt and omits tiering columns and accuracy scoring, so it is not the full study code.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model alias deepseek-chat, temperature 0.1 and seed 420 appear in the demo script and the environment is named in the paper; no model snapshot or date, and the paper itself gives no LLM parameters.",
+   "form": "text"
+  }
+ ]
+}

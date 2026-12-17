@@ -1,0 +1,205 @@
+{
+ "form": {
+  "paper_key": "P035",
+  "received_date": "2025-03-18",
+  "revised_date": "2025-04-17",
+  "accepted_date": "2025-04-30",
+  "published_date": "2025-05-03",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "First, text predictions from the model were generated on the samples of the evaluation dataset."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We tested closed, cloud-based VLMs from OpenAI and Google Deepmind, and Qwen2.5-VL open-weight models on our evaluation dataset."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "We presented a family of state-of-the-art VLMs fine-tuned specifically for forest fire detection and structured description."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Gemini Pro 1.5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Pro 1.5 Version 002"
+   },
+   {
+    "name": "Gemini Flash 2.0",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Flash 2.0 Version 001"
+   },
+   {
+    "name": "Gemini Flash 2.0 Lite",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Flash 2.0 Lite Version 001"
+   },
+   {
+    "name": "Gemini Pro 2.0",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini Pro 2.0 Experimental 2025-02-05"
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Based on these criteria, we selected Google DeepMind\u2019s Gemini 2.0 models and OpenAI\u2019s GPT-4o family as closed-source references."
+   },
+   {
+    "name": "GPT-4o mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o 2024-08-06 GPT-4o mini 2024-07-18"
+   },
+   {
+    "name": "Qwen2.5-VL-3B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Notably, Qwen2.5-VL-3B outperformed its larger variants in some metrics, showing a smaller performance gap compared to the 72B model than to the 7B model."
+   },
+   {
+    "name": "Qwen2.5-VL-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-VL-7B 92.7 79.7 32.2 68.2"
+   },
+   {
+    "name": "Qwen2.5-VL-72B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Qwen2.5-VL-72B 93.7 83.4 34.6 70.5"
+   },
+   {
+    "name": "ForestFireVLM-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The following images were randomly picked from the evaluation dataset and show the outputs with ForestFireVLM-7B."
+   },
+   {
+    "name": "ForestFireVLM-3B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The smaller variant, ForestFireVLM-3B, also performed well, with 61.5% for fire state, 68.1% for fire type, and an average of 64.8%."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "The annotation workflow included creating preliminary suggestions with an off-the-shelf VLM before manually editing all fields in a web-hosted Argilla environment."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "For open-weight models, we chose the Qwen2.5-VL family, which includes models with 3B, 7B, and 72B parameters [6]."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "Based on these criteria, we selected Google DeepMind\u2019s Gemini 2.0 models and OpenAI\u2019s GPT-4o family as closed-source references."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "All evaluations across inference methods and providers were made with a temperature setting of 0.0, which should improve the reproducibility of our results."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "To ensure that a forest fire is recognized reliably, the following questions are therefore asked: \u201cCan smoke from a forest fire be seen in the picture?\u201d, \u201cCan flames from a forest fire be seen in the picture?\u201d, and \u201cCan it be confirmed that this is an uncontrolled forest fire?\u201d."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "To select suitable VLMs for extracting detailed and structured information from forest fire images, we considered several key factors, such as the computational cost of running a model, either through API credits or on local hardware, results on common benchmarks, and the availability of established fine-tuning frameworks and associated code."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "After all predictions had been generated, we validated the structured output, converted the text to a Python dictionary, and compared all keys to the human-annotated groundings from the evaluation dataset."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We worked with three different datasets to train and evaluate our approach. The first two are new datasets for the specific task of forest fire description."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2. Materials and Methods",
+   "quote": "For open-weight models, we chose the Qwen2.5-VL family, which includes models with 3B, 7B, and 72B parameters [6]."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Bai, S.; Chen, K.; Liu, X.; Wang, J.; Ge, W.; Song, S.; Dang, K.; Wang, P.; Wang, S.; Tang, J.; et al. Qwen2.5-VL Technical Report. arXiv 2025, arXiv:2502.13923."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "3.2. Examples",
+   "quote": "Figure 5. Answers from ForestFireVLM-7B for an image of a real forest fire in 2022."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.1. Key Takeaways",
+   "quote": "We tested closed, cloud-based VLMs from OpenAI and Google Deepmind, and Qwen2.5-VL open-weight models on our evaluation dataset."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The VLM used to suggest preliminary annotations is not identified; it may be one of the named models or another model. Published benchmark results for PaliGemma, Phi3 and LLaVA are attributed to prior work and are not treated as tools used by these authors. Model checkpoint dates are release identifiers, not dates of use. Repository access dates do not establish when inference or training occurred. Questions and answer options are disclosed, but the complete 526-token prompt is not reproduced. The paper links external evaluation and inference code and additional data. Figures display model-generated textual answers over source imagery; they are not described as AI-generated images. Integration into the operational UAV detection pipeline is proposed rather than demonstrated."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 74.4,
+ "usage": {
+  "input": 37512,
+  "cached_input": 19664,
+  "output": 4294,
+  "reasoning": 343
+ }
+}

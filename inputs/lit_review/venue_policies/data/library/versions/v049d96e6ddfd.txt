@@ -1,0 +1,13 @@
+Information for Authors of Springer Computer Science Proceedings
+Below you will find Springer's guidelines and technical instructions for the
+preparation of contributions
+to be published in one of the following series or subseries:
+Lecture Notes in Computer Science
+(LNCS),
+Lecture Notes in Artificial Intelligence
+(LNAI),
+Lecture Notes in Bioinformatics
+(LNBI),
+LNCS Transactions
+,
+Lecture Notes in Business Information Processing

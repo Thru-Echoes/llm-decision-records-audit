@@ -1,0 +1,64 @@
+{
+ "form": {
+  "version_id": "v33c433eb70f6",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Additionally, GenAI tools cannot be listed as authors of the paper, as they do not possess the capability to create knowledge or assume academic responsibility. COPE has already provided detailed guidance on this matter, which is available here: [COPE Position Statement on AI and Authorship] (\nhttps://publicationethics.org/cope-position-statements/ai-author\n).",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE",
+    "COPE Position Statement on AI and Authorship"
+   ]
+  },
+  "notes": "Disclosure of tool functionality and specific application asks how tools were used, not which particular outputs or manuscript parts involved AI. Review, editing, and human guidance are required, but authors need not report their edits or describe human roles. Risks are identified without requiring authors to discuss them. Accountability and possible ethical issues name no venue action. Plagiarism checking is assigned to authors, not the venue."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.2,
+ "usage": {
+  "input": 3132,
+  "cached_input": 2270,
+  "output": 610,
+  "reasoning": 179
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vc146c580f60b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires AI use to be acknowledged and documented appropriately, but does not specify outputs to identify or records to supply or retain. Human accountability is stated without requiring authors to describe their role. Think. Check. Submit. appears in a separate section, not as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.6,
+ "usage": {
+  "input": 2756,
+  "cached_input": 2270,
+  "output": 343,
+  "reasoning": 55
+ }
+}

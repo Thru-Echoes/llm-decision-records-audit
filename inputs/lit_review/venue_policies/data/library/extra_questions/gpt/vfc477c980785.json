@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vfc477c980785",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The policy requires AI-generated content to be disclosed and AI use to be explained, but does not explicitly require identification of particular outputs or manuscript parts. Vetting, fact-checking and author responsibility do not require reporting output disposition or human roles. Errors are discussed, but authors are not asked to discuss limitations. The sentence beginning \u201cIf AIgenerated content is included within a manuscript without an\u201d is cut off; no consequence can be inferred from the missing text. The industry features are not author-facing publication rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.3,
+ "usage": {
+  "input": 5200,
+  "cached_input": 2270,
+  "output": 680,
+  "reasoning": 351
+ }
+}

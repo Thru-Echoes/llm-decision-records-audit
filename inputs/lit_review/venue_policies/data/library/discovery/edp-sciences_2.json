@@ -1,0 +1,82 @@
+{
+ "form": {
+  "setter": "EDP Sciences",
+  "pages": [
+   {
+    "url": "https://www.edpsciences.org/en/publishing-policies-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide Publishing Policies & Ethics document containing an 'AI and Ethics' section addressed explicitly to authors. Reviewer and editor guidance is part of the same document. ([edpsciences.org](https://www.edpsciences.org/en/publishing-policies-ethics))"
+   },
+   {
+    "url": "https://www.edpsciences.org/fr/politique-de-publication-et-ethique",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "French-site address for the publisher's ethics document; its text includes the author-facing AI policy alongside reviewer and editor guidance. ([edpsciences.org](https://www.edpsciences.org/fr/politique-de-publication-et-ethique?utm_source=openai))"
+   },
+   {
+    "url": "https://www.edpsciences.org/en/news-highlights/2845-edp-sciences-aligns-with-cope-s-position-on-ai-and-authorship-in-research-publications",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher announcement dated March 14, 2023, addressing authors' use of AI tools and announcing EDP Sciences' position on AI and authorship. ([edpsciences.org](https://www.edpsciences.org/en/news-highlights/2845-edp-sciences-aligns-with-cope-s-position-on-ai-and-authorship-in-research-publications))"
+   },
+   {
+    "url": "https://www.edpsciences.org/fr/actualites/2848-edp-sciences-aligns-with-cope-s-position-on-ai-and-authorship-in-research-publications",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Separate French-site address for the March 14, 2023 announcement, carrying author-facing text about AI use and authorship. ([edpsciences.org](https://www.edpsciences.org/fr/actualites/2848-edp-sciences-aligns-with-cope-s-position-on-ai-and-authorship-in-research-publications))"
+   },
+   {
+    "url": "https://www.edpsciences.org/en/news-highlights/3035-edp-sciences-updates-its-policy-on-ai-and-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher announcement dated October 23, 2025, describing an updated AI policy and explicitly addressing authors' use of AI in manuscripts. ([edpsciences.org](https://www.edpsciences.org/en/news-highlights/3035-edp-sciences-updates-its-policy-on-ai-and-ethics))"
+   },
+   {
+    "url": "https://www.bio-conferences.org/about-the-journal/publishing-policies-ethics",
+    "level": "journal",
+    "applies_to": [
+     "bio-web-of-conferences"
+    ],
+    "reason": "Venue-specific Publishing Policies & Ethics address explicitly designated in BIO Web of Conferences' editorial guidelines as the ethical rules authors must follow. Retained for archive inspection; direct retrieval returned HTTP 403, so its current AI wording could not be verified. ([bio-conferences.org](https://www.bio-conferences.org/doc_journal/woc/bioconf_editorial_guidelines.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://www.bio-conferences.org/for-authors",
+    "level": "journal",
+    "applies_to": [
+     "bio-web-of-conferences"
+    ],
+    "reason": "Venue's own instructions-for-authors address, retained as requested for venue-level archive inspection. The indexed description directs authors to Publishing Policies & Ethics; direct retrieval returned HTTP 403, preventing verification of any standalone AI text. ([sur.ly](https://sur.ly/i/bio-conferences.org/?utm_source=openai))"
+   },
+   {
+    "url": "https://zenodo.org/records/23060715",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "EDP Sciences-authored L-O-C-A-D checklist resource, linked from the publisher's AI policy, with guidance explicitly addressed to authors as well as reviewers and editors. It is publisher guidance deposited on Zenodo, not a policy set by a separate publishing platform. ([zenodo.org](https://zenodo.org/records/23060715))"
+   }
+  ],
+  "notes": "Searched EDP Sciences' publisher ethics policies and AI announcements, BIO Web of Conferences' author instructions and ethics pages, and Web of Conferences-wide AI guidance. Included distinct English- and French-site policy addresses but omitted duplicate copies on unrelated EDP subdomains. BIO Web of Conferences pages returned HTTP 403; its two venue-level addresses are archive-discovery candidates rather than verified current AI-text pages. No separate hosting or co-publishing company's applicable author AI policy was found. The publisher policy also links to an EDP-hosted L-O-C-A-D checklist PDF, but that address returned HTTP 404. The Zenodo checklist was published September 30, 2026, later than the requested venue years; it is included for completeness, without implying applicability in 2024\u20132025. The English and French 2023 announcements have different numeric IDs: 2845 and 2848, respectively."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 64.5,
+ "usage": {
+  "input": 61403,
+  "cached_input": 5125,
+  "output": 2020,
+  "reasoning": 973
+ }
+}

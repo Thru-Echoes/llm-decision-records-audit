@@ -1,0 +1,191 @@
+{
+ "form": {
+  "paper_key": "P041",
+  "received_date": "2025-07-13",
+  "revised_date": "2025-12-24",
+  "accepted_date": "2025-12-24",
+  "published_date": "2026-01-01",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "First, LLM evaluators independently assigned blinded 0\u2212100 scores using a standardized five-tier rubric"
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "This process transforms raw textbook content into a structured and traceable training corpus containing question\u2212answer pairs enriched with reasoning traces and pedagogical distractors, suitable for reinforcement learning from AI feedback."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We evaluated the base model (gpt-4o-mini), its fine-tuned variant (gpt-4o-mini-ft), a state-of-the-art comparator (gpt-4.1 mini-2025\u2212\n04\u221214), and their corresponding agentic work-\nflows."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Additionally, we design an agentic workflow that equips the LLM with the capability to utilize external tools, such as retrieval-augmented generation (RAG) and arithmetic operations, while enabling self-evaluation and reflective response refinement."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "gpt-4o",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The retrieved texts are then analyzed by gpt-4o agents operating under a rigorously defined academic protocol."
+   },
+   {
+    "name": "gpt-4o-mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We fine-tuned the foundation model (i.e., gpt-4o-mini-2024\u2212\n07\u221218, hereafter gpt-4o-mini)"
+   },
+   {
+    "name": "gpt-4o-mini-ft",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We evaluated the base model (gpt-4o-mini), its fine-tuned variant (gpt-4o-mini-ft),"
+   },
+   {
+    "name": "gpt-4.1 mini-2025\u221204\u221214",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We evaluated the base model (gpt-4o-mini), its fine-tuned variant (gpt-4o-mini-ft), a state-of-the-art comparator (gpt-4.1 mini-2025\u2212\n04\u221214), and their corresponding agentic work-\nflows."
+   },
+   {
+    "name": "gpt-4.1",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+   },
+   {
+    "name": "DeepSeek-V3",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+   },
+   {
+    "name": "Qwen2.5",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+   },
+   {
+    "name": "Gemini-2.0-flash",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+   },
+   {
+    "name": "Gemini-2.5-pro",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To rigorously assess agreement patterns among the five LLM evaluators (gpt-4.1, DeepSeek-V3, Qwen2.5, Gemini-2.0-flash, and Gemini-2.5-pro), we implemented a sequential analytical approach combining pairwise and multirater agreement metrics through analyses on Cohen\u2019s kappa and Fleiss\u2019 kappa."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We evaluated the base model (gpt-4o-mini), its fine-tuned variant (gpt-4o-mini-ft), a state-of-the-art comparator (gpt-4.1 mini-2025\u2212\n04\u221214), and their corresponding agentic work-\nflows."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "Training was performed via OpenAI\u2019s API under consistent settings to ensure cross-model comparability."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Hyperparameters were set to two batches, three epochs, and a learning-rate multiplier of 0.2, based on pilot experiments suggesting stable convergence and validation accuracy."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Overall Evaluation: Assesses alignment with reference answers, focusing on factual correctness, logical reasoning, and clarity/completeness of calculations."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "To assess performance, we conduct comparative evaluations among fine-tuned models, base models, state-of-the-art (SOTA) models, and agentic benchmarking workflows using these three models."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "To ensure factual grounding, each AI-generated Q&A entry was reviewed in a structured format containing the question, model response, a reasoning trace (used only to aid expert inspection), and the retrieved textbook chunk from the RAG pipeline. Domain experts compared each response directly with the cited text and assessed factual accuracy, conceptual correctness, and relevance."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Unlike the data-acquisition workflow, which transforms text into training data, the benchmarking workflow actively engages with test questions to produce grounded, evidence-supported answers."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2. MATERIALS AND METHODS",
+   "quote": "To assess performance, we conduct comparative evaluations among fine-tuned models, base models, state-of-the-art (SOTA) models, and agentic benchmarking workflows using these three models."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "\u25a0REFERENCES",
+   "quote": "(51) OpenAI. Introducing GPT-4.1 in the API; 2025, https://openai.com/index/gpt-4-1/."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 2.",
+   "quote": "Figure 2. Performance comparison among the fine-tuned, baseline, and SOTA models and their agentic workflows."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.1. Fine-Tuning Improves Performance and Efficiency",
+   "quote": "Our experimental results (Figure 2) indicate that supervised fine-tuning leads to modest but consistent within-benchmark performance differences."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The supplied supplement discloses the evaluation rubric and validation examples, but data-synthesis prompts, API details, structured output schemas, and implementation code are also referred to external repositories whose contents are not supplied. Model snapshot dates and reference years are not dates of use. The non-generative text-embedding-3-small retrieval model is not counted as a generative AI tool. Verification includes expert review of generated training records, reference-answer benchmarking, human review of evaluator rationales, and inter-evaluator agreement testing. Reported benchmark scores vary across passages; the reliability section also refers to 384 items despite the stated 328-question test set. No manuscript-writing use is reported."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 88.3,
+ "usage": {
+  "input": 55093,
+  "cached_input": 51990,
+  "output": 5943,
+  "reasoning": 959
+ }
+}

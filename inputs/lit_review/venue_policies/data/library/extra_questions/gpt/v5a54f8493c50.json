@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v5a54f8493c50",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement to describe GenAI use in detail specifies a disclosure location, but does not explicitly ask authors to identify particular outputs or manuscript portions. Author responsibility and the statement that AI requires human direction do not ask authors to describe their human role. The prohibitions on manipulating research data and listing AI as an author name no enforcement action."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.3,
+ "usage": {
+  "input": 2577,
+  "cached_input": 2270,
+  "output": 335,
+  "reasoning": 38
+ }
+}

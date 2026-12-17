@@ -1,0 +1,267 @@
+{
+ "paper_key": "P028",
+ "items": [
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3, Materials and Methods",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT-3.5 (accessed March 20–21, 2024) responded to these requests.",
+   "evidence_note": "The paper identifies the model and access dates; it also names the ChatGPT web interface.",
+   "coverage": "partial",
+   "coverage_reason": "The model family and access dates are given, but sampling parameters and other configuration details are not."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, Table 1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Can you define an AR?",
+   "evidence_note": "The table gives the ten fundamental questions asked of ChatGPT.",
+   "coverage": "partial",
+   "coverage_reason": "All ten fundamental questions are listed, but the study also used 40 project-planning questions."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7–8, Physical Design and Construction",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "what will be the solid volume of the reef?",
+   "evidence_note": "The text gives prompts 13, 13a and 13b, including the successive revisions to the cube-volume question.",
+   "coverage": "partial",
+   "coverage_reason": "These are three of the study's questions, not the entire set."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Physical Design and Construction",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Finally, we designed Prompt 31:",
+   "evidence_note": "The text gives prompts 21, 21a and 31, including the material-density follow-up and deployment-area question.",
+   "coverage": "partial",
+   "coverage_reason": "Several project-planning questions are given, while others, including revisions 25–30, are not transcribed."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Is complexity in the",
+   "evidence_note": "The table gives the wording of prompts 11 and 22.",
+   "coverage": "partial",
+   "coverage_reason": "Only two physical-design questions are shown in this table."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Biological Design",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Prompt 42: “According to Nakamura (1980), the",
+   "evidence_note": "Prompt 42 gives the formula and asks for minimum column width at a specified current velocity.",
+   "coverage": "partial",
+   "coverage_reason": "One biological-design question is transcribed."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Table 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Can you provide information on local",
+   "evidence_note": "The table gives environmental-design prompts 32 and 34.",
+   "coverage": "partial",
+   "coverage_reason": "Two of the seven environmental-design questions are shown."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Table 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "How large should",
+   "evidence_note": "The table gives biological-design prompt 39.",
+   "coverage": "partial",
+   "coverage_reason": "The table shows one of the biological-design questions."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10, Biological Design",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Prompt 43: “When designing ARs, we aim for the",
+   "evidence_note": "Prompt 43 asks for a formula or design suggestion to reduce leeward current velocity.",
+   "coverage": "partial",
+   "coverage_reason": "One biological-design question is transcribed."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10, Table 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "What examples can you give of",
+   "evidence_note": "The table gives economic-design prompt 47.",
+   "coverage": "partial",
+   "coverage_reason": "The table shows one of the three economic-design questions."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "S2 Appendix, S3 Appendix, S4 Appendix, and S5 Appendix",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "about physical design and construction processes (Table 3, see",
+   "evidence_note": "The main text refers readers to these appendices alongside the project-planning question groups, but the appendices are not included in the packet.",
+   "coverage": "description_only",
+   "coverage_reason": "Their actual contents and completeness cannot be checked in the supplied packet."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 7, Physical Design and Construction",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "However, it seems there's a discrepancy",
+   "evidence_note": "The paper quotes part of ChatGPT's response to prompt 13 and reports its calculation.",
+   "coverage": "partial",
+   "coverage_reason": "A quoted statement and calculation are given, not the complete response corpus."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Physical Design and Construction",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Vsolid = 0.352 m3",
+   "evidence_note": "The paper reports generated calculation results for prompts 13b, 21, 21a and 31.",
+   "coverage": "partial",
+   "coverage_reason": "Selected numerical results and formulas are given, not the full responses."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Responses summarised",
+   "evidence_note": "The table paraphrases the responses to prompts 11 and 22.",
+   "coverage": "description_only",
+   "coverage_reason": "The table identifies its response entries as summaries rather than full generated answers."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Biological Design",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT found the result (W= column width is",
+   "evidence_note": "The paper reports ChatGPT's numerical answer to prompt 42.",
+   "coverage": "partial",
+   "coverage_reason": "The answer value is reported, but the complete model response is not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Table 4 and Table 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT evaluated the following factors that influence",
+   "evidence_note": "The tables summarize responses to prompts 32, 34 and 39.",
+   "coverage": "description_only",
+   "coverage_reason": "These are author summaries of selected answers, not the responses themselves."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Biological Design",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Vreduced = Vinitial  x (1 – Areef x Atotal-1)",
+   "evidence_note": "The paper reports a formula generated in response to prompt 43, along with a prose summary.",
+   "coverage": "partial",
+   "coverage_reason": "The generated formula is given, but the complete response is not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Table 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT summarised the benefits of AR applications as",
+   "evidence_note": "The table paraphrases the response to economic-design prompt 47.",
+   "coverage": "description_only",
+   "coverage_reason": "The entry summarizes the answer rather than reproducing it."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "S1 Appendix, S2 Appendix, S3 Appendix, S4 Appendix, and S5 Appendix",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Detailed answers can",
+   "evidence_note": "The paper directs readers to five appendices for detailed answers; none is supplied in the packet.",
+   "coverage": "description_only",
+   "coverage_reason": "The referenced answers cannot be inspected or assessed for completeness in the supplied packet."
+  }
+ ],
+ "links": [
+  {
+   "link": "zenodo:14698633",
+   "own_material": false,
+   "reason": "The link cites Mandal and colleagues' separate publication on AI in fishing crafts and gears."
+  },
+  {
+   "link": "zenodo:7528629",
+   "own_material": false,
+   "reason": "The link cites Larmarange's ggstats plotting package, not this study's own material."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "S1–S5 are cited but not supplied; their contents cannot be verified. Figure 2 is a project-planning flowchart, not AI-step code. The plotted expert ratings and word cloud are summaries, not individual model outputs. The repository listings concern external works; most file contents were not included.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "The ten fundamental questions and selected planning questions are in text. Other planning questions are missing from the supplied packet; referenced appendices were not supplied.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "A quoted response fragment, numerical answers and formulas are given; other answers are summarized. The detailed-answer appendices are referenced but not supplied.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable code for the ChatGPT interaction is mentioned or supplied. The paper describes a question–answer workflow and separate statistical analysis.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "ChatGPT-3.5, the web interface and access dates are identified; sampling parameters and other configuration details are not reported.",
+   "form": "text"
+  }
+ ]
+}

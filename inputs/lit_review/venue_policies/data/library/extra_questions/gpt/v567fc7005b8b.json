@@ -1,0 +1,64 @@
+{
+ "form": {
+  "version_id": "v567fc7005b8b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement that AI-generated content be disclosed, followed by a requirement to explain tool use, does not explicitly require identifying particular outputs or manuscript portions. Vetting, fact-checking and author responsibility do not require reporting human roles or what happened to outputs. Errors are discussed, but authors are not asked to discuss AI limitations. The code of conduct review is counted as a misconduct procedure."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.3,
+ "usage": {
+  "input": 2852,
+  "cached_input": 2270,
+  "output": 775,
+  "reasoning": 386
+ }
+}

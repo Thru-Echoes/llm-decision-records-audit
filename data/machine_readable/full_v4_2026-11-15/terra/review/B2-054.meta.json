@@ -1,0 +1,21 @@
+{
+ "paper_key": "B2-054",
+ "task": "review",
+ "model": "gpt-6.1-terra",
+ "started": "2026-11-16T19:00:26+00:00",
+ "seconds": 86.2,
+ "attempts": 1,
+ "finish_reason": "stop",
+ "input_tokens": 110246,
+ "output_tokens": 5358,
+ "reasoning_tokens": 763,
+ "cost_usd_estimate": 0.137,
+ "version": 4,
+ "packet_version": 4,
+ "packet_sha256": "bff725e87eff69561bec0024e88e128b4555401db3fa1427bc16a1e8bb4f7180",
+ "instructions_sha256": "8b5d29058e1e55ee0c837de38ef6d31d694b511d4d426755a882f4b76633c4ba",
+ "valid": true,
+ "error": "",
+ "images_sent_as_jpeg": false,
+ "saved_as": "B2-054"
+}

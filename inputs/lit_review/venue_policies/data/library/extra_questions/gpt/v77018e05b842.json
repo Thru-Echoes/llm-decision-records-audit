@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v77018e05b842",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt describes author-facing resources for citing and writing about AI, but does not reproduce their substantive requirements. References to transparency, methods, acknowledgments, and supporting information do not themselves require any of the disclosures or records asked about here. ACS resources are the publisher's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.8,
+ "usage": {
+  "input": 2520,
+  "cached_input": 2270,
+  "output": 383,
+  "reasoning": 95
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-023",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The process of the classification method based on DeepSeek proposed in this article is as follows: first, prepare the text to be classified, then use the prompt engineering in the forestry field, call the DeepSeek API interface, input these text to be classified into the classifier based on DeepSeek, and finally obtain the category of the document."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "From the experimental results, it can be seen that the ordinary DeepSeek method without using hint engineering does not have much advantage over BERT based methods. However, after using a little hint engineering, its performance is better than BERT based methods, and of course, even better than traditional Naive Bayes based methods."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The process of the classification method based on DeepSeek proposed in this article is as follows: first, prepare the text to be classified, then use the prompt engineering in the forestry field, call the DeepSeek API interface, input these text to be classified into the classifier based on DeepSeek, and finally obtain the category of the document."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "DeepSeek",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "DeepSeek is a large language model (LLM) series developed by DeepSeek AI, which supports ultra long contexts (128K tokens) and has powerful text understanding, code generation, and mathematical reasoning capabilities."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In this article, we introduce domain specific feature engineering (such as forestry) and call the DeepSeek interface to achieve good domain specific text classification results."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "DeepSeek is a large language model (LLM) series developed by DeepSeek AI, which supports ultra long contexts (128K tokens) and has powerful text understanding, code generation, and mathematical reasoning capabilities."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "In this article, we introduce domain specific feature engineering (such as forestry) and call the DeepSeek interface to achieve good domain specific text classification results."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The quality of classification is measured by the F-value, which is a compromise between accuracy and recall."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The process of the classification method based on DeepSeek proposed in this article is as follows: first, prepare the text to be classified, then use the prompt engineering in the forestry field, call the DeepSeek API interface, input these text to be classified into the classifier based on DeepSeek, and finally obtain the category of the document."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "V. EXPERIMENTS",
+   "quote": "The process of the classification method based on DeepSeek proposed in this article is as follows: first, prepare the text to be classified, then use the prompt engineering in the forestry field, call the DeepSeek API interface, input these text to be classified into the classifier based on DeepSeek, and finally obtain the category of the document."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "[11] DeepSeek-NLP Team (2023). DeepSeek Technical White Paper."
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "VI. CONCLUSION AND PROSPECT",
+   "quote": "From the experimental results, it can be seen that the DeepSeek method based on prompt engineering proposed in this paper performs better in text classification than BERT based and Naive Bayes based methods in specific fields, such as forestry mentioned in the article."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "DeepSeek is evaluated with and without forestry-domain prompt engineering, but no actual prompts, API settings, model version, or use dates are supplied. The introductory mention of DeepSeeker MoE-16m is a general example, not identification of the model used. BERT is an encoder-based classification baseline and is not counted as a generative AI tool. Verification consists of classification-performance testing against categorized documents. The publication year is printed in the conference and copyright information; the download timestamp is not a publication or AI-use date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 27.1,
+ "usage": {
+  "input": 8196,
+  "cached_input": 8193,
+  "output": 1564,
+  "reasoning": 172
+ }
+}
