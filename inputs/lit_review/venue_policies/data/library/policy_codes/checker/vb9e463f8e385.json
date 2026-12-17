@@ -1,0 +1,917 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vb9e463f8e385",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should disclose in their manuscript the use of AI and AI-assisted technologies and a statement will appear in the published work.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "If this is done, such use must be described in a reproducible manner in the methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of AI or AI-assisted tools is part of the research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "If this is done"
+      },
+      {
+       "quote": "No, this policy does not relate to tools such as spelling or grammar checkers.",
+       "operative_phrase": "does not relate",
+       "phrase_form": "declarative",
+       "scope_quote": "tools such as spelling or grammar checkers",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "writing"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "In addition, the policy does not cover reference managers that enable authors to collect, organize, annotate, and use references to scholarly articles \u2013 such as Mendeley, EndNote, Zotero and others. These tools can be used by authors without disclosure.",
+       "operative_phrase": "can be used",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "reference managers that enable authors to collect, organize, annotate, and use references to scholarly articles",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "writing"
+       ],
+       "excludes": [
+        "research",
+        "writing"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section, if relevant, or in a separate section preceding references or bibliography.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in formal research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "Where AI or AI-assisted tools are used in this context"
+      },
+      {
+       "quote": "We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript immediately above the references or bibliography entitled \u2018Declaration of AI and AI-assisted technologies in the writing process\u2019.",
+       "operative_phrase": "We ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": "who have used AI or AI-assisted tools"
+      },
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when preparing their statement"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the image creation or alteration process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "In that statement, we ask authors to specify the tool that was used and the reason for using the tool.",
+       "operative_phrase": "we ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when preparing their statement"
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the image creation or alteration process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_provider": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the image creation or alteration process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If this is done, such use must be described in a reproducible manner in the methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of AI or AI-assisted tools is part of the research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "If this is done"
+      },
+      {
+       "quote": "This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the image creation or alteration process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section, if relevant, or in a separate section preceding references or bibliography.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in formal research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "Where AI or AI-assisted tools are used in this context"
+      },
+      {
+       "quote": "In that statement, we ask authors to specify the tool that was used and the reason for using the tool.",
+       "operative_phrase": "we ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when preparing their statement"
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "as needed"
+      }
+     ]
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should disclose in their manuscript the use of AI and AI-assisted technologies and a statement will appear in the published work.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "If this is done, such use must be described in a reproducible manner in the methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of AI or AI-assisted tools is part of the research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "If this is done"
+      },
+      {
+       "quote": "Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section, if relevant, or in a separate section preceding references or bibliography.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in formal research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "if relevant"
+      },
+      {
+       "quote": "We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript immediately above the references or bibliography entitled \u2018Declaration of AI and AI-assisted technologies in the writing process\u2019.",
+       "operative_phrase": "We ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": "who have used AI or AI-assisted tools"
+      },
+      {
+       "quote": "In that statement, we ask authors to specify the tool that was used and the reason for using the tool.",
+       "operative_phrase": "we ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should disclose in their manuscript the use of AI and AI-assisted technologies and a statement will appear in the published work.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript immediately above the references or bibliography entitled \u2018Declaration of AI and AI-assisted technologies in the writing process\u2019.",
+       "operative_phrase": "We ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": "who have used AI or AI-assisted tools"
+      },
+      {
+       "quote": "In that statement, we ask authors to specify the tool that was used and the reason for using the tool.",
+       "operative_phrase": "we ask",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [
+        "declaration_section"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when preparing their statement"
+      }
+     ]
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author.",
+       "operative_phrase": "should not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Authorship implies responsibilities and tasks that can only be attributed to and performed by humans.",
+       "operative_phrase": "can only be attributed to and performed by humans",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Elsevier does not permit the use of generative AI or AI-assisted tools to create or alter images in submitted manuscripts.",
+       "operative_phrase": "does not permit",
+       "phrase_form": "declarative",
+       "scope_quote": "to create or alter images in submitted manuscripts",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Adjustments of brightness, contrast, or color balance are acceptable if they do not obscure or eliminate any information present in the original.",
+       "operative_phrase": "are acceptable",
+       "phrase_form": "declarative",
+       "scope_quote": "Adjustments of brightness, contrast, or color balance",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "if they do not obscure or eliminate any information present in the original"
+      },
+      {
+       "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or research methods (such as in AI-assisted imaging approaches to generate or interpret the underlying research data, for example in the field of biomedical imaging).",
+       "operative_phrase": "The only exception is",
+       "phrase_form": "declarative",
+       "scope_quote": "the use of AI or AI-assisted tools is part of the research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "if the use of AI or AI-assisted tools is part of the research design or research methods (such as in AI-assisted imaging approaches to generate or interpret the underlying research data, for example in the field of biomedical imaging)"
+      },
+      {
+       "quote": "The use of generative AI or AI-assisted tools in the production of artwork such as for book or commissioned content covers or graphical abstracts is not permitted.",
+       "operative_phrase": "is not permitted",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the production of artwork such as for book or commissioned content covers or graphical abstracts",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author.",
+       "operative_phrase": "should not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Please note the policy only refers to the writing process, and not to the use of AI tools to analyze and draw insights from data as part of the research process.",
+       "operative_phrase": "Please note",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Where authors use AI and AI-assisted technologies in the writing process, these technologies should only be used to improve readability and language of the work and not to replace key authoring tasks such as producing scientific, pedagogic, or medical insights, drawing scientific conclusions, or providing clinical recommendations.",
+       "operative_phrase": "should only be used",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "Where authors use AI and AI-assisted technologies in the writing process"
+      },
+      {
+       "quote": "Applying the technology should be done with human oversight and control and all work should be reviewed and edited carefully, because AI can generate authoritative-sounding output that can be incorrect, incomplete, or biased.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "The authors are ultimately responsible and accountable for the contents of the work.",
+       "operative_phrase": "are ultimately responsible and accountable",
+       "phrase_form": "declarative",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Authors should adhere to the AI software\u2019s specific usage policies and ensure correct content attribution.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the image creation or alteration process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+       "operative_phrase": "could be asked",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "Where applicable"
+      },
+      {
+       "quote": "This policy does not prevent the use of AI and AI-assisted tools in formal research design or research methods.",
+       "operative_phrase": "does not prevent",
+       "phrase_form": "declarative",
+       "scope_quote": "in formal research design or research methods",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "We suggest that authors follow this format when preparing their statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+       "operative_phrase": "We suggest",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the writing process",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [
+        "research"
+       ],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when preparing their statement"
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "This policy is specific to AI and AI-assisted tools, such as Large Language Models, which can generate output that may be used to create original content for publication."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment."
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "The authors are ultimately responsible and accountable for the contents of the work."
+    },
+    "exempts_language_editing": {
+     "value": "yes",
+     "quote": "No, this policy does not relate to tools such as spelling or grammar checkers."
+    },
+    "template_wording_given": {
+     "value": "yes",
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication."
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "More information about our authorship policy can be viewed here:\nhttps://www.elsevier.com/about/policies/publishing-ethics"
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The page identifies a policy for Book and Commissioned Content Authors, not all publisher journals. The opening research exclusion is applied to writing-process instructions, not to the later image-research exception or the separate research-methodology disclosure instructions. The spelling/grammar and reference-manager exemptions are coded under disclose_use; their broad category labels represent only the named tools, not exemptions for all writing or research. The suggested template is coded with its governing words, We suggest, and inherits the writing-process scope of the named declaration; its descriptive example sentences are not treated as independent unconditional instructions. The template supplies use, tool, purpose, verification, and responsibility content. For verification, as needed qualifies the review/editing described in the suggested statement, while the introduction also limits the suggestion to preparing that statement. The research FAQ's separate section preceding references is coded other because it is not explicitly named as a dedicated AI declaration. In that sentence, if relevant qualifies the Methods option, while the opening condition identifies research use. The image-detail sentence refers back to the Methods instruction but does not itself name a location. The possible request for pre-adjustment or raw images is coded as other_instruction and supports editor_discretion; it does not itself prohibit another category of image use. The identical human-only authorship sentence is represented once as a distinct sentence. General authorship and publishing-ethics duties are not separately treated as instructions about AI. The citation restriction concerns citing AI as an author, not a general prohibition on mentioning or citing AI tools. Merely mentioning reviewers and editors does not give them rules. Possible forensic screening does not state a consequence for noncompliance. The copyright footer is not an author AI-use instruction."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_purpose.excludes",
+    "coder1": "",
+    "coder2": "research",
+    "final": "research",
+    "status": "coder2 correct",
+    "reason": "The writing-purpose request concerns the statement entitled \u2018Declaration of AI and AI-assisted technologies in the writing process\u2019, and the opening explicitly excludes using AI to analyze data as part of research. This exclusion applies to the writing clauses, not the separately stated research-disclosure clauses."
+   },
+   {
+    "slot": "disclose_purpose.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no,yes",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The suggested format belongs to the declaration explicitly scoped to \u2018the writing process\u2019. Keeping the example with its governing suggestion preserves that named use rather than treating \u2018During the preparation of this work\u2019 as a separate scope."
+   },
+   {
+    "slot": "disclose_tool_name.excludes",
+    "coder1": "",
+    "coder2": "research",
+    "final": "research",
+    "status": "coder2 correct",
+    "reason": "The tool-identification request for \u2018that statement\u2019 inherits the writing-process declaration's scope and the stated research-analysis exclusion. The image-research tool-identification clause remains outside that exclusion."
+   },
+   {
+    "slot": "disclose_tool_name.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no,yes",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The image clause names \u2018the image creation or alteration process\u2019, and the writing statement and suggested format refer back to \u2018the writing process\u2019. Both scopes name kinds of use."
+   },
+   {
+    "slot": "disclose_use.excludes",
+    "coder1": "research",
+    "coder2": "research,writing",
+    "final": "research,writing",
+    "status": "coder2 correct",
+    "reason": "Besides the opening research exclusion, the FAQ exempts \u2018spelling or grammar checkers\u2019 and says reference managers \u2018can be used by authors without disclosure\u2019. These are narrow exemptions recorded with the available writing and research categories."
+   },
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no,yes",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The disclosure clauses identify writing, research methods, image-related research, or the named exempt tools. The suggested example remains within the explicitly named writing-process declaration rather than establishing an independent work-general scope."
+   },
+   {
+    "slot": "disclose_verification.excludes",
+    "coder1": "",
+    "coder2": "research",
+    "final": "research",
+    "status": "coder2 correct",
+    "reason": "The reviewed-and-edited wording is part of the suggested writing-process declaration. It therefore inherits the writing policy's research-analysis exclusion, without changing the separate research-methodology instructions."
+   },
+   {
+    "slot": "disclose_verification.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "\u2018Their statement\u2019 refers back to the declaration explicitly entitled \u2018Declaration of AI and AI-assisted technologies in the writing process\u2019. That antecedent names writing as the covered use."
+   },
+   {
+    "slot": "disclose_verification.strength_max",
+    "coder1": "1",
+    "coder2": "unclassified",
+    "final": "Not assigned; operative_phrase is \"We suggest\" and phrase_form is \"modal or directive word\".",
+    "status": "unresolved",
+    "reason": "The source introduces the verification wording with \u2018We suggest that authors follow this format\u2019. The supplied rules require recording those words rather than assigning strength, and provide no numerical strength mapping."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "images,research,unspecified,writing",
+    "coder2": "images,research,writing",
+    "final": "images,research,writing",
+    "status": "coder2 correct",
+    "reason": "The AI-specific instructions identify writing, research methods, or image use. The general sentence about originality, authorship qualification, third-party rights, and familiarity with publishing ethics does not itself tell authors something about AI and is omitted."
+   },
+   {
+    "slot": "other_instruction.excludes",
+    "coder1": "research,writing",
+    "coder2": "research",
+    "final": "research",
+    "status": "coder2 correct",
+    "reason": "The writing-process instructions inherit the explicit research exclusion. The spelling/grammar and reference-manager permissions concern disclosure exemptions and are recorded under disclose_use rather than duplicated as other instructions."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no scope wording,yes",
+    "coder2": "no,yes",
+    "final": "yes",
+    "status": "both wrong",
+    "reason": "After omitting the generic publishing-ethics sentence, all retained instructions have writing, research, or image scope. The suggested responsibility wording inherits \u2018the writing process\u2019 from the declaration it illustrates."
+   }
+  ],
+  "notes": "Started from coder 1's form. Beyond the listed aggregates, added the disclosure exemptions and the template's use, tool-name, and purpose content; retained the governing We suggest wording for template content and added its responsibility content to other_instruction. Applied the explicit research exclusion consistently to writing-focused clauses, including disclosure_location and declaration_statement. Removed the generic authorship/publishing-ethics sentence from other_instruction and moved the named-tool disclosure exemptions to disclose_use. Retained the research-methodology sentence under disclose_purpose because describing AI as part of the methodology addresses how it was used, which coder 2 omitted. Changed the first image prohibition's phrase_form to declarative because does not permit is a declarative verb phrase, and shortened its quote to the instructional sentence. Used the complete operative phrase should only be used for the writing-use limitation. The verification condition now records as needed; the suggested-format condition is also preserved in the quote. No strength_max field is added because it is absent from the prescribed form and strength is to be computed later."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 208.8,
+ "usage": {
+  "input": 16463,
+  "cached_input": 3672,
+  "output": 11333,
+  "reasoning": 3360
+ }
+}

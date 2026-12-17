@@ -1,0 +1,193 @@
+{
+ "version_id": "vcbf2ac14ee5c",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "In the face of this new technology, ACS and other publishers have stated that AI tools do not qualify for authorship, and use of AI for text or image generation should be disclosed in the manuscript.",
+     "operative_phrase": "should be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for text or image generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "In the face of this new technology, ACS and other publishers have stated that AI tools do not qualify for authorship, and use of AI for text or image generation should be disclosed in the manuscript.",
+     "operative_phrase": "should be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for text or image generation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "In the face of this new technology, ACS and other publishers have stated that AI tools do not qualify for authorship, and use of AI for text or image generation should be disclosed in the manuscript.",
+     "operative_phrase": "do not qualify",
+     "phrase_form": "declarative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Early recommendations around best-practice use suggest thinking of AI-generated text as a very early draft\u2014a springboard for creativity\u2014rather than a shortcut to a finished piece.",
+     "operative_phrase": "suggest",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-generated text",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Text should also be checked for plagiarism, and all citations verified by hand.",
+     "operative_phrase": "should also be checked",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-generated text",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "no",
+   "quote": ""
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "This is an ACS Axial news article summarizing research and recommendations, not a dedicated policy page. Author-facing instructions appear near the end; discussion directed to educators and students was not coded as author instructions. The plagiarism and citation checks require checking output, not disclosing verification. Disclosure is required in the manuscript without a named section, coded as other. The authorship restriction has no stated use-specific scope; the text/image scope applies to the disclosure portion of that sentence. The GPT explanation describes a particular model type rather than defining what counts as AI or generative AI. Related articles and bibliographic references were not treated as referrals to another policy page."
+}

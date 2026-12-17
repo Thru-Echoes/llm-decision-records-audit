@@ -1,0 +1,237 @@
+{
+ "form": {
+  "version_id": "v3b99d120042b",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Second, researchers using LLM tools should document this use in the methods or acknowledgements sections.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using LLM tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If a paper does not include these sections, the introduction or another appropriate section can be used to document the use of the LLM.",
+      "operative_phrase": "can be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of the LLM",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If a paper does not include these sections"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Second, researchers using LLM tools should document this use in the methods or acknowledgements sections.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "using LLM tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If a paper does not include these sections, the introduction or another appropriate section can be used to document the use of the LLM.",
+      "operative_phrase": "can be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of the LLM",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "If a paper does not include these sections"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "First, no LLM tool will be accepted as a credited author on a research paper.",
+      "operative_phrase": "will be accepted",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on a research paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Researchers should ask themselves how the transparency and trust-worthiness that the process of generating knowledge relies on can be maintained if they or their colleagues use software that works in a fundamentally opaque manner.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use software that works in a fundamentally opaque manner",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if they or their colleagues use software that works in a fundamentally opaque manner"
+     },
+     {
+      "quote": "That is why Nature is setting out these principles: ultimately, research must have transparency in methods, and integrity and truth from authors.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "This is because LLMs produce patterns of words based on statistical associations in their training data and the prompts that they see, meaning that their output can appear bland and generic, or contain simple errors."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "That is because any attribution of authorship carries with it accountability for the work, and AI tools cannot take such responsibility."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Nature , along with all Springer Nature journals, has formulated the following two principles, which have been added to our existing guide to authors (see go.nature.com/3j1jxsw)."
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "along with all Springer Nature journals"
+   }
+  },
+  "notes": "This is an editorial announcing two author-policy principles, not a standalone author guide. The disclosure rule does not specify particular kinds of LLM use; the earlier examples of research assistance are descriptive, not an explicit scope restriction. The introduction and another appropriate section are alternative fallback locations. The functional explanation of how LLMs generate words is treated as defining AI. Authorship accountability is treated as establishing author responsibility, although responsibility for AI output is not separately stated. The closing transparency exhortations are included under other_instruction. Discussion of detecting generated text gives no instructions to editors or reviewers. The prohibition on AI authorship does not state a separate consequence for noncompliance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 37.3,
+ "usage": {
+  "input": 4765,
+  "cached_input": 4762,
+  "output": 2124,
+  "reasoning": 393
+ }
+}

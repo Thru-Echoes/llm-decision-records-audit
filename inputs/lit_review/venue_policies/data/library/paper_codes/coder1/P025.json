@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P025",
+  "received_date": "2025-04-01",
+  "revised_date": "2025-05-11",
+  "accepted_date": "2025-05-16",
+  "published_date": "2025-06-03",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Their method uses an LLM to extract concerns and their related proposed solutions from each social media post. In the next stage, the model categorizes the topics of concerns and solutions."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "To increase the time efficiency of the topic categorization algorithm, this research proposes the following Batch Topic Categorization with LLM (BTC-LLM) algorithm:"
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-3.5 Turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "study was the OpenAI\u2019s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results (the call to the LLM was made through REST API)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "study was the OpenAI\u2019s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results (the call to the LLM was made through REST API)."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "study was the OpenAI\u2019s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results (the call to the LLM was made through REST API)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "study was the OpenAI\u2019s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results (the call to the LLM was made through REST API)."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "The BTC-LLM algorithm were run on 39 batches of concerns, with N = 7 iterations, which after 5th iteration, the list of concern categories remained on change."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The PDA method not only uses NLP for key phrase extraction but also uses LLMs to extract and summarize the narratives in different subsets of the public discussion."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "The BTC-LLM algorithm were run on 39 batches of concerns, with N = 7 iterations, which after 5th iteration, the list of concern categories remained on change."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The main topics of the sub-discussions extracted using PDA are given in Table 2 (summary of extracted sub-discussions is presented in Appendix A.2)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2. AI-Based Methods for Mining Society\u2019s Intelligence Through Social Media Posts",
+   "quote": "The PDA method not only uses NLP for key phrase extraction but also uses LLMs to extract and summarize the narratives in different subsets of the public discussion."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Concerns Map Results",
+   "quote": "study was the OpenAI\u2019s GPT-3.5 Turbo and it took around 5 h 45 min to produce the results (the call to the LLM was made through REST API)."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "Azure text analysis, BERT, ALBERT and GloVe are reported for conventional key-phrase extraction and sentiment analysis, not generative AI use, and are excluded from the tool list. The December 2024 dates describe the posts collected, not dates of LLM use. Instruction sets are described procedurally, but their actual prompt text is not supplied. Batch and iteration settings and a convergence check are reported; model sampling settings and human validation of extracted concerns or summaries are not. The study demonstrates an LLM-based analytical algorithm rather than evaluating the language model itself."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 49.9,
+ "usage": {
+  "input": 36081,
+  "cached_input": 19257,
+  "output": 2631,
+  "reasoning": 279
+ }
+}

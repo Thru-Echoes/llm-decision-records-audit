@@ -1,0 +1,125 @@
+{
+ "form": {
+  "version_id": "v0f562ab28280",
+  "has_author_ai_text": "no",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Elsevier's Publishing Ethics page"
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a webinar description, not substantive policy text. It announces coverage of author, reviewer and editor AI policies but gives no instructions to those groups. Other AI mentions occur in presenter biographies, related-content titles, a tool name and the copyright notice. The resource listing for Elsevier's Publishing Ethics page is coded as pointing to another policy page; no requirements from that page or the webinar are inferred."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 19.1,
+ "usage": {
+  "input": 3958,
+  "cached_input": 3955,
+  "output": 728,
+  "reasoning": 97
+ }
+}

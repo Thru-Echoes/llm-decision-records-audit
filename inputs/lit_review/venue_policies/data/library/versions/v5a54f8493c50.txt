@@ -1,0 +1,13 @@
+Open access
+Published materials in
+Groundwater
+can be made freely available through Wiley’s open access program, OnlineOpen. After their content has been accepted, authors can order open access through an author services dashboard they will be assigned
+by Wiley.
+Artificial Intelligence
+Generative Artificial Intelligence tools (GenAI)—such as ChatGPT and others based on large language models (LLMs)—can increase productivity and foster innovation if used appropriately in a safe, ethical, and secure manner. If an author has
+used a GenAI tool to develop any portion of a manuscript, its use must be described in detail in the Methods section or the Acknowledgements section. The author is fully responsible for the accuracy of any information provided by the tool and for
+correctly referencing any supporting work on which that information depends.
+GenAI tools must not be used to create, alter, or manipulate original research data and results. Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these guidelines.
+GenAI tools cannot be
+considered capable of initiating an original piece of research without direction by humans. Tools cannot be accountable for a published work or for research design, which is a generally held requirement of authorship, nor does it have legal standing
+or the ability to hold or assign copyright. Therefore, these tools cannot fulfil the role of nor be listed as an author of an article.

@@ -1,0 +1,242 @@
+{
+ "settled": {
+  "paper_key": "P007",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "“You are an entomologist writing short scientiﬁc sum-\nmaries”",
+    "evidence_note": "The paper gives an example role framing and describes the components of the summarisation prompts.",
+    "coverage": "example_only",
+    "coverage_reason": "The role framing is illustrative; the complete prompts are not printed here."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "In a ﬁnal step, we optionally guide the LLM to transform the descriptive data",
+    "evidence_note": "The paper describes guiding the model to extract structured traits, without printing the instruction.",
+    "coverage": "description_only",
+    "coverage_reason": "The extraction task is described, but the prompt wording is not given here."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/summary_generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Now summarize the following input in the same way, keeping only the behavioral description and writing a single short paragraph:",
+    "evidence_note": "The script contains behavioural and adult-morphology prompt templates, including examples and context placeholders.",
+    "coverage": "likely_complete",
+    "coverage_reason": "Both templates in this script are shown in full, including their examples and context placeholders. Other variants are not in this file."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_openai.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "If any field is missing or not mentioned, write \"NaN\". DO NOT INVENT ANYTHING.",
+    "evidence_note": "A complete structured-trait extraction template includes fields, a JSON format example and a context placeholder.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full template and field list for this script are visible."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_ollama.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert on insect morphology. From the following moth description, extract the following fields.",
+    "evidence_note": "The local-model trait extraction script contains the same kind of complete JSON extraction template.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The template, example, field list and context placeholder are visible."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 7",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The output of the LLM is assembled into a dataset containing cleaned and",
+    "evidence_note": "The paper describes datasets of morphological and behavioural summaries and optional structured trait extraction.",
+    "coverage": "description_only",
+    "coverage_reason": "The passage describes the generated datasets but does not give individual records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 8, Figure 2",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The pipeline example shows snippets of Adela croesella morphological and behavioural descriptions and structured JSON traits; these are not in the extracted page text.",
+    "coverage": "example_only",
+    "coverage_reason": "The figure illustrates one species and truncates the displayed descriptions and traits."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "we publish an open partial dataset comprising the 100",
+    "evidence_note": "The paper describes a partial dataset of generated descriptions, but the repository tree shown in the packet contains no dataset file.",
+    "coverage": "description_only",
+    "coverage_reason": "The passage describes the dataset without giving its records."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/summary_generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "This script generates morphological and behavioral summaries for insect species",
+    "evidence_note": "Python script invokes GPT-4o-mini for morphology and behaviour summaries and saves results.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete script is shown, though its input CSVs and API key are needed to run it."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_openai.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "response = chain.invoke({",
+    "evidence_note": "Python script invokes GPT-4o-mini to extract structured traits and saves JSON.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete script is shown; running it requires input files, dependencies and an API key."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_ollama.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "llm = ChatOllama(model=\"llama3:instruct\")",
+    "evidence_note": "Python script invokes an Ollama model to extract structured morphological traits.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete script is shown; it requires local model service, dependencies and input files."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 7",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "temperature=1.0, top_p=1.0, max_tokens",
+    "evidence_note": "The paper specifies model names, LLaMA decoding settings, OpenAI generation parameters and GPT4-o as the RAGAS reference model.",
+    "coverage": "partial",
+    "coverage_reason": "Principal summarisation parameters are given, but the exact LLaMA checkpoint and reference-model evaluation configuration are not fully specified."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/summary_generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "llm = init_chat_model(\"gpt-4o-mini\", model_provider=\"openai\")",
+    "evidence_note": "The summarisation script identifies the model and provider, without explicit decoding parameters.",
+    "coverage": "partial",
+    "coverage_reason": "The model is named but other settings are left to defaults."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_openai.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "llm = init_chat_model(\"gpt-4o-mini\", model_provider=\"openai\")",
+    "evidence_note": "The trait-extraction script identifies its OpenAI model.",
+    "coverage": "partial",
+    "coverage_reason": "The script does not explicitly specify generation parameters."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:thebooort/ecodl2025-paper file tree/code/generate_trait_summary_ollama.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "llm = ChatOllama(model=\"llama3:instruct\")",
+    "evidence_note": "The trait-extraction script names its local Ollama model.",
+    "coverage": "partial",
+    "coverage_reason": "The model identifier is given, but decoding parameters are not explicitly specified."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:nidhaloﬀ/deep-translator",
+    "own_material": false,
+    "reason": "The paper uses DeepTranslator as a translation library, not as its own research record."
+   },
+   {
+    "link": "github:thebooort/ecodl2025-paper",
+    "own_material": true,
+    "reason": "The paper identifies this project as the source for its code, prompts and supplementary material."
+   },
+   {
+    "link": "huggingface:sentence-transformers/all-MiniLM-L6-v2",
+    "own_material": false,
+    "reason": "This is the pretrained sentence-embedding model used for similarity analysis."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 12 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The project repository text is cut at 80,000 characters: tree/code/latest_prompts.txt is listed, but its contents are not shown. No output dataset file appears in the displayed tree. Figure 1 is a workflow diagram, not code; Figure 4 is an aggregate similarity plot.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Summary and trait-extraction templates are visible in scripts. The paper points to updated prompts whose contents are cut from the packet; coverage of every summarisation condition and evaluation prompt cannot be established.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "example_only",
+    "reason": "Figure 2 shows truncated descriptions and traits for one species. The described dataset and the full outputs underlying the analyses are not available in the displayed repository tree.",
+    "form": "image"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "Complete GPT summarisation and OpenAI/Ollama trait scripts are shown, but the LLaMA summarisation and RAGAS evaluation implementations are not visible in the packet.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "The paper gives model names and key decoding parameters, and scripts identify models. Exact checkpoints and the reference-model evaluation configuration are not fully specified.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, repository, tree/code/summary_generation.py",
+   "reason": "Both templates in this file are complete, including examples and placeholders. Other missing prompts affect the overall verdict, not completeness of these templates."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 7",
+   "reason": "The paper describes the structured-trait prompt task: “we optionally guide the LLM to transform the descriptive data”. Its wording is not given there."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 7",
+   "reason": "The paper describes its generated datasets: “The output of the LLM is assembled into a dataset containing cleaned and”. Individual records are not printed there."
+  }
+ ]
+}

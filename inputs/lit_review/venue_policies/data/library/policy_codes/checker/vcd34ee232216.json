@@ -1,0 +1,191 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vcd34ee232216",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria.",
+       "operative_phrase": "cannot be cited",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "While it can be used to aid study design and assist in drafting the work, it cannot provide approval for the final version of the manuscript, and it cannot be held accountable for all aspects of the work.",
+       "operative_phrase": "cannot",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "While it can be used to aid study design and assist in drafting the work, it cannot provide approval for the final version of the manuscript, and it cannot be held accountable for all aspects of the work.",
+       "operative_phrase": "can be used",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to aid study design and assist in drafting the work",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The excerpt appears to be an informational authorship article with related posts rather than a standalone AI policy. The second AI-authorship sentence both permits study-design and drafting assistance and explains why AI cannot meet authorship criteria, so it is included in both relevant topics. The named uses scope the permission, not the authorship limitations. 'Cited as an author' concerns authorship, not citing AI as a source. AI's inability to be held accountable does not explicitly assign responsibility to human authors. The COPE passage describes guidance followed by MDPI, and the further-reading links are described as articles rather than policy pages. No publisher-wide applicability is stated."
+  },
+  "resolutions": [
+   {
+    "slot": "no_ai_author.applies_to",
+    "coder1": "research,unspecified,writing",
+    "coder2": "unspecified",
+    "final": "unspecified",
+    "status": "coder2 correct",
+    "reason": "The words 'to aid study design and assist in drafting the work' describe permitted assistance, not a restriction on the authorship limitations. Neither the authorship prohibition nor the explanation about approval and accountability is scoped to particular AI uses."
+   },
+   {
+    "slot": "no_ai_author.scope_names_uses",
+    "coder1": "no scope wording,yes",
+    "coder2": "no scope wording",
+    "final": "no scope wording",
+    "status": "coder2 correct",
+    "reason": "The concessive wording 'While it can be used' contrasts permitted uses with AI's inability to approve the manuscript or be accountable; it does not limit those authorship deficiencies to study design and drafting. The named uses therefore belong to the permission under other_instruction, not the scope of no_ai_author."
+   }
+  ],
+  "notes": "Retained coder 2's form, including empty scope_quote values for both no_ai_author clauses. No agreed topic or marker coding was changed; the unlisted operative-phrase difference was resolved by retaining coder 2's exact phrase 'cannot be cited'."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.6,
+ "usage": {
+  "input": 6185,
+  "cached_input": 3672,
+  "output": 1835,
+  "reasoning": 376
+ }
+}

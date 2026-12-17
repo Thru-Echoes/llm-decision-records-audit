@@ -1,0 +1,126 @@
+{
+ "form": {
+  "version_id": "v84f3dff11195",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors should document their use of AI, including the name of the AI Tool used, the purpose of the use, and the extent of their oversight.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "inputs"
+   ],
+   "records_how": [
+    "on request"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Please note that Elsevier owns identity protected AI-assisted technologies which conform to the RELX Responsible AI Principles, such as those used during the screening process to conduct completeness and plagiarism checks and identify suitable reviewers.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "RELX Responsible AI Principles"
+   ]
+  },
+  "notes": "The specific-content disclosure requirement concerns research images. Reviewing and editing outputs is required, but authors are not asked to report which outputs they retained or changed, or how; the sample disclosure gives only a generic review-and-edit statement. Checking for errors and bias is not a requirement to discuss limitations. The named consequence is notifying the publisher, not a specified sanction. RELX principles concern the venue's own AI technologies; the same passage appears twice. General integrity and plagiarism checks are not counted as AI-use detection."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 23.9,
+ "usage": {
+  "input": 6200,
+  "cached_input": 2270,
+  "output": 1319,
+  "reasoning": 458
+ }
+}

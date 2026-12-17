@@ -1,0 +1,74 @@
+{
+ "form": {
+  "setter": "Wiley",
+  "pages": [
+   {
+    "url": "https://authors.wiley.com/ethics-guidelines/index.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s Best Practice Guidelines on Research Integrity and Publishing Ethics explicitly apply to Wiley journal authors and contain an Artificial Intelligence section. The same document also addresses editors and reviewers. ([authorservices.wiley.com](https://authorservices.wiley.com/ethics-guidelines/index.html))"
+   },
+   {
+    "url": "https://authors.wiley.com/author-resources/Journal-Authors/Prepare/publishing-ethics.html",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s publishing-ethics tips for journal authors include guidance about describing generative-AI use in manuscripts. ([authorservices.wiley.com](https://authorservices.wiley.com/author-resources/Journal-Authors/Prepare/publishing-ethics.html))"
+   },
+   {
+    "url": "https://www.wiley.com/en-us/publish/article/ai-guidelines/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Dedicated AI guidelines for researchers include extensive guidance and FAQs for Wiley journal authors on manuscript preparation, research analysis, figures, and disclosure; editor and reviewer guidance is included in the same document. ([wiley.com](https://www.wiley.com/en-kr/publish/article/ai-guidelines/?utm_source=openai))"
+   },
+   {
+    "url": "https://www.wiley.com/en-us/insights/position-on-ai-generated-content",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Wiley\u2019s announcement of its AI-generated-content policy states guidance concerning authorship and authors\u2019 use of AI tools and links it to the publisher\u2019s research-integrity and publishing-ethics guidelines. ([wiley.com](https://www.wiley.com/en-us/insights/position-on-ai-generated-content?utm_source=openai))"
+   },
+   {
+    "url": "https://newsroom.wiley.com/press-releases/press-release-details/2025/New-Wiley-Guidelines-Give-Researchers-Clear-Path-Forward-in-Responsible-AI-Use/default.aspx",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "October 28, 2025 announcement of research-author AI guidelines includes author-facing provisions and identifies the accompanying guidance for journal authors, editors, and reviewers. ([newsroom.wiley.com](https://newsroom.wiley.com/press-releases/press-release-details/2025/New-Wiley-Guidelines-Give-Researchers-Clear-Path-Forward-in-Responsible-AI-Use/default.aspx))"
+   },
+   {
+    "url": "https://ngwa.onlinelibrary.wiley.com/hub/journal/17456584/forauthors.html",
+    "level": "journal",
+    "applies_to": [
+     "groundwater"
+    ],
+    "reason": "Groundwater\u2019s own Wiley-hosted Author Guidelines page; included as the venue-specific instructions page for archived policy inspection. Search indexing confirms the page and its submission instructions, although a direct fetch timed out and an AI-specific passage was not verified. ([ngwa.onlinelibrary.wiley.com](https://ngwa.onlinelibrary.wiley.com/hub/journal/17456584/forauthors.html?utm_source=openai))"
+   },
+   {
+    "url": "https://www.ngwa.org/publications-and-news/journals/Groundwater/for-authors-and-reviewers-gw/submission-policies",
+    "level": "platform",
+    "applies_to": [
+     "groundwater"
+    ],
+    "reason": "The National Ground Water Association\u2019s Groundwater submission-policy page contains an explicit Artificial Intelligence section addressing manuscript authors; this is an additional policy source from the journal\u2019s society publishing partner. ([ngwa.org](https://www.ngwa.org/publications-and-news/journals/Groundwater/for-authors-and-reviewers-gw/submission-policies?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched Wiley\u2019s publisher-wide ethics and AI guidance, AI-policy announcements, Groundwater\u2019s author guidelines using its title and journal identifier 17456584, and NGWA\u2019s author/submission policies. Wiley is a relevant publisher, but NGWA also supplies explicit journal-specific AI policy. The older authorservices.wiley.com ethics-guidelines and publishing-ethics addresses redirect to the corresponding authors.wiley.com addresses listed above; their older addresses may be useful for archive retrieval. Wiley AI-guideline pages also appear under newer /publishing/article/ paths and older /publish/article/ paths; direct fetching encountered access restrictions. The March 13, 2025 'Wiley Releases AI Guidelines for Authors' announcement was inspected but excluded because its released guidance specifically concerns book authors and says researcher-specific FAQs would follow. Reviewer-only pages and book-only guidelines were excluded. No archived versions were inspected."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 43.2,
+ "usage": {
+  "input": 47233,
+  "cached_input": 5112,
+  "output": 1732,
+  "reasoning": 790
+ }
+}

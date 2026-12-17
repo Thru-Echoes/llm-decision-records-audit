@@ -1,0 +1,97 @@
+{
+ "form": {
+  "version_id": "v3f4da9ce77a4",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We suggest that authors follow this format when preparing their statement:",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "images",
+      "research"
+     ]
+    }
+   ],
+   "records_what": [
+    "inputs"
+   ],
+   "records_how": [
+    "on request"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "images",
+      "research"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Human role is supported by the instruction recommending a disclosure format whose sample states that the authors reviewed and edited the content. That sample does not describe which outputs were kept or changed, or how they were edited, so fate_of_outputs is no. Describing tool use in image creation or research methods does not explicitly require identifying particular AI-produced outputs or decisions. Warnings about errors and bias do not ask authors to discuss them. Editorial assessment is not stated as a consequence of violating the AI rules. The ethics-policy links are Elsevier's own."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 17.6,
+ "usage": {
+  "input": 3860,
+  "cached_input": 2270,
+  "output": 1079,
+  "reasoning": 441
+ }
+}

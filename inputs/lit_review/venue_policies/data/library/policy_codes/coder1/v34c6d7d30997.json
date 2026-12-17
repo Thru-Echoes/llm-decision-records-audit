@@ -1,0 +1,248 @@
+{
+ "form": {
+  "version_id": "v34c6d7d30997",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI tools are used on an article submitted to IWA Publishing, their use must be clearly explained within the methodology section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used on an article submitted to IWA Publishing",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI tools are used on an article submitted to IWA Publishing"
+     },
+     {
+      "quote": "If AI-generated content is included within a manuscript without explanation, this will be grounds for rejection of the work at the discretion of the Editorial Board.",
+      "operative_phrase": "will be grounds for rejection",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated content is included within a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If AI-generated content is included within a manuscript without explanation"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI tools are used on an article submitted to IWA Publishing, their use must be clearly explained within the methodology section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used on an article submitted to IWA Publishing",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI tools are used on an article submitted to IWA Publishing"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI tools are used on an article submitted to IWA Publishing, their use must be clearly explained within the methodology section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used on an article submitted to IWA Publishing",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI tools are used on an article submitted to IWA Publishing"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "IWA Publishing allows the use of AI tools used within a manuscript, but does not allow for AI-generated content to be used in the place of human authorship.",
+      "operative_phrase": "does not allow",
+      "phrase_form": "declarative",
+      "scope_quote": "within a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authorship must be verifiable, which is not possible from an AI tool or content generator.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "IWA Publishing allows the use of AI tools used within a manuscript, but does not allow for AI-generated content to be used in the place of human authorship.",
+      "operative_phrase": "allows",
+      "phrase_form": "declarative",
+      "scope_quote": "within a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors will be held liable for any errors, potential plagiarism or inconsistencies introduced by AI tools.",
+      "operative_phrase": "will be held liable",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "If AI-generated content is included within a manuscript without explanation, this will be grounds for rejection of the work at the discretion of the Editorial Board."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "If AI-generated content is included within a manuscript without explanation, this will be grounds for rejection of the work at the discretion of the Editorial Board."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors will be held liable for any errors, potential plagiarism or inconsistencies introduced by AI tools."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "Interpreted 'their use must be clearly explained' as requiring disclosure of use and an explanation of how AI was used, without inferring tool-identification details. The rejection sentence also establishes disclosure of AI-generated content, but does not specify details of that explanation. The human-authorship restriction and verifiability sentence are coded under no_ai_author, although neither literally says that an AI tool cannot be listed as an author. General permission and author liability are coded as other_instruction. Editorial Board discretion is stated, but no rule is addressed directly to editors. The Rights and Permissions link concerns author reuse rights, not another AI policy page. The excerpt does not explicitly state coverage of all publisher journals."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 38.8,
+ "usage": {
+  "input": 3389,
+  "cached_input": 3175,
+  "output": 2236,
+  "reasoning": 397
+ }
+}

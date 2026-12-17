@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v4255cd2f8941",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires AI use to be justified, acknowledged and documented appropriately, but does not specify identifying outputs, reporting human roles or output handling, or retaining or supplying records of AI use. The prohibition on listing AI as an author names no consequence for noncompliance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.3,
+ "usage": {
+  "input": 2455,
+  "cached_input": 2270,
+  "output": 324,
+  "reasoning": 41
+ }
+}

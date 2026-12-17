@@ -1,0 +1,62 @@
+{
+ "paper_key": "B2-023",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, Section V.B and Section IV",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "then use the prompt engineering in the",
+   "evidence_note": "The paper says forestry-domain prompt engineering is used with the DeepSeek API, but gives no wording of any prompt or instruction. Fig. 3 only shows boxes labelled Prompt Project and Judge.",
+   "coverage": "description_only",
+   "coverage_reason": "Prompt use is described (domain prompt engineering, 'a little hint engineering') but no prompt text, template or example is given; the plain and hint-engineered variants are not shown."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Table I and Fig. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Table I shows the specific classification judgment data for",
+   "evidence_note": "Only aggregated true-positive and predicted-total counts per category (T/Q) for DeepSeek and DeepSeek with hint engineering, plus an F-value chart. No per-document labels are given; this is the sole trace of the outputs.",
+   "coverage": "description_only",
+   "coverage_reason": "Individual classification outputs for the 255 test texts are not given; only per-category counts and a summary chart derived from them appear."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's 'links found in the paper' section is empty, so no links entry exists. The paper says it calls the DeepSeek API but gives no code, no model version and no settings (temperature etc.). Fig. 3 is a flow diagram, not code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "Domain prompt engineering is described in prose only; no prompt wording is given for either the plain or the hint-engineered condition.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Only per-category counts (Table I) and an F-value chart (Fig. 4) are given; the model's labels for the 255 test texts are not.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper says it calls the DeepSeek API interface but gives no code, script or repository.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "none",
+   "reason": "The model is named only as DeepSeek; no version, temperature or other parameters are stated.",
+   "form": "not_given"
+  }
+ ]
+}

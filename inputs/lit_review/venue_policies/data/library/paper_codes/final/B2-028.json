@@ -1,0 +1,130 @@
+{
+ "paper_key": "B2-028",
+ "received_date": "2024-06-13",
+ "revised_date": "",
+ "accepted_date": "2025-01-23",
+ "published_date": "2025",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "For claim classi\ufb01cation, we adopt the Climate Feedback framework with 12 different categories, as shown in Fig. 3."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "The Advocates aim to produce an array AC comprising their verdict, the rationale, and the relevant references."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Table 1 compares CLIMINATOR and GPT- 4o across multiple levels of classi\ufb01cation details, revealing several striking patterns."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "GPT-4o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+  },
+  {
+   "name": "GPT-4",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The GPT-4 prompt is outlined in Listing 3."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "OpenAI. GPT-4 technical report, 2023."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "Remember that the debate cannot exceed 5 rounds. You must provide a final verdict after the fifth round , based on the evidence and arguments presented."
+ },
+ "prompts_disclosed": {
+  "value": "full",
+  "quote": "You are an AI Advocate , responsible for fact -checking user claims about climate change."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Each Advocate examines the claim against a curated corpus of texts. The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Lastly, our study uses Climate Feedback annotations as the ground truth, relying on the expertise of climate scientists to provide accurate classi\ufb01cations."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The Advocates aim to produce an array AC comprising their verdict, the rationale, and the relevant references. This initial evaluation phase ensures an analysis that leverages different datasets to form a preliminary judgment."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "Pipeline",
+  "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "OpenAI. GPT-4 technical report, 2023."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Fig. 1",
+  "quote": "The CLIMINATOR (CLIM) systems incorporate a blend of RAG Advocates (IPCC, WMO, AbsCC, and 1000S) and GPT-4o as non-RAG Advocates."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "Results",
+  "quote": "In addition to these advocates, GPT-4o acts as a general-purpose advocate."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The main text identifies GPT-4o as the backbone, whereas Algorithm 1 and the supplement also report GPT-4 or GPT4. Both model names are retained without assuming separate experiments or treating them as interchangeable. CLIMINATOR is the authors' built system rather than an additional underlying model. Provider identification comes from reference 21, which is cited for GPT-4o in Methods. The five-round limit is a Mediator setting; sampling and API parameters are not reported. Supplementary prompts and example outputs are supplied, although some prompt variables remain unresolved. Verification consists of evaluation against Climate Feedback annotations, not a reported human audit of every generated rationale or citation. Only the publication year is printed."
+}

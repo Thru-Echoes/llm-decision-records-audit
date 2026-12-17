@@ -1,0 +1,71 @@
+,
+First Published:
+&nbsp14 December 2024
+Key Points
+Deep process learning (DPL) integrates geophysical intuition into neural networks for process inference from data
+Deep process learning approach achieves integrated excellence of prediction accuracy and physical process understanding in runoff modeling
+From local to global patterns, intuitive physics-guided AI models enhance target variable predictions due to higher geophysical credibility
+Abstract
+Full text
+PDF
+References
+Request permissions
+Open access
+[...]
+&nbsp8558-8593
+First Published:
+&nbsp30 August 2018
+Key Points
+Deep learning (DL) is transforming many scientific disciplines, but its adoption in hydrology is gradual
+DL can help tackle interdisciplinarity, data deluge, unrecognized linkages, and long-standing challenges such as scaling and equifinality
+The new field of AI neuroscience opens up many opportunities for scientists to use DL as an exploratory tool for scientific advancement
+Abstract
+Full text
+PDF
+References
+Request permissions
+free access
+[...]
+Abstract
+Full text
+PDF
+References
+Request permissions
+free access
+ChatGPT in Hydrology and Earth Sciences: Opportunities, Prospects, and Concerns
+Ehsan Foroumandi
+,
+Hamid Moradkhani
+,
+Xavier Sanchez-Vila
+,
+[...]
+Georgia Destouni
+,
+Water Resources Research
+First Published:
+&nbsp28 September 2023
+Key Points
+Large language models (LLMs) such as ChatGPT, are new technological tools that might fundamentally change academia
+ChatGPT can assist in academic writing but should not be relied on as the only source of information in hydrology and Earth Science studies
+Authors should exhibit transparency in their utilization of LLMs and uphold ethical responsibility
+Abstract
+Full text
+PDF
+References
+Request permissions
+Open access
+[...]
+Advertisers & Corporate Partners
+Connect with Wiley
+The Wiley Network
+Wiley Press Room
+Copyright © 1999-2024
+John Wiley & Sons, Inc
+or related companies. All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.
+Log in with AGU
+Log in with AGU
+Log in to Wiley Online Library
+Email or Customer ID
+Password
+Forgot password?

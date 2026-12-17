@@ -1,0 +1,239 @@
+Also in this issue:
+Tackling the energy trilemma
+C-Level Talk: Paul McDade
+SPE YP success stories: Natan Battisti
+NSTA reports growth opportunities
+Extracting more from data: What
+generative AI means for energy companies
+Intro to upstream oil & gas for the
+net zero world
+Supporting Arkwright Scholars
+Pivotal elements and technological innovations
+News, and Obituary: Anthony John Perry
+Events – local/international
+[...]
+14
+SPE YP success stories: Natan Battisti
+17
+Pivotal elements and technological
+innovations
+21
+Extracting more from data: What generative
+AI means for energy companies
+23
+Supporting Arkwright Scholars
+25
+Sponsorship opportunities with SPE London
+26
+Tackling the energy trilemma
+[...]
+of SPE Imperial College Chapter and the President of SPE Leeds Chapter. She
+was the SPE London Board Chair in 2022/23.
+Ffion Llwyd-Jones
+Credit Benjamin Davies
+Ffion is a business editor and writer, with a BA Honours in Environmental
+Studies / Language, and a Business/Corporate Communications degree from
+York University in Toronto, Canada. She is also edX certified for ChatGPT.
+Ffion has extensive writing and editing experience in the technology, health,
+automotive and environmental sectors.
+Malvika Nagarkoti
+Malvika currently leads the Global Brownfields Development and Production
+Enhancement segment at Baker Hughes. Previously, she was responsible for
+reservoir management in E&P companies and a petroleum economist in a
+[...]
+Digest' on page 5, we offer a snapshot of recent industry trends and developments. Our features commence on
+page 8 with an insightful NSTA report that highlights new growth opportunities in the UK North Sea.
+In 'C-Level Talks' on page 10, Paul McDade, CEO and co-founder of Afentra, shares his fascinating story and
+career journey. On page 14, we spotlight Natan Battisti, Planning and Economic Adviser at Harbour Energy,
+presenting his success story and invaluable advice for YPs aiming to make their impact in the industry.
+Page 17 takes you on SPE Coventry’s field trip to Stavanger, while on page 21, we explore the transformative
+potential of generative AI in reshaping data processing within energy companies.
+The SPE ICL Student Chapter introduces its committee and shares its goals for 2024 on page 26. On page 29, we
+delve into the critical interactions driving the energy transition and recap the industry talk hosted by SPE
+London and SPE ICL chapter. On page 30, we also share a summary of the ‘Introduction to Upstream Oil and
+Gas for the Net Zero World’ seminar in November organised by Adam Borushek, Chair for Continuing
+Education. On that note, I would like to warmly congratulate Adam Borushek on his new role as SPE London
+Section Chair Elect. We wish him every success! The educational series continues on page 32 with Part 4 of the
+[...]
+Oil (Brent) 82.86 +0.46 (+0.56%) – 30/01/2024 (Credit: Market Insider)
+SPE Review London January 2024
+5
+GO: SPE London
+NEWS ... continued
+NEWS DIGEST... NEWS DIGEST... NEWS DIGEST
+SPE Policy on AI-Generated
+Content in Publications
+The SPE Board has approved a
+new policy allowing AI-generated
+content to be used within SPE
+publications but under specific
+conditions.
+The SPE Board has approved a
+new policy for authors who use
+AI language tools to generate
+content for their papers. The
+policy states that AI- generated
+content may be used within SPE
+publications but under specific
+conditions.
+AI-assisted language tools (such
+as ChatGPT) have gained
+widespread attention recently,
+particularly for their capability to
+assist in drafting scientific papers.
+While these tools have the
+potential to enhance the
+efficiency and speed of academic
+and technical writing, the ethics
+and best practices for their use
+are still evolving. These tools may
+generate useful information and
+content but are also prone to
+errors and inconsistencies.
+• AI language tools may not be
+listed as an author. The AI tool
+cannot sign publishing
+agreements or transfers of
+copyright.
+• Any AI-generated content that
+is used within a manuscript
+should be thoroughly vetted, fact
+checked, and disclosed.
+• If AI language tools are used
+within a manuscript, their use
+should be clearly explained within
+the methodology or
+acknowledgment
+section of the paper. If AIgenerated content is included
+within a manuscript without an
+[...]
+will be held responsible for any
+errors, inconsistencies, incorrect
+references, plagiarism, or
+misleading content included from
+the AI tool.
+It is important to note that
+technology for AI language tools
+is advancing rapidly. SPE plans to
+periodically review and update
+this policy to ensure its relevance
+and effectiveness. Any
+modifications to the policy will be
+communicated transparently and
+[...]
+https://www.gccd.com/portfolio_page/karsto-processing-plant/
+Visit the museum. (2023) Museum. No. https://www.norskolje.museum.no/en/home/visit-the-museum/
+SPE Review London January 2024
+20
+GO: SPE London
+FEATURE: Extracting more from data
+Extracting more from data: What generative AI
+means for energy companies
+As John Downie, Senior Managing Director, Accenture explains in this article, Generative AI holds
+immense potential for reinventing energy companies. Why? Just think about all those vast reserves of
+data waiting to be tapped across the industry.
+Energy has always been a data-rich business. And generative AI’s ability to process, query, analyse and summarise
+that data nearly instantly is going to transform not only the way energy companies manage their information but
+also how they operate, how they augment their workers, and how they deliver value to customers.
+Whether it’s accelerating field development planning or augmenting the operations field force, generative AI
+enables the industry to dig deeper into its data and extract valuable insights in a faster, easier, more
+accessible, and, above all, human-like way.
+So it’s no surprise that a massive 93 per cent of energy executives report that in the next three years they
+anticipate a medium to high impact on their organisation’s business processes as a result of generative AI
+chatbots, according to Accenture’s Tech Vision research, with 43 per cent reporting it as high/transformational
+change. In addition, 97 per cent of energy executives agree that generative AI will compel their organisation to
+modernise its technology architecture.
+This report reflects that, according to Accenture analysis, oil and gas companies have numerous roles where a
+significant proportion of the working day has the potential to be augmented or automated through generative
+AI. This proportion includes 64 per cent of general and operations manager hours and 58 per cent of first-line
+supervisors of retail sales workers, among others. Furthermore, large language models (LLMs) have a high
+potential to automate/ augment field worker hours: for example, petroleum engineers (39 per cent), derrick
+operators (25 per cent), and rotary drill operators (18 per cent).
+An industry ready to capitalise
+It’s true there are challenges around data privacy, confidentiality and model accuracy/ auditability to be
+worked out. For instance, while it may be acceptable to have a 97 per cent accuracy rate for predicting the
+optimal placement of a well, that wouldn’t be enough for recommending the next-best action in a safetycritical activity like a refinery repair. For most use cases, it will remain important to have a human in the loop as
+validation.
+But there are already lots of interesting use cases being explored. And several energy companies have been
+experimenting with these models for some time, long before ChatGPT lit the touchpaper under global public
+adoption. Our research has shown almost two-thirds of energy executives anticipate making significant
+increases in the resources dedicated to AI in the next three to five years. And we’ve seen recent announcements
+from Shell about their plans to use generative AI to improve the speed and efficiency of sub-surface imaging.
+At Accenture we’ve been working with one oil and gas major to use techniques like cognitive search and
+semantic modeling, as well as generative AI, to automate knowledge gathering and improve access to data.
+A game-changing technology
+It’s clear the industry is taking generative AI seriously. But why is it garnering such intense interest?
+First and foremost, it’s the value promise and potential to reinvent energy processes. Our research shows over
+two-thirds of executives expect AI foundation models to deliver accelerated innovation, among other benefits.
+Once they begin fully exploring the ways that AI can intersect with core processes, companies can open up
+advanced capabilities like complex scenario modeling, knowledge transfer between workers, and even
+reshaping the capital-expenditure cycle.
+Another reason the industry is excited about generative AI is the way it democratises the technology. Whoever
+you are, whatever your role, you can query a model using simple natural language. And it will respond with
+SPE Review London January 2024
+21
+GO: SPE London
+FEATURE: Extracting more from data
+Extracting more from data... continued
+meaningful and consumable insights. That takes AI out of the data-science lab and puts it into everyone’s hands.
+Generative AI is also a significant departure from a technical standpoint. Because these LLMs have been pretrained on internet-scale datasets, they’re already very powerful out of the box. And they can be quickly finetuned for specific use cases. That significantly lowers the entry barrier, allowing for much faster adoption.
+Early wins
+There are opportunities all the way along the energy value chain – not only in reinventing operations and
+knowledge management but also addressing critical workforce challenges and environmental reporting.
+Employee experience will likely be one of the first places to see the impact. Take equipment maintenance for
+example. Every engineer who’s ever had to repair a pump that was installed decades ago knows just how
+much documentation you often have to wade through. Generative AI’s ability to plough through that material,
+summarise it, and accelerate the engineer’s understanding of it, would provide a massive productivity boost.
+Similarly, generative AI offers a lifeline for the decades of tacit know-how that risks being lost as an ageing
+workforce retires. If energy companies can capture that invaluable experience and expertise, the technology
+will allow them to transfer the knowledge to a new generation of workers and bridge the looming skills gap.
+There are also likely to be early-use cases around end-to-end greenhouse gas emissions reporting. Because, of
+course, energy companies are significant consumers of energy, not just producers. Generative AI’s ability to
+process and analyse the vast data sets has the potential to support this important challenge.
+Longer-term value
+However, the really significant returns will likely come later, as foundation models are adapted and fine-tuned
+with energy companies’ deep wells of industry-specific data. For example, there are interesting use cases
+around generating new failure modes for equipment or creating capital project optimisations in real time,
+which require the model to have an understanding of specific data sets like piping and instrumentation
+diagrams, timeseries data, schedules, and so on.
+Another intriguing prospect is accelerating the upfront aspects of capital projects by getting generative AI to
+create the basic designs, concepts and feasibility studies. Being able to generate an 80% complete design in a
+matter of minutes would not only reduce project timelines massively, but also enable more accurate forecasts
+that feed into greater capital discipline.
+How to get started
+We would always recommend clients approach this initially with an assessment phase. This is about exploring
+the potential, defining the overall vision and then prioritising use cases through a deep dive into the
+[...]
+31
+GO: SPE London
+FEATURE: Machine Learning Guide Part 4
+Machine Learning Guide for Petroleum
+Professionals: Part 4
+Join us for the final installment in our four-part series focused on addressing the
+implementation of AI in the petroleum industry using a real case study. Written
+and illustrated by Saif Ur Rehman, this article was first published (February
+2023) in The Way Ahead, which is written by and for young professionals in the
+oil and gas sector, covering career development, business and technology.
+Saif Ur Rehman is a deep learning mentor volunteer at DeepLearning.AI. With a
+background in petroleum engineering, he is passionate about merging machine
+learning with reservoir simulation to provide AI-driven solutions to petroleum
+industry challenges. He holds a BS in petroleum engineering from Dawood University of Engineering and
+Technology (DUET), and has been actively involved with SPE since 2015. He currently serves as the
+International PetroBowl Question Writing Volunteer for 2023 and held the same role in 2022. He was also an
+Ambassador Lecturer for SPE in 2021 and served as president of the SPE DUET Student Chapter in 2017.
+In this concluding part, we'll be taking our understanding to the next level by discussing the L-layers model, exploring some essential
+(Photo credit:PhonlamaiPhoto/Getty Images/iStockphoto)
+[...]
+visionaries under one roof. Prepare to be captivated
+by the insights, discoveries, and best practices
+shared by key players across the field.
+More information: SPE Oilfield Scale Symposium
+INTERNATIONAL
+February 04-09, 2024 (Dallas, Texas)
+SPE Forum: Artificial Intelligence in Upstream E&P
+2030
+The forum will address the thought-provoking
+concepts of the future and discuss the aspirational
+impact of further improvements of the software
+and hardware technologies on the engineering and
+geoscience workforce. Underlying questions

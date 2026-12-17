@@ -1,0 +1,124 @@
+{
+ "form": {
+  "version_id": "va2c214cf6ec8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Report how errors or misclassifications were identified and addressed.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Report any modifications or custom parameters applied to the AI system.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Additional files\nInclude validation studies conducted to evaluate AI performance.\nProvide all code and scripts, used to generate or analyse results.\nFor AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "code"
+     ]
+    },
+    {
+     "quote": "The [AI tool/system/approach] was [briefly describe any customization, training, or parameters applied].",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "settings or parameters",
+    "other"
+   ],
+   "records_how": [
+    "supplementary material",
+    "unspecified"
+   ]
+  },
+  "limitations": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Disclose any known limitations of the AI system\u2019s performance and the steps taken to mitigate these. Report how errors or misclassifications were identified and addressed.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Discuss any ethical considerations, such as privacy concerns or potential impacts on the integrity of the evidence synthesis process.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Limitations of the [AI tool/system/approach] include [describe known limitations, potential biases, and ethical concerns].",
+     "kind": "example",
+     "applies_to": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "It aligns with the Position statement on artificial intelligence (AI) use in evidence synthesis (Flemyng et al. 2025) and the principles of RAISE\u202f (Responsible\u202fAI\u202fin Evidence Synthesis; Thomas et al. 2025) \u2013 an international\u202finitiative\u202fto standardise recommendations for responsible\u202fAI\u202fuse in evidence synthesis.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Position statement on artificial intelligence (AI) use in evidence synthesis",
+    "RAISE"
+   ]
+  },
+  "notes": "The workflow/task description asks where, how and why AI was used, rather than identifying particular outputs or manuscript portions. Reporting how errors or misclassifications were addressed counts as reporting the treatment of erroneous outputs. Agreement with human reviewers and validation processes do not explicitly request a description of the human role. Records include code and scripts under 'other'; additional files specify supplementary material, while the parameter-reporting instruction leaves its location unspecified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 42.9,
+ "usage": {
+  "input": 8911,
+  "cached_input": 5850,
+  "output": 2631,
+  "reasoning": 1120
+ }
+}

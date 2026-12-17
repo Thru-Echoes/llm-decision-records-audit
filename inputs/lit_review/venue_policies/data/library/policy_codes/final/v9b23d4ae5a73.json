@@ -1,0 +1,143 @@
+{
+ "version_id": "v9b23d4ae5a73",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We will also not accept generative AI tools to be named as authors of manuscripts, although we understand that some researchers will use these tools in the drafting of manuscripts, and we encourage authors to be open and transparent about their use of generative AI in the creation of their work.",
+     "operative_phrase": "encourage",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in the creation of their work",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We will also not accept generative AI tools to be named as authors of manuscripts, although we understand that some researchers will use these tools in the drafting of manuscripts, and we encourage authors to be open and transparent about their use of generative AI in the creation of their work.",
+     "operative_phrase": "will also not accept",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "as authors of manuscripts",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "yes",
+   "quote": "IOP Publishing does not allow the use of generative AI to write or augment peer review reports."
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "no",
+   "quote": ""
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The excerpt is a peer-review survey report rather than a dedicated author-policy page. The same sentence prohibits AI authorship and encourages transparency, so it appears in both topics. Encouragement to be open and transparent is coded as disclosure of use; it specifies no disclosure details or location. Its scope refers generally to creation of the work, although the sentence also acknowledges manuscript drafting. The reviewer prohibition is recorded only as a marker. Discussion of confidentiality concerns concerns peer review, not an author-facing upload restriction. Refusal to accept AI tools as authors is treated as an authorship restriction, not a stated consequence for noncompliance."
+}

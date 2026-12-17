@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v9b23d4ae5a73",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors are encouraged to be open and transparent about AI use, but no specific disclosure details or records are requested. Testing and research to find AI hallmarks are described, but the excerpt does not say manuscripts are or may be screened. Prohibiting AI tools as authors does not name an enforcement action for noncompliance. Ethical concerns concern AI-written peer reviews, not a requirement for authors to discuss limitations."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.7,
+ "usage": {
+  "input": 3030,
+  "cached_input": 2270,
+  "output": 468,
+  "reasoning": 155
+ }
+}

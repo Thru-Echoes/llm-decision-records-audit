@@ -1,0 +1,289 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vc9774a35d62c",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication. \u201d",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript: \u201c During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication. \u201d",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "During the preparation of this work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": "If you have used Generative AI or AI assisted technology"
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "yes",
+     "quote": "During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication."
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Be sure that your manuscript is in compliance with the journal-specific submission requirements. These are found in the Guide for Authors on the journal's homepage."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is submission guidance containing an author-facing AI disclosure instruction and a supplied statement. The statement requests the tool/service name, purpose, and an assertion of review and editing, but not a version or provider. Its general scope is preparation of the work; no particular kinds of AI use are named. The position directly before the references is coded as other, not as a reference citation or an explicitly named declaration section. The Guide for Authors referral concerns journal-specific submission requirements rather than an explicitly AI-specific policy; the marker definition does not require an AI-specific destination. The copyright footer's mention of AI training is not an author instruction."
+  },
+  "resolutions": [
+   {
+    "slot": "declaration_statement.scope_names_uses",
+    "coder1": "no scope wording",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The prescribed statement contains the scope wording \u201cDuring the preparation of this work.\u201d This refers to the work generally rather than naming kinds of AI use."
+   },
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no scope wording",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The instruction to include the statement is elaborated by \u201cDuring the preparation of this work,\u201d which supplies the disclosure's general scope. It does not identify writing, research, or another particular use."
+   },
+   {
+    "slot": "disclose_verification.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "Not assigned under these coding rules; operative_phrase is include and phrase_form is imperative.",
+    "status": "unresolved",
+    "reason": "The source says \u201cinclude the following statement,\u201d whose contents assert that the authors \u201creviewed and edited the content as needed.\u201d The supplied rules require recording that operative wording, not adjudicating the derived strength_max field, which is absent from the form schema."
+   },
+   {
+    "slot": "disclosure_location.scope_names_uses",
+    "coder1": "no scope wording",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The location instruction concerns the prescribed statement beginning \u201cDuring the preparation of this work.\u201d That wording supplies a general work-level scope without naming kinds of use."
+   },
+   {
+    "slot": "markers.points_to_other_page",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The text directs authors to the Guide for Authors for \u201cjournal-specific submission requirements.\u201d This is a referral to another page containing author requirements; the marker definition does not restrict referrals to AI-specific policies."
+   }
+  ],
+  "notes": "Started from coder 2. Shortened the disclosure-use, tool-name, purpose, location, and declaration quotes to the directive plus the first template sentence, since the verification sentence is unnecessary for those topics. Changed the agreed other_instruction clause to retain the directive and its template together: its operative phrase is include, its form is imperative, and its condition and location consequently follow that directive, consistently with disclose_verification. No strength value was added because strength is computed later rather than coded in this form."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 116.4,
+ "usage": {
+  "input": 7731,
+  "cached_input": 3672,
+  "output": 5631,
+  "reasoning": 2981
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "paper_key": "P004",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The system prompt instructions guide the model through four main stages:",
+   "evidence_note": "The paper describes the retrieval instructions and inputs, rather than quoting the system prompt.",
+   "coverage": "description_only",
+   "coverage_reason": "The four stages are summarized, not reproduced verbatim."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 2, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The prototype screenshot shows the text of question Q13, a fact pattern supplied to the application.",
+   "coverage": "partial",
+   "coverage_reason": "One fact-pattern question is visible; the system instructions and other questions are not."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/prompt/system_prompt",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "tree/prompt/system_prompt (other, 3042 bytes)",
+   "evidence_note": "The file is listed, but its contents are not included in the packet's cut-off repository snapshot.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper points to its prompt in the repository, but this file's wording is not shown in the packet."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_Filtering_GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Notebook execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the system or actor-selection instructions."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Claude_Sonnet-4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the system or actor-selection instructions."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Gemini2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the system or actor-selection instructions."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Claude_sonnet_4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the complete prompt."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the complete prompt."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Gemini_2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "An Australian biotechnology company conducts a private expedition",
+   "evidence_note": "Execution logs reproduce fact-pattern questions used as model inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt contains questions but not the complete prompt."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_Filtering_GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(3): ['BBNJ_M035', 'BBNJ_M045', 'BBNJ_M046']",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The packet shows predictions for only some questions and this model and pipeline."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Claude_Sonnet-4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(12): ['BBNJ_M014', 'BBNJ_M015', 'BBNJ_M035'",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt covers only some questions for this model and pipeline."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Gemini2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(12): ['BBNJ_M014', 'BBNJ_M021', 'BBNJ_M022'",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt covers only some questions for this model and pipeline."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Claude_sonnet_4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(18): ['BBNJ_M012', 'BBNJ_M014', 'BBNJ_M015'",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt covers only some questions for this model and pipeline."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(11): ['BBNJ_M034', 'BBNJ_M035', 'BBNJ_M037'",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt covers only some questions for this model and pipeline."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Gemini_2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Preds(10): ['BBNJ_M014', 'BBNJ_M021', 'BBNJ_M034'",
+   "evidence_note": "Saved execution logs contain predicted row identifiers.",
+   "coverage": "partial",
+   "coverage_reason": "The visible excerpt covers only some questions for this model and pipeline."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_Filtering_GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the API client and loads data for actor-constrained retrieval.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before its core pipeline source; filtered input files are also referenced."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Claude_Sonnet-4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the API client and loads data for actor-constrained retrieval.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before its core pipeline source; filtered input files are also referenced."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Gemini2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the API client and loads data for actor-constrained retrieval.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before its core pipeline source; filtered input files are also referenced."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Claude_sonnet_4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the client and prepares full-scope retrieval inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before the core retrieval source."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the client and prepares full-scope retrieval inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before the core retrieval source."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Gemini_2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "# --- Client (OpenAI-compatible) ---",
+   "evidence_note": "Notebook code configures the client and prepares full-scope retrieval inputs.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the notebook before the core retrieval source."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "with temperature set to 0 (except GPT-5 which does not support the temperature parameter), a ﬁxed seed, and response format as JSON.",
+   "evidence_note": "The paper names the four models, API, temperature, JSON format and high reasoning effort.",
+   "coverage": "partial",
+   "coverage_reason": "The fixed seed's value and any other detailed request parameters are not specified."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_Filtering_GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "openai/gpt-5",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Claude_Sonnet-4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "anthropic/claude-sonnet-4",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/actor_constrained_retrieval/Actor_filtering_retrieval_Gemini2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "google/gemini-2.5-pro",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Claude_sonnet_4.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "anthropic/claude-sonnet-4",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/GPT5.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "openai/gpt-5",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR file tree/full_scope_retrieval/Gemini_2.5_Pro.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "google/gemini-2.5-pro",
+   "evidence_note": "The notebook specifies the OpenRouter model identifier.",
+   "coverage": "partial",
+   "coverage_reason": "Only the client and model configuration are visible before the cut."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:rnanda17/jurix25-hohfledian-KB-LLM-Assisted-Legal-IR",
+   "own_material": true,
+   "reason": "The paper identifies this as its GitHub repository for the dataset, code and prompt."
+  }
+ ],
+ "images_viewed": [
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The repository snapshot is cut at 80,000 characters; later notebook content, datasets and the listed system prompt are not shown. Figure 1 displays an application question and relationships, but the packet does not establish that the displayed relationships are model predictions rather than other data. The paper's workflow description is not runnable code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Several actual fact-pattern questions are visible, including Q13 in the figure. The system prompt file is listed but not shown, and the actor-selection instructions are not available in the visible excerpts.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Notebook logs show predicted row IDs for several models and questions. The cut snapshot does not show all row predictions or the actor-selection outputs.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "Notebook excerpts contain client setup and data preparation code, but the packet cuts off the core pipeline source and does not show the actor-selection step.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model names, API, temperature, JSON format and reasoning effort are given. The fixed seed's numerical value and detailed request settings are not visible.",
+   "form": "text"
+  }
+ ]
+}

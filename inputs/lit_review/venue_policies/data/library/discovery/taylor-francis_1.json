@@ -1,0 +1,122 @@
+{
+ "form": {
+  "setter": "Taylor & Francis",
+  "pages": [
+   {
+    "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide AI policy containing an Authors section addressing AI use in journal submissions. The same document also contains editor and peer-reviewer provisions. ([taylorandfrancis.com](https://taylorandfrancis.com/our-policies/ai-policy/))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editorial policies explicitly applying to all Taylor & Francis Group journals, including sections on AI use in research and AI ethics and best practice. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Journal authorship policy with author-facing sections on AI-based content-generation tools, disclosure, translations, copyediting, and acknowledgments. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/?hootPostID=bf4bebe575e54c2b0b4556635d33e482&utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Dedicated editorial-policy guidance for authors on AI use in research and manuscript preparation, including disclosure and specific research and writing scenarios. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Author-facing images and figures policy containing text about generative AI use in creating or changing research images. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/misconduct/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publication misconduct policy addressing misuse or nondisclosure of AI in research and writing, as well as AI prompts within manuscripts intended to influence editorial handling. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/misconduct/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/standards-of-reporting/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Editorial reporting policy containing a Use of AI tools in research section directed to authors preparing manuscripts. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/editorial-policies/standards-of-reporting/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/ethics-for-journal-authors/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Journal-author ethics guidance with a dedicated Using artificial intelligence section covering research, writing, copyright, authorship, and images. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/ethics-for-journal-authors/?utm_source=openai))"
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "General manuscript-writing guidance containing an author-facing Using AI when writing your paper section and principles for AI use during research and writing. ([authorservices.taylorandfrancis.com](https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/?hootPostID=fa0f84ae60ee8b8ee506ff9e4a43c53e&utm_source=openai))"
+   },
+   {
+    "url": "https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "June 12, 2024 announcement of expanded AI guidance explaining that the policy sets expectations for authors as well as editors and reviewers. ([newsroom.taylorandfrancisgroup.com](https://newsroom.taylorandfrancisgroup.com/expanded-guidance-on-ai-application-for-authors-editors-and-reviewers/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+   },
+   {
+    "url": "https://insights.taylorandfrancis.com/uncategorized/manuscripts/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Taylor & Francis and Sense about Science research-integrity toolkit page for authors developing and submitting manuscripts; its AI section gives author-facing guidance and links to the publisher's AI policy. ([insights.taylorandfrancis.com](https://insights.taylorandfrancis.com/uncategorized/manuscripts/?utm_source=openai))"
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tgsi20",
+    "level": "journal",
+    "applies_to": [
+     "geo-spatial-information-science"
+    ],
+    "reason": "Geo-spatial Information Science's journal-specific Instructions for Authors address, retained for archived policy review. The journal's official call-for-papers page links to its Instructions for Authors, but direct retrieval was blocked, so its current AI wording could not be verified. ([think.taylorandfrancis.com](https://think.taylorandfrancis.com/special_issues/spatio-temporal-intelligence-foundation-models-and-applications-for-intelligent-earth-observation/))"
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tgis20",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-geographical-information-science"
+    ],
+    "reason": "International Journal of Geographical Information Science's journal-specific Instructions for Authors address, retained for archived policy review. An official journal call-for-papers page links to these instructions, but direct retrieval returned an access error, so its current AI wording could not be verified directly. ([think.taylorandfrancis.com](https://think.taylorandfrancis.com/special_issues/ethics-in-geospatial-ai-and-data-science/))"
+   }
+  ],
+  "notes": "Searched Taylor & Francis corporate policies, Author Services editorial policies and writing/ethics guidance, newsroom announcements, the research-integrity toolkit, and both journals' instructions and official calls for papers. Journal codes are tgsi20 for Geo-spatial Information Science and tgis20 for International Journal of Geographical Information Science. Both journal instruction pages were inaccessible through the browsing tool and are included as archive-discovery candidates rather than as directly verified current AI-policy text. Search results also surfaced duplicate editorial-policy addresses containing encoded spaces; these were consolidated under the standard editorial-policies address. Geo-spatial Information Science was founded by Wuhan University and is published in partnership with Taylor & Francis, so the supplied setter is consistent with the journal's description. No separate external hosting or co-publishing company's applicable author-AI policy page was identified. Reviewer-only/editor-only documents, book-only guidance, and AI-themed calls for papers without author-AI rules were excluded."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 81.6,
+ "usage": {
+  "input": 68128,
+  "cached_input": 5044,
+  "output": 2860,
+  "reasoning": 1357
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "form": {
+  "version_id": "v00a0f82ec0e8",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details at submission via the cover letter.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript"
+     },
+     {
+      "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "all of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "all of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "all of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details at submission via the cover letter.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript"
+     },
+     {
+      "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "all of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Tools such as ChatGPT and other large language models (LLMs) do not meet authorship criteria and thus cannot be listed as authors on manuscripts.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies.",
+      "operative_phrase": "must ensure",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the content of their manuscript, including any material contributed by AI or AI-assisted tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and our Terms and Conditions."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "MDPI follows the Committee on Publication Ethics (COPE) position statement when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "\u201cProduct details\u201d is coded as tool identification, not as an explicit request for version or provider. The second disclosure sentence inherits the manuscript-preparation scope from the preceding sentence and requires both Methods and Acknowledgments disclosures. Declaring use via the cover letter does not specify a dedicated AI declaration section or form. Reviewing AI-contributed content is required, but disclosure of that review is not. The COPE position statement is treated as a reference to another policy page; examples of tools are not treated as a definition of AI. The editorial-decision sentence establishes discretion but states no specific consequence for noncompliance. The wording \u201cthrough carefully review\u201d is reproduced as supplied."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 30.0,
+ "usage": {
+  "input": 3684,
+  "cached_input": 3175,
+  "output": 2179,
+  "reasoning": 133
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "P029",
+  "received_date": "2024-12-05",
+  "revised_date": "2025-02-08",
+  "accepted_date": "2025-02-09",
+  "published_date": "2025-02-11",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Considering the complexity of the disaster information ontology model and the high labor cost of manual annotation, the GPT-3.5 API was utilized as an agent to assist in extracting intelligence clue instruction data."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Considering the complexity of the disaster information ontology model and the high labor cost of manual annotation, the GPT-3.5 API was utilized as an agent to assist in extracting intelligence clue instruction data."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "In this study, we selected Qwen2-7B and MiniCPM3-4B as the base models for fine-tuning. These models were selected based on an evaluation of existing open-source Chinese LLMs, considering model size, pretraining corpora, and fine-tuning adaptability."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "To overcome this, geocoding API integration was incorporated during the generation stage to supplement the semantic locations identified by the fine-tuned LLM, translating toponyms into precise geographic coordinates based on the WGS1984 spatial reference system."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-3.5 API",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Considering the complexity of the disaster information ontology model and the high labor cost of manual annotation, the GPT-3.5 API was utilized as an agent to assist in extracting intelligence clue instruction data."
+   },
+   {
+    "name": "Qwen2-7B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "In this study, we selected Qwen2-7B and MiniCPM3-4B as the base models for fine-tuning."
+   },
+   {
+    "name": "MiniCPM3-4B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "In this study, we selected Qwen2-7B and MiniCPM3-4B as the base models for fine-tuning."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "In this study, we selected Qwen2-7B and MiniCPM3-4B as the base models for fine-tuning."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "In this study, we selected Qwen2-7B and MiniCPM3-4B as the base models for fine-tuning."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "the lightweight MiniCPM3-4B model, developed by OpenBMB,"
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Table 4. Experimental parameters list. Hyperparameters Qwen2-7B MiniCPM3-4B rank 8 8 lora alpha 16 16 batch size 2 8 learning rate 5 \u00d7 10\u22125 5 \u00d7 10\u22125 lora dropout 0.01 0.01 warmup steps 10 10 gradient accumulation 24 16"
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The proposed Chinese DGI extraction method consists of three main steps: (1) disaster information ontology modeling, (2) intelligence clue instruction dataset construction, and (3) fine-tuning of LLMs and DGI generation."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Due to the inherent \u201challucinations\u201d of generative artificial intelligence and potential noise or errors introduced during early preprocessing stages, additional validation and refinement are necessary before using this data for model fine-tuning and evaluation. The goal of this stage is to standardize the final data structure and address semantic inconsistencies and missing information."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The proposed Chinese DGI extraction method consists of three main steps: (1) disaster information ontology modeling, (2) intelligence clue instruction dataset construction, and (3) fine-tuning of LLMs and DGI generation."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2.1. Disaster Clue Information Extraction",
+   "quote": "Considering the complexity of the disaster information ontology model and the high labor cost of manual annotation, the GPT-3.5 API was utilized as an agent to assist in extracting intelligence clue instruction data."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Yang, A.; Yang, B.; Hui, B.; Zheng, B.; Yu, B.; Zhou, C.; Li, C.; Li, C.; Liu, D.; Huang, F.; et al. Qwen2 Technical Report. arXiv 2024, arXiv:2407.10671. [CrossRef]"
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 4. Experimental parameters list.",
+   "quote": "Table 4. Experimental parameters list. Hyperparameters Qwen2-7B MiniCPM3-4B rank 8 8 lora alpha 16 16 batch size 2 8 learning rate 5 \u00d7 10\u22125 5 \u00d7 10\u22125 lora dropout 0.01 0.01 warmup steps 10 10 gradient accumulation 24 16"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5. Case Studies",
+   "quote": "This section applies the fine-tuned Qwen2-7B model to analyze the spatiotemporal evolution characteristics of Zhengzhou\u2019s central urban area (Figure 5) during the extreme rainfall of the \u201cZhengzhou 7.20 heavy rainstorm\u201d event in China."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "GPT-3.5 generates structured annotations used to construct the instruction-tuning dataset; Qwen2-7B and MiniCPM3-4B are fine-tuned and evaluated, with Qwen2-7B also applied in the case study. OpenAI is identified contextually in the dataset-construction discussion; Alibaba and OpenBMB are identified in Section 4.3. Validation includes JSON checks, redundancy removal and semantic standardization; model evaluation uses classification and text-similarity metrics. Figure 3 is described as an instruction-data example, but its actual prompt text is absent from the supplied extraction. The DGI-Corpus GitHub repository is referenced but its contents are not supplied. References to Claude, GPT-4, Llama 2 and other models in background material are not treated as reported author use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 3,
+ "seconds": 97.0,
+ "usage": {
+  "input": 63580,
+  "cached_input": 59927,
+  "output": 5573,
+  "reasoning": 546
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v7993e46fb626",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors should exhibit transparency in their utilization of LLMs and uphold ethical responsibility",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "ChatGPT can assist in academic writing but should not be relied on as the only source of information in hydrology and Earth Science studies",
+       "operative_phrase": "should not",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Authors should exhibit transparency in their utilization of LLMs and uphold ethical responsibility",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The excerpt contains article listings and research key points rather than an identifiable publisher policy. Author-facing recommendations are nevertheless coded. Transparency in LLM utilization is treated as disclosure of use, without inferring specific disclosure details or locations. The warning against relying on ChatGPT as the only information source is coded as other_instruction because it does not address citing AI tools or listing them as references. Upholding ethical responsibility is also coded as other_instruction; it does not explicitly assign responsibility for AI output. Statements about deep learning capabilities and LLM opportunities are descriptive, not author instructions."
+  },
+  "resolutions": [
+   {
+    "slot": "no_ai_as_cited_source.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The instruction says ChatGPT should not be relied on as the only source of information, not that it cannot be cited as a source or reference. It belongs under other_instruction rather than no_ai_as_cited_source."
+   },
+   {
+    "slot": "no_ai_as_cited_source.applies_to",
+    "coder1": "",
+    "coder2": "research,writing",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "Because the information-reliance warning does not address citations or references, no clause or applies_to values belong in no_ai_as_cited_source. Its references to academic writing and studies are retained under other_instruction."
+   },
+   {
+    "slot": "no_ai_as_cited_source.strength_max",
+    "coder1": "none",
+    "coder2": "2",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "The words should not govern reliance on ChatGPT as the only information source, not citation of ChatGPT. With no clause in this topic, there is no operative phrase here from which to derive strength."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "research,unspecified,writing",
+    "coder2": "unspecified",
+    "final": "research,unspecified,writing",
+    "status": "coder1 correct",
+    "reason": "The information-reliance warning names academic writing and hydrology and Earth Science studies, supporting writing and research. The separate instruction about transparency and ethical responsibility names no particular use, supporting unspecified."
+   }
+  ],
+  "notes": "Started from coder 1's form; no agreed slots were changed. The listed strength_max difference is resolved as absence of a clause, without independently assigning binding strength; strength_max is not a field in the final form."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.1,
+ "usage": {
+  "input": 5255,
+  "cached_input": 3204,
+  "output": 1777,
+  "reasoning": 327
+ }
+}

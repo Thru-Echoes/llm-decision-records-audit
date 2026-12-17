@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-063",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "When the prompt sends a request to the model for the optimal path planning, the model, through chain-of-thought reasoning, understands the input and invokes the optimal path planning algorithm tool to output the optimal path planning result."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "In summary, the final generated forest fire situation quick report is shown in Figure 7. This quick report, generated based on the DeepSeek (7B) large language model, includes key fireground situation information such as the fire temperature, weather conditions, fire elements, firefighter safety zones, and the optimal path planning for retreating to these zones."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Then, based on the situational information and maps, prompts are written to call the DeepSeek (7B) large language model to generate the forest fire situation quick report, with the workflow shown in Figure 6."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "DeepSeek (7B)",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Then, based on the situational information and maps, prompts are written to call the DeepSeek (7B) large language model to generate the forest fire situation quick report, with the workflow shown in Figure 6."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The AI Fusion Gateway integrates two Atlas 300I Pro inference cards, one serving large vision model and specialized models for detection and segmentation, and the other serving the inference of the 7B parameter DeepSeek large language model [15]."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "DeepSeek, Inc. DeepSeek Prompt Library [EB/OL]. [2025-04-01]."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "When the prompt sends a request to the model for the optimal path planning, the model, through chain-of-thought reasoning, understands the input and invokes the optimal path planning algorithm tool to output the optimal path planning result."
+  },
+  "verification_described": {
+   "value": "none",
+   "quote": ""
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The text information is then combined with the forest fire data measured by temperature sensors and third-party meteorological APIs, which is input into the large language model through writing prompts. The model generates a quick report in the specified text format, which is then combined with the forest fire situation map, ultimately forming the format of \"combination of text and images\" forest fire situation quick report."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "IV. METHOD",
+   "quote": "Specifically, based on the LangChain framework, the large language model is bridged with the optimal path planning algorithm tool."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "D. Guo, D. Yang, H. Zhang, et al. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning[J]. arXiv preprint arXiv:2501.12948, 2025."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 6.",
+   "quote": "Figure 6. The workflow for Generating Forest Fire Situation Quick Report Based on DeepSeek (7B)"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "B. Experimental Results Display",
+   "quote": "Then, based on the situational information and maps, prompts are written to call the DeepSeek (7B) large language model to generate the forest fire situation quick report, with the workflow shown in Figure 6."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The generated fire reports are experimental system outputs, not manuscript-writing assistance. Grounding DINO, YOLOv8-based detectors and PP-LiteSeg are reported as detection/segmentation methods and are excluded from the generative-AI tool inventory. Image annotations and maps are attributed to these methods rather than generative image tools. DeepSeek is specified as 7B, a parameter count rather than an unambiguous release; reference [15] concerns DeepSeek-R1, but the implemented model's exact identity is not explicitly established. The date 2025-04-01 belongs to the prompt-library reference, not a stated date of model use. The paper mentions following official prompt guidelines but supplies no actual prompt text in the provided transcription. Publication year is taken from the conference/copyright line; the IEEE download timestamp is not a publication date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.1,
+ "usage": {
+  "input": 11310,
+  "cached_input": 11307,
+  "output": 1843,
+  "reasoning": 411
+ }
+}

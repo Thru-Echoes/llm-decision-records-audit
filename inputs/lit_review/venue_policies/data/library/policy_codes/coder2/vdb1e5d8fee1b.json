@@ -1,0 +1,345 @@
+{
+ "form": {
+  "version_id": "vdb1e5d8fee1b",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must be transparent about the use of Artificial Intelligence tools such as ChatGPT and other large language models in the manuscript preparation, and disclose details of how the AI tool was used within the \"Materials and Methods\" section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors need to declare their use of AI upon submission.",
+      "operative_phrase": "need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must declare any AI use upon manuscript submission.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details in the Materials and Methods section of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI or AI-assisted tools have been used in the preparation of a manuscript"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must be transparent about the use of Artificial Intelligence tools such as ChatGPT and other large language models in the manuscript preparation, and disclose details of how the AI tool was used within the \"Materials and Methods\" section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must be transparent about the use of Artificial Intelligence tools such as ChatGPT and other large language models in the manuscript preparation, and disclose details of how the AI tool was used within the \"Materials and Methods\" section.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the manuscript preparation",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors need to declare their use of AI upon submission.",
+      "operative_phrase": "need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must declare any AI use upon manuscript submission.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI use",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details in the Materials and Methods section of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the preparation of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI or AI-assisted tools have been used in the preparation of a manuscript"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.",
+      "operative_phrase": "do not recognise",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Artificial Intelligence (AI) tools do not meet authorship criteria and thus cannot be listed as authors on manuscripts, nor cited as authors.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Artificial Intelligence (AI) tools do not meet authorship criteria and thus cannot be listed as authors on manuscripts, nor cited as authors.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools cannot assert the presence or absence of conflicts of interest, nor can they manage copyright or license agreements.",
+      "operative_phrase": "cannot",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Pensoft and ARPHA require authors to take full responsibility for their submitted work.",
+      "operative_phrase": "require",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "their submitted work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "In case such unethical behavior is suspected by the Subject Editor, the latter is free to disregard the review."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers must not upload unpublished manuscripts to generative AI tools."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors must not use AI for editorial evaluation and decision making."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Pensoft and ARPHA require authors to take full responsibility for their submitted work."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt combines several author-policy passages with reviewer/editor rules and unrelated material. Manuscript preparation is treated as unspecified use, not specifically writing. 'Any AI use' explicitly covers any use but does not name particular kinds of use. 'Sufficient details' does not specify tool-identifying details, purpose, or other disclosure fields; those are not inferred. Submission declarations do not explicitly require a dedicated AI statement section or form. The statement that AI use will be published in article metadata describes publisher action, not an additional author instruction. 'Nor cited as authors' is coded as a citation restriction, limited to that wording rather than a blanket ban on citing AI as a source. The conflicts/copyright sentence is treated as an author-facing limitation in the AI-authorship passage. Full responsibility for submitted work is included because it appears in the AI-use passage. COPE\u2019s position on AI is treated as a reference to another policy. Examples of tools are not treated as a definition of AI. General manuscript rejection provisions are not explicitly tied to AI noncompliance; AI-specific consequences concern reviewers, so consequence_stated is no under its author-focused definition. Editor discretion is evidenced by permission to disregard suspected AI-generated reviews. Reviewer/editor upload restrictions are not author-facing and therefore are not placed in no_confidential_upload. The nanopublication passage describes potential AI functionality rather than instructing authors about AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 51.5,
+ "usage": {
+  "input": 6981,
+  "cached_input": 6978,
+  "output": 2961,
+  "reasoning": 322
+ }
+}

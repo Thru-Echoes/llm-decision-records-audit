@@ -1,0 +1,13 @@
+This publication is a hybrid journal, allowing either Traditional manuscript submission or Open Access (author-pays OA) manuscript submission. Upon submission, if you choose to have your manuscript be an Open Access article, you commit to pay the discounted $2,995 OA fee if your manuscript is accepted for publication to enable unrestricted public access. Any other application charges (such as overlength page charges) will be billed separately once the manuscript formatting is complete but before the publication. If you would like your manuscript to be a Traditional submission, your article will be available to qualified subscribers and purchasers via IEEE Xplore. No OA payment is required for Traditional submission.
+Formatting
+Full papers should be formatting according to IEEE instructions (
+journals.ieeeauthorcenter.ieee.org/submit-your-article-for-peer-review/the-ieee-…
+).
+Update on Authorship:
+The use of artificial intelligence (AI)–generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical. The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.
+More GRSS Publications
+TGRS
+GRSL
+JSTARS
+GRSM
+J-MASS

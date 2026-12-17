@@ -1,0 +1,292 @@
+{
+ "settled": {
+  "paper_key": "P013",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, Section 4.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Each Device Agent queries the LLM with a structured representation of the unified system state and its device-specific constraints",
+    "evidence_note": "The paper describes the inputs to device-agent prompts, not their complete wording.",
+    "coverage": "description_only",
+    "coverage_reason": "The structured state and constraints are described without the actual prompt template."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/lang_graph.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "task = f\"Optimize {agent_name} usage. Guidelines: {agent_guidelines}, {current_state}\"",
+    "evidence_note": "Worker and manager prompt construction is given in the LangGraph source.",
+    "coverage": "partial",
+    "coverage_reason": "The templates are present, but the manager task text is loaded from tasks.yaml, whose contents are cut from the packet."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/agno_team.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "response = team.run(\"Tell me the recommended state according to the current conditions. \\",
+    "evidence_note": "The source includes agent instructions, team instructions and the request sent to the Agno team.",
+    "coverage": "partial",
+    "coverage_reason": "The manager task and expected output are loaded from tasks.yaml, whose contents are not shown in the packet."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/config/agents.yaml",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are responsible for controlling the air conditioning system in a smart home.",
+    "evidence_note": "Agent roles, goals and backstories used by the CrewAI implementation are text.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The file gives role, goal and backstory entries for the four device agents and manager."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/config/guidelines.yaml",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "- Always consider and balance the temperature preferences of all personas currently at home",
+    "evidence_note": "Device guidelines and power thresholds are incorporated into agent inputs.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The displayed file contains the guidelines and thresholds for all four devices."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/config/tasks.yaml",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "- tree/config/tasks.yaml (text, 5626 bytes)",
+    "evidence_note": "The file is listed as text and referenced by the agent scripts; its contents are beyond the packet's repository-text cutoff.",
+    "coverage": "description_only",
+    "coverage_reason": "Task descriptions and expected-output instructions are referenced, but their wording is not shown in the packet."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 13, Section 5.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "AC settings and the corresponding LangGraph outputs from the results file generated",
+    "evidence_note": "The paper describes using LangGraph outputs in the AC power analysis.",
+    "coverage": "description_only",
+    "coverage_reason": "The analysis inputs are described without reproducing the generated records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Table 2 and discussion",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "lighting is turned off or dimmed to",
+    "evidence_note": "The paper summarizes decisions and reports aggregated reasoning scores, not verbatim model responses.",
+    "coverage": "description_only",
+    "coverage_reason": "The discussion paraphrases device decisions and the table aggregates scores; individual generated outputs are not reproduced."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/evaluation/evaluation_results.yaml",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "- tree/evaluation/evaluation_results.yaml (text, 72536 bytes)",
+    "evidence_note": "The evaluation code reads engine outputs from this listed text file, but the packet cuts the repository text before its contents.",
+    "coverage": "description_only",
+    "coverage_reason": "The file is identified as containing results, but its actual output records cannot be inspected in the packet."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/lang_graph.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "async def worker_agent(state: dict, agent_name: str) -> dict:",
+    "evidence_note": "LangGraph model setup, agent nodes, graph and run function are supplied as source code.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The displayed source file contains the implementation, though it depends on configuration and libraries."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/agno_team.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "async def run(current_state: Dict[str, Any] = TRAIN_SET_STATE) -> Any:",
+    "evidence_note": "The Agno implementation includes model setup, agent and team construction, and execution.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full displayed source file implements the Agno step, with external configuration and dependencies."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/smart_crew.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "class SmartHomeCrew:",
+    "evidence_note": "CrewAI agents, tasks, model configuration and execution are supplied as source code.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The displayed file implements the CrewAI step, while loading agent and task configuration separately."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/evaluation/generate_results.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "crewai_response = crew_runner(state)",
+    "evidence_note": "The evaluation script invokes all three agent engines and logs their responses.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The displayed script includes scenario iteration, engine calls and result registration."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/operator.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "team_response = await langgraph_runner(current_state)",
+    "evidence_note": "The application operator collects state, invokes an engine and applies its recommendations.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The displayed file contains the operator's execution and setup code."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/utils.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "def get_inputs(current_state: Dict[str, Any]) -> Dict[str, Any]:",
+    "evidence_note": "This helper builds the state and guideline inputs used by the agent implementations.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full displayed helper file provides input assembly and configuration loading."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 10, Experiment Setup",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "with a temperature of 0.2 and a fixed random seed",
+    "evidence_note": "The paper identifies gpt-oss:20b, local Ollama hosting, hardware and generation settings.",
+    "coverage": "partial",
+    "coverage_reason": "The model and temperature are given, but the numerical seed and all engine-specific options are not stated here."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/constants.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "OLLAMA_MODEL_SEED = 42 # for repetitive responses",
+    "evidence_note": "The constants file lists the model, temperature, seed, GPU count, thread count and embedding models.",
+    "coverage": "partial",
+    "coverage_reason": "Shared constants are given, but engine-specific implementations and defaults also determine effective settings."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/smart_crew.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "reasoning_effort=\"medium\"",
+    "evidence_note": "CrewAI's model initialization specifies temperature, seed and reasoning effort.",
+    "coverage": "partial",
+    "coverage_reason": "This covers CrewAI initialization, not all settings for all three engines."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/lang_graph.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "temperature=OLLAMA_MODEL_TEMPERATURE",
+    "evidence_note": "The LangGraph model initialization specifies the model and temperature, but does not explicitly pass the seed.",
+    "coverage": "partial",
+    "coverage_reason": "The code gives explicit LangGraph settings but leaves other effective options to defaults."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:edolinina/smart-house-operator file tree/clients/agno_team.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "\"seed\": str(OLLAMA_MODEL_SEED),",
+    "evidence_note": "The Agno source places temperature, GPU, thread and seed values in client headers.",
+    "coverage": "partial",
+    "coverage_reason": "The code shows the intended configuration, but does not establish that every header is applied as a model parameter."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:edolinina/smart-house-operator",
+    "own_material": true,
+    "reason": "The paper identifies it as its open-source implementation containing source code, configurations, simulated datasets and evaluation scripts."
+   }
+  ],
+  "images_viewed": [
+   "Picture: main p. 1 (whole page rendered)",
+   "Picture: main p. 6 (whole page rendered)",
+   "Picture: main p. 11 (whole page rendered)",
+   "Picture: main p. 14 (whole page rendered)",
+   "Picture: main p. 15 (whole page rendered)",
+   "Picture: main p. 19 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository text is cut at 80,000 characters: tasks.yaml, evaluation_results.yaml and later listed files are not shown. The snapshot itself reports status ok; their absence from the packet does not establish a dead repository. Figure 1 is an architecture diagram, not code; Figure 2 concerns RL rather than LLM output.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Agent roles, guidelines and LangGraph and Agno prompt construction are text, but tasks.yaml and later knowledge files are cut from the packet, so all instructions cannot be reconstructed.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "The paper paraphrases decisions and aggregates scores and savings. The listed results file is cut from the packet, so no individual generated response can be inspected.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "likely_complete",
+    "reason": "The three engine implementations, input helper, operator and evaluation runner are displayed as complete source files. Execution still requires dependencies and configuration, including a tasks file cut from the packet.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model, temperature, seed and several engine-specific options are given, but effective defaults are not fully specified. LangGraph does not explicitly pass the stated seed, and Agno places settings in client headers.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, repository, file tree/config/tasks.yaml",
+   "reason": "The repository snapshot is successful and lists a text file, not a failed retrieval. Its contents are omitted by the packet cutoff: \"- tree/config/tasks.yaml (text, 5626 bytes)\"."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 13, Section 5.2",
+   "reason": "The analysis describes using generated decisions: \"AC settings and the corresponding LangGraph outputs from the results file generated\". It does not reproduce them."
+  },
+  {
+   "action": "removed",
+   "item": "output, main, main p. 15, Figure 3",
+   "reason": "The figure summarizes derived power savings rather than model outputs. It is not the sole trace: p. 14 also describes decisions, and a results file is listed."
+  },
+  {
+   "action": "corrected",
+   "item": "output, repository, file tree/evaluation/evaluation_results.yaml",
+   "reason": "The successful snapshot lists a text file; the packet cutoff, not a failed repository retrieval, prevents inspection: \"- tree/evaluation/evaluation_results.yaml (text, 72536 bytes)\"."
+  }
+ ]
+}

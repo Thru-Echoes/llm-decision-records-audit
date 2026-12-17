@@ -1,0 +1,283 @@
+{
+ "paper_key": "B2-053",
+ "items": [
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4, section 2.2.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "implemented via ChatGPT 4.0.",
+   "evidence_note": "The model version is identified.",
+   "coverage": "partial",
+   "coverage_reason": "The model is named, but generation parameters and a more specific model version are not reported."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3, section 2.2.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "119 PDF documents of",
+   "evidence_note": "The paper describes individually uploading shortlisted PDFs to the ChatGPT platform.",
+   "coverage": "partial",
+   "coverage_reason": "The upload setup is given, but model parameters and other configuration details are missing."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4, section 3.1.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "compilations of 5, 10, 25, and 50 studies yielding",
+   "evidence_note": "The screening experiment varied the number of studies per uploaded document.",
+   "coverage": "partial",
+   "coverage_reason": "Batch sizes are reported, but they do not specify the full model configuration."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6, section 3.1.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Nationwide occurrence of DON and its",
+   "evidence_note": "The paper reports two table titles identified by ChatGPT in a false-positive article.",
+   "coverage": "partial",
+   "coverage_reason": "Two identified table titles are reported, not the complete screening and extraction outputs."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S1, embedded image media/image1.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the optimized abstract-screening instruction, including exclusions.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The image presents a complete screening instruction used with an uploaded Word document."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S1, embedded image media/image1.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "ChatGPT identifies abstracts 1, 2, 3, 8 and 10 as relevant.",
+   "coverage": "partial",
+   "coverage_reason": "This shows one screening response, not the outputs for all uploaded batches."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S2, embedded image media/image2.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the optimized data-location instruction, including non-wheat and review-article exclusions.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The image presents the full final data-location instruction for an uploaded PDF."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S2, embedded image media/image2.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The response identifies Table 2 as containing relevant wheat DON data.",
+   "coverage": "partial",
+   "coverage_reason": "The image gives one document's location response, not all document-level results."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S3, embedded image media/image3.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image gives an instruction to locate provincial wheat DON data and extract specified fields into Excel.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The displayed instruction is complete for the illustrated extraction step."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S3, embedded image media/image3.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The response identifies Table 1 and displays an extracted record with 201 samples, 101 detected, 50.25% and mean 84.69.",
+   "coverage": "partial",
+   "coverage_reason": "One extracted record is displayed; the complete extraction dataset is not."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S4, embedded image media/image4.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows a province-level data-refinement and extraction instruction.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The image presents the full instruction for the illustrated province refinement."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S4, embedded image media/image4.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The response displays a Sichuan record with 34 samples, 21 detected, detection rate 0.617647 and mean 153.3.",
+   "coverage": "partial",
+   "coverage_reason": "One province-level output is shown, not all refined records."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S5, embedded image media/image5.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the instruction to compile specified DON fields from an uploaded spreadsheet into a new Excel file.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The displayed summary instruction is complete for the illustrated step."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S5, embedded image media/image5.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "ChatGPT says it aggregated the information and displays a download label for wheat_don_data.xlsx.",
+   "coverage": "partial",
+   "coverage_reason": "The response is shown, but the contents of the generated spreadsheet are not displayed."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig. S5, embedded image media/image5.png",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "A download label for wheat_don_data.xlsx appears only inside the picture; the spreadsheet itself is not supplied in the packet.",
+   "coverage": "description_only",
+   "coverage_reason": "The image points to a generated file but does not reveal its records or provide a retrievable file."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S6, embedded image media/image6.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the preliminary screening prompt before optimization.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The complete initial instruction is displayed for this screening condition."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S6, embedded image media/image6.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "ChatGPT selects abstracts 1, 2, 3, 5, 8, 9 and 10.",
+   "coverage": "partial",
+   "coverage_reason": "This is one response from the pre-optimization screening, not all results."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S7, embedded image media/image7.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the initial data-location instruction and a follow-up excluding corn, flour and noodles.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Both instructions in this illustrated prompt-refinement interaction are displayed."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S7, embedded image media/image7.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Two responses first identify a table involving noodles and then find no qualifying table after the follow-up.",
+   "coverage": "partial",
+   "coverage_reason": "Only one refinement interaction is shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S8, embedded image media/image8.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The image shows the initial data-location instruction and a follow-up excluding review papers.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Both instructions in this illustrated refinement interaction are displayed."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3732_supp_info.docx, Fig S8, embedded image media/image8.png",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "ChatGPT first identifies Table 3, then rejects the article because it is a review.",
+   "coverage": "partial",
+   "coverage_reason": "Only one refinement interaction is shown."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image7.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image9.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image10.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image6.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image8.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image4.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image5.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image2.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image1.png",
+  "Picture: supplement record_3732_supp_info.docx, embedded image media/image3.png"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. Data are available on request, but the paper does not specify whether the complete raw ChatGPT outputs are included. The workflow diagram and statistical-analysis description are not AI-step code. The spreadsheet download label is embedded in an image and is not a retrievable file in the packet.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Figures S1–S8 show screening, location, extraction, refinement and summary instructions, including optimization examples. The paper also describes iterative questions and feedback whose full wording is not given.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Several screening, location and extracted-record responses are shown in images, and two identified table titles are reported in text. The complete outputs and generated spreadsheet contents are unavailable.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The ChatGPT step uses the platform through uploaded documents; no AI-step code or scripts are mentioned.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "ChatGPT 4.0, upload workflow and screening batch sizes are reported, but temperature, other generation parameters and a precise model build are not.",
+   "form": "text"
+  }
+ ]
+}

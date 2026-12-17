@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P002",
+  "received_date": "2025-06-01",
+  "revised_date": "2025-07-13",
+  "accepted_date": "2025-07-16",
+  "published_date": "2025-07-23",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "LLM-assisted scripting was used to generate and refine processing scripts, ensuring compatibility between modules."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "evaluating both the resulting application and the LLM-assisted development process."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The development of the Python application for this study was achieved through an end-to-end collaborative process with an LLM, specifically GPT-4 [17], which acted as a comprehensive coding assistant and mentor."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The development of the Python application for this study was achieved through an end-to-end collaborative process with an LLM, specifically GPT-4 [17], which acted as a comprehensive coding assistant and mentor."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "The development of the Python application for this study was achieved through an end-to-end collaborative process with an LLM, specifically GPT-4 [17], which acted as a comprehensive coding assistant and mentor."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "OpenAI; Achiam, J.; Adler, S.; Agarwal, S.; Ahmad, L.; Akkaya, I.; Aleman, F.L.; Almeida, D.; Altenschmidt, J.; Altman, S.; et al. GPT-4 Technical Report. arXiv 2024, arXiv:2303.08774. [CrossRef]"
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "LLM-assisted scripting was used to generate and refine processing scripts, ensuring compatibility between modules."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "All LLM-generated code was validated through direct script testing and comparison to outputs against results from parallel GUI-based GIS oper- ations."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "and extended from initial environment setup and core library identification, the development of the hydrological pipeline, to the construction of the core application logic, and adding user interface elements."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.3. LLM-Assisted Application Development",
+   "quote": "The development of the Python application for this study was achieved through an end-to-end collaborative process with an LLM, specifically GPT-4 [17], which acted as a comprehensive coding assistant and mentor."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI; Achiam, J.; Adler, S.; Agarwal, S.; Ahmad, L.; Akkaya, I.; Aleman, F.L.; Almeida, D.; Altenschmidt, J.; Altman, S.; et al. GPT-4 Technical Report. arXiv 2024, arXiv:2303.08774. [CrossRef]"
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "This paper demonstrates the use of GPT-4 to develop a GUI-based Python 3.13.2 application for geospatial flood risk assessments."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The GitHub repository contains the developed application code, an output of the reported AI-assisted development, but its contents are not supplied. Its access date is not treated as a GPT-4 use date. OpenAI is identified in the cited GPT-4 technical report. Prompting strategies are described, but actual prompts are not disclosed. GPT-4 generated analysis and visualization code; the paper does not report direct LLM processing of the terrain data or direct AI image generation, and the finished application is not described as containing an LLM."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 36.4,
+ "usage": {
+  "input": 9780,
+  "cached_input": 1977,
+  "output": 1820,
+  "reasoning": 516
+ }
+}

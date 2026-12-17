@@ -1,0 +1,139 @@
+{
+ "paper_key": "B2-061",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Table 3 (and main p. 7, section 2.5.3)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The four prompt engineering process of LLM.",
+   "evidence_note": "Table 3 describes the four prompt components (task instructions, definitions of 5 categories, CMR background, expert scoring examples) in prose; no wording of the instructions or the 3000-character background is given.",
+   "coverage": "description_only",
+   "coverage_reason": "Components are paraphrased in a table; the instruction text, background document and the 115 few-shot examples as sent to the model are not reproduced."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, Supplementary Data C (heritage value descriptions)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Historical Value | The Mountain Resort serves as historical evidence of the formation",
+   "evidence_note": "Verbatim descriptions of the five heritage value categories; Table 3 says these definitions served as label explanations in the few-shot prompt. Only one prompt component.",
+   "coverage": "partial",
+   "coverage_reason": "Gives category definitions only; task instructions, background text and few-shot expert examples as used in the prompt are not given verbatim, and it is not stated these are the exact prompt wording."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, Supplementary Data D table (Public Perception Scores)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "EK.01 | 0.285 | 0.582 | 0.88 | Low-High-High",
+   "evidence_note": "Per-scene public perception scores (PCA-normalized composites of the LLM scores for 5 categories), not the model's raw output. Sole trace of the LLM outputs.",
+   "coverage": "description_only",
+   "coverage_reason": "Only aggregated per-scene composite scores; raw per-comment LLM ratings for 59,852 comments are not given ('Data will be made available on request')."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, embedded images media/image29-image35 (public scoring tables with PCA after normalization)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Image tables of per-scene public heritage value scores (historical, cultural, scientific, social, artistic and PCA composite, many 0.00 rows); aggregated scores, not raw outputs.",
+   "coverage": "description_only",
+   "coverage_reason": "Per-scene aggregated scores only, in picture form; no per-comment model outputs."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, section 2.5.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we utilized the Moonshot-v1-128k version to",
+   "evidence_note": "Model name and version stated (Moonshot-v1-128k, few-shot prompting); no temperature, decoding parameters or API setup given.",
+   "coverage": "partial",
+   "coverage_reason": "Model version is given verbatim but no sampling parameters, date of run or system configuration."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "supplement record_3387_supp_info.docx, embedded image media/image1.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image2.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image3.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image4.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image5.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image6.png",
+  "supplement record_3387_supp_info.docx, embedded image media/image7.png",
+  "supplement record_3387_supp_info.docx, embedded image media/image8.png",
+  "supplement record_3387_supp_info.docx, embedded image media/image9.png",
+  "supplement record_3387_supp_info.docx, embedded image media/image10.png",
+  "supplement record_3387_supp_info.docx, embedded image media/image11.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image12.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image13.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image14.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image15.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image16.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image17.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image18.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image19.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image20.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image21.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image22.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image23.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image24.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image25.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image26.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image27.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image28.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image29.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image31.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image32.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image33.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image34.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image35.jpeg",
+  "supplement record_3387_supp_info.docx, embedded image media/image30.jpeg"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's links-found section is empty. Data availability: 'Data will be made available on request.' No code for the LLM step. The packet text for the supplement lost the Supp. A/B/C tables partly (they sit as images); expert score tables (human data) are images and not counted. Image labels for image29-35 were mapped to scene score tables; image numbering order in the packet is as listed.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Category definitions (Supp. Data C) given verbatim; Table 3 only describes task instructions, background document (3000 characters) and 115 few-shot expert examples, without their wording.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Only per-scene aggregated PCA public scores (text in Supp. Data D, also as images); raw LLM ratings for the 59,852 comments are not given, data on request.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No script, notebook or repository for the LLM step is mentioned; only prose description of few-shot prompting.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model and version given (Moonshot-v1-128k, few-shot approach after Luo et al. 2025); no temperature, parameters, or run configuration.",
+   "form": "text"
+  }
+ ]
+}

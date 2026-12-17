@@ -1,0 +1,20 @@
+{
+ "paper_key": "B2-063",
+ "task": "pass",
+ "model": "gpt-6.1-terra",
+ "started": "2026-11-16T02:17:19+00:00",
+ "seconds": 38.2,
+ "attempts": 1,
+ "finish_reason": "stop",
+ "input_tokens": 20326,
+ "output_tokens": 2787,
+ "reasoning_tokens": 1309,
+ "cost_usd_estimate": 0.0343,
+ "version": 4,
+ "packet_version": 4,
+ "packet_sha256": "00e9c53d776320a36750a46f2878e6dcf154cfc10da8a12cf7d689c862571ed5",
+ "instructions_sha256": "0c7fed3327c81501749b4fb0e0d60b57e410cecca2d11a329849898da66dbdb5",
+ "valid": true,
+ "error": "",
+ "saved_as": "B2-063"
+}

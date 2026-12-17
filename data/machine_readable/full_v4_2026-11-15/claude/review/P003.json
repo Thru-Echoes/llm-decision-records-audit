@@ -1,0 +1,260 @@
+{
+  "settled": {
+    "paper_key": "P003",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 11, GPT thematic coding (quoted prompt)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "I want you to label these responses with themes that correspond to those responses",
+        "evidence_note": "Theme-coding prompt quoted in the main text; ends with 'definitions of the six themes ...' (elided), definitions pointed to Supplementary Table S1.",
+        "coverage": "partial",
+        "coverage_reason": "Verbatim but the definitions section is elided with an ellipsis in the paper; full wording is only in the supplement and repository."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 3, Table 1 (Codebook of dominant themes)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Definitions have been shortened to streamline the table",
+        "evidence_note": "Table 1 gives every theme and subtheme definition used in the GPT prompts in shortened form; the caption points to the complete definitions fed to GPT in the supplement. Text extracts intact (checked against the p. 3 picture).",
+        "coverage": "partial",
+        "coverage_reason": "Covers all themes and subthemes but in shortened wording, not the exact definitions fed to GPT, and without the instruction text of the prompts."
+      },
+      {
+        "part": "prompt",
+        "source": "supplement",
+        "where": "supplement record_3126_supp1.docx, Table S1 (Full definitions of dominant themes and subthemes)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "This includes personal experience of or observable changes in weather patterns",
+        "evidence_note": "Table S1 holds the exact theme and subtheme definitions fed to GPT; text extracts as table rows.",
+        "coverage": "partial",
+        "coverage_reason": "States 'the exact definitions used to feed themes and subthemes to GPT' but these are the definitions only, not the surrounding instruction wording."
+      },
+      {
+        "part": "prompt",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step1_GPTCode_Themes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Here are the definitions of the six themes that I want you to use:",
+        "evidence_note": "Full theme-level prompt string in the R script: instruction, question text and all six definitions with examples, concatenated with each response.",
+        "coverage": "likely_complete",
+        "coverage_reason": "The whole prompt as sent for the main theme step, with every definition and the response placeholder, in the script that runs it."
+      },
+      {
+        "part": "prompt",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step2_GPTCode_SubThemes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Here are the definitions of the eight themes that I want you to use:",
+        "evidence_note": "Subtheme prompts for Evidence and Information and Trusted Sources shown in full; the packet cut the file at 'themes that correspo', the opening of the Action subtheme prompt.",
+        "coverage": "likely_complete",
+        "coverage_reason": "The packet shows about 15,000 of the file's 20,338 bytes; the unseen 5.3 KB fits an Action section like the 6.5 KB Trusted Sources one, and Step3 reads ActionData.csv beside the two files Step2 writes, so the Action prompt is likely in the file."
+      },
+      {
+        "part": "prompt",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Supplementary Materials/CMCC_SupplementaryMaterials_OSF_19.03.2025.docx.extracted.txt",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "This includes personal experience of or observable changes in weather patterns",
+        "evidence_note": "Repository copy of the supplement (extracted text) repeats the Table S1 definitions fed to GPT; packet shows it cut off partway through Table S4.",
+        "coverage": "partial",
+        "coverage_reason": "Definitions only, not the full instruction wording; the packet cut the file partway."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/Inter-Coder Reliability/GPT4oInterraterReliability_Data.csv",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "scientific facts provided,2,0,1,0,0,0,0,0,1",
+        "evidence_note": "CSV of the 400 reliability-sample responses with the GPT_Category label and binary theme columns alongside coder columns; packet shows only rows up to about 95.",
+        "coverage": "partial",
+        "coverage_reason": "GPT labels for the 400-response reliability sample only; labels for the other responses live in .xlsx files whose contents are not in the packet. Packet cut this file."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 9, RQ 2 discussion",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "I think everyone should be mindful of everything they buy and use",
+        "evidence_note": "One participant response GPT coded to Action, given as a mis-coding example; shows the output category for a single response.",
+        "coverage": "example_only",
+        "coverage_reason": "A single illustrative case of a GPT label, not the outputs the results rest on."
+      },
+      {
+        "part": "output",
+        "source": "supplement",
+        "where": "supplement record_3126_supp1.docx, Common Instances of GPT Mis-Categorization",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "its a problem we need to fix it",
+        "evidence_note": "Several example responses GPT put in Action instead of N/A, and examples coded to both Evidence and Trusted Sources.",
+        "coverage": "example_only",
+        "coverage_reason": "Hand-picked examples of GPT errors, not the full output set."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Supplementary Materials/CMCC_SupplementaryMaterials_OSF_19.03.2025.docx.extracted.txt, Common Instances of GPT Mis-Categorization",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "GPT categorized the following responses to Action rather than N/A",
+        "evidence_note": "Repository copy of the supplement repeats the mis-categorization section: responses GPT put in Action instead of N/A and responses coded to both Evidence and Trusted Sources; shown whole before the packet cut.",
+        "coverage": "example_only",
+        "coverage_reason": "Hand-picked examples of GPT errors, not the outputs the results rest on."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step1_GPTCode_Themes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "https://api.openai.com/v1/chat/completions",
+        "evidence_note": "R script with API call function, prompting loop over responses, and conversion of labels to binary theme columns.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole script for the theme-coding step, from API call to saved file; API key left blank as expected."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step2_GPTCode_SubThemes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "for (i in 1:nrow(EvidenceData)) {",
+        "evidence_note": "R script for subtheme coding of Evidence, Trusted Sources and Action with the same API function; the packet cut it inside the Action loop.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Evidence and Trusted Sources sections are whole; the packet shows about 15,000 of 20,338 bytes and the unseen 5.3 KB fits an Action section the size of the Trusted Sources one (6.5 KB), so the whole script is likely in the file."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 10, GPT thematic coding",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "as of January 2025: gpt-4o",
+        "evidence_note": "Model named in the Methods; no temperature or other parameters are given in the paper text.",
+        "coverage": "partial",
+        "coverage_reason": "Gives the model name only; temperature and other settings appear only in the repository code."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step1_GPTCode_Themes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "temperature = 0,",
+        "evidence_note": "API call body sets model gpt-4o, temperature 0 and a single user message; no system prompt or other parameters set.",
+        "coverage": "likely_complete",
+        "coverage_reason": "The full request body is shown; model is an alias without a dated snapshot, and no other parameters are set."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository osf:4hjy8 file Data and Analysis/GPT API Code/Step2_GPTCode_SubThemes.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "temperature = 0,",
+        "evidence_note": "Same API call function for the subtheme step: model gpt-4o, temperature 0, single user message.",
+        "coverage": "likely_complete",
+        "coverage_reason": "The full request body is shown in the script's API function."
+      }
+    ],
+    "links": [
+      {
+        "link": "osf:4hjy8",
+        "own_material": true,
+        "reason": "Paper says 'See OSF for R code for accessing the GPT API' and 'Data and analysis code are available' there."
+      },
+      {
+        "link": "osf:qnjkf",
+        "own_material": false,
+        "reason": "Appears only in the reference list as Hoes et al. preprint on ChatGPT fact-checking; a cited work."
+      },
+      {
+        "link": "osf:stakv",
+        "own_material": false,
+        "reason": "Appears only in the reference list as Bai et al. preprint on AI persuasion; a cited work."
+      }
+    ],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 2 (whole page rendered)",
+      "main p. 3 (whole page rendered)",
+      "main p. 4 (whole page rendered)",
+      "main p. 5 (whole page rendered)",
+      "main p. 6 (whole page rendered)",
+      "main p. 7 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)",
+      "main p. 10 (whole page rendered)",
+      "main p. 11 (whole page rendered)",
+      "main p. 12 (whole page rendered)",
+      "main p. 13 (whole page rendered)",
+      "main p. 14 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "Packet cut repository files near 15,000 bytes: Step2_GPTCode_SubThemes.R (20,338) inside the Action prompt, the supplement copy inside Table S4, the reliability CSV in row 95; Step1 is whole. Step3 writes the merged GPT labels to FinalDataset_090125.xlsx, listed but not shown. In the CSV the Rmd's third rater (suffix 4) differs from GPT_Category in rows 24 and 38; the packet does not say which labels suffix 4 holds. Step3 and the Rmd process outputs, so are not code items.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "likely_complete",
+        "reason": "Theme prompt whole in Step1; Evidence and Trusted Sources subtheme prompts whole in Step2; the packet cut Step2 inside the Action prompt but the file's unseen size fits it, and Table S1 gives the Action subtheme definitions fed to GPT. Only a user message is sent, no system prompt.",
+        "form": "text"
+      },
+      {
+        "part": "output",
+        "coverage": "partial",
+        "reason": "GPT labels given for the 400-response reliability sample in a CSV; labels for the other responses are in .xlsx files not shown in the packet; the paper reports only aggregated tables and figures.",
+        "form": "text"
+      },
+      {
+        "part": "code",
+        "coverage": "likely_complete",
+        "reason": "R scripts for the theme step and the subtheme step are in the OSF repository (Step1, Step2), plus merging code; the Action section of Step2 is cut in the packet but follows the same loop structure.",
+        "form": "text"
+      },
+      {
+        "part": "settings",
+        "coverage": "likely_complete",
+        "reason": "Model gpt-4o and temperature 0 given in the code for both steps, with a single user message and no other parameters; model is an alias with no dated snapshot or run dates.",
+        "form": "text"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "prompt, repository, osf:4hjy8 Data and Analysis/GPT API Code/Step2_GPTCode_SubThemes.R",
+      "reason": "Coverage partial to likely_complete: the cut is the packet's (about 15,000 of 20,338 bytes shown); the unseen 5.3 KB fits an Action section like the 6.5 KB Trusted Sources one, and Step3 reads ActionData.csv."
+    },
+    {
+      "action": "corrected",
+      "item": "code, repository, osf:4hjy8 Data and Analysis/GPT API Code/Step2_GPTCode_SubThemes.R",
+      "reason": "Coverage partial to likely_complete for the same reason: the packet, not the file, is cut; the listing reads 'Step2_GPTCode_SubThemes.R (text, 20338 bytes)' and the unseen 5.3 KB fits the Action section."
+    },
+    {
+      "action": "added",
+      "item": "prompt, main, main p. 3, Table 1",
+      "reason": "Missed: Table 1 gives every theme and subtheme definition used in the prompts in shortened form; caption: 'Definitions have been shortened to streamline the table'. Partial, text (checked against the p. 3 picture)."
+    },
+    {
+      "action": "added",
+      "item": "output, repository, osf:4hjy8 Supplementary Materials/CMCC_SupplementaryMaterials_OSF_19.03.2025.docx.extracted.txt, Common Instances of GPT Mis-Categorization",
+      "reason": "Missed: the repository copy of the supplement repeats the GPT error examples ('GPT categorized the following responses to Action rather than N/A'); one item per place; example_only."
+    },
+    {
+      "action": "corrected",
+      "item": "parts verdict, prompt",
+      "reason": "Partial to likely_complete: theme prompt whole in Step1, Evidence and Trusted Sources prompts whole in Step2, the Action prompt cut only by the packet with the file's unseen size fitting it, and Table S1 gives the Action subtheme definitions."
+    }
+  ]
+}

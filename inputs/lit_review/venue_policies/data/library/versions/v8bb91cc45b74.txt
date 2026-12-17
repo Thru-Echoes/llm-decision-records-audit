@@ -1,0 +1,50 @@
+our guide to producing accessible documents
+.
+The Development, Economics, and Policy track will also accept papers written in the economics short paper format (initial submissions need not be in the ACM template, as long as word count is at most 6,000 words, with at most 5 exhibits (tables or figures), following the AER:Insights guidelines. For this option, report the word count on the title page. Papers must be self-contained. Authors will need to format any accepted submissions into an ACM template for publication.)
+To accommodate the publishing traditions of different fields, authors of accepted papers can ask that only a one-page abstract appear in the archival proceedings, along with a URL pointing to the full paper. Authors should guarantee the link to the full paper to be reliable for at least two years. This option is available to accommodate subsequent publication in journals that would not consider results that have been published in preliminary form in a conference proceedings.
+Paper Tracks
+To ensure strong research contributions, papers will be reviewed based on focus tracks corresponding to the research areas they draw upon. The key focal tracks are:
+Artificial Intelligence/Machine Learning and Data Science
+This track takes paper submissions on research and development of AI/ML and data science techniques in the context of social impact. Topics may include, but are not limited to:
+Methods for large-scale data analysis, participatory sensing and crowd-sourced data collection.
+Novel prediction and/or decision-support models in societally critical domains like healthcare, education, governance and social policy.
+Analysis of massive, complex data sources, such as networked data, satellite data, mobile phone data, time-series, and spatial-temporal data.
+Methods for working with unstructured data including natural language and images, and multi-modal analyses combining structured and unstructured data.
+Data collection and techniques for building models for underrepresented contexts, including data regarding different groups and communities, underrepresented languages of the world, low-resource areas, etc.
+Handling of missing, messy, and biased data, including data cleaning, data wrangling, data integration, and domain adaptation methods.
+Data privacy, security, and anonymity while building machine learning models.
+FATE (fairness, accountability, transparency, and ethics) in AI and ML, especially as it applies to applications of these technologies in social impact domains.
+Methods may be applied to relevant areas that aim towards social impact and sustainable societies, including but not limited to: agriculture, poverty mapping, disease surveillance, health screening, learning outcomes, resource allocation, etc. We encourage (but do not require) real-world deployment and evaluation of methods in collaboration with public sector partners such as government or NGOs. Submitted papers are expected to present an argument for the (either realized or potential) social impact of the work. We also encourage contributions on critical perspectives about machine learning that may limit effectiveness or quality of machine learning-led solutions for sustainable societies.
+Example Papers
+A Machine Learning Approach to Modeling Human Migration
+Street smarts: measuring intercity road quality using deep learning on satellite imagery
+Using machine learning to help vulnerable tenants in New York City
+Reconstructing the MERS disease outbreak from news
+[...]
+AirSim-W: A Simulation Environment for Wildlife Conservation with UAVs
+Conditional mixture models for precipitation data quality control
+Enhancing Seismic Resilience of Water Pipe Networks
+Human-Computer Interaction, Design, and Critical Perspectives
+This track takes paper submissions that are broadly in the domains of HCI, design, and critical perspectives. We encourage submissions that describe the design and use of novel interactive technologies and applications with individuals, communities, or organizations. Submissions may use a broad array of methods, including ethnography, qualitative, quantitative, design, usage and interaction analysis, mixed methods, and others. Domains of interest include health, education, gender, religion, agriculture, socio-economic development, poverty, financial services, and more. Topics of interest may include (but not limited to):
+Designing technologies or applications for underserved, marginalized, or at-risk communities
+Human-centered AI (where the contribution is related to the design, usage, sociotechnical context, or application rather than the AI itself)
+Information and computer ethics
+Design or study of sociotechnical systems for underserved communities
+Information system and technology design methodologies
+Social relationships and information flows within and across communities
+Gender and intersectionality
+Evaluations of usage and impact of technologies deployed in the field
+[...]
+Mental health in the global south: challenges and opportunities in HCI for development
+Development, Economics, and Policy
+This track encourages paper submissions from economics, social sciences, and policy that pertain to sustainability and socio-economic development. Specific topics include but are not limited to:
+Policy evaluation using randomized control trials or observational data
+Study of markets, market design, and new forms of economic activity such as gig work and micro-lending, especially in low-and middle-income societies
+Measuring development, economic, or policy outcomes using non-traditional data (administrative, satellite, social media, mobile, text, etc.)
+Applying AI/ML methods to social science or economic policy
+Development economics studies
+Intersection of politics, governance, and development
+Social network analysis and analysis of social relationships
+Applications, effects, and regulation of technology in low- and middle-income societies
+We encourage development, economics and policy papers that engage with a broad range of application domains, including public health, financial services, education, agriculture, gender, livelihood, employment, governance systems, and labor rights, among others.
+The Development, Economics, and Social Policy track will also accept papers written in the economics short paper format (initial submissions need not be in the ACM template, as long as word count is at most 6,000 words, with at most 5 exhibits (tables or figures), following the AER:Insights guidelines. For this option, report the word count on the title page. Papers must be self-contained. Authors will need to format any accepted submissions into an ACM template for publication.)

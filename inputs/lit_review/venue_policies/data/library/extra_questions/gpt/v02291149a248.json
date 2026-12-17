@@ -1,0 +1,130 @@
+{
+ "form": {
+  "version_id": "v02291149a248",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The Publisher (EDP Sciences) reserves the right, at its sole discretion, to refuse the publication of any article that is found to contravene EDP Sciences AI policy. Should such misconduct be discovered after the article has been published, the Publisher shall be entitled to retract the article(s) without any obligation to provide reimbursement or compensation to the author(s) or any third party.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "If an editor suspects inappropriate AI use by an author or reviewer, they should report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "retract",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "To ensure integrity, submitted images may be screened using specialized software that identifies potential alterations.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Authors may be asked to submit original or unprocessed images for verification.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In line with COPE\u2019s position (\n1",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "COPE Authorship and AI tools\n(last update February 2023)",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Guidelines on the responsible use of generative AI in research developed by the European Research Area Forum\n(last update March 2024)",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Living guidelines on the responsible use of generative AI in research European Union Commission\n(last update April 2025)",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "(4)\nhttps://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html\nAI Policy updated on September 2025.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE",
+    "COPE Authorship and AI tools",
+    "Guidelines on the responsible use of generative AI in research developed by the European Research Area Forum",
+    "Living guidelines on the responsible use of generative AI in research European Union Commission",
+    "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html"
+   ]
+  },
+  "notes": "Disclosure of the tool, version and role, and a reproducible methods description, do not explicitly require identifying particular outputs or reporting human contributions, output disposition or AI limitations. Review and oversight are required, but describing them is not. Original or unprocessed images may be requested for verification; these are not explicitly identified as records of AI inputs or outputs, so records is no. Reporting suspected inappropriate AI use to the publisher is counted as an other consequence. The COPE basis sentence is interrupted by an omission. The ICMJE reference is supplied only as a URL; its quote includes the adjacent update sentence to meet the four-word minimum."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.2,
+ "usage": {
+  "input": 4205,
+  "cached_input": 2270,
+  "output": 1594,
+  "reasoning": 612
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "form": {
+  "setter": "Springer Nature",
+  "pages": [
+   {
+    "url": "https://www.springernature.com/gp/policies/editorial-policies",
+    "level": "publisher",
+    "applies_to": [
+     "climatic-change",
+     "communications-engineering",
+     "computational-urban-science",
+     "environmental-evidence",
+     "international-journal-of-data-science-and-analytics",
+     "natural-hazards",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Publisher-wide journal editorial policies include author-facing AI guidance. ([springernature.com](https://www.springernature.com/gp/policies/editorial-policies))"
+   },
+   {
+    "url": "https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Dedicated publisher guidance for authors using AI in manuscript preparation. ([springernature.com](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation?utm_source=openai))"
+   },
+   {
+    "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher guidance addresses researchers\u2019 and authors\u2019 AI use in research practice. ([springernature.com](https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-research))"
+   },
+   {
+    "url": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher AI guidance and FAQs explicitly address authors, alongside editors and reviewers. ([group.springernature.com](https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers))"
+   },
+   {
+    "url": "https://group.springernature.com/de/group/media/press-releases/sn-policy-responsible-ai-use/53209516",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Announcement of updated AI policies and practical guidance for authors, reviewers and editors. ([group.springernature.com](https://group.springernature.com/de/group/media/press-releases/sn-policy-responsible-ai-use/53209516?utm_source=openai))"
+   },
+   {
+    "url": "https://link.springer.com/brands/springer/journal-policies",
+    "level": "publisher",
+    "applies_to": [
+     "climatic-change",
+     "computational-urban-science",
+     "international-journal-of-data-science-and-analytics",
+     "natural-hazards"
+    ],
+    "reason": "Springer journal policy document contains author-facing AI provisions and is linked from the journals\u2019 editorial-policy navigation. ([link.springer.com](https://link.springer.com/brands/springer/journal-policies))"
+   },
+   {
+    "url": "https://link.springer.com/brands/bmc/editorial-policies",
+    "level": "publisher",
+    "applies_to": [
+     "environmental-evidence"
+    ],
+    "reason": "BMC editorial policy document includes author-facing AI provisions applicable to Environmental Evidence. ([link.springer.com](https://link.springer.com/brands/bmc/editorial-policies))"
+   },
+   {
+    "url": "https://www.springernature.com/gp/policies/book-publishing-policies",
+    "level": "publisher",
+    "applies_to": [
+     "new-trends-in-theory-and-practice-of-digital-libraries-tpdl",
+     "smart-innovation-systems-and-technologies",
+     "web-and-wireless-geographical-information-systems-w2gis-202"
+    ],
+    "reason": "Book publishing policies include AI provisions relevant to proceedings and book-series authors. ([springernature.com](https://www.springernature.com/gp/policies/book-publishing-policies))"
+   },
+   {
+    "url": "https://media.springernature.com/original/springer-cms/rest/v1/content/27852130/data/Instructions%20for%20Authors%20PDF",
+    "level": "series",
+    "applies_to": [
+     "new-trends-in-theory-and-practice-of-digital-libraries-tpdl",
+     "web-and-wireless-geographical-information-systems-w2gis-202"
+    ],
+    "reason": "Computer-science proceedings author instructions explicitly direct authors to Springer Nature\u2019s AI policy; their stated scope includes LNCS and CCIS. ([media.springernature.com](https://media.springernature.com/original/springer-cms/rest/v1/content/27852130/data/Instructions%20for%20Authors%20PDF?utm_source=openai))"
+   },
+   {
+    "url": "https://www.nature.com/nature-portfolio/editorial-policies/ai",
+    "level": "publisher",
+    "applies_to": [
+     "communications-engineering",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Nature Portfolio\u2019s dedicated AI policy addresses authors, reviewers and editors in the same document. ([nature.com](https://www.nature.com/nature-portfolio/editorial-policies/ai?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://www.nature.com/nature-portfolio/editorial-policies/authorship",
+    "level": "publisher",
+    "applies_to": [
+     "communications-engineering",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Nature Portfolio authorship policy is a relevant historical policy location for AI authorship and is linked by journal author instructions. ([nature.com](https://www.nature.com/nature-portfolio/editorial-policies/authorship?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://www.nature.com/articles/d41586-023-00191-1",
+    "level": "publisher",
+    "applies_to": [
+     "climatic-change",
+     "communications-engineering",
+     "computational-urban-science",
+     "environmental-evidence",
+     "international-journal-of-data-science-and-analytics",
+     "natural-hazards",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Policy-announcement editorial explicitly describes AI ground rules formulated for Nature and all Springer Nature journals. ([nature.com](https://www.nature.com/articles/d41586-023-00191-1?utm_source=openai))"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41561-024-01475-5",
+    "level": "publisher",
+    "applies_to": [
+     "climatic-change",
+     "communications-engineering",
+     "computational-urban-science",
+     "environmental-evidence",
+     "international-journal-of-data-science-and-analytics",
+     "natural-hazards",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Publisher-journal editorial explains author-facing AI ground rules and explicitly connects them to all Springer Nature journals. ([nature.com](https://www.nature.com/articles/s41561-024-01475-5?utm_source=openai))"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41592-026-03020-1",
+    "level": "publisher",
+    "applies_to": [
+     "communications-engineering",
+     "npj-climate-action",
+     "npj-climate-and-atmospheric-science",
+     "scientific-reports"
+    ],
+    "reason": "Editorial explains Nature Portfolio author-facing generative-AI policies, rather than only the publishing journal\u2019s practices. ([nature.com](https://www.nature.com/articles/s41592-026-03020-1?utm_source=openai))"
+   },
+   {
+    "url": "https://link.springer.com/journal/10584/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "climatic-change"
+    ],
+    "reason": "Climatic Change\u2019s author instructions contain explicit LLM and AI-assisted writing text. ([link.springer.com](https://link.springer.com/journal/10584/submission-guidelines))"
+   },
+   {
+    "url": "https://www.nature.com/commseng/editorial-policies",
+    "level": "journal",
+    "applies_to": [
+     "communications-engineering"
+    ],
+    "reason": "Journal editorial policies direct prospective authors to its applicable AI policy among required pre-submission policies. ([nature.com](https://www.nature.com/commseng/editorial-policies?utm_source=openai))"
+   },
+   {
+    "url": "https://www.nature.com/commseng/editorial-policies/ai",
+    "level": "journal",
+    "applies_to": [
+     "communications-engineering"
+    ],
+    "reason": "Journal-specific AI policy includes author responsibilities alongside reviewer and editor responsibilities. ([nature.com](https://www.nature.com/commseng/editorial-policies/ai?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://link.springer.com/journal/43762/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "computational-urban-science"
+    ],
+    "reason": "Computational Urban Science\u2019s author instructions contain explicit LLM and AI-assisted writing text. ([link.springer.com](https://link.springer.com/journal/43762/submission-guidelines))"
+   },
+   {
+    "url": "https://link.springer.com/journal/13750/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "environmental-evidence"
+    ],
+    "reason": "Environmental Evidence\u2019s submission guidelines address authors and describe AI-based manuscript language assistance. ([environmentalevidencejournal.biomedcentral.com](https://environmentalevidencejournal.biomedcentral.com/submission-guidelines))"
+   },
+   {
+    "url": "https://link.springer.com/journal/41060/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "international-journal-of-data-science-and-analytics"
+    ],
+    "reason": "The journal\u2019s author instructions contain explicit LLM and AI-assisted writing text. ([link.springer.com](https://link.springer.com/journal/41060/submission-guidelines))"
+   },
+   {
+    "url": "https://link.springer.com/journal/11069/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "natural-hazards"
+    ],
+    "reason": "Natural Hazards\u2019 author instructions contain explicit LLM and AI-assisted writing text. ([link.springer.com](https://link.springer.com/journal/11069/submission-guidelines))"
+   },
+   {
+    "url": "https://www.nature.com/npjclimataction/for-authors-and-referees/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "npj-climate-action"
+    ],
+    "reason": "Journal submission guidelines explicitly address authors\u2019 LLM use and refer authors to the applicable AI policy. ([nature.com](https://www.nature.com/npjclimataction/for-authors-and-referees/submission-guidelines?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://www.nature.com/npjclimatsci/for-authors-and-referees/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "npj-climate-and-atmospheric-science"
+    ],
+    "reason": "Journal submission guidelines explicitly address authors\u2019 LLM use and refer authors to the applicable AI policy. ([nature.com](https://www.nature.com/npjclimatsci/for-authors-and-referees/submission-guidelines?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://www.nature.com/srep/author-instructions/submission-guidelines",
+    "level": "journal",
+    "applies_to": [
+     "scientific-reports"
+    ],
+    "reason": "Scientific Reports\u2019 submission guidelines explicitly address LLM use in manuscripts and link its AI policy. ([nature.com](https://www.nature.com/srep/author-instructions/submission-guidelines?utm_source=openai))"
+   },
+   {
+    "url": "https://www.nature.com/srep/journal-policies/editorial-policies",
+    "level": "journal",
+    "applies_to": [
+     "scientific-reports"
+    ],
+    "reason": "Journal author-facing editorial policy document incorporates Nature Portfolio policies and links the dedicated AI policy; relevant for historical archive inspection. ([nature.com](https://www.nature.com/srep/journal-policies/editorial-policies?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://www.nature.com/srep/journal-policies/ai",
+    "level": "journal",
+    "applies_to": [
+     "scientific-reports"
+    ],
+    "reason": "Scientific Reports\u2019 dedicated AI policy includes author responsibilities alongside reviewer and editor responsibilities. ([nature.com](https://www.nature.com/srep/journal-policies/ai?error=cookies_not_supported))"
+   },
+   {
+    "url": "https://environmentalevidence.org/artificial-intelligence-reporting-guidance/",
+    "level": "platform",
+    "applies_to": [
+     "environmental-evidence"
+    ],
+    "reason": "The Collaboration for Environmental Evidence\u2019s author-resource site provides AI reporting guidance for environmental evidence syntheses. ([environmentalevidence.org](https://environmentalevidence.org/artificial-intelligence-reporting-guidance/))"
+   },
+   {
+    "url": "https://environmentalevidence.org/information-for-authors/updates-and-corrections/",
+    "level": "platform",
+    "applies_to": [
+     "environmental-evidence"
+    ],
+    "reason": "Partner-site author-guidance update page announces the addition of AI guidance and standards to its synthesis guidelines. ([environmentalevidence.org](https://environmentalevidence.org/information-for-authors/updates-and-corrections/?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched Springer Nature\u2019s publisher policies, Springer and BMC journal policies, Nature Portfolio AI and authorship policies, policy announcements, each named journal\u2019s submission instructions, computer-science proceedings instructions, TPDL and W2GIS conference submission pages, and the Smart Innovation, Systems and Technologies series. Current publisher pages include updates announced on September 10, 2026; archived versions should therefore be examined rather than treating current wording as applicable to earlier years. Environmental Evidence\u2019s former submission-guidelines address at environmentalevidencejournal.biomedcentral.com redirects to the listed Springer Link address. Springer journals also have historically used www.springer.com/journal/{journal-number}/submission-guidelines addresses. Several nature.com pages initially returned authentication/cookie errors; adding a temporary cookie-error parameter allowed verification of important pages, and that parameter has been removed from listed URLs. No independently verified dedicated AI-policy URL was obtained for either npj journal, but both verified submission-guidelines pages contain AI text and link the applicable policy. The apparent Communications Engineering /submission-guidelines address returned 404 and was not listed. TPDL and W2GIS conference submission pages were located, but no author-use AI provisions were verified there; their computer-science proceedings instructions and publisher book policies are listed instead. The W2GIS input title is truncated and does not uniquely identify an edition. Smart Innovation, Systems and Technologies is a book series rather than a journal or individual conference; no separate series-specific AI author policy was verified. The Environmental Evidence partner pages are labeled platform to distinguish their additional author guidance from Springer Nature\u2019s own policies. No clear publisher misassignment was found."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 184.6,
+ "usage": {
+  "input": 115653,
+  "cached_input": 5732,
+  "output": 6041,
+  "reasoning": 2892
+ }
+}

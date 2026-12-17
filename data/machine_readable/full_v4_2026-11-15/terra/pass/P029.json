@@ -1,0 +1,227 @@
+{
+ "paper_key": "P029",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The flowchart shows an English system-prompt excerpt for GPT-3.5 and a JSON-template placeholder.",
+   "coverage": "partial",
+   "coverage_reason": "The displayed instruction contains an ellipsis and does not give the complete system prompt."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows the JSON ontology with placeholder keys, described in the surrounding text as the template the model follows.",
+   "coverage": "partial",
+   "coverage_reason": "It supplies the schema component, not the complete instructions that accompany it."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The sample instruction appears in Chinese with an English translation and a JSON-template placeholder.",
+   "coverage": "partial",
+   "coverage_reason": "The instruction is illustrated with an ellipsis; the full wording and filled template are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:SpatialPathfinder/DGI-Corpus file tree/README.md",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Our data is currently being prepared.",
+   "evidence_note": "The paper links the instruction-tuning dataset, but the snapshot contains only a README and no dataset files.",
+   "coverage": "description_only",
+   "coverage_reason": "The linked corpus is described but its instruction records are not available in the snapshot."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The sample instruction record includes a populated Chinese disaster-extraction output and an English translation.",
+   "coverage": "example_only",
+   "coverage_reason": "It illustrates one instruction-data output and uses ellipses; it is not the full generated corpus."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Table 1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Generated Values",
+   "evidence_note": "The table lists individual generated field values alongside standardized replacements.",
+   "coverage": "partial",
+   "coverage_reason": "Only selected values are shown, not complete generated records or all dataset outputs."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:SpatialPathfinder/DGI-Corpus file tree/README.md",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Once the manuscript is accepted and the data is de-identified, it will be uploaded to this repository.",
+   "evidence_note": "The linked corpus is described as the study's instruction-tuning dataset, whose output fields contain processed GPT-assisted extraction results.",
+   "coverage": "description_only",
+   "coverage_reason": "The snapshot contains no corpus records, so the generated output fields cannot be retrieved."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 14, Table 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Table 5. Evaluation results of intelligence clue identification.",
+   "evidence_note": "Aggregate classification scores are a trace of model predictions, not the predictions themselves.",
+   "coverage": "description_only",
+   "coverage_reason": "Individual predictions from the evaluated models are not provided."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 15, Table 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Table 6. Evaluation results of intelligence information extraction.",
+   "evidence_note": "Aggregate generation scores describe evaluated model outputs without providing the generated records.",
+   "coverage": "description_only",
+   "coverage_reason": "The table gives BLEU and ROUGE scores, not the evaluated models' individual extractions."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 17, Figure 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Temporal variations of rainfall, tweet volume, and DGI volume.",
+   "evidence_note": "The case-study chart and caption summarize extracted intelligence volumes; they do not reproduce individual model records.",
+   "coverage": "description_only",
+   "coverage_reason": "The case-study outputs are represented as aggregated volumes."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 18, Figure 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Spatiotemporal evolution patterns of DGI hotspots at 12-h intervals.",
+   "evidence_note": "The maps summarize the case-study intelligence, rather than showing individual model outputs.",
+   "coverage": "description_only",
+   "coverage_reason": "Only spatial hotspot summaries are shown."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 19, Figure 8",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Spatial overlay analysis of intelligence hotspots, waterlogging points, and collapse points.",
+   "evidence_note": "The map summarizes case-study intelligence and is not a collection of extracted records.",
+   "coverage": "description_only",
+   "coverage_reason": "The underlying individual extractions are not shown."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 20, Figure 9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The spatiotemporal distribution of the public’s emergency demands from 20 July to 22",
+   "evidence_note": "The maps summarize demand categories derived from case-study intelligence.",
+   "coverage": "description_only",
+   "coverage_reason": "The maps do not provide individual model-generated demand records."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 3.2.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the GPT-3.5 API was utilized as an agent",
+   "evidence_note": "Identifies the model and API used for instruction-data extraction.",
+   "coverage": "partial",
+   "coverage_reason": "The exact model snapshot and inference parameters are not specified."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 14, Table 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Table 4. Experimental parameters list.",
+   "evidence_note": "The table gives LoRA rank, alpha, dropout, batch sizes, learning rate, warmup and gradient accumulation for both fine-tuned models; the surrounding text gives framework and hardware.",
+   "coverage": "partial",
+   "coverage_reason": "The listed training configuration is substantial, but inference settings and the GPT-3.5 configuration are not fully specified."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:SpatialPathfinder/DGI-Corpus",
+   "own_material": true,
+   "reason": "The paper identifies DGI-Corpus as its own Chinese instruction-tuning dataset."
+  },
+  {
+   "link": "github:shijiebei2009/CEC-Corpus",
+   "own_material": false,
+   "reason": "Table 3 identifies CEC-Corpus as an external open-source data source."
+  }
+ ],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)",
+  "Picture: main p. 16 (whole page rendered)",
+  "Picture: main p. 17 (whole page rendered)",
+  "Picture: main p. 18 (whole page rendered)",
+  "Picture: main p. 19 (whole page rendered)",
+  "Picture: main p. 20 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The DGI-Corpus snapshot contains only a README despite the paper's availability statement. The external CEC repository listing and text are cut in the packet. The flowchart and LoRA description are not runnable code. Figure 2 is a schema used with the prompt, not a generated output.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Figures show abbreviated instruction and system-prompt wording and a schema, but not all instructions used for GPT-3.5 and the evaluated models; the linked corpus is unavailable.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "A sample GPT-assisted record and selected generated values are shown; full corpus records and individual evaluation and case-study outputs are unavailable.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper names a fine-tuning framework and describes its workflow, but does not provide or point to study-specific runnable AI-step code.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model names, hardware and several fine-tuning parameters are given; GPT-3.5 and model-inference configurations are incomplete.",
+   "form": "text"
+  }
+ ]
+}

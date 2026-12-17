@@ -1,0 +1,146 @@
+{
+ "version_id": "v12dd34a504b4",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Though there is clear value and uses for AI in the editing process, there are many things authors need to be wary of.",
+     "operative_phrase": "need to be wary",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "It is thus good practice to go back over an edit by an AI editor to ensure that none of these problems arise.",
+     "operative_phrase": "is thus good practice",
+     "phrase_form": "declarative",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies.",
+     "operative_phrase": "must ensure",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "any"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "At MDPI, authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies. Read more here ."
+  }
+ },
+ "notes": "This is an advice blog post promoting editing services, rather than a standalone policy page. General descriptions of AI capabilities and limitations were not coded as instructions; the explicit caution to authors was included. Reviewing AI edits is an instruction to verify output, not to disclose verification. The responsibility clause expressly covers any AI-contributed material and was coded as applying to any use. The policy-page referral is inferred from the immediately following 'Read more here' link; its destination is not supplied. The wording 'through carefully review' is reproduced as written. Mentions of human editors and a related post about peer reviewers do not give AI rules to editors or reviewers."
+}

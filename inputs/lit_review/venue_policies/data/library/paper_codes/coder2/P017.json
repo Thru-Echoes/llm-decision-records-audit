@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "P017",
+  "received_date": "2025-09-21",
+  "revised_date": "2025-10-27",
+  "accepted_date": "2025-10-27",
+  "published_date": "2025-10-30",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "this study leverages LLMs to markedly improve the efficiency of extracting and analyzing unstructured information such as social media sentiment"
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Each generated strategy is then scored against a four-dimensional evaluation system (\u03b81\u2013\u03b84, representing life safety, health risk, property loss, and operational feasibility)."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Building on the multi-agent and prospect theory simulation model proposed by [27], this study incorporates LLM capabilities and the Prompt + Tools interaction mechanism into the ABM framework to develop an intelligent emergency simulation platform."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Artificial intelligence models, including GPT, DeepSeek, and Kimi, which serve as semantic understanding and strategy generation engines."
+   },
+   {
+    "name": "DeepSeek-R1",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The AI large model, specifically the DeepSeek-R1,"
+   },
+   {
+    "name": "Kimi",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Artificial intelligence models, including GPT, DeepSeek, and Kimi, which serve as semantic understanding and strategy generation engines."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Artificial intelligence models, including GPT, DeepSeek, and Kimi, which serve as semantic understanding and strategy generation engines."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "The AI large model, specifically the DeepSeek-R1,"
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "\u201cAct as an emergency command expert. The current scenario reports [fire front at location X, wind speed Y m/s, Z residents in threatened area]. Based on the standard emergency protocol, generate and prioritize 3 critical response actions. Justify each action.\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Artificial intelligence models, including GPT, DeepSeek, and Kimi, which serve as semantic understanding and strategy generation engines."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Each simulation round follows a closed-loop process: step 1, disaster state update, in which fire, flood, or other hazard conditions evolve in real time according to geographic diffusion rules; step 2, AI plan generation, where the AI agent leverages image inputs and semantic prompts to invoke the large language model and produce feasible response strategies; step 3, expert evaluation and revision, in which expert agents assess the AI-generated strategies based on their risk preferences and reference point valuations, modifying or rejecting plans as necessary;"
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The AI engine supports text\u2013image matching, strategy completion, and semantic explanation, providing the core foundation for the intelligent learning module."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2.1. ABM\u2013LLM Integrated Simulation Platform Architecture",
+   "quote": "Building on the multi-agent and prospect theory simulation model proposed by [27], this study incorporates LLM capabilities and the Prompt + Tools interaction mechanism into the ABM framework to develop an intelligent emergency simulation platform."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 2. AI initial scoring table.",
+   "quote": "Table 2. AI initial scoring table."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.2. Data Sources",
+   "quote": "Artificial intelligence models, including GPT, DeepSeek, and Kimi, which serve as semantic understanding and strategy generation engines."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "unclear",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "DeepSeek is named generally in Section 4.2 and specified as DeepSeek-R1 in Section 4.3.2; these are treated as one tool. The prompt disclosed is an illustrative template with placeholders, not a complete experimental prompt set. Verification includes simulation scoring and prospect-theory expert agents; actual human checking of each model's output is not clearly distinguished from simulated expert evaluation. The system produces maps and visualizations, but the text does not clearly establish that generative AI created or altered the paper's figures. The August 2022 date describes the reconstructed disaster, not the dates of AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 69.9,
+ "usage": {
+  "input": 35557,
+  "cached_input": 33810,
+  "output": 3371,
+  "reasoning": 739
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v5d34f7dd7393",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use, but the named manuscript sections specify where to disclose it, not which portions involved AI. No prompts, outputs or other records are requested. The discussion of opacity and errors does not ask authors to report limitations. Refusing LLM authorship does not name an action against a manuscript or authors for violating the rules. Springer Nature is developing detection technologies, but the excerpt does not say the venue will or may use them to check submissions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.9,
+ "usage": {
+  "input": 3811,
+  "cached_input": 2270,
+  "output": 455,
+  "reasoning": 131
+ }
+}

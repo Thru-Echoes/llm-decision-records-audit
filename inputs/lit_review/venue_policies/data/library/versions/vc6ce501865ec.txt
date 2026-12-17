@@ -1,0 +1,44 @@
+Page size: A4 in single column.
+Margin: Normal
+Keep the layout simple without any special formatting; do not justify the manuscript.
+Please find the full author's guidelines:
+Download Author Guidelines
+The declaration form must be submitted along with the manuscript. The form can be downloaded from
+AI Usage Declaration Form
+------------------------------------------------------------------------------------------------------------------
+Manuscripts should be organized in the following order:
+Cover page (Title, Name of authors, affiliations, address, e-mail, phone, fax) on one page
+The main paper should have:
+Title (Times Roman, 18 Font, Bold, Center-aligned)
+Abstract (Maximum 300 words, (10 Font, Italic)
+[...]
+Main (10 Font) text with sections and subsections numbered in order
+All equations should be numbered as per the style; Equation 1, Equation 2, etc., MathType is recommended to be used.
+All Figures should have titles and be in high resolution and be placed in the paper at the appropriate place in the manuscript.
+All Tables should have titles and be placed near the place where they are mentioned or discussed in the manuscript.
+Insert page number on the manuscript.
+Author Contributions
+Declaration of "Declaration of Generative AI Usage". See the declaration guidelines
+HERE
+In-text citations should be numbered in the list they should be cited by the same number in the manuscript. The citation numbers start at [1] and continue in ascending order throughout the manuscript. Each in-text citation number should be enclosed by square brackets and appear on the text line with a space before the brackets. For example, the in-text citation should be numbered as [1], in the case of many citations, the in-test should be numbered as [2][3][4] and [5] or [6][8] and [12].
+The following are examples of Reference section
+:
+[1] Thammaboribal, P., Tripathi, N.K., Ninsawat, S. and Indrajit P., (2022). Earthquake
+Precursory Detection Using Diurnal GPS-TEC and Kriging Interpolation Maps: 12 May 2008,
+[...]
+Normally the process of review takes 4 weeks, and publication of the paper can be within 3-6 weeks. The papers on average are published online in 4 weeks. It can be expedited if authors respond timely after the review.
+Submission of Paper as Softcopy
+A softcopy version of the manuscript in MS Word format should be submitted on final acceptance of the paper.
+By submitting a manuscript to our journal, the authors confirm that the work is original and has not been published elsewhere. If the manuscript contains any previously published material, authors must obtain permission to use it and properly cite the source. Authors are also responsible for ensuring that all co-authors have reviewed and approved the manuscript and that they have disclosed any potential conflicts of interest.
+Plagiarism Policy
+The manuscript will undergo plagiarism checking using Turnitin, with a maximum allowable similarity limit of 15%. If possible, authors may include the full Turnitin similarity report to expedite the review process.
+Policy on the Use of Artificial Intelligence (AI)
+The utilization of AI and AI-assisted tools during manuscript preparation is permitted strictly for enhancing language and readability.
+These technologies must not substitute fundamental research responsibilities. Specifically, AI cannot be used to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams.
+If AI is used, it must be applied with active human supervision and explicitly disclosed in the work. Authors should remain vigilant, as AI systems can produce responses that seem authoritative but are actually inaccurate, incomplete, or biased. Ultimately, the authors bear full responsibility and accountability for all content and outcomes presented in the manuscript.
+Copyright
+Upon acceptance of the paper by the Editor-in-Chief, the copyright should be transferred to the publisher.
+Address for Submission of Manuscript
+Dr. Nitin Kumar Tripathi
+Editor-in-Chief, International Journal of Geoinformatics
+Geoinformatics International Co., Ltd

@@ -1,0 +1,205 @@
+{
+ "form": {
+  "paper_key": "B2-001",
+  "received_date": "2025-01-21",
+  "revised_date": "",
+  "accepted_date": "2025-04-10",
+  "published_date": "2025-05-15",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "In this study, we ask ten different state-of-the-art LLMs to provide answers to conservation-related multiple-choice questions, including identifying the relevant source document used to answer each question (Fig 1)."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "We used Claude-3.5 Sonnet for exam question generation, as it was the strongest publicly available LLM at the time of the study."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We evaluated the performance of different Large Language Models (LLMs) in answering questions based on the evidence contained within the Conservation Evidence database as a case study."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Our methodology was adapted from a previously published automated approach [32], which is designed to measure the task-specific accuracy of Retrieval-Augmented Generation (RAG) LLMs using automatically generated synthetic exams composed of multiple-choice questions based on a given corpus of documents (Fig 1)."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "In this study, we ask ten different state-of-the-art LLMs to provide answers to conservation-related multiple-choice questions, including identifying the relevant source document used to answer each question (Fig 1). We use the Conservation Evidence database as a case study (Box 1), asking LLMs and human experts (who compiled the database) questions on the effects of conservation interventions for which evidence exists in this database (Fig 1)."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Llama 3.1 8B Instruct-Turbo (FP8)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Llama 3.1 8B Instruct-Turbo (FP8)"
+   },
+   {
+    "name": "Llama 3.1 70B Instruct-Turbo (FP8)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Llama 3.1 70B Instruct-Turbo (FP8)"
+   },
+   {
+    "name": "Gemma2 Instruct - 9B (BF16)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemma2 Instruct - 9B (BF16)"
+   },
+   {
+    "name": "Gemma2 Instruct - 27B (BF16)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemma2 Instruct - 27B (BF16)"
+   },
+   {
+    "name": "Mixtral 8x22B Instruct (BF16)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Mixtral 8x22B Instruct (BF16)"
+   },
+   {
+    "name": "Gemini 1.5 Flash (gemini-1.5-flash-001)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini 1.5 Flash (gemini-1.5-flash-001)"
+   },
+   {
+    "name": "Gemini 1.5 Pro (gemini-1.5-pro-001)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Gemini 1.5 Pro (gemini-1.5-pro-001)"
+   },
+   {
+    "name": "Claude 3.5 Sonnet (claude-3-5-sonnet-20240620)",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Claude 3.5 Sonnet (claude-3-5-sonnet-20240620)"
+   },
+   {
+    "name": "GPT-4o (gpt-4o-2024-08-06)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o (gpt-4o-2024-08-06)\n- GPT-4o mini (gpt-4o-mini-2024-07-18)."
+   },
+   {
+    "name": "GPT-4o mini (gpt-4o-mini-2024-07-18)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4o (gpt-4o-2024-08-06)\n- GPT-4o mini (gpt-4o-mini-2024-07-18)."
+   },
+   {
+    "name": "GPT-3.5 Turbo Instruct",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To assess the improvement of cutting-edge LLMs over time, we tested GPT-3.5 Turbo Instruct (released in September 2023 but derived from GPT-3.5 originally released in November 2022) on 679 unfiltered questions (S13 Table in S2 File)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "We evaluated the following state-of-the-art LLMs at the time of conducting the study:\n- Llama 3.1 8B Instruct-Turbo (FP8)\n- Llama 3.1 70B Instruct-Turbo (FP8)\n- Gemma2 Instruct - 9B (BF16)\n- Gemma2 Instruct - 27B (BF16)\n- Mixtral 8x22B Instruct (BF16)\n- Gemini 1.5 Flash (gemini-1.5-flash-001)\n- Gemini 1.5 Pro (gemini-1.5-pro-001)\n- Claude 3.5 Sonnet (claude-3-5-sonnet-20240620)\n- GPT-4o (gpt-4o-2024-08-06)\n- GPT-4o mini (gpt-4o-mini-2024-07-18)."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We evaluated the following state-of-the-art LLMs at the time of conducting the study:\n- Llama 3.1 8B Instruct-Turbo (FP8)\n- Llama 3.1 70B Instruct-Turbo (FP8)\n- Gemma2 Instruct - 9B (BF16)\n- Gemma2 Instruct - 27B (BF16)\n- Mixtral 8x22B Instruct (BF16)\n- Gemini 1.5 Flash (gemini-1.5-flash-001)\n- Gemini 1.5 Pro (gemini-1.5-pro-001)\n- Claude 3.5 Sonnet (claude-3-5-sonnet-20240620)\n- GPT-4o (gpt-4o-2024-08-06)\n- GPT-4o mini (gpt-4o-mini-2024-07-18)."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "We used Google Cloud\u2019s Vertex AI for Gemini 1.5 Pro and Gemini 1.5 Flash, OpenAI for GPT-4o and GPT4o mini, Claude for Claude 3.5 Sonnet and Deepinfra for all other models."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "We must also acknowledge that despite setting the hyperparameter \u2018temperature\u2019 of all LLMs to zero, we cannot completely guarantee that LLM responses were 100% deterministic."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "We evaluated the performance of different Large Language Models (LLMs) in answering questions based on the evidence contained within the Conservation Evidence database as a case study."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The filtering was based on three main criteria: 1. the clarity of the question, 2. the accuracy of the answers, and 3. that there was one clear correct answer. Both reviewers independently selected questions to reject and then met to discuss any disagreements. The final subset of 45 questions were then reviewed again by both researchers to check they met all three criteria."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We generate a large unfiltered dataset of questions to ask LLMs to gain a broad overview of their performance using different document retrieval strategies and on different conservation topics, as well as a smaller, filtered set of questions to conduct a comparative evaluation between LLMs and human experts (Fig 1)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "Materials and methods",
+   "quote": "We evaluated the performance of different Large Language Models (LLMs) in answering questions based on the evidence contained within the Conservation Evidence database as a case study."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig 1.",
+   "quote": "Ten LLMs were then asked to provide answers under six different exam conditions for each question within the unfiltered and filtered sets (Panel B). These exam conditions included three different types of retrieval strategies: sparse, dense, and hybrid retrieval (Box 1)."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Results",
+   "quote": "To assess the improvement of cutting-edge LLMs over time, we tested GPT-3.5 Turbo Instruct (released in September 2023 but derived from GPT-3.5 originally released in November 2022) on 679 unfiltered questions (S13 Table in S2 File)."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Only the main text was supplied. Actual prompts are referred to S1 Table in S2 File, which is not supplied. Literature-search use denotes the evaluated retrieval of evidence from an existing synthesis database, not a literature review used to write this manuscript. Deepinfra is counted as a named serving provider; Anthropic is not named. Model snapshot and release dates, and human-participant recruitment dates, are not treated as AI-use dates. Nomic Embed Text v1.5 and ms-marco-MiniLM-L-6-v2 are embedding/reranking components, not counted here as generative AI tools. Verification includes automated question filtering, human review of the 45-question subset, and accuracy testing of model answers against reference answers; the larger question set is explicitly described as potentially containing inaccuracies."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 48.3,
+ "usage": {
+  "input": 18908,
+  "cached_input": 18905,
+  "output": 3090,
+  "reasoning": 284
+ }
+}

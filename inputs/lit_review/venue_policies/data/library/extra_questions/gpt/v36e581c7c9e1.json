@@ -1,0 +1,70 @@
+{
+ "form": {
+  "version_id": "v36e581c7c9e1",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "and is committed to ensuring that ACM\u2019s Policy on Authorship is generally consistent with COPE\u2019s definition of authorship, which can be found\nhere\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "While there are many aspects of COPE\u2019s definition of authorship that have influenced ACM\u2019s Policy, there are three concepts in particular that impacted ACM\u2019s updated Policy, including:\nAuthors must be the \u201ccreator or originator of an idea\u201d and/or Work\nAuthors must make a substantial contribution to the Work\nAuthors must be accountable for the work that was done and its presentation in a publication",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE\u2019s definition of authorship"
+   ]
+  },
+  "notes": "The text requires full disclosure of generative-AI content creation, but does not explicitly require identifying particular outputs or sections. The sample statement mentions sections and content types without identifying them; it does not establish an instruction for which_outputs. Accountability does not require describing human oversight. Active publication bans are mentioned, but not linked to AI misuse. COPE\u2019s definition is expressly identified as influencing the authorship policy, whose update is linked to generative AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.7,
+ "usage": {
+  "input": 3618,
+  "cached_input": 2270,
+  "output": 742,
+  "reasoning": 235
+ }
+}

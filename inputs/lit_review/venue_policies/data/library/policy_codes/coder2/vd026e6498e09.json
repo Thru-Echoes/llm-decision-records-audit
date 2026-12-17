@@ -1,0 +1,295 @@
+{
+ "form": {
+  "version_id": "vd026e6498e09",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "When doing so, authors are encouraged to be transparent about their use of any generative AI tools in either the research or the drafting of the manuscript.",
+      "operative_phrase": "are encouraged to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in either the research or the drafting of the manuscript",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "When doing so"
+     },
+     {
+      "quote": "Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",
+      "operative_phrase": "should be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used to create figures from data, such as graphs or charts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",
+      "operative_phrase": "should be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used to create figures from data, such as graphs or charts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",
+      "operative_phrase": "should be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "used to create figures from data, such as graphs or charts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "IOP Publishing follows the Committee on Publication Ethics (COPE) position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work.",
+      "operative_phrase": "cannot meet",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Generative AI tools cannot be used to create, alter or manipulate original research data and results such as blots or measurements.",
+      "operative_phrase": "cannot be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create, alter or manipulate original research data and results such as blots or measurements",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are also encouraged to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.",
+      "operative_phrase": "are also encouraged to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the editing or generation of material within their manuscript",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are responsible for ensuring that any written or visual content produced by or edited using a generative AI technology meets all IOP Publishing\u2019s guidelines and policies.",
+      "operative_phrase": "are responsible for ensuring",
+      "phrase_form": "declarative",
+      "scope_quote": "any written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "All AI-generated content must be checked to ensure it is accurate and free from plagiarism.",
+      "operative_phrase": "must be checked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "All AI-generated content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Generative AI tools cannot be used to create, alter or manipulate original research data and results such as blots or measurements.",
+      "operative_phrase": "cannot be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create, alter or manipulate original research data and results such as blots or measurements",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "In cases where text in a manuscript has been generated, authors must ensure that they have critically revised this work for important intellectual content in order to meet the authorship criteria followed by IOP Publishing and set out by the International Council of Medical Journal Editors (ICMJE).",
+      "operative_phrase": "must ensure",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "text in a manuscript has been generated",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "In cases where text in a manuscript has been generated"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors are responsible for ensuring that any written or visual content produced by or edited using a generative AI technology meets all IOP Publishing\u2019s guidelines and policies."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "IOP Publishing follows the Committee on Publication Ethics (COPE) position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "Maintaining records of drafts and prompts is not a requirement to disclose them. Checking and critically revising output are instructions to perform verification, not to disclose verification. Listing tools in figure captions is coded as disclosure of use and tool identity, not a request to describe purpose. The research-data prohibition also covers images through its explicit example of blots. The sentence about AI entities managing conflicts and copyright explains the authorship restriction rather than adding a separate author instruction. The COPE position-statement reference is treated as pointing to another policy page. General references to IOP Publishing policies do not explicitly establish coverage of every journal."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 56.8,
+ "usage": {
+  "input": 3560,
+  "cached_input": 3557,
+  "output": 2957,
+  "reasoning": 737
+ }
+}

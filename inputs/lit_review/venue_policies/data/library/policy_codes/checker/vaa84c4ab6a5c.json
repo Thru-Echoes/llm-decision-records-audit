@@ -1,0 +1,356 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vaa84c4ab6a5c",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability.",
+       "operative_phrase": "called for",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI use in scholarly communications",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "By contrast, transparent disclosure of AI use, as is required by many journals\u2019 AI policies (including PLOS Biology \u2019s), can establish and foster trust, both in individual contributions and in AI-supported communications more broadly.",
+       "operative_phrase": "is required",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability.",
+       "operative_phrase": "should not be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI use in scholarly communications",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The two areas of use demand different considerations, but in both phases AI needs to be viewed as an assistive tool that requires human oversight, not as a replacement for the human researcher.",
+       "operative_phrase": "needs to be viewed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "research and science publishing",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Human researchers are needed to provide that guidance and to critically evaluate and contextualize new ideas, develop and test hypotheses and evaluate results, all the while applying their field-specific expertise, creativity and knowledge of ethical norms and policies.",
+       "operative_phrase": "are needed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "research and science publishing",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "However, it is important to bear in mind that there are aspects of research communication for which genAI use is not appropriate: for example, the interpretation and discussion of results and their implications for the field should reflect a researcher\u2019s own ideas.",
+       "operative_phrase": "should reflect",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the interpretation and discussion of results and their implications for the field",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research",
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Moreover, it is critical that researchers are aware of, and abide by, journal policies and industry standards for ethical and responsible genAI use.",
+       "operative_phrase": "it is critical",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability.",
+       "operative_phrase": "called for",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI use in scholarly communications",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Before using a genAI tool it is important to review the tool\u2019s Terms and Conditions: if they do not provide assurance that uploaded content will not be ingested into the tool\u2019s dataset or otherwise utilized by the tool in the future, then using that tool for writing or translation may expose the unpublished original research (including any sensitive content) to reuse by others.",
+       "operative_phrase": "it is important to review",
+       "phrase_form": "declarative",
+       "scope_quote": "Before using a genAI tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "Before using a genAI tool"
+      },
+      {
+       "quote": "Authors are personally accountable for their submissions, including any content prepared with AI support.",
+       "operative_phrase": "are personally accountable",
+       "phrase_form": "declarative",
+       "scope_quote": "their submissions, including any content prepared with AI support",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "When using genAI, the onus is on authors to critically evaluate genAI outputs and edit as needed to ensure that their final product is reliable, well-founded, well-referenced and an accurate representation of their research and ideas.",
+       "operative_phrase": "the onus is on authors",
+       "phrase_form": "declarative",
+       "scope_quote": "When using genAI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "When using genAI"
+      },
+      {
+       "quote": "This due diligence may require a substantial time investment, but it is crucial to ensure the reliability and integrity of their work and adherence to journal policies.",
+       "operative_phrase": "it is crucial",
+       "phrase_form": "declarative",
+       "scope_quote": "When using genAI",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Some have expressed concerns about disclosure requirements, worried about potential reviewer bias against AI-supported submissions; authors are encouraged to contact journals with concerns about specific decisions.",
+       "operative_phrase": "are encouraged to",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-supported submissions",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "with concerns about specific decisions"
+      },
+      {
+       "quote": "As we move forward in the era of AI-supported science and take advantage of these new opportunities, we need to remember the limitations and potential risks of AI and stay apprised of updates to the tools themselves and to applicable policies, regulations and best practice standards.",
+       "operative_phrase": "need to",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-supported science",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "yes",
+     "quote": "In this context, genAI presents a major risk to the integrity of the scholarly record, and undisclosed genAI use can lead readers, editors and reviewers to question the reliability, integrity and provenance of articles and peer review reports. This in turn can trigger integrity investigations at the journal or institutional level, and may prompt interventions that delay or impede the publication of legitimate research."
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "Authors are personally accountable for their submissions, including any content prepared with AI support."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "For more information see PLOS\u2019s full policies on AI Tools and Technologies , AI tools in Peer Review and Authorship ."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is an editorial, not the full policy page. The reported COPE/WAME standards are included because they state author-facing expectations; the editorial also expressly identifies disclosure as required by PLOS Biology. The figure's policy content is not transcribed and was not inferred from its caption or linked policies. Research and science publishing are interpreted as covering research and writing in the oversight clauses. Evaluating and editing AI outputs does not entail disclosing that verification. The Terms and Conditions sentence instructs users to review terms before using a genAI tool and warns about confidentiality risks, but does not expressly prohibit uploads. Its review instruction is general, although the ensuing warning specifically concerns writing and translation. Accountability for any AI-supported content in submissions does not explicitly establish coverage of every kind of AI use. Descriptions of AI applications and expansions of abbreviations are not treated as definitions of AI. References to reviewers, editors and peer-review policies do not themselves give rules to those audiences. The stated consequences are possible investigations and publication delays, not automatic sanctions."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no,no scope wording",
+    "final": "no,no scope wording",
+    "status": "coder2 correct",
+    "reason": "The reported standards have the general scope \u201cAI use in scholarly communications,\u201d coded no. In the later disclosure sentence, \u201cAI use\u201d merely identifies what is disclosed and supplies no separate scope wording, so that clause has an empty scope_quote and no scope wording."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "any,research,unspecified,writing",
+    "coder2": "research,unspecified,writing",
+    "final": "research,unspecified,writing",
+    "status": "coder2 correct",
+    "reason": "\u201cAny content prepared with AI support\u201d describes content included in submissions, not all or any kinds of AI use. The accountability clause therefore has unspecified use rather than any; the other clauses retain research, writing and unspecified."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no,yes",
+    "coder2": "no,no scope wording,yes",
+    "final": "no,no scope wording,yes",
+    "status": "coder2 correct",
+    "reason": "The instruction to abide by policies for \u201cethical and responsible genAI use\u201d names no kind of use or manuscript-level scope, so it has no scope wording. Other clauses supply general scope or named activities, preserving no and yes alongside that value."
+   }
+  ],
+  "notes": "Coder 2 was used as the base form. Its operative phrases, phrase forms and terms-review condition were also retained for the differences not included in the supplied list; no jointly agreed topic or marker coding was changed. Whitespace around linked text is preserved in normalized form."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 96.3,
+ "usage": {
+  "input": 11373,
+  "cached_input": 3672,
+  "output": 5297,
+  "reasoning": 2070
+ }
+}

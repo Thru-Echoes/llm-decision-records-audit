@@ -1,0 +1,202 @@
+{
+ "paper_key": "PW08",
+ "items": [
+  {
+   "part": "code",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 2-4, Text S1",
+   "form": "text_not_extractable",
+   "own_material": true,
+   "evidence_quote": "Use python to automate Chat-GPT calls",
+   "evidence_note": "Selenium script that opens chatgpt.com in a browser, sends a prompt, waits and returns the reply. Packet text lost all Python indentation and wraps tokens mid-word (div.text- / base, chromedriver- / win64), so it does not run as extracted.",
+   "coverage": "partial",
+   "coverage_reason": "Whole ChatGPT exchange function is given, but not the driver loop that parses replies, calls EFDC and feeds results back, nor the NSGA-II/DEAP code GPT-4 wrote."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 5-6, Text S3 Prompt1 (LLMs-driven framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an expert in parameter optimization for complex systems,",
+   "evidence_note": "Initial prompt of the driven framework: background, black-box system description, bounds table, experimental design, objectives, constraints, required response format.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template with all sections and bounds; but the per-iteration messages carrying EFDC results back to GPT-4 are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 6-7, Text S3 Prompt2 (LLMs-driven framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Let's think step by step. Carefully and critically consider how to",
+   "evidence_note": "Second driven-framework prompt: chain-of-thought instruction to choose a parameter set from results, with <PARAMETER AND RESULTS> placeholder and response format.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Complete template with placeholder and format; the filled-in data is not given."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 8-10, Text S2 Prompt1 (LLMs-assisted framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an excellent expert in multi-objective optimization algorithms,",
+   "evidence_note": "Algorithm-selection prompt: system description, bounds, required analysis steps, objectives, audience, response format.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Complete template; the follow-up interactive questions about algorithms mentioned in the main text are not given."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 10-13, Text S2 Prompt2 (LLMs-assisted framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are continuing to assist a student in implementing an optimization",
+   "evidence_note": "Framework-code prompt: requirements, objectives, required components and a Python skeleton output format with placeholders [To be specified by student].",
+   "coverage": "likely_complete",
+   "coverage_reason": "Complete template with placeholders; the actual student fill-ins and debugging dialogue are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 13-15, Text S2 Prompt3 (LLMs-assisted framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an expert software developer specializing in optimization",
+   "evidence_note": "Code review and enhancement prompt with <CODE> placeholder, analysis and implementation requirements.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Complete template with placeholder; the code inserted and the second independent verification session are not shown."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_1649_supp_info.pdf pp. 15-16, Text S2 Prompt4 (LLMs-assisted framework)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "have been obtained. Next, further analysis based on the detailed",
+   "evidence_note": "Parameter-selection prompt for results analysis, with <PARAMETER AND RESULTS> placeholder; same wording as driven Prompt2.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Complete template with placeholder; data supplied and the evaluation criteria entered by researchers are not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Section 3.2 bi-objective results (also Table 2)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "are 6.00, 2.00, 3.50, 1.50, 3.50, and 7.25",
+   "evidence_note": "Gate flow rates in the closest GPT-4 generated parameter set under the driven framework; the only GPT-4 generated values given verbatim.",
+   "coverage": "partial",
+   "coverage_reason": "One parameter set out of 26 rounds of 30 sets is given. Fig. 5 plots all individuals as a chart, not as an output record."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 7, Section 3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "completed the function code, the entire optimization code, and the code",
+   "evidence_note": "GPT-4 generated the algorithm framework, code and annotations; the paper describes this but gives none of the generated text.",
+   "coverage": "description_only",
+   "coverage_reason": "Generated code, algorithm recommendations and analyses are described in prose only; no generated text is shown."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 7, Section 3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The optimization code called the EFDC+8.5 model",
+   "evidence_note": "NSGA-II optimization code (DEAP) coupling to EFDC+ is described, with population size, crossover and mutation probabilities; the code itself is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Workflow described in prose; supplement holds only the ChatGPT exchange script and prompts."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, Section 3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "GPT-4-based ChatGPT product to implement the two pathways.",
+   "evidence_note": "Model named as GPT-4 in the ChatGPT product used through the web interface; no version snapshot, date, temperature or other parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Model family and product are stated; exact model version, dates and generation parameters are absent."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 10, Section 3.4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The Context Window of the GPT-4 version we use is 32k tokens,",
+   "evidence_note": "States the context window of the GPT-4 version used.",
+   "coverage": "partial",
+   "coverage_reason": "Gives one configuration value; no other settings."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 3.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "nication at 30, analogous to a population size of 30 in the NSGA-II",
+   "evidence_note": "Driven framework sends 30 parameter sets per communication; iteration counts appear elsewhere in the text.",
+   "coverage": "partial",
+   "coverage_reason": "Loop configuration is given in part; stopping rule and other loop settings are described in general terms only."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:dsi-llc/EFDCPlus8.5",
+   "own_material": false,
+   "reason": "Open-source EFDC+8.5 hydrodynamic model by DSI that the study used; third-party tool, not the paper's own record."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 1 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 4 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 7 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 11 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 12 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 13 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 14 (whole page rendered)",
+  "supplement record_1649_supp_info.pdf p. 16 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Repository snapshot is third-party EFDC+ (listing cut at 411 files; text cut at 80000 characters); read through, no AI-use record. Data are on request only. Fig. 1 flow diagram shows prompt headings only, not wording. Figs. 3-5 are charts of results, not outputs. Supplement S3 precedes S2; Prompt labels sit at page tops.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Six prompt templates for both frameworks given verbatim with placeholders; missing the follow-up dialogue, debugging sessions, per-iteration result messages and filled-in data.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Only one GPT-4 generated gate-flow set is given verbatim; generated code, algorithm advice and the other parameter sets are described or plotted only.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "ChatGPT automation script is given but loses indentation in the packet; the optimization driver, DEAP/NSGA-II code and EFDC interface code are described only.",
+   "form": "text_not_extractable"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-4 in ChatGPT, 32k context and 30 sets per communication are stated; no model snapshot, dates, temperature or other parameters.",
+   "form": "text"
+  }
+ ]
+}

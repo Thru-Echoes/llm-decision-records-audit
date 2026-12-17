@@ -1,0 +1,198 @@
+{
+ "form": {
+  "final": {
+   "version_id": "ve14a59aeefe7",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors must be transparent in disclosing if and how AI tools were used in their paper, and they are fully responsible for the content of their manuscript, including parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in their paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors must be transparent in disclosing if and how AI tools were used in their paper, and they are fully responsible for the content of their manuscript, including parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in their paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The statement asserts that AI tools cannot be listed as authors of a paper, as they cannot meet the requirements for authorship, take responsibility for the submitted work, assert conflicts of interest, or manage copyright and license agreements.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "of a paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors must be transparent in disclosing if and how AI tools were used in their paper, and they are fully responsible for the content of their manuscript, including parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "are fully responsible",
+       "phrase_form": "declarative",
+       "scope_quote": "for the content of their manuscript, including parts produced by an AI tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "yes",
+     "quote": "they are fully responsible for the content of their manuscript, including parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "they are fully responsible for the content of their manuscript, including parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "See the EDP Sciences Publishing Policies & Ethics webpage for more information."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is a news announcement endorsing COPE's position, rather than a standalone policy page. The endorsed authorship and disclosure requirements are coded as author-facing instructions. The introductory reference to writing is not treated as limiting the later requirements, which refer generally to papers and manuscript content. 'How' is coded as disclosure of purpose or manner of use, not as a requirement to identify particular sections. Liability for breaches of publication ethics is coded as a stated consequence, although no specific sanction is given. The referral to the publishing policies page is recorded only as a marker."
+  },
+  "resolutions": [
+   {
+    "slot": "no_ai_author.scope_names_uses",
+    "coder1": "no scope wording",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The words \"of a paper\" supply general paper-level scope for the authorship prohibition without naming any kind of AI use. They therefore support scope_names_uses \"no\", rather than \"no scope wording\"."
+   }
+  ],
+  "notes": "Coder 2's form is retained, including the associated no_ai_author.scope_quote \"of a paper\". No agreed substantive slots were changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 36.6,
+ "usage": {
+  "input": 6465,
+  "cached_input": 3672,
+  "output": 1964,
+  "reasoning": 431
+ }
+}

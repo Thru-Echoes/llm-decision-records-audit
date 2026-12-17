@@ -1,0 +1,61 @@
+{
+ "completes": 53,
+ "users": 44,
+ "panel_a": [
+  {
+   "label": "writing or fixing code",
+   "count": 37
+  },
+  {
+   "label": "searching the literature",
+   "count": 28
+  },
+  {
+   "label": "analyzing or interpreting data",
+   "count": 21
+  },
+  {
+   "label": "informing choices in the analysis",
+   "count": 19
+  },
+  {
+   "label": "study design decisions",
+   "count": 12
+  }
+ ],
+ "panel_b": [
+  {
+   "label": "save most or all AI conversations",
+   "count": 18
+  },
+  {
+   "label": "always record which outputs or decisions were AI",
+   "count": 8
+  },
+  {
+   "label": "keep prompts, code or logs to share",
+   "count": 8
+  },
+  {
+   "label": "rarely or never record which outputs were AI",
+   "count": 24
+  },
+  {
+   "label": "did not know logs could be saved",
+   "count": 5
+  }
+ ],
+ "both": 2,
+ "use_only": 17,
+ "keep_only": 6,
+ "neither": 19,
+ "diff_points": 25,
+ "ci_low_points": 4,
+ "ci_high_points": 43,
+ "p_one_sided": 0.017,
+ "p_two_sided": 0.035,
+ "written_up": 14,
+ "disclosed_ack": 7,
+ "disclosed_methods": 2,
+ "not_disclosed": 5
+}

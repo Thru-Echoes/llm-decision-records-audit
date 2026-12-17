@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "Applied Energy Innovation Institute (AEii)",
+  "pages": [
+   {
+    "url": "https://www.energy-proceedings.org/instructions-for-authors/",
+    "level": "journal",
+    "applies_to": [
+     "energy-proceedings"
+    ],
+    "reason": "The venue's official instructions for authors, including publication ethics and authorship provisions. Included as an author-guidelines candidate for archive review; the current text contains no explicit guidance on AI tools."
+   },
+   {
+    "url": "https://www.energy-proceedings.org/wp-content/uploads/2022/03/Publication-Ethics-and-Malpractice-Statement.pdf",
+    "level": "journal",
+    "applies_to": [
+     "energy-proceedings"
+    ],
+    "reason": "The venue's official publication ethics document addresses authorship and author responsibilities, alongside editorial and review procedures. Included for archive review; the current document contains no explicit AI-use guidance."
+   }
+  ],
+  "notes": "Searched AEii's website, its publications page, Energy Proceedings' official website, and broader web results for AI policy, generative AI, ChatGPT, authorship, publication ethics, and author guidelines. No explicit author-facing AI policy or AI-policy announcement was located. The two listed documents are general author-policy candidates, not confirmed AI-policy pages. No hosting or co-publishing partner with demonstrably applicable AI rules was identified. AEii's publications page links directly to Energy Proceedings, consistent with the supplied policy setter."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 24.9,
+ "usage": {
+  "input": 29905,
+  "cached_input": 5127,
+  "output": 722,
+  "reasoning": 389
+ }
+}

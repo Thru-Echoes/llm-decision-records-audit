@@ -1,0 +1,362 @@
+{
+ "version_id": "vc6ce501865ec",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The declaration form must be submitted along with the manuscript.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "Declaration of \"Declaration of Generative AI Usage\".",
+     "operative_phrase": "Declaration of",
+     "phrase_form": "other",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "If AI is used",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI is used"
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The declaration form must be submitted along with the manuscript.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "Declaration of \"Declaration of Generative AI Usage\".",
+     "operative_phrase": "Declaration of",
+     "phrase_form": "other",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "If AI is used",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI is used"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The declaration form must be submitted along with the manuscript.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "Declaration of \"Declaration of Generative AI Usage\".",
+     "operative_phrase": "Declaration of",
+     "phrase_form": "other",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_author": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_images": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Specifically, AI cannot be used to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams.",
+     "operative_phrase": "cannot be used",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "See the declaration guidelines\nHERE",
+     "operative_phrase": "See",
+     "phrase_form": "imperative",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "The utilization of AI and AI-assisted tools during manuscript preparation is permitted strictly for enhancing language and readability.",
+     "operative_phrase": "is permitted",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "for enhancing language and readability",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "strictly for enhancing language and readability"
+    },
+    {
+     "quote": "These technologies must not substitute fundamental research responsibilities.",
+     "operative_phrase": "must not",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "fundamental research responsibilities",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Specifically, AI cannot be used to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams.",
+     "operative_phrase": "cannot be used",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to conduct literature reviews, generate scientific insights, analyze or interpret data, formulate scientific conclusions, or design maps and diagrams",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "If AI is used, it must be applied with active human supervision and explicitly disclosed in the work.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "If AI is used",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "other"
+     ],
+     "place_logic": "any of",
+     "condition": "If AI is used"
+    },
+    {
+     "quote": "Authors should remain vigilant, as AI systems can produce responses that seem authoritative but are actually inaccurate, incomplete, or biased.",
+     "operative_phrase": "should",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Ultimately, the authors bear full responsibility and accountability for all content and outcomes presented in the manuscript.",
+     "operative_phrase": "bear full responsibility and accountability",
+     "phrase_form": "declarative",
+     "scope_quote": "all content and outcomes presented in the manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "Ultimately, the authors bear full responsibility and accountability for all content and outcomes presented in the manuscript."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "See the declaration guidelines\nHERE"
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The initial declaration-form requirement is identified as AI-related by the adjacent link label, 'AI Usage Declaration Form'. The fragment 'Declaration of \"Declaration of Generative AI Usage\".' is treated as an instruction to include a dedicated declaration because it appears in the required manuscript organization list. The generic disclosure location 'in the work' is coded as other; it names no specific section. Human supervision and vigilance are instructions, not requirements to disclose verification. The image restriction specifically concerns designing maps and diagrams; no broader image prohibition is inferred. The permission to enhance language and readability covers writing, and its strict purpose limitation is also recorded as a condition. That permission is not a disclosure exemption. The declaration title is not treated as example disclosure wording."
+}

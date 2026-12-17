@@ -1,0 +1,26 @@
+[
+ {
+  "record_index": "3673",
+  "to": "record_3673_supp_info.pdf",
+  "from": "~/Downloads/land-14-01684-s001.zip (its only file, land-3805138-supplementary.pdf; also loose as ~/Downloads/land-3805138-supplementary.pdf)",
+  "sha256": "a5a84f33fb264f0c2086f1ae1ebd6b296a581455476841652841084733ae143e",
+  "evidence": "B2-003 (DOI 10.3390/land14081684) cites Supplementary Materials at https://www.mdpi.com/article/10.3390/land14081684/s1, Algorithm S1: Fuzzy Matching. The PDF is the only file in ~/Downloads/land-14-01684-s001.zip (that DOI) and is byte-identical to ~/Downloads/land-3805138-supplementary.pdf; it opens with Algorithm S1: Fuzzy Matching.",
+  "copied_utc": "2026-11-16T17:34:29+00:00"
+ },
+ {
+  "record_index": "3614",
+  "to": "record_3614_supp_info/Hexagon Result.xlsx",
+  "from": "Hexagon Result.xlsx",
+  "sha256": "a10869e176df849eaaaf6b15382bdeeb4c068a9f6b4c3f82dcc067e468ef8e34",
+  "evidence": "B2-004 (DOI 10.3390/smartcities8050163): 'Supplementary Materials: The complete set of data, tables, and maps can be accessed at https://drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf'. The folder is public and lists two files; each was downloaded through drive.usercontent.google.com by its file id (1UME7HKKsYzh3yyp0OP4r6eOs1PclJihz, 1DfOBsPqitViDyWIRh2DwpBwlagCzpLHL) on 2026-11-16.",
+  "copied_utc": "2026-11-16T18:39:07+00:00"
+ },
+ {
+  "record_index": "3614",
+  "to": "record_3614_supp_info/Integration and Connectivity.xlsx",
+  "from": "Integration and Connectivity.xlsx",
+  "sha256": "df8334816cd4e2bc1bb1228e367f70c43fe62a8a9f820690aec607c976259caa",
+  "evidence": "B2-004 (DOI 10.3390/smartcities8050163): 'Supplementary Materials: The complete set of data, tables, and maps can be accessed at https://drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf'. The folder is public and lists two files; each was downloaded through drive.usercontent.google.com by its file id (1UME7HKKsYzh3yyp0OP4r6eOs1PclJihz, 1DfOBsPqitViDyWIRh2DwpBwlagCzpLHL) on 2026-11-16.",
+  "copied_utc": "2026-11-16T18:39:07+00:00"
+ }
+]

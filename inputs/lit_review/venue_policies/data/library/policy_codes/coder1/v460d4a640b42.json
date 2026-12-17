@@ -1,0 +1,380 @@
+{
+ "form": {
+  "version_id": "v460d4a640b42",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "You must clearly acknowledge within your article use of Generative AI tools .",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "When you submit your work to a Taylor & Francis journal you may be asked to confirm that you have disclosed within your manuscript any use of AI tools.",
+      "operative_phrase": "may be asked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other",
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "all of",
+      "condition": "When you submit your work to a Taylor & Francis journal"
+     },
+     {
+      "quote": "Any assistance from AI tools for content generation (e.g. large language models) and other similar types of technical tools which generate article content, must be clearly acknowledged within the article.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for content generation (e.g. large language models) and other similar types of technical tools which generate article content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please add a statement in the Methods or Acknowledgments section which includes: The full name of the tool used (with version number). How it was used. The reason for use.",
+      "operative_phrase": "Please add",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please add a statement in the Methods or Acknowledgments section which includes: The full name of the tool used (with version number). How it was used. The reason for use.",
+      "operative_phrase": "Please add",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please add a statement in the Methods or Acknowledgments section which includes: The full name of the tool used (with version number). How it was used. The reason for use.",
+      "operative_phrase": "Please add",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "You must clearly acknowledge within your article use of Generative AI tools .",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Please add a statement in the Methods or Acknowledgments section which includes: The full name of the tool used (with version number). How it was used. The reason for use.",
+      "operative_phrase": "Please add",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "When you submit your work to a Taylor & Francis journal you may be asked to confirm that you have disclosed within your manuscript any use of AI tools.",
+      "operative_phrase": "may be asked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "other",
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "all of",
+      "condition": "When you submit your work to a Taylor & Francis journal"
+     },
+     {
+      "quote": "Any assistance from AI tools for content generation (e.g. large language models) and other similar types of technical tools which generate article content, must be clearly acknowledged within the article.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for content generation (e.g. large language models) and other similar types of technical tools which generate article content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please add a statement in the Methods or Acknowledgments section which includes: The full name of the tool used (with version number). How it was used. The reason for use.",
+      "operative_phrase": "Please add",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "You must not list AI tools as a co-author of your article .",
+      "operative_phrase": "must not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in your research or the writing of your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please see the Taylor & Francis AI Policy for more details.",
+      "operative_phrase": "Please see",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "It is the responsibility of authors to ensure the validity, originality and integrity of their article content.",
+      "operative_phrase": "is the responsibility of authors",
+      "phrase_form": "declarative",
+      "scope_quote": "for content generation (e.g. large language models) and other similar types of technical tools which generate article content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are expected to use these types of tools responsibly and in accordance with our editorial policies on authorship and principles of publishing ethics.",
+      "operative_phrase": "are expected to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for content generation (e.g. large language models) and other similar types of technical tools which generate article content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "If you have used AI tools (e.g. large language models, generative AI, and chatbots) in your research or the writing of your article, please note the following authorship principles:"
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "This level of transparency makes sure that editors and reviewers are aware that AI tools have been used, so that they can assess whether they have been used appropriately and responsibly."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "It is the responsibility of authors to ensure the validity, originality and integrity of their article content."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Please see the Taylor & Francis AI Policy for more details."
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "The following instructions (part of our Editorial Policies ) apply to all Taylor & Francis Group journals."
+   }
+  },
+  "notes": "The statement lead-in and its three short list items are treated as one instruction group. The requested AI statement counts as a declaration statement, but its locations are Methods or Acknowledgments, not a separate declaration section. General within-article/manuscript locations are coded other. The submission sentence distinguishes manuscript disclosure from possible confirmation at submission; both locations are recorded, although the confirmation is contingent. Content generation/article-content generation is coded writing without inferring images or other uses. AI examples are treated as identifying what counts as AI for the defines_ai marker. The assessment of appropriate and responsible use is treated as editor discretion, not as a rule addressed to editors or reviewers. The validity/originality/integrity sentence is coded as author responsibility in its AI context, not as a requirement to disclose verification. Authorship rationale sentences explain the prohibition rather than add separate author instructions. Whitespace before punctuation reflects line breaks in the excerpt."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 50.4,
+ "usage": {
+  "input": 4118,
+  "cached_input": 3175,
+  "output": 3169,
+  "reasoning": 287
+ }
+}

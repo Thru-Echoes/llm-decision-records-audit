@@ -1,0 +1,236 @@
+{
+ "version_id": "v43d28685cdd7",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors who use AI tools in the writing of manuscripts or for producing graphics or images should be listed in the materials and methods section of the manuscript.",
+     "operative_phrase": "should be listed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of manuscripts or for producing graphics or images"
+    },
+    {
+     "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+     "operative_phrase": "should be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript.",
+     "operative_phrase": "could lead to rejection",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "If authors do not disclose when AI has been used in the manuscript"
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+     "operative_phrase": "should be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+     "operative_phrase": "should be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Authors who use AI tools in the writing of manuscripts or for producing graphics or images should be listed in the materials and methods section of the manuscript.",
+     "operative_phrase": "should be listed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "writing",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "who use AI tools in the writing of manuscripts or for producing graphics or images"
+    },
+    {
+     "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+     "operative_phrase": "should be fully disclosed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "AI tools cannot be listed as authors.",
+     "operative_phrase": "cannot be listed",
+     "phrase_form": "modal or directive word",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "They do not meet the authorship guidelines as they cannot meet the requirements because they cannot take responsibility for the submitted work.",
+     "operative_phrase": "do not meet the authorship guidelines",
+     "phrase_form": "declarative",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "no",
+   "clauses": []
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "no",
+   "quote": ""
+  },
+  "consequence_stated": {
+   "value": "yes",
+   "quote": "If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript."
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s editorial process and our terms and conditions ."
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "no",
+   "quote": ""
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Further information regarding authorship can be found on the MDPI research and publication ethics guidelines or the ICMJE website ."
+  }
+ },
+ "notes": "The excerpt is an explanatory authorship article containing an AI policy subsection. The sentence beginning 'Authors who use AI tools' literally says that the authors should be listed in Materials and Methods; it is retained verbatim and coded as disclosure of use and disclosure location in light of the immediately following disclosure sentence. 'Where' is coded as disclosure of sections affected, and 'how' as disclosure of purpose. The rejection sentence is also coded under disclosure of use because it expressly conditions rejection on nondisclosure; 'when' there does not request a date of use. The statement about AI tools being unable to take responsibility does not explicitly assign responsibility for AI output to authors. The reservation of the right to request information is coded as editorial discretion, not as a separate author instruction. The other-page marker uses the explicit referral to general authorship and publication-ethics guidance; links to general-interest AI articles are not treated as policy instructions. Image use is subject to disclosure here, but no separate restriction on generating or altering images is stated."
+}

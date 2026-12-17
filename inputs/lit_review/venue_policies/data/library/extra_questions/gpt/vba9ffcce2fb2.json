@@ -1,0 +1,68 @@
+{
+ "form": {
+  "version_id": "vba9ffcce2fb2",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The presentations focused on the various MDPI-developed and industry tools that enable automatic ethics checks. Detecting AI-generated submissions was identified as a major challenge and Chief Editors shared their experiences and tips in identifying these manuscripts.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Unfortunately, there is an increase in unethical use of AI to manipulate or create seemingly authentic images of actual scientific data. However, this same technology could also be part of the solution to detecting fraudulent content.\nFollowing the success of a pilot study, MDPI has partnered with\nProofig AI, an AI-powered automated image proofing tool\nthat will help screen manuscripts and flag individual instances of image duplication, manipulation or plagiarism.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Author-facing AI expectations appear in the report of forthcoming DOAJ requirements. General disclosure and confirmation of output validation do not require identifying particular outputs, reporting their disposition, or describing the human role. COPE, STM and DOAJ are discussed as industry developments, but the excerpt does not explicitly identify them as the basis of MDPI\u2019s own AI rules. References to retractions concern image manipulation generally, not a named consequence for violating AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 19.2,
+ "usage": {
+  "input": 3543,
+  "cached_input": 2270,
+  "output": 957,
+  "reasoning": 450
+ }
+}

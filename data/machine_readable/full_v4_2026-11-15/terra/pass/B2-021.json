@@ -1,0 +1,112 @@
+{
+ "paper_key": "B2-021",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, 2.2. Data Processing",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an academic expert in environmental science and artificial intelligence.",
+   "evidence_note": "The fixed prompt includes the expert role, requested label and summary, and keyword-list placeholder.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The paper presents a full template and says it was used for all clusters."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, 2.2. Data Processing",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the GPT-4.0 model (November 2024 version) was",
+   "evidence_note": "The paper identifies the model version, ChatGPT web interface, low-randomness setting and repeated runs.",
+   "coverage": "partial",
+   "coverage_reason": "The model and interface are identified, but low randomness is not specified numerically and other parameters are not reported."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, Table 1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "GPT-4.0, fixed prompt, low-randomness settings, multiple runs",
+   "evidence_note": "The workflow table repeats the model and broad run configuration.",
+   "coverage": "partial",
+   "coverage_reason": "The table gives broad settings but no numerical randomness value or other detailed parameters."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6, Expert Validation",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "generated topic labels and summaries",
+   "evidence_note": "The paper describes recording and expert validation of generated labels and summaries.",
+   "coverage": "description_only",
+   "coverage_reason": "This passage does not provide the generated summaries or the individual repeated-run outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, 3.2. Thematic Structure and Application Domains",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Intelligent Ecological Monitoring and Carbon Reduction Optimization",
+   "evidence_note": "The results prose reports several cluster topic names; some differ from the names in Table 3.",
+   "coverage": "partial",
+   "coverage_reason": "The prose gives selected topic names, not the generated one-sentence summaries or all repeated-run outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT Generate Topics",
+   "evidence_note": "The table supplies text-readable ChatGPT-generated topic names for clusters 0–14.",
+   "coverage": "partial",
+   "coverage_reason": "All 15 final topic names are listed, but the requested thematic summaries and outputs from repeated runs are not supplied."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 18 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. Figure 1 is a workflow diagram, not runnable code. Cluster maps and timelines show CiteSpace results rather than the reported ChatGPT-generated labels. The paper says outputs were reviewed and minimally edited; some prose names differ from Table 3.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "likely_complete",
+   "reason": "The fixed template, including its keyword placeholder and both requested output components, is given for all clusters.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Table 3 reports 15 generated topic names, but the requested one-sentence summaries and repeated-run responses are not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The AI step used the ChatGPT web interface; no runnable AI-step code is mentioned or provided.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-4.0, the November 2024 version, web interface, low randomness and multiple runs are reported, but numerical parameters are missing.",
+   "form": "text"
+  }
+ ]
+}

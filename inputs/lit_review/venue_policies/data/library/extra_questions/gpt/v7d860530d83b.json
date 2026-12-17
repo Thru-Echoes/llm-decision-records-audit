@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v7d860530d83b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires acknowledgment and appropriate documentation of AI content-generation assistance, but does not specify identifying particular outputs, reporting their disposition, describing human roles, or supplying AI-use records. The general original-data retention and sharing requirements are not explicitly linked to AI use. Author responsibility for validity, originality and integrity does not require discussing AI limitations or name a consequence. References to editorial policies are to the publisher's own policies."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.1,
+ "usage": {
+  "input": 3141,
+  "cached_input": 2270,
+  "output": 356,
+  "reasoning": 44
+ }
+}

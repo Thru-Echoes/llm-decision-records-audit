@@ -1,0 +1,61 @@
+{
+ "form": {
+  "version_id": "v96cda68a7471",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "parts or sections only",
+   "quotes": [
+    {
+     "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Requiring citations in sections that use AI-generated text identifies sections, not particular generated passages or outputs. The acknowledgements disclosure requirement does not ask for records or descriptions of human review or output handling. IEEE's own publishing-ethics links are not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.9,
+ "usage": {
+  "input": 2660,
+  "cached_input": 2270,
+  "output": 371,
+  "reasoning": 35
+ }
+}

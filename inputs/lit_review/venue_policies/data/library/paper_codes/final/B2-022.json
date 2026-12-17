@@ -1,0 +1,123 @@
+{
+ "paper_key": "B2-022",
+ "received_date": "2024-06-03",
+ "revised_date": "2024-11-11",
+ "accepted_date": "2024-11-26",
+ "published_date": "2025-02-27",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "Common themes were extracted from the compiled text in ChatGPT-4 using the instruction \u2018Summarise recurring themes.\u2019"
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "yes",
+  "quote": "The knowledge contributions of journal special issues were assessed qualitatively with the help of ChatGPT-4 (https://chatpro.ai-pro.org), which was used to derive a short summary of the combined conclusions of the papers in each special issue."
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT-4",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "ChatGPT-4 was used to summarise the conclusion of each paper with the instruction \u2018Precis in as few sentences as possible\u2019 for the conclusion text, which was copied and pasted from the paper."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The knowledge contributions of journal special issues were assessed qualitatively with the help of ChatGPT-4 (https://chatpro.ai-pro.org), which was used to derive a short summary of the combined conclusions of the papers in each special issue."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "ChatGPT-4 was used to summarise the conclusion of each paper with the instruction \u2018Precis in as few sentences as possible\u2019 for the conclusion text, which was copied and pasted from the paper."
+ },
+ "provider_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "partial",
+  "quote": "Common themes were extracted from the compiled text in ChatGPT-4 using the instruction \u2018Summarise recurring themes.\u2019 The instruction \u2018Precis\u2019 was then used to summarise the insights from the compilation of conclusion summaries."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "The knowledge contributions of journal special issues were assessed qualitatively with the help of ChatGPT-4 (https://chatpro.ai-pro.org), which was used to derive a short summary of the combined conclusions of the papers in each special issue. These were reviewed and revised as needed, after reviewing the conclusions of the papers in the special issue. A synthesis of recurring themes and emerging insights across all papers was then conducted."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "The summarised meta-themes and insights from the conclusions of the papers formed a general framework that was subsequently evaluated and refined or embellished after comparison with a manual review of the conclusions. This involved deleting, merging or renaming some of the themes, and revising the wording of the associated explanations and insights."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The knowledge contributions of journal special issues were assessed qualitatively with the help of ChatGPT-4 (https://chatpro.ai-pro.org), which was used to derive a short summary of the combined conclusions of the papers in each special issue. These were reviewed and revised as needed, after reviewing the conclusions of the papers in the special issue. A synthesis of recurring themes and emerging insights across all papers was then conducted."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "Methods",
+  "quote": "Each precis was compared with the authors\u2019 conclusions to verify the accuracy of the AI summaries."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "Review",
+  "quote": "A qualitative assessment of the journal\u2019s special issues and a synthesis of recurring themes across all papers were conducted, utilising both ChatGPT-4 AI and manual review of paper conclusions."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "AI use is also reported in the abstract, which has no separate printed heading; \u201cReview\u201d is the printed label above the title and abstract block. Literature summarisation and thematic synthesis are coded as literature review and data processing, rather than manuscript editing or generation of research data. Several prompt instructions are quoted, but the exact instruction for the combined special-issue summaries is not supplied. The access URL is supplied without an explicitly named company or provider."
+}

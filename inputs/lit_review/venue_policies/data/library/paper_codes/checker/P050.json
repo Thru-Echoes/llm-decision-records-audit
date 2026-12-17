@@ -1,0 +1,148 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "P050",
+   "received_date": "",
+   "revised_date": "",
+   "accepted_date": "",
+   "published_date": "2024",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "Next, ChatGPT is prompted to perform natural language processing (NLP) tasks such as named entity recognition (NER) and relationship extraction (RE) to extract pertinent details about material properties and the valorization process."
+   },
+   "use_content_generation_as_data": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_code_generation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_images_figures": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "To make the most of this opportunity, our research utilizes the capabilities of ChatGPT (gpt-3.5-turbo) for information extraction and creates an automatic workflow to construct a knowledge graph."
+   },
+   "use_literature_search_review": {
+    "value": "yes",
+    "quote": "Using the application of ChatGPT for the construction of the knowledge graph related to the valorization of bio-engineering waste, this research automated the extraction of entities and their attributes and relationships from the literature."
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "ChatGPT (gpt-3.5-turbo)",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "To make the most of this opportunity, our research utilizes the capabilities of ChatGPT (gpt-3.5-turbo) for information extraction and creates an automatic workflow to construct a knowledge graph."
+    }
+   ],
+   "all_tools_named": {
+    "value": "full",
+    "quote": "To make the most of this opportunity, our research utilizes the capabilities of ChatGPT (gpt-3.5-turbo) for information extraction and creates an automatic workflow to construct a knowledge graph."
+   },
+   "versions_given": {
+    "value": "full",
+    "quote": "To make the most of this opportunity, our research utilizes the capabilities of ChatGPT (gpt-3.5-turbo) for information extraction and creates an automatic workflow to construct a knowledge graph."
+   },
+   "provider_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "date_of_use_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "parameters_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "prompts_disclosed": {
+    "value": "full",
+    "quote": "Named Entity Recognition Prompt: Task: Extract and categorize named entities from a given text. Task 1: Extract Named Entities from the text. Task 2: Categorize each entity using Wikidata-style classes (e.g., ClassName). Task 3: Identify properties describing the entities. Name properties in camelCase (e.g., propertyName)."
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "Next, ChatGPT is prompted to perform natural language processing (NLP) tasks such as named entity recognition (NER) and relationship extraction (RE) to extract pertinent details about material properties and the valorization process."
+   },
+   "verification_described": {
+    "value": "full",
+    "quote": "Using ChatGPT, we generate entity tags based on the context of the original text, which sometimes leads to variations or multiple tags for the same concept. This calls for aligning or merging tags that refer to the same thing. As an example, different relationship tags like \u201cUSE_IN\u201d, \u201cUSED\u201d, and \u201cUSED_FOR\u201d might be combined into one, and similar node labels like \u201cChemicalSubstance\u201d and \u201cChemicalSubstances\u201d could be unified."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "Using the application of ChatGPT for the construction of the knowledge graph related to the valorization of bio-engineering waste, this research automated the extraction of entities and their attributes and relationships from the literature."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "2. METHOD",
+    "quote": "Next, ChatGPT is prompted to perform natural language processing (NLP) tasks such as named entity recognition (NER) and relationship extraction (RE) to extract pertinent details about material properties and the valorization process."
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Fig. 1.",
+    "quote": "Fig. 1. Framework of automated information extraction by ChatGPT, knowledge graph construction and prediction workflow"
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "1. INTRODUCTION",
+    "quote": "To make the most of this opportunity, our research utilizes the capabilities of ChatGPT (gpt-3.5-turbo) for information extraction and creates an automatic workflow to construct a knowledge graph."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "no",
+   "supplement_referenced_not_in_text": "no",
+   "notes": "Table 1 supplies prompts for both named entity recognition and relationship extraction. Literature retrieval uses Elsevier's Text Mining API; ChatGPT extracts information from the retrieved literature. Figure 3 visualizes entities and relationships extracted by ChatGPT, rather than being described as an AI-generated image. Verification reporting describes manual graph refinement and entity/relationship label normalization, not independent factual-accuracy validation."
+  },
+  "resolutions": [
+   {
+    "slot": "verification_described",
+    "coder1": "partial",
+    "coder2": "full",
+    "final": "full",
+    "status": "coder2 correct",
+    "reason": "The paper identifies \u201cmanual refinement\u201d and describes aligning or merging both relationship tags and entity labels, covering the reported ChatGPT extraction workflow. Under the coding rule, full concerns coverage of tools and uses, rather than whether the checking includes independent factual-accuracy validation."
+   }
+  ],
+  "notes": "Used coder 2's form as the base. No agreed categorical values were changed; the profile notes clarify the limited nature of the reported verification."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54.8,
+ "usage": {
+  "input": 8493,
+  "cached_input": 2473,
+  "output": 3376,
+  "reasoning": 1833
+ }
+}

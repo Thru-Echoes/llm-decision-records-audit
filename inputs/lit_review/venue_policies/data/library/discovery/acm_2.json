@@ -1,0 +1,132 @@
+{
+ "form": {
+  "setter": "ACM",
+  "pages": [
+   {
+    "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACM's publication-wide authorship policy includes a section addressing authors' use of artificial intelligence in research and manuscript preparation. The canonical ACM address was corroborated through ACM's indexed publishing-system copy and links from conference instructions. ([prod-www.acm.bloomreach.cloud](https://prod-www.acm.bloomreach.cloud/publications/policies/new-acm-policy-on-authorship?utm_source=openai))"
+   },
+   {
+    "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The accompanying authorship-policy FAQ addresses authors' use of generative AI tools and disclosure. Conference author instructions and SIGCHI's policy guidance explicitly identify this FAQ. ([recsys.acm.org](https://recsys.acm.org/recsys25/camera-ready/))"
+   },
+   {
+    "url": "https://sigmodrecord.org/publications/sigmodRecord/2309/pdfs/10_Announcements_Agrawal.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "ACM's September 2023 authorship-policy announcement, published in SIGMOD Record, directs readers to the new ACM-wide policy and FAQ and expressly identifies generative AI as a covered topic. ([sigmodrecord.org](https://sigmodrecord.org/publications/sigmodRecord/2309/pdfs/10_Announcements_Agrawal.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://sigchi.org/news/blog/acm-publications-policy-guidance-for-sigchi-venues/",
+    "level": "society",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c",
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "SIGCHI Publications Committee guidance explicitly addresses authors as well as publication volunteers and contains a section on generative AI tools for SIGCHI venues. ([sigchi.org](https://sigchi.org/news/blog/acm-publications-policy-guidance-for-sigchi-venues/))"
+   },
+   {
+    "url": "https://medium.com/sigchi/acm-publications-policy-guidance-for-sigchi-venues-87332173aad1",
+    "level": "society",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c",
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "Separately hosted SIGCHI publication of the authorship and generative-AI guidance, directly linked by CHI 2024's author instructions. Retained as a distinct archive target. ([medium.com](https://medium.com/sigchi/acm-publications-policy-guidance-for-sigchi-venues-87332173aad1))"
+   },
+   {
+    "url": "https://archives.iw3c2.org/www2025/tutorials-track/",
+    "level": "conference",
+    "applies_to": [
+     "companion-proceedings-of-the-acm-web-conference-2025-www-co"
+    ],
+    "reason": "The official retained WWW 2025 tutorial-submission guidelines contain explicit author-facing LLM guidance and identify the companion-proceedings submission track. ([archives.iw3c2.org](https://archives.iw3c2.org/www2025/tutorials-track/))"
+   },
+   {
+    "url": "https://archives.iw3c2.org/www2025/web4good/",
+    "level": "conference",
+    "applies_to": [
+     "companion-proceedings-of-the-acm-web-conference-2025-www-co"
+    ],
+    "reason": "The WWW 2025 Web4Good submission guidelines explicitly refer authors to ACM's generative-AI authorship policy and use the WWW25 companion submission system. ([archives.iw3c2.org](https://archives.iw3c2.org/www2025/web4good/))"
+   },
+   {
+    "url": "https://easychair.org/cfp/pearc25",
+    "level": "conference",
+    "applies_to": [
+     "practice-and-experience-in-advanced-research-computing-2025"
+    ],
+    "reason": "The PEARC25 organizers' call for submissions, hosted on EasyChair, includes author-facing guidance on generative AI manuscript preparation and links to ACM's policy and FAQ. This is venue-specific text rather than an EasyChair-wide policy. ([easychair.org](https://easychair.org/cfp/pearc25))"
+   },
+   {
+    "url": "https://chi2024.acm.org/for-authors/papers/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c"
+    ],
+    "reason": "CHI 2024's paper-submission instructions explicitly address LLM-generated manuscript text and link to ACM and SIGCHI policy guidance. ([chi2024.acm.org](https://chi2024.acm.org/for-authors/papers/?utm_source=openai))"
+   },
+   {
+    "url": "https://chi2024.acm.org/helpers/important-updates/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2024-chi-conference-on-human-factors-in-c"
+    ],
+    "reason": "An author-facing update dated July 26, 2023 specifically directs CHI 2024 submitters to the ACM authorship policy covering LLM use and to SIGCHI's explanatory guidance. ([chi2024.acm.org](https://chi2024.acm.org/helpers/important-updates/))"
+   },
+   {
+    "url": "https://compass.acm.org/call-for-papers/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "The reused COMPASS call-for-papers address is an archive target for the 2025 author instructions preserved on the year-specific site, which contain explicit generative-AI guidance. The current address now presents the 2026 call. ([2025.compass.acm.org](https://2025.compass.acm.org/index.html%3Fp%3D7231.html))"
+   },
+   {
+    "url": "https://2025.compass.acm.org/index.html%3Fp=7231.html",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-2025-acm-sigcas-sigchi-conference-on-comp"
+    ],
+    "reason": "The retained 2025 COMPASS call for papers contains an author-facing paragraph explicitly addressing generative AI under ACM's authorship policy. The unusual encoded address is the live destination returned by the year-specific site. ([2025.compass.acm.org](https://2025.compass.acm.org/index.html%3Fp%3D7231.html))"
+   },
+   {
+    "url": "https://recsys.acm.org/recsys25/call/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-nineteenth-acm-conference-on-recommender"
+    ],
+    "reason": "RecSys 2025's consolidated call for contributions contains explicit author-facing generative-AI guidance repeated across multiple submission tracks. ([recsys.acm.org](https://recsys.acm.org/recsys25/call/))"
+   },
+   {
+    "url": "https://recsys.acm.org/recsys25/camera-ready/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-nineteenth-acm-conference-on-recommender"
+    ],
+    "reason": "RecSys 2025's camera-ready instructions address generative AI under the Originality section and link authors to ACM's authorship policy and FAQ. ([recsys.acm.org](https://recsys.acm.org/recsys25/camera-ready/))"
+   }
+  ],
+  "notes": "Searched ACM-wide authorship policies, FAQs and announcements, SIGCHI guidance, and the listed conferences' calls, submission instructions and camera-ready pages using AI, generative AI, LLM, ChatGPT and authorship terms. Several canonical ACM pages returned HTTP 403; their addresses and relevance were corroborated through official conference links, SIGCHI guidance and an indexed ACM publishing-system copy. The truncated twelfth-conference title was identified as BuildSys 2025, and the edge/mobile workshop as EdgeFM 2024. BuildSys pages were inaccessible, so no unverified venue-specific AI page was included. The inspected ICAIF25 call, EdgeFM24 submission instructions and JCDL24 call did not establish a separate author-facing AI-use policy; their AI research topics alone were not treated as policy. The WWW 2025 pages are available on the official IW3C2 retained conference site; the original year-specific host timed out. Web4Good uses the companion submission system but its publication paragraph says 'Proceedings' without distinguishing the companion volume. The WWW research-track AI instructions were not assigned to the companion volume. The PEARC25 organizer-authored call was verified on EasyChair, while the conference's own site could not be retrieved. No separate hosting-company-wide AI policy applicable to these proceedings was verified. Reviewer-only CHI guidance was excluded. These retrieval and scope limitations mean the list should not be treated as proof that no additional relevant pages exist."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 136.1,
+ "usage": {
+  "input": 121256,
+  "cached_input": 5730,
+  "output": 4565,
+  "reasoning": 2564
+ }
+}

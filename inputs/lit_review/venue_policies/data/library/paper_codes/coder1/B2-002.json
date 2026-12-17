@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "B2-002",
+  "received_date": "2023-07-06",
+  "revised_date": "",
+  "accepted_date": "2025-02-18",
+  "published_date": "2025-03-17",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "In this study, we evaluate a deep generative method, specifically the DeepSDF model [14], for analyzing 3D morphology, and apply the results to a downstream task."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "This allowed us to create a model where we can generate hypothetical samples of bird beaks by sampling latent vectors from an independent Gaussian distribution, running them through the VAE decoder, then running the results of this, in turn, through the DeepSDF decoder to get the final bird beak mesh."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "yes",
+   "quote": "Some example reconstructions from the DeepSDF model, chosen randomly. Top row is the original 3D meshes, bottom row is the reconstruction of the same bird bill from the fitted DeepSDF model."
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "DeepSDF",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "In this study, we evaluate a deep generative method, specifically the DeepSDF model [14], for analyzing 3D morphology, and apply the results to a downstream task."
+   },
+   {
+    "name": "conditional variational autoencoder (VAE)",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Essentially we used the estimated latent vector from the DeepSDF model as input to a conditional variational autoencoder (VAE)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Essentially we used the estimated latent vector from the DeepSDF model as input to a conditional variational autoencoder (VAE)."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "In the version of VAEs as detailed in Dai and Wipf (2019), a trainable Gamma parameter is introduced in the reconstruction loss term, which we follow in this study. This Gamma parameter effectively controls the balance between the reconstruction loss and the KL divergence."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "This allowed us to create a model where we can generate hypothetical samples of bird beaks by sampling latent vectors from an independent Gaussian distribution, running them through the VAE decoder, then running the results of this, in turn, through the DeepSDF decoder to get the final bird beak mesh."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "A comparison of reconstructed beak meshes with original meshes showed good correspondence in overall shape (Fig 1)."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We additionally made the second-stage VAE a conditional VAE (CVAE), that was conditioned on the trophic niche of the bird to which each beak belonged. This allows the model to generate from the conditional distribution of bird beaks given a trophic niche, which was is complimentary to our Trophic Niche classifier analysis (see Downstream Analysis: Trophic Niche Prediction section for details)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "Materials and methods",
+   "quote": "Essentially we used the estimated latent vector from the DeepSDF model as input to a conditional variational autoencoder (VAE)."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Park JJ, Florence P, Straub J, Newcombe R, Lovegrove S. DeepSDF: learning continuous signed distance functions for shape representation."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig 1.",
+   "quote": "Some example reconstructions from the DeepSDF model, chosen randomly. Top row is the original 3D meshes, bottom row is the reconstruction of the same bird bill from the fitted DeepSDF model."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Results",
+   "quote": "A comparison of reconstructed beak meshes with original meshes showed good correspondence in overall shape (Fig 1)."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "yes",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Reported AI use concerns trained generative shape models, not language models or manuscript assistance. DeepSDF reconstructs and represents bird bills; a conditional VAE generates trophic-niche-conditioned samples. DeepSDF settings include a 64-dimensional latent space, 512-neuron hidden layers and a clamping parameter of 0.1. VAE settings include a trainable Gamma parameter and a Gaussian prior; Supporting information identifies 15 second-stage latent dimensions. Verification includes visual reconstruction comparisons, downstream predictive tests and checks of VAE latent distributions. Referenced but unavailable material includes supplementary distribution plots, an animation, all-beak reconstructions on figshare and model/code repositories."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 38.4,
+ "usage": {
+  "input": 24296,
+  "cached_input": 24293,
+  "output": 1946,
+  "reasoning": 453
+ }
+}

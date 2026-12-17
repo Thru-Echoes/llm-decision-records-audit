@@ -1,0 +1,145 @@
+1
+4
+The UK EQUATOR Centre is hosted by the Centre for Statistics in Medicine (CSM), NDORMS, University of Oxford.
+Research integrity: a toolkit for early career researchers
+RESEARCH
+DESIGN
+Use of AI in Research
+The use of Artificial Intelligence (AI) in research is rapidly
+increasing. It offers exciting possibilities for all stages of a
+research project as well as aspects of the research process.
+However, it gives rise to a number of challenges:
+• potential for bias in AI algorithms, caused by
+unrepresentative or flawed underlying data,
+which can skew results
+• concerns over accountability and transparency
+where researchers don’t understand or can’t
+explain how the AI is making decisions
+• over-reliance on AI-generated conclusions
+or the uncritical acceptance of results
+• ethical concerns regarding the use of AI in sensitive
+research areas, such as privacy violations or the
+replacement of human decision-making
+There are also wider concerns about the ethics of AI and its
+impact on society and on the environment.
+Given the fast-moving and technologically complex nature
+of this field, you should seek advice from your institution
+on how best to approach these issues.
+To ensure that AI is used appropriately, researchers need
+be proactive in mitigating risks to research integrity by:
+• critically evaluating AI tools to understand the
+data that they’ve been trained on
+• ensuring appropriate data handling
+• being transparent about when and how AI has
+been used
+If you have used AI responsibly as part of your
+research you should detail this in the methods or
+acknowledgements section.
+UK Research Integrity Office (UKRIO) have produced
+guidance on Embracing AI with Integrity. ‘Embracing AI
+with Integrity.’
+The European Commission have ‘Living Guidelines on the
+Responsible Use of Generative AI in Research.’
+Research integrity: a toolkit for early career researchers
+5
+RESEARCH
+CONDUCT
+Research conduct
+If you are employed in a research organisation,
+[...]
+interpretation have previously led to findings that are not
+generalisable. Particular care should be taken with research
+that relies on data from past studies where this may be the
+case – for example building a machine learning model from it.
+The EQUATOR-network has produced useful guidelines
+to mitigate biases in the training dataset and analytics in
+human health research Artificial intelligence/Machine
+learning studies | Study Designs | EQUATOR Network.
+You should also reflect on how you can embed equitable
+research partnerships (e.g. moving away from budgets and
+leadership being exclusively held by institutions in highincome countries in global collaborations). Guidance on
+fostering equitable research collaborations can be found
+in The Cape Town Statement on Fostering Research
+[...]
+submitting
+manuscripts
+Publication ethics
+There are a number of ethical issues to be aware of when
+submitting your research for publication in academic
+journals. These include:
+AI: This is a fast-moving area, so check the latest
+guidance on the appropriate use of AI before submitting
+your article. While most publishers will allow you to
+use AI for tasks like language polishing, including AIgenerated images in your article may not be permitted.
+The key principle is to be transparent about the use of
+AI tools in your research or article writing. Please also
+note that AI does not meet the criteria for authorship, so
+cannot be listed as a co-author of your article.
+Taylor & Francis AI Policy
+Authorship: Every author listed on a journal article must
+have made a significant contribution and as an author
+or co-author you share responsibility and accountability
+for it. This means you should not add someone’s name
+to the author list if they have not been involved in the
+research (known as ‘gift authorship’ or ‘guest authorship’).
+[...]
+Understanding copyright for journal authors
+Rejections, corrections and retractions
+Most publishers have staff, technology and processes in
+place to detect potential ethics and integrity issues in
+new manuscripts submitted to their journals. This
+includes software to spot plagiarism, image manipulation
+and the undeclared use of AI. A manuscript will most
+likely be rejected before publication if an ethical
+problem is identified.
+If concerns are raised about an article after publication,
+the publisher may launch an investigation in line with their
+policies and COPE guidelines. You should be given the
+opportunity to respond to any concerns about an article
+[...]
+process. It is key that you are aware of these challenges
+and work to ensure transparency, fairness and objectivity
+in the peer review process, both as authors and reviewers.
+Reviewing is a role that is integral to the research
+process, so it’s important that early career researchers get
+involved in the process early on:
+AI in Peer Review: Reviewers must not upload text or
+images from an unpublished manuscript into a generative
+AI tool, as this may infringe upon intellectual property
+rights. Generative AI may only be used to improve the
+language of a peer review report.
+Dissemination
+& engagement
+Engaging directly with the public (e.g. through social
+media, public talks or community events) provides
+the opportunity to both share your work and listen to
+[...]
+&
+ENGAGEMENT
+Many researchers work in high stakes areas (e.g.
+immigration, vaccine safety, drug efficacy, climate
+mitigation, public health, behavioural science related
+to public policy, emerging technologies, engineering
+biology, AI or research involving animals) where it is vital
+to take responsibility for how evidence is used in society.
+To do this effectively, an understanding of policymakers’
+needs and the problems they are aiming to solve is very
+important. With that understanding, you can provide
+them with clear, accurate information, timed for when
+they need it.
+[...]
+• Good reporting guidelines to enhance quality of study design and transparent reporting in health
+research EQUATOR-Network
+• Infographics and fact sheets on data and metadata standards including the FAIR data principles
+• Octopus a new publishing platform for scholarly research
+• Open Research Across Disciplines
+• Australian Code for the Responsible Conduct of Research
+Responsible use of AI
+• Taylor & Francis AI Policy
+• Recommendations for a Classification of AI Use in Academic Manuscript Preparation - STM Association
+Good practice dissemination, public, media and policy engagement
+• Taylor & Francis: Sharing versions of journal articles versions of journal articles
+• Taylor & Francis Research Impact Hub: the role of research in policy and public engagement
+• Voice of Young Science alumni network (led by Sense about Science), support for engaging with the
+public, media and policy engagement
+Research integrity training resources

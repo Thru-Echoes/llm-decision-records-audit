@@ -1,0 +1,20 @@
+organization that is interested in upholding standards in publishing and providing support to all
+stakeholders in handling conduct.
+0525 V3
+18
+IOP Publishing
+Generative AI tools
+There are many responsible and appropriate uses for generative AI within scholarly research.
+Authors should be transparent about their use of any generative AI tools in either the research or the
+drafting of the manuscript.
+Here are a few things to consider when using AI:
+• All AI-generated content must be checked to ensure it is accurate and free from plagiarism.
+• Generative AI tools cannot be used to create, alter or manipulate original research data and results
+such as plots or measurements.
+• Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in
+the figure caption.
+• In cases where text in a manuscript has been generated, authors must ensure that they have
+critically revised this work for important intellectual content in order to meet the authorship criteria
+followed by IOP Publishing.
+0525 V3
+19

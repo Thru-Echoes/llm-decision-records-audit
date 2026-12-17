@@ -1,0 +1,344 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vdc7d802d69df",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Any use of AI tools for text or image generation should be disclosed in the manuscript.",
+       "operative_phrase": "should be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "for text or image generation",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Any use of AI tools for text or image generation should be disclosed in the manuscript.",
+       "operative_phrase": "should be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "for text or image generation",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "It is worth noting that many publishers, including the American Chemical Society, have explicitly stated that AI tools like ChatGPT do not qualify for authorship.",
+       "operative_phrase": "do not qualify",
+       "phrase_form": "declarative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "However, it is important to question whether the model truly understands the content it produces, because mistakes and errors are also frequently obtained even for simple questions.",
+       "operative_phrase": "is important",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "As a result, it is essential to exercise caution and avoid over- and underestimating the potential and capability of the emerging tool ( Figure 1 ).",
+       "operative_phrase": "is essential",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "We should leverage the advantages (right side) that ChatGPT offers us while also exercising caution regarding potential hidden pitfalls (left side).",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Writing is an essential part of research, and while ChatGPT should not be relied upon as the original content provider, it does provide great benefits in language polishing and identifying errors.",
+       "operative_phrase": "should not be relied upon",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Writing is an essential part of research",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "As a result, researchers are advised to exercise caution when relying on information from ChatGPT and to always fact-check responses.",
+       "operative_phrase": "are advised",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "when relying on information from ChatGPT",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when relying on information from ChatGPT"
+      },
+      {
+       "quote": "Therefore, caution must be exercised when inviting AI into decision-making processes, especially for environmental problems that are closely tied to public welfare.",
+       "operative_phrase": "must be exercised",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "when inviting AI into decision-making processes, especially for environmental problems that are closely tied to public welfare",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "when inviting AI into decision-making processes, especially for environmental problems that are closely tied to public welfare"
+      },
+      {
+       "quote": "To what extent ChatGPT should be involved in various tasks is at one\u2019s own discretion, but we recommend using it as an assistant rather than a substitute.",
+       "operative_phrase": "we recommend",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in various tasks",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "We can and should improve the quality of responses from ChatGPT by using prompt engineering to design better questions.",
+       "operative_phrase": "can and should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "by using prompt engineering to design better questions",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "We should embrace and take advantage of such changes to advance our missions, but we should also exercise caution to avoid pitfalls and recognize the limitations.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "make research and other work more automated or streamlined",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "However, our approach to using ChatGPT and other AI tools should remain consistent.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "using ChatGPT and other AI tools",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Humans are the primary content creators, and AI tools are our assistants, meant to improve the quality of our lives and the environment in which we live.",
+       "operative_phrase": "are our assistants",
+       "phrase_form": "declarative",
+       "scope_quote": "content creators",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is a Viewpoint article, not a publisher policy page. Its manuscript-disclosure advice and report of publishers\u2019 authorship restrictions were coded as author-facing instructions. Explicit recommendations to its researcher readership were included under other_instruction; descriptions of capabilities and reports of the article authors\u2019 own experiments were not treated as instructions. Fact-checking is recommended, but disclosure of verification is not requested. The manuscript disclosure location is nonspecific and coded other. The acknowledgment reports actual ChatGPT use rather than providing a disclosure template or requiring disclosure of the tool name, provider, purpose, or acknowledgment location. Technical descriptions of ChatGPT and GPT do not define the category of AI covered by the instructions. The repeated figure-caption recommendation is recorded once. General content creation and prompt engineering do not identify a specific listed use and were coded unspecified. Information-reliance and environmental decision-making advice were interpreted as research uses in context. The final assistant-role statement does not explicitly refer back to text or image generation. References, navigation, cited-by entries, and reports of school bans were not treated as author-facing instructions."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "images,research,unspecified,writing",
+    "coder2": "research,unspecified,writing",
+    "final": "research,unspecified,writing",
+    "status": "coder2 correct",
+    "reason": "The final statement calls humans \u201cthe primary content creators\u201d and AI tools \u201cour assistants\u201d without specifying writing or images. The earlier wording \u201cfor text or image generation\u201d scopes the disclosure sentence, but the general assistant-role statement does not explicitly refer back to that scope."
+   }
+  ],
+  "notes": "Started from coder 2\u2019s form. Added the sentence beginning \u201cHowever, it is important to question\u201d to other_instruction: both coders omitted this explicit recommendation to question the model\u2019s understanding, although they included the following cautionary recommendation. Also changed the final clause\u2019s operative phrase from coder 2\u2019s \u201care the primary content creators\u201d to \u201care our assistants,\u201d which directly states the prescribed role of AI tools."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 66.5,
+ "usage": {
+  "input": 17690,
+  "cached_input": 3672,
+  "output": 3751,
+  "reasoning": 1034
+ }
+}

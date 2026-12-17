@@ -1,0 +1,154 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v1cd535d73edd",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Visit the generative AI policies for journals page to review our generative AI policies for authors.",
+       "operative_phrase": "Visit",
+       "phrase_form": "imperative",
+       "scope_quote": "in scientific writing and in figures, images and artwork",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "Only in exceptional circumstances will the Editor consider (at their discretion) the addition, deletion or rearrangement of authors after the manuscript has been submitted and the author must clearly flag any such request to the Editor."
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "Reviewers must also respect the confidentiality of the peer review process by complying with Elsevier\u2019s policy on the use of generative AI and AI assisted technologies in the peer review process."
+    },
+    "addresses_editors": {
+     "value": "yes",
+     "quote": "Visit the generative AI policies for journals page to review our generative AI policy for editors."
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Visit the generative AI policies for journals page to review our generative AI policies for authors."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The only author-facing AI instruction is to visit another policy page; its contents are not supplied and were not inferred. The instruction's scope is taken from its immediately preceding heading. Reviewer and editor AI passages are recorded only in markers. Editor discretion is explicit in the general authorship rules, not an AI-specific rule; it is included under the page-level marker's definition. General author responsibility for the work does not explicitly address AI output. The copyright footer reserves AI-training rights but gives no instruction about authors\u2019 use of AI."
+  },
+  "resolutions": [
+   {
+    "slot": "markers.editor_discretion",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The source expressly leaves consideration of authorship changes to the Editor, using the words \u201cat their discretion\u201d. This satisfies the page-level marker's definition of a decision left to editors or the journal, although the decision is not AI-specific."
+   }
+  ],
+  "notes": "Retained coder 1's substantive coding. No slots on which the coders agreed were changed; the editorial-discretion judgment follows the supplied marker definition without adding an AI-specific restriction."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 35.0,
+ "usage": {
+  "input": 6814,
+  "cached_input": 3672,
+  "output": 1660,
+  "reasoning": 516
+ }
+}

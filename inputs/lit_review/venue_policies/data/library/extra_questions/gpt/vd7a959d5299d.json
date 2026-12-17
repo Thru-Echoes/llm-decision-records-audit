@@ -1,0 +1,82 @@
+{
+ "form": {
+  "version_id": "vd7a959d5299d",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In order to provide transparency to the academic community, MDPI has developed the following policies based on the general guidance provided by STM and the Committee on Publication Ethics (COPE) in their position statement.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "STM",
+    "Committee on Publication Ethics (COPE)"
+   ]
+  },
+  "notes": "Requiring details on how GenAI was used does not explicitly require identification of particular outputs or manuscript portions. Tool product details are not records of prompts, outputs, or settings. The editorial-decisions provision is counted as a general AI-linked consequence, although it specifies neither a violation trigger nor a particular outcome. The further-information provision supports venue checks but does not specify what evidence may be requested. Discarding an AI-assisted review report concerns reviewer conduct, not author misuse."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 15.2,
+ "usage": {
+  "input": 3054,
+  "cached_input": 2270,
+  "output": 851,
+  "reasoning": 328
+ }
+}

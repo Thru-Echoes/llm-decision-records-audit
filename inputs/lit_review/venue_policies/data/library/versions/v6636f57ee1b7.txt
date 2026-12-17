@@ -1,0 +1,22 @@
+Back to top
+Repository Policy
+See
+Copyright and licensing : Section EDP Sciences Self-Archiving Policy
+Back to top
+AI and Ethics
+As the use of AI in writing sparks discussion, key themes and questions are arising. Please refer to the
+COPE
+website where they present an overview of the current debates.
+COPE additionally has published a
+position statement
+which in summary states:
+COPE, along with other organizations, state that AI tools cannot be listed as author of a paper.
+AI tools cannot meet the requirements for authorship and cannot take responsibility for the submitted work, assert conflicts of interest, or manage copyright and license agreements.
+Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.
+As a member of COPE, EDP Sciences is aligned with the above position on authorship and AI tools but we acknowledge that our current position is subject to change as AI tools and practices continue to evolve.
+Back to top
+Informations
+Open Access
+FAQ
+Contacts
+Annonceurs

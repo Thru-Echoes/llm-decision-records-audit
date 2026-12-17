@@ -1,0 +1,226 @@
+{
+ "form": {
+  "version_id": "v4e92303cd329",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+      "operative_phrase": "shall be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "The sections of the paper that use AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "The sections of the paper that use AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+      "operative_phrase": "shall be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "The sections of the paper that use AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "The sections of the paper that use AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical."
+   }
+  },
+  "notes": "The citation requirement is coded as identification of the AI system and section-level identification of affected text, although it does not explicitly request a tool name or a separate list of affected sections. It is also an affirmative citation instruction, not a prohibition on citing AI as a source. The all-journals marker rests on the explicit scope of any paper submitted to an IEEE Conference or Periodical. The formatting link is not identified as another AI policy page. AI-related news and special-issue titles add no author instructions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.2,
+ "usage": {
+  "input": 3560,
+  "cached_input": 3557,
+  "output": 1960,
+  "reasoning": 425
+ }
+}

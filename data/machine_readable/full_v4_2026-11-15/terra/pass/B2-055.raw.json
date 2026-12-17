@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-EkggH8TX9WpCaHRB27tCDSKOcpJEr",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\n  \"paper_key\": \"B2-055\",\n  \"items\": [\n    {\n      \"part\": \"output\",\n      \"source\": \"main\",\n      \"where\": \"main p. 1, Methods A\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"LLMs (ChatGPT [6], Grok [7]) extracted summaries,\",\n      \"evidence_note\": \"The methods describe extracted summaries, biases and effect sizes, but do not identify verbatim model responses.\",\n      \"coverage\": \"description_only\",\n      \"coverage_reason\": \"The extracted records and narrative summaries are described, but their generated content is not provided as identifiable model output.\"\n    },\n    {\n      \"part\": \"settings\",\n      \"source\": \"main\",\n      \"where\": \"main p. 1, Methods A–B\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"LLMs (ChatGPT [6], Grok [7]) extracted summaries,\",\n      \"evidence_note\": \"The paper names ChatGPT and Grok and describes their roles.\",\n      \"coverage\": \"partial\",\n      \"coverage_reason\": \"The model names are given, but versions, parameters and system configuration are not.\"\n    }\n  ],\n  \"links\": [],\n  \"images_viewed\": [\n    \"Picture: main p. 1 (whole page rendered)\",\n    \"Picture: main p. 2 (whole page rendered)\",\n    \"Picture: main p. 3 (whole page rendered)\",\n    \"Picture: main p. 4 (whole page rendered)\"\n  ],\n  \"packet_read\": \"all\",\n  \"notes\": \"Figure 1 is a workflow diagram, not runnable code. The tables and plots report study results, but the paper does not identify their entries as verbatim model outputs.\",\n  \"parts\": [\n    {\n      \"part\": \"prompt\",\n      \"coverage\": \"none\",\n      \"reason\": \"The paper does not mention or provide prompts or instructions given to the models.\",\n      \"form\": \"not_given\"\n    },\n    {\n      \"part\": \"output\",\n      \"coverage\": \"description_only\",\n      \"reason\": \"The paper describes LLM-extracted summaries, biases and effect sizes, but does not provide identifiable verbatim model outputs.\",\n      \"form\": \"not_given\"\n    },\n    {\n      \"part\": \"code\",\n      \"coverage\": \"none\",\n      \"reason\": \"No AI-step code or scripts are mentioned or provided; the workflow diagram is not code.\",\n      \"form\": \"not_given\"\n    },\n    {\n      \"part\": \"settings\",\n      \"coverage\": \"partial\",\n      \"reason\": \"ChatGPT and Grok are named, but model versions, parameters and system configuration are not given.\",\n      \"form\": \"text\"\n    }\n  ]\n}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794795861,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 891,
+  "prompt_tokens": 13158,
+  "total_tokens": 14049,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 278,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

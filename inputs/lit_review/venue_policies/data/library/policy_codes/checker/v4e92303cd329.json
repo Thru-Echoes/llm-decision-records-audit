@@ -1,0 +1,254 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v4e92303cd329",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+       "operative_phrase": "shall be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "references_citation"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+       "operative_phrase": "shall be disclosed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "references_citation"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+       "operative_phrase": "shall have",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "AI-generated text",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "references_citation"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    },
+    "covers_all_publisher_journals": {
+     "value": "yes",
+     "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical."
+    }
+   },
+   "notes": "The citation requirement identifies the AI system and gives an affirmative instruction to cite it; it does not prohibit citing AI as a source. Requiring citations in affected sections is coded as a disclosure-location instruction, not an explicit request to state which sections were affected. The references_citation category includes citations and does not require an explicit references-list location. The wording about any paper submitted to an IEEE Conference or Periodical supports publisher-wide coverage. Expanding the AI acronym does not define AI. The formatting link is not presented as an AI-policy referral, and the AI-related news and special-issue titles provide no author instructions."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_sections_affected.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The sentence requires that affected sections \u201cshall have a citation to the AI system,\u201d specifying where citations belong. It does not explicitly instruct authors to state which parts of the manuscript used AI."
+   },
+   {
+    "slot": "disclose_sections_affected.applies_to",
+    "coder1": "",
+    "coder2": "writing",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "No clause is retained under disclose_sections_affected, so that topic has no applies_to value. \u201cAI-generated text\u201d supplies the writing scope for the citation instruction in the topics where it is retained."
+   },
+   {
+    "slot": "disclose_sections_affected.scope_names_uses",
+    "coder1": "",
+    "coder2": "yes",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "Because the sentence is coded as a citation-location instruction rather than an affected-sections disclosure instruction, this topic has no clause and no scope_names_uses value."
+   },
+   {
+    "slot": "disclose_sections_affected.strength_max",
+    "coder1": "none",
+    "coder2": "3",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "There is no affected-sections disclosure clause to assign a strength to. This records absence only; the separate citation instruction retains the exact operative phrase \u201cshall have\u201d without assigning it a numerical strength."
+   },
+   {
+    "slot": "disclosure_location.places",
+    "coder1": "any of:acknowledgments;any of:other",
+    "coder2": "any of:acknowledgments;any of:references_citation",
+    "final": "any of:acknowledgments;any of:references_citation",
+    "status": "coder2 correct",
+    "reason": "The first sentence names the acknowledgements section, while the second expressly requires \u201ca citation to the AI system.\u201d The references_citation category covers citations, not only references-list entries."
+   }
+  ],
+  "notes": "Started from coder 1's form and changed the citation clause's place to references_citation consistently in disclose_tool_name, disclosure_location, and other_instruction. No agreed substantive topic or marker was changed. The listed strength_max difference is resolved as absence of a clause; strength_max is not a field in the required final-form schema."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 66.7,
+ "usage": {
+  "input": 6742,
+  "cached_input": 3672,
+  "output": 3307,
+  "reasoning": 1281
+ }
+}

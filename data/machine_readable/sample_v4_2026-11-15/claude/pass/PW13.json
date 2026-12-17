@@ -1,0 +1,151 @@
+{
+ "paper_key": "PW13",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 29, Figure 10 (Appendix, Structured questioning mechanism)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Page picture shows the round-1 instruction block and a JSON questions_template with eight questions, options and an example_answer. The packet text for p. 29 has only the caption, so the wording is in an image.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Text says the complete set of first-round questions and JSON is in the appendix; the figure shows all eight questions with options. Not proven to be the exact string sent per article."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 30, Figure 12 (second-round comparative analysis query system)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Code picture shows the five round-2 questions with expected_response_format and the system prompt 'You are an expert in flood resilience research. Answer the following question comprehensively.' Packet text has only the caption.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Text says the complete set of second-round questions is in appendix Fig. 12; five questions and the system message are visible."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 30, Figure 11 (Answer statistics mechanism)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Code picture contains a system prompt ('You are a helpful assistant specialized in document classification') and a generic classification prompt with placeholder Category A/B/C, not the study's categories.",
+   "coverage": "example_only",
+   "coverage_reason": "Template with placeholder categories; the actual study prompts are in Fig. 10 and Fig. 12."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 30, Figure 12 (second-round query script)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of a Python script using openai.ChatCompletion with gpt-4o, looping over questions and writing JSON. Only in an image; packet text has the caption only.",
+   "coverage": "likely_complete",
+   "coverage_reason": "A whole script for the round-2 step is shown, from client call to JSON output, though the API key is a placeholder."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 30, Figure 11 (answer weighting script)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture of a Python script: load text files, ask GPT-4 with truncation to 2000 characters, weight primary/secondary categories, save to Excel. Placeholder categories and paths.",
+   "coverage": "partial",
+   "coverage_reason": "Shown as a generic template with placeholder categories; the text-extraction, vectorization, progressive questioning and semantic matching code described in Section 2.4 and Fig. 3 is not shown."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 8, Section 2.4 (text) and Figure 3 on p. 9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The complete set of first-round questions and corresponding JSON code is",
+   "evidence_note": "Text describes a Python extraction script, vectorization-based classification, preprocessing and weighting code, and Fig. 3 is a diagram of toolkits; none of this code is given as such.",
+   "coverage": "description_only",
+   "coverage_reason": "Workflow and toolkits (PyPDF2, pdfminer.six, spaCy, sentence-transformers) are described in prose and a diagram, not as code."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 2.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "This study employs Large Language Models (LLMs), specifically ChatGPT-4O, in",
+   "evidence_note": "Model named as ChatGPT-4O/GPT-4O in text; no temperature, version date or other parameters in the text.",
+   "coverage": "partial",
+   "coverage_reason": "Model family only; no snapshot, temperature or other parameters in the prose."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 30, Figures 11 and 12",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Fig. 11 code shows model gpt-4, temperature=0, request_timeout=120 and 2000-character excerpt; Fig. 12 shows model gpt-4o with no temperature given. The two figures name different models.",
+   "coverage": "partial",
+   "coverage_reason": "Some parameters visible but only for the Fig. 11 template; round 2 sets no temperature, and there is no model snapshot or other configuration."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main pp. 9-11, Section 3 and Figure 4 (dendrogram of aggregated shares)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "systematic questioning of 412 articles using GPT",
+   "evidence_note": "Only aggregated shares and word clouds derived from the model's answers are reported, plus a 5% manual accuracy check; per-article answers and the round-2 generated text are not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Outputs are described and summarized as percentages and charts; no per-article outputs. Fig. 12 expected JSON is a format example, not output."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)",
+  "main p. 19 (whole page rendered)",
+  "main p. 20 (whole page rendered)",
+  "main p. 21 (whole page rendered)",
+  "main p. 23 (whole page rendered)",
+  "main p. 26 (whole page rendered)",
+  "main p. 29 (whole page rendered)",
+  "main p. 30 (whole page rendered)",
+  "main p. 36 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet has no links found and no supplements or repository snapshots. Prompts and code exist only as appendix page images (Figs. 10-12, pp. 29-30); the packet text for those pages has only captions. Fig. 11 names gpt-4 while text and Fig. 12 name GPT-4o.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "likely_complete",
+   "reason": "Round-1 question template (Fig. 10) and round-2 questions with system prompt (Fig. 12) are given verbatim; exact per-article assembly with document text is only partly shown (Fig. 11 template).",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Only aggregated percentages, word clouds and summary tables derived from the answers are reported; per-article model answers and round-2 generated text are not given.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "Fig. 12 script and a Fig. 11 weighting template are shown as images with placeholders; text extraction, vectorization, progressive questioning and semantic-matching code described in the text is not shown.",
+   "form": "image"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model named (GPT-4o in text and Fig. 12; gpt-4 in Fig. 11); temperature=0 and timeout only in the Fig. 11 image; no snapshot and no round-2 temperature.",
+   "form": "image"
+  }
+ ]
+}

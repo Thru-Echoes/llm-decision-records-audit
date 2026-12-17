@@ -1,0 +1,77 @@
+print book with edition
+Berg, J. M.; Gatto, G. J.; Hines, J. K.; Heller, J. B.; Tymoczko, J. L.; Stryer, L.
+Biochemistry
+, 10th ed.; Macmillan Learning, 2023.
+book chapter
+Schmitz, C.; Cremmans, K.; Bissadi, G. Application of machine learning algorithms for use in material chemistry.
+Computational and Data-Driven Chemistry Using Artificial Intelligence: Fundamentals, Methods and Applications
+; Akitsu, T., Ed.; Elsevier, 2022; pp 161−192. DOI:
+10.1016/B978-0-12-822249-2.00001-3
+print book chapter
+Bard, A. J.; Faulkner, L. R. Double-Layer Structure and Absorption.
+Electrochemical Methods: Fundamentals and Applications
+, 3nd ed.; Wiley, 2022; pp 599−652.
+[...]
+; Wiley, 2001).
+book set
+Myhrvold, N.; Young, C.; Bilet, M.; Smith, R. M.
+Modernist Cuisine: The Art and Science of Cooking
+; Cooking Lab: Bellevue, WA, 2011. 6 Vols.
+https://modernistcuisine.com/books/modernist-cuisine/
+Artificial Intelligence (AI)/Generative Artificial Intelligence (Generative AI)
+Researchers should check publisher guidelines on using and disclosing generative AI in manuscripts. Students should consult instructors on its permitted use and required disclosures in coursework. The following formats are suggested if the author or student chooses to or is required to include AI in their list of references. However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.
+Source type
+Example
+chatbot
+•
+ChatGPT-4o
+(AI Chatbot). OpenAI.
+[...]
+(AI Chatbot). Google.
+https://gemini.google.com/app
+(accessed 2024-08-28)
+image generator
+•
+Craiyon v3
+(AI Image Generator). Craiyon LLC.
+https://www.craiyon.com/
+(accessed 2024-08-28)
+•
+Copilot Designer
+(AI Image Generator). Microsoft.
+https://copilot.microsoft.com/
+(accessed 2024-08-28)
+Audio/Video Content, Including Streaming Media and Podcasts
+Source type
+Example
+video
+[...]
+2.6.1
+Types of Decisions for Manuscripts
+2.6.2
+Accepted Publications Workflow & Policies
+2.6.3
+Postpublication Decisions
+PART 3: Data in the AI Era
+3.0
+Data in the AI Era: An Introduction
+3.0.1
+Humans vs Machines
+3.0.2
+What Is Data?
+3.0.3
+From Dead Trees to Dead Bytes
+[...]
+Preparing Your Data for Publication
+3.1.6
+Data Management
+3.1.7
+The Future of Data Sharing
+3.2
+Chemical Structures in the AI Era
+3.2.1
+Human vs Machine Interpretation
+3.2.2
+Traditions for Drawing Chemical Structures
+3.2.3
+Disconnect in Human & Machine Interpretations

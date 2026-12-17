@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-Ekgom3xk4ijrtq2YgLld5gpqtLFmI",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\"settled\":{\"paper_key\":\"B2-055\",\"items\":[{\"part\":\"output\",\"source\":\"main\",\"where\":\"main p. 1, Methods A\",\"form\":\"text\",\"own_material\":true,\"evidence_quote\":\"LLMs (ChatGPT [6], Grok [7]) extracted summaries,\",\"evidence_note\":\"The methods describe extracted summaries, biases and effect sizes, but do not identify verbatim model responses.\",\"coverage\":\"description_only\",\"coverage_reason\":\"The extracted records and narrative summaries are described, but their generated content is not provided as identifiable model output.\"},{\"part\":\"settings\",\"source\":\"main\",\"where\":\"main p. 1, Methods A–B\",\"form\":\"text\",\"own_material\":true,\"evidence_quote\":\"LLMs (ChatGPT [6], Grok [7]) extracted summaries,\",\"evidence_note\":\"The paper names ChatGPT and Grok and describes their roles.\",\"coverage\":\"partial\",\"coverage_reason\":\"The model names are given, but versions, parameters and system configuration are not.\"}],\"links\":[],\"images_viewed\":[\"Picture: main p. 1 (whole page rendered)\",\"Picture: main p. 2 (whole page rendered)\",\"Picture: main p. 3 (whole page rendered)\",\"Picture: main p. 4 (whole page rendered)\"],\"packet_read\":\"all\",\"notes\":\"Figure 1 is a workflow diagram, not runnable code. The tables and plots report study results, but the paper does not identify their entries as verbatim model outputs.\",\"parts\":[{\"part\":\"prompt\",\"coverage\":\"none\",\"reason\":\"The paper does not mention or provide prompts or instructions given to the models.\",\"form\":\"not_given\"},{\"part\":\"output\",\"coverage\":\"description_only\",\"reason\":\"The paper describes LLM-extracted summaries, biases and effect sizes, but does not provide identifiable verbatim model outputs.\",\"form\":\"not_given\"},{\"part\":\"code\",\"coverage\":\"none\",\"reason\":\"No AI-step code or scripts are mentioned or provided; the workflow diagram is not code.\",\"form\":\"not_given\"},{\"part\":\"settings\",\"coverage\":\"partial\",\"reason\":\"ChatGPT and Grok are named, but model versions, parameters and system configuration are not given.\",\"form\":\"text\"}]},\"changes\":[]}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794796388,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 687,
+  "prompt_tokens": 14044,
+  "total_tokens": 14731,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 216,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

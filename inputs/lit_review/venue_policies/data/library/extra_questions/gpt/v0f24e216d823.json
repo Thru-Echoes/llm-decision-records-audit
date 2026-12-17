@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v0f24e216d823",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Documenting LLM use in Methods does not explicitly require identifying particular outputs or manuscript parts, or supplying AI-use records. Human accountability and author agreement about edits do not require describing human roles or reporting how outputs were changed. The generative-AI image references point to the publisher's own policy, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.6,
+ "usage": {
+  "input": 3136,
+  "cached_input": 2270,
+  "output": 339,
+  "reasoning": 46
+ }
+}

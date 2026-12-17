@@ -1,0 +1,168 @@
+{
+ "paper_key": "P018",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Section 3.5 Prompting and parameter tuning",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Each BlueGAP agent uses a set of custom-designed prompts",
+   "evidence_note": "Five prompt categories (information extraction, semantic role, local data, planning, statistical) are described in prose; no prompt wording is given.",
+   "coverage": "description_only",
+   "coverage_reason": "The section names categories and purposes of prompts per agent but never prints a prompt, system prompt or template."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 14, Section 5 Discussion",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Agents are instructed to engage with users at the level of their queries",
+   "evidence_note": "One sentence describing what the agents are instructed to do; the instruction text itself is not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Paraphrase of agent instructions (avoid jargon, simplify) with no verbatim wording."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 3 is a block diagram of prompt generation: Agent Dynamics (persona, etiquette, expertise blueprint), Response Mechanics, Informational Core. Headings only, no prompt wording. Not in the packet text.",
+   "coverage": "description_only",
+   "coverage_reason": "The diagram names components of the prompt structure but gives no actual instructions or text."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Figure 5 (Virtual Champion screenshots a and b)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of two chat exchanges (Iowa, Tampa) with agent replies; text visible only in the picture, and the replies are cut off at the screenshot edge.",
+   "coverage": "example_only",
+   "coverage_reason": "Two illustrative exchanges truncated in the screenshot; not the set of responses the evaluation rests on."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 10, Figure 6 (Nitrogen Expert and Local WQ Expert screenshots)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of two chat exchanges with agent replies on nitrogen eutrophication and algal blooms; text only in the picture and cut off at the bottom.",
+   "coverage": "example_only",
+   "coverage_reason": "One illustrative exchange per agent, truncated, shown to demonstrate the interface."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Figure 7 (Action Planner screenshots a and b)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of two chat exchanges (Farm Bill letter, community activities) with agent replies; text only in the picture, truncated.",
+   "coverage": "example_only",
+   "coverage_reason": "Illustrative screenshots of single exchanges, cut off, not the evaluated responses."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Figure 8 (Data Expert in English, Nitrogen Expert in Spanish)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshots of a Data Expert reply with nitrate observations and a Spanish Nitrogen Expert reply; text only in the picture, truncated.",
+   "coverage": "example_only",
+   "coverage_reason": "Two illustrative exchanges demonstrating data access and multilingual support, truncated."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Section 3.5 Prompting and parameter tuning",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "temperature settings are adjusted for each agent",
+   "evidence_note": "Temperature is said to be lower for the Nitrogen Expert and higher for the Virtual Champion; no values are given.",
+   "coverage": "description_only",
+   "coverage_reason": "Qualitative statement only; no temperature values and no other generation parameters."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 3.4 System architecture",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "text-embedding-3-small model and stored as",
+   "evidence_note": "Names the embedding model used for ChromaDB retrieval. The chat model is only called ChatGPT API, with no version.",
+   "coverage": "partial",
+   "coverage_reason": "Embedding model named verbatim, but the chat model version, temperature values and other parameters are not given."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 2, Software availability",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "JavaScript, HTML, Python",
+   "evidence_note": "Languages of the BlueGAP software are listed and the software is said to be usable at a web address; no source code, repository or listing is given.",
+   "coverage": "description_only",
+   "coverage_reason": "Only the languages and an application URL are given; the AI-step code is neither printed nor linked."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:facebook/react",
+   "own_material": false,
+   "reason": "Cited as the public ReactJS library used for the frontend (Facebook n.d.); not the paper's own code, prompts or outputs."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The only repository is facebook/react (a cited library, own_material false); its snapshot has Claude config files that are React's, not the paper's, and was cut at 80000 characters (last text file truncated mid-line). Third-party repository files were read. Tables 2-3 and Figure 9 are human ratings, not outputs. The agents' system prompts live in an unlinked app.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "Prompt categories and the structure of prompt generation (Figure 3) are described, but no prompt, system prompt or template wording is given.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Eight truncated screenshot exchanges (Figures 5-8) are shown as illustrations; the responses the five-expert evaluation rated are not given.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "Languages and an application URL are given; no source code or repository of the paper's own code is provided, and the data statement says data are on request.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "The embedding model name is given verbatim; the chat model version and temperature values are not (only that temperature differs by agent).",
+   "form": "text"
+  }
+ ]
+}

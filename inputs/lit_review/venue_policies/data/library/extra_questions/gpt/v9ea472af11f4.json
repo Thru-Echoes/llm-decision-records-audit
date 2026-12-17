@@ -1,0 +1,67 @@
+{
+ "form": {
+  "version_id": "v9ea472af11f4",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "outputs"
+   ],
+   "records_how": [
+    "supplementary material"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Acknowledgment of AI use and identification of the tool are required, but identification of particular AI-produced content or manuscript sections is not. Authors must check accuracy and plagiarism, but need not describe their review, changes, or AI-related limitations. Uploading prompts and outputs is encouraged, not mandatory. SAGER guidelines concern sex and gender, not the AI rules; the rejection warning concerns journal scope, not AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.5,
+ "usage": {
+  "input": 3362,
+  "cached_input": 2270,
+  "output": 478,
+  "reasoning": 94
+ }
+}

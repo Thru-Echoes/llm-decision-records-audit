@@ -1,0 +1,478 @@
+question,answer,source,coders,n_versions,text,reviewer_decision,reviewer_note,versions
+consequence,yes,"dispute, AI adjudication: reject",gpt,6,"If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.",,names no action; it is a check (counted under venue_checks),v0fbc7892df95; v460bbdb86bd1; v84f3dff11195; v864195568b40; vc3d808e41057; vea376fc41caf
+consequence,yes,"dispute, AI adjudication: reject",gpt,3,"This may include the use of AI software tools to generate entire Works, or organizations that present themselves to the research community as legitimate publication venues (e.g., conferences, journals, special issues, etc). ACM has seen a rise in the number of such organizations which deceive members of the community into thinking they are submitting their Work to legitimate conferences. Members of the computing community should be very careful to ensure they are not submitting their papers to such “Paper Mills,” as this could result in a violation of ACM’s Policies and the retraction of their published Work from the ACM Digital Library.",,"consequence of submitting to paper mills, not of breaking the AI rules",v286f60eea420; v4bd21060a530; vfe3fdc7e2f64
+consequence,yes,"dispute, AI adjudication: reject",gpt,3,The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal’s editor or other party responsible for the publication’s editorial policy.,,says who decides whether AI use is appropriate; names no action on the manuscript,v30702742e6b7; v398206446210; vea590d337055
+consequence,yes,"dispute, AI adjudication: reject",gpt,2,"Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",,"follow-up and reporting by editors is a check, not a named consequence",v179782caa6c8; vdb1e5d8fee1b
+consequence,yes,"dispute, AI adjudication: reject",gpt,2,Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section. The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis.,,case-by-case decision on permissibility; names no action,v192fd7baf0a8; v35975d8ed588
+consequence,yes,"dispute, AI adjudication: reject",gpt,2,"MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s Editorial Process and Terms and Conditions.",,editorial decisions in line with the editorial process names no action,vd7a959d5299d; vf5b6269cb422
+consequence,yes,"dispute, AI adjudication: reject",claude,1,Manuscripts submitted by authors we find to be in breach of this policy will immediately be withdrawn.,,"Springer Nature book policy: 'this policy' is the general integrity policy printed before the AI section, not the AI rules",vc5ed0a2eb4eb
+consequence,yes,"dispute, AI adjudication: reject",claude,1,"If we become aware of a breach of policy post publication we will investigate, and this may lead to post-publication action.",,"same: general integrity policy, not linked to AI rules",vc5ed0a2eb4eb
+consequence,yes,"dispute, AI adjudication: reject",claude,1,"If we have reason to believe that these principles are not being honoured, we reserve the right to bring serious cases to the attention of employers or local authorities, if needed, and may refuse to interact or do business, with individuals who repeatedly or seriously violate this policy.",,"same: general integrity policy, not linked to AI rules",vc5ed0a2eb4eb
+consequence,yes,"dispute, AI adjudication: reject",gpt,1,"If concerns are raised about an article after publication, the publisher may launch an investigation in line with their policies and COPE guidelines.",,"post-publication investigation in general, not linked to AI",v235e73ab6bbc
+consequence,yes,"dispute, AI adjudication: reject",gpt,1,"Reviewers should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",,"follow-up by reviewers is a check, not a consequence",vdb1e5d8fee1b
+consequence,yes,"dispute, AI adjudication: reject",gpt,1,"SPE staff administer and guide the committees of the numerous SPE conferences, run the plagiarism and AI checks and communicate with authors who may be in violation, implement the formatting and uploading of the 5,500 annual SPE papers into OnePetro, and perform other related tasks.",,staff run AI checks and contact authors; names no action (counted under venue_checks),vdf67dc5a413e
+consequence,yes,final yes,"claude,gpt",7,"If AI-generated content is included within a manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and may result in a code of conduct review.",,,v068343c36af6; v20511647f822; v5190e3a73160; v567fc7005b8b; v97120cbb3e04; va361d36a70d2; vd160cfb0c8fe
+consequence,yes,final yes,"claude,gpt",5,"If concerns arise about noncompliance with this policy, PLOS may notify the authors’ institution(s) and the journal may reject (pre-publication), retract (post-publication), or publish an editorial notice on the article.",,,v20ca28c05015; v3ee1e842da6c; v4be8e5531493; v6d29663c2628; vb3f47999eeec
+consequence,yes,final yes,"claude,gpt",5,"Noncompliance with any aspect of this policy will be considered misrepresentation of methods, contributions, and/or results.",,,v20ca28c05015; v3ee1e842da6c; v4be8e5531493; v6d29663c2628; vb3f47999eeec
+consequence,yes,final yes,"claude,gpt",4,"If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript.",,,v00c080899383; v43d28685cdd7; v745e61b922f2; vf14edc4003a7
+consequence,yes,final yes,gpt,3,"Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s editorial process and our terms and conditions.",,,v00c080899383; v43d28685cdd7; v745e61b922f2
+consequence,yes,final yes,"claude,gpt",3,"If AI-generated content is included within a manuscript without explanation, this will be grounds for rejection of the work at the discretion of the Editorial Board.",,,v0bf8c8aa2ab9; v34c6d7d30997; vf312188bbf4a
+consequence,yes,final yes,claude,2,"outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",,,v20d1d07571a2; v825e39da3a0e
+consequence,yes,final yes,claude,2,"– Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban.",,,v20d1d07571a2; v825e39da3a0e
+consequence,yes,final yes,gpt,2,"Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban.",,,v20d1d07571a2; v825e39da3a0e
+consequence,yes,final yes,gpt,2,"As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences , as noted in the ACM Penalties for Publication Violations Policy. Level III violations (i.e., when an action violates ACM Policy in a way that a reasonable person would have known that the conduct was inappropriate) result in a publication ban for one year and a letter to each author’s Dean, chair, or supervisor.",,,v20d1d07571a2; v825e39da3a0e
+consequence,yes,final yes,gpt,2,"The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",,,v20d1d07571a2; v825e39da3a0e
+consequence,yes,final yes,claude,2,"– explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance.",,,v229502417f58; v539f8fff8286
+consequence,yes,final yes,gpt,2,"AI Tools & Technology policy
+– explains that we require transparent disclosure of AI tool and technology usage, distinguishes between acceptable and unacceptable usage, and states that PLOS may reject, retract, or take other action if concerns arise about noncompliance.",,,v229502417f58; v539f8fff8286
+consequence,yes,final yes,"claude,gpt",2,"Submissions that do not meet the requirements for anonymity, length, or formatting; violate dual submission policy and/or any of ACM’s policies on use of AI or academic dishonesty—such as plagiarism, author misrepresentation, or falsification—may be rejected by the chairs without further consideration.",,,v2cb7f36710f0; v38c4a6bffd17
+consequence,yes,final yes,"claude,gpt",2,"If your use of AI does not align with a journal’s policy, you may be asked to revise your manuscript to remove or rewrite AI-assisted sections.",,,v2d0de45a441d; v87e7977d422a
+consequence,yes,final yes,gpt,2,Wiley's agreements include AI-specific terms that hold authors responsible for the accuracy of any AI-assisted content and give journal editors final authority over whether AI use is appropriate.,,,v2d0de45a441d; v87e7977d422a
+consequence,yes,final yes,claude,2,"explanation, this will be grounds for rejection of the work at the",,,v34c6d7d30997; vf312188bbf4a
+consequence,yes,final yes,claude,2,"This in turn can trigger integrity investigations at the journal or institutional level, and may prompt interventions that delay or impede the publication of legitimate research.",,,v3ab394664975; vaa84c4ab6a5c
+consequence,yes,final yes,gpt,2,"In this context, genAI presents a major risk to the integrity of the scholarly record, and undisclosed genAI use can lead readers, editors and reviewers to question the reliability, integrity and provenance of articles and peer review reports. This in turn can trigger integrity investigations at the journal or institutional level, and may prompt interventions that delay or impede the publication of legitimate research.",,,v3ab394664975; vaa84c4ab6a5c
+consequence,yes,final yes,gpt,2,"Noncompliance with any aspect of this policy will be considered misrepresentation of methods, contributions, and/or results. If concerns arise about noncompliance with this policy, PLOS may notify the authors’ institution(s) and the journal may reject (pre-publication), retract (post-publication), or publish an editorial notice on the article.",,,v3ee1e842da6c; v4be8e5531493
+consequence,yes,final yes,gpt,2,We will take appropriate corrective action where we identify published articles with undisclosed use of such tools.,,,v3ee3f08b548e; vffa3fb5bce58
+consequence,yes,final yes,claude,2,"Taylor & Francis will retain its discretion over publication of the work, to ensure that integrity and guidelines have been upheld.",,,v6633ec435b7a; vc4bb4c77a604
+consequence,yes,final yes,claude,2,These types of cases may be subject to editorial investigation.,,,v6633ec435b7a; vc4bb4c77a604
+consequence,yes,final yes,gpt,2,"This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly. Taylor & Francis will retain its discretion over publication of the work, to ensure that integrity and guidelines have been upheld.",,,v6633ec435b7a; vc4bb4c77a604
+consequence,yes,final yes,gpt,2,"Authors should not submit manuscripts where Generative AI tools have been used in ways that replace core researcher and author responsibilities, for example: text or code generation without rigorous revision synthetic data generation to substitute missing data without robust methodology generation of any types of content which is inaccurate including abstracts or supplemental materials These types of cases may be subject to editorial investigation.",,,v6633ec435b7a; vc4bb4c77a604
+consequence,yes,final yes,"claude,gpt",2,"While submissions will not be rejected because of the disclosed use of generative AI, if the Editor becomes aware that Generative AI was inappropriately used in the preparation of a submission without disclosure, the Editor reserves the right to reject the submission at any time during the publishing process.",,,v7cb6ccdda770; vff63a7fea6b9
+consequence,yes,final yes,"claude,gpt",2,Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article.,,,v7cb6ccdda770; vff63a7fea6b9
+consequence,yes,final yes,claude,2,The investigation will be undertaken in accordance with guidance issued by COPE and our internal,,,v7cb6ccdda770; vff63a7fea6b9
+consequence,yes,final yes,gpt,2,"If Editors suspect the use of ChatGPT or any other generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",,,v7cb6ccdda770; vff63a7fea6b9
+consequence,yes,final yes,claude,2,Papers found in violation of this policy may be rejected.,,,v8f01fa8910df; veb3871aaf64a
+consequence,yes,final yes,gpt,2,"Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy. Papers found in violation of this policy may be rejected.",,,v8f01fa8910df; veb3871aaf64a
+consequence,yes,final yes,"claude,gpt",2,"Editors reserve the right to reject any article that appears to be generated by artificial intelligence (AI) tools, whether identified by AI detection software or exhibiting characteristics commonly associated with AI-generated content, including but not limited to lack of original insights, and unnatural tone or style.",,,va1fc0e2ecd77; vb716fd41839c
+consequence,yes,final yes,claude,1,"The Publisher (EDP Sciences) reserves the right, at its sole discretion, to refuse the publication of any article that is found to contravene EDP Sciences AI policy.",,,v02291149a248
+consequence,yes,final yes,claude,1,"Should such misconduct be discovered after the article has been published, the Publisher shall be entitled to retract the article(s) without any obligation to provide reimbursement or compensation to the author(s) or any third party.",,,v02291149a248
+consequence,yes,final yes,gpt,1,"The Publisher (EDP Sciences) reserves the right, at its sole discretion, to refuse the publication of any article that is found to contravene EDP Sciences AI policy. Should such misconduct be discovered after the article has been published, the Publisher shall be entitled to retract the article(s) without any obligation to provide reimbursement or compensation to the author(s) or any third party.",,,v02291149a248
+consequence,yes,final yes,gpt,1,"If an editor suspects inappropriate AI use by an author or reviewer, they should report it to the publisher.",,,v02291149a248
+consequence,yes,final yes,claude,1,"manuscript without an explanation, this can be grounds for rejection of the work at the discretion of SPE and",,,v20511647f822
+consequence,yes,final yes,gpt,1,"Most publishers have staff, technology and processes in place to detect potential ethics and integrity issues in new manuscripts submitted to their journals. This includes software to spot plagiarism, image manipulation and the undeclared use of AI. A manuscript will most likely be rejected before publication if an ethical problem is identified.",,,v235e73ab6bbc
+consequence,yes,final yes,"claude,gpt",1,"Where we identify published articles or content with undisclosed use of generative AI tools for content generation, we will take appropriate corrective action.",,,v28e9cafd46dd
+consequence,yes,final yes,claude,1,"Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction.",,,v2d0de45a441d
+consequence,yes,final yes,gpt,1,"AI Technologies may inadvertently reproduce copyrighted material owned by third parties when generating text or images because they are often trained on copyrighted content. This creates a higher risk of copyright infringement and plagiarism than when AI is used to edit your existing work. Potential copyright infringement can be difficult to detect because the original source material may not be easily identifiable in AI outputs. Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction.",,,v2d0de45a441d
+consequence,yes,final yes,gpt,1,"Editorial policies vary in what types of AI use they permit. If your use of AI does not align with a journal’s policy, you may be asked to revise your manuscript to remove or rewrite AI-assisted sections.",,,v2d0de45a441d
+consequence,yes,final yes,gpt,1,Papers violating any of the above guidelines are subject to rejection without review and cases may be referred to the ACM Publications Ethics and Plagiarism committee for further action where warranted.,,,v38c4a6bffd17
+consequence,yes,final yes,"claude,gpt",1,"While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked.",,,v44185b9413b8
+consequence,yes,final yes,claude,1,"manuscript without an explanation, this can be grounds for rejection of the work at the discretion of",,,v5190e3a73160
+consequence,yes,final yes,"claude,gpt",1,Failure to provide a clear declaration may result in desk rejection or requests for revision prior to peer review.,,,v57fd19bc16ce
+consequence,yes,final yes,gpt,1,The investigation will be undertaken in accordance with guidance issued by COPE and our internal policies.,,,v7cb6ccdda770
+consequence,yes,final yes,claude,1,"Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction or even to legal claims for infringement.",,,v87e7977d422a
+consequence,yes,final yes,gpt,1,"AI Technologies may inadvertently reproduce copyrighted material owned by third parties when generating text or images because they are often trained on copyrighted content. This creates a higher risk of copyright infringement and plagiarism than when AI is used to edit your existing work. Potential copyright infringement can be difficult to detect because the original source material may not be easily identifiable in AI outputs. Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction or even to legal claims for infringement.",,,v87e7977d422a
+consequence,yes,final yes,gpt,1,"If you notice issues that concern you, or concerns are raised to you by a peer reviewer—whether you suspect AI involvement or not—reach out to the author to discuss them directly. Focus your conversation on the specific problems you've identified and seek clarity from the author",,,v87e7977d422a
+consequence,yes,final yes,claude,1,This determination may result in manuscript rejection or a request for revision to remove or reduce,,,va95000114d06
+consequence,yes,final yes,gpt,1,"The editor may, at their discretion, determine that the AI use in a given submission is too extensive, including (but not limited to) AI tools used to generate substantive commentary or extensive literature reviews. This determination may result in manuscript rejection or a request for revision to remove or reduce AI-generated portions of the manuscript.",,,va95000114d06
+consequence,yes,final yes,"claude,gpt",1,"If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.",,,vb88f0717a494
+consequence,yes,final yes,claude,1,Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal,,,ve3a739e2da9b
+consequence,yes,final yes,"claude,gpt",1,"While submissions will not be rejected solely because of the disclosed use of GenAI tools, if the editor becomes aware that GenAI was inappropriately used in the preparation of a submission without disclosure, the editor reserves the right to reject the submission at any time during the publishing process.",,,ve3a739e2da9b
+consequence,yes,final yes,gpt,1,"If editors suspect the use of Generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",,,ve3a739e2da9b
+consequence,yes,final yes,gpt,1,Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .,,,ve3a739e2da9b
+consequence,yes,final yes,claude,1,Failure to do so could result in the rejection of the work and a possible code of conduct review.,,,vf0660d53686d
+consequence,yes,final yes,gpt,1,"If AI language tools are used in a manuscript, SPE requires authors to clearly explain the use within the methodology or acknowledgement section of the paper. Failure to do so could result in the rejection of the work and a possible code of conduct review.",,,vf0660d53686d
+consequence,yes,final yes,gpt,1,"If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript. Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s
+editorial process
+and our
+terms and conditions
+.",,,vf14edc4003a7
+consequence,yes,final yes,gpt,1,Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article. The investigation will be undertaken in accordance with guidance issued by COPE and our internal policies.,,,vff63a7fea6b9
+fate_of_outputs,yes,"dispute, AI adjudication: reject",gpt,2,We suggest that authors follow this format when preparing their statement:,,"the Elsevier template states that authors reviewed and edited the content as needed: boilerplate, not a report of what was kept or changed",v0fbc7892df95; vea376fc41caf
+fate_of_outputs,yes,"dispute, AI adjudication: reject",gpt,2,"Review the AI Technology's licensing terms and check if attribution is required, ensure there is no restrictive license applied to the content (such as a CC BY-SA, CC BY-NC, or other licenses with restrictions on commercial and other reuse), and include any necessary attribution or modification details in your manuscript as required",,"licensing attribution and modification details concern copyright, not what became of outputs",v2d0de45a441d; v87e7977d422a
+fate_of_outputs,yes,final yes,"claude,gpt",3,"If entire sections of a Work, including tables, graphs, images, and other content were generated by one of these tools, you should disclose which sections and which tools and tool versions you used to generate those sections by preparing an Appendix or a Supplementary Material document that describes the use, including but not limited to the specific tools and versions, the text of the prompts provided as input, and any post-generation editing (such as rephrasing the generated text).",,,v286f60eea420; v4bd21060a530; vfe3fdc7e2f64
+fate_of_outputs,yes,final yes,gpt,2,"When disclosing AI we require that you share:
+AI Technology name and version
+Date/year of use
+The AI Technology's role in your work
+The author’s role in directing, reviewing, or editing the AI-generated output",,,v2d0de45a441d; v87e7977d422a
+fate_of_outputs,yes,final yes,"claude,gpt",1,Report how errors or misclassifications were identified and addressed.,,,va2c214cf6ec8
+guidance,yes,"dispute, AI adjudication: reject",gpt,2,The Directory of Open Access Journals (DOAJ) announced upcoming changes to their guides for journals applying for inclusion. These guidelines are aligned with COPE as well as STM policies.,,DOAJ's own guides are aligned with COPE and STM; not MDPI's AI rules,v1f8b7a7f038c; v677e337059da
+guidance,yes,"dispute, AI adjudication: reject",gpt,2,Authors must follow the ACM Policy on the use of generative AI software tools.,,ACM is the venue's own publisher,v2cb7f36710f0; v38c4a6bffd17
+guidance,yes,"dispute, AI adjudication: reject",gpt,2,"We will be following the ACM Policy on Authorship , which states that Authors must be the “creator or originator of an idea” and/or Work; Authors must make a substantial contribution to the Work; and Authors must be accountable for the work that was done and its presentation in a publication.",,the conference follows its own publisher's policy,v8f01fa8910df; veb3871aaf64a
+guidance,yes,"dispute, AI adjudication: reject",claude,1,(Committee on Publication Ethics),,"link list of memberships before the AI section, not guidance for the AI rules",v20392eefac02
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"The Association for Computing Machinery (ACM) released an updated publication policy in April, 2023.",,ACM is the publisher of SIGCHI venues,v20d1d07571a2
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"To assist conference and journal volunteers, the SIGCHI Publications Committee has discussed the policy and worked with the ACM to ensure accurate interpretation within the context of our typical SIGCHI processes.",,ACM is the publisher of SIGCHI venues,v20d1d07571a2
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"Through significant consultation, the ACM has taken a position on the use of generative AI tools within research publication, and has issued the following guidance:",,ACM is the publisher of SIGCHI venues,v20d1d07571a2
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences , as noted in the ACM Penalties for Publication Violations Policy.",,ACM's own penalties policy,v20d1d07571a2
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",,ACM's own plagiarism policy,v20d1d07571a2
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"We recommend that authors read the following two policies before submitting: The April 2023 ACM Policy on Authorship and use of large language models (LLMs), and the SIGCHI blog post about it.",,ACM is the publisher of the conference,v44185b9413b8
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"We also ensure our AI Tools follow the RELX Responsible AI Principles throughout their development, keeping sustainability and responsibility at the core of what we do.",,"RELX is Elsevier's parent company; principles for Elsevier's own tools, not authors' rules",v7739489a986c
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"Please note that Elsevier owns identity protected AI-assisted technologies which conform to the RELX Responsible AI Principles, such as those used during the screening process to conduct completeness and plagiarism checks and identify suitable reviewers.",,same: RELX principles for Elsevier's own tools,v84f3dff11195
+guidance,yes,"dispute, AI adjudication: reject",gpt,1,"Please review the
+ACM Policy on Authorship
+and the
+Frequently Asked Questions
+section for policies for using generative AI, authorship criteria, and unacceptable authorship practices.",,ACM is the publisher of the conference,vf0614fb79d4c
+guidance,yes,final yes,"claude,gpt",9,AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria.,,,v02e09a7e27cc; v0538f3b9eec5; v31c352f20247; v3be08324ee69; v424160f02731; v718678dbf357; vcd34ee232216; vd79a4eb80abd; vee0d39f0fab4
+guidance,yes,final yes,claude,9,COPE on the matter,,,v02e09a7e27cc; v0538f3b9eec5; v31c352f20247; v3be08324ee69; v424160f02731; v718678dbf357; vcd34ee232216; vd79a4eb80abd; vee0d39f0fab4
+guidance,yes,final yes,gpt,8,"However, we at MDPI are following the guidance set by
+COPE on the matter
+.",,,v02e09a7e27cc; v0538f3b9eec5; v31c352f20247; v3be08324ee69; v718678dbf357; vcd34ee232216; vd79a4eb80abd; vee0d39f0fab4
+guidance,yes,final yes,claude,6,Committee on Publication Ethics (COPE),,,v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+guidance,yes,final yes,claude,6,position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work.,,,v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+guidance,yes,final yes,claude,6,followed by IOP Publishing and set out by the International Council of Medical Journal Editors (ICMJE).,,,v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+guidance,yes,final yes,gpt,6,"IOP Publishing follows the
+Committee on Publication Ethics (COPE)
+position statement that AI tools cannot meet the requirements for authorship as they cannot take responsibility for the submitted work.",,,v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+guidance,yes,final yes,gpt,6,"In cases where text in a manuscript has been generated, authors must ensure that they have critically revised this work for important intellectual content in order to meet the
+authorship criteria
+followed by IOP Publishing and set out by the International Council of Medical Journal Editors (ICMJE).",,,v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+guidance,yes,final yes,claude,5,"(COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent.",,,v0709fa2a6ef9; v5f17289fcd71; v9c8e021a5df7; vac20ad64e612; vf81b9401a3fb
+guidance,yes,final yes,claude,5,Committee on Publication Ethics,,,v0709fa2a6ef9; v5f17289fcd71; v9c8e021a5df7; vac20ad64e612; vf81b9401a3fb
+guidance,yes,final yes,gpt,5,"According to the Committee on Publication Ethics (COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent.",,,v0709fa2a6ef9; v5f17289fcd71; v9c8e021a5df7; vac20ad64e612; vf81b9401a3fb
+guidance,yes,final yes,claude,5,COPE’s position statement on authorship and AI tools,,,v2d0de45a441d; v30702742e6b7; v398206446210; v87e7977d422a; vea590d337055
+guidance,yes,final yes,claude,5,Committee on Publication Ethics (COPE)’s position statement on Authorship and AI tools,,,v3ee3f08b548e; v7cb6ccdda770; ve3a739e2da9b; vff63a7fea6b9; vffa3fb5bce58
+guidance,yes,final yes,claude,5,"World Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts",,,v3ee3f08b548e; v7cb6ccdda770; ve3a739e2da9b; vff63a7fea6b9; vffa3fb5bce58
+guidance,yes,final yes,claude,5,MDPI follows the Committee on Publications Ethics (COPE) position statement,,,v40d028c0636c; v472004615cf3; v690fe4c11b93; v933e55ab7fbb; vf7067b62e5e5
+guidance,yes,final yes,gpt,5,"Regarding AI tools in manuscript preparation, MDPI follows the Committee on Publications Ethics (COPE) position statement.",,,v40d028c0636c; v472004615cf3; v690fe4c11b93; v933e55ab7fbb; vf7067b62e5e5
+guidance,yes,final yes,"claude,gpt",4,MDPI guidelines for AI follow the COPE position statement.,,,v00c080899383; v43d28685cdd7; v745e61b922f2; vf14edc4003a7
+guidance,yes,final yes,"claude,gpt",4,"As a member of COPE, EDP Sciences is aligned with the above position on authorship and AI tools but we acknowledge that our current position is subject to change as AI tools and practices continue to evolve.",,,v4faa92e3b0fc; v6636f57ee1b7; va1fc0e2ecd77; vb716fd41839c
+guidance,yes,final yes,claude,4,"COPE, along with other organizations, state that AI tools cannot be listed as author of a paper.",,,v4faa92e3b0fc; v6636f57ee1b7; va1fc0e2ecd77; vb716fd41839c
+guidance,yes,final yes,claude,3,COPE Position Statement,,,v216e90102dbf; v30fdd558ce87; v626a9d4901da
+guidance,yes,final yes,claude,3,Committee on Publication Ethics 2023.,,,v216e90102dbf; v30fdd558ce87; v626a9d4901da
+guidance,yes,final yes,claude,3,WAME Recommendations on ChatGPT and Chatbots in Relation to Scholarly Publications,,,v216e90102dbf; v30fdd558ce87; v626a9d4901da
+guidance,yes,final yes,claude,3,World Association of Medical Editors 2023.,,,v216e90102dbf; v30fdd558ce87; v626a9d4901da
+guidance,yes,final yes,gpt,3,"These guidelines are in accordance with those of
+COPE
+, as well as organizations such as the
+World Association of Medical Editors
+(WAME) and the
+JAMA Network
+.",,,v216e90102dbf; v30fdd558ce87; v626a9d4901da
+guidance,yes,final yes,gpt,3,"Therefore—in accordance with
+COPE’s position statement on Authorship and AI tools
+—these tools cannot fulfil the role of, nor be listed as, an author of an article.",,,v30702742e6b7; v398206446210; vea590d337055
+guidance,yes,final yes,"claude,gpt",3,Please refer to the COPE website where they present an overview of the current debates.,,,v4faa92e3b0fc; v6636f57ee1b7; va1fc0e2ecd77
+guidance,yes,final yes,gpt,3,"COPE additionally has published a position statement which in summary states: COPE, along with other organizations, state that AI tools cannot be listed as author of a paper.",,,v4faa92e3b0fc; v6636f57ee1b7; va1fc0e2ecd77
+guidance,yes,final yes,claude,3,Generative AI in Scholarly Communications - STM (stm-assoc.org),,,v7cb6ccdda770; ve3a739e2da9b; vff63a7fea6b9
+guidance,yes,final yes,gpt,3,"In order to provide transparency to the academic community, MDPI has developed the following policies based on the general guidance provided by STM and the Committee on Publication Ethics (COPE) in their position statement.",,,vd7a959d5299d; ve48df8bcb6ab; vf5b6269cb422
+guidance,yes,final yes,"claude,gpt",2,"In line with COPE’s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.",,,v179782caa6c8; vdb1e5d8fee1b
+guidance,yes,final yes,claude,2,(STM) released a white paper that includes ethical and practical guidelines for the use of GenAI.,,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,claude,2,"According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.",,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,claude,2,Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI.,,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,claude,2,COPE has also published a,,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,gpt,2,"The International Association of Scientific, Technical & Medical Publishers (STM) released a white paper that includes ethical and practical guidelines for the use of GenAI. According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.",,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,gpt,2,COPE has also published a position statement stressing the need for transparent reporting on the use of GenAI tools. Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI.,,,v192fd7baf0a8; v35975d8ed588
+guidance,yes,final yes,gpt,2,"Therefore—in accordance with
+COPE’s position statement on authorship and AI tools
+—these tools cannot fulfil the role of, nor be listed as, an author of an article.”",,,v2d0de45a441d; v87e7977d422a
+guidance,yes,final yes,claude,2,"For reference, please also see the STM general",,,v30702742e6b7; vea590d337055
+guidance,yes,final yes,gpt,2,"For reference, please also see the STM general guidance for all stakeholders in scholarly publishing regarding the role of generative AI technologies.",,,v30702742e6b7; vea590d337055
+guidance,yes,final yes,gpt,2,"and is committed to ensuring that ACM’s Policy on Authorship is generally consistent with COPE’s definition of authorship, which can be found
+here
+.",,,v36e581c7c9e1; v6b261a438ff9
+guidance,yes,final yes,gpt,2,"While there are many aspects of COPE’s definition of authorship that have influenced ACM’s Policy, there are three concepts in particular that impacted ACM’s updated Policy, including:
+Authors must be the “creator or originator of an idea” and/or Work
+Authors must make a substantial contribution to the Work
+Authors must be accountable for the work that was done and its presentation in a publication",,,v36e581c7c9e1; v6b261a438ff9
+guidance,yes,final yes,claude,2,"COPE position - Authorship and AI - English. 20 Aug, 2024.",,,v3ab394664975; vaa84c4ab6a5c
+guidance,yes,final yes,claude,2,The current standards for AI use in scholarly communications reflect position statements issued by the Committee on Publication Ethics and World Association of Medical Editors in 2023 [,,,v3ab394664975; vaa84c4ab6a5c
+guidance,yes,final yes,claude,2,WAME Recommendations on Chatbots and Generative Artificial Intelligence in Relation to Scholarly Publications.,,,v3ab394664975; vaa84c4ab6a5c
+guidance,yes,final yes,claude,2,https://stm-assoc.org/document/stm-generative-ai-paper-2023/,,,v3ab394664975; vaa84c4ab6a5c
+guidance,yes,final yes,gpt,2,"More detailed guidance on ethical and responsible AI use was issued in 2023 by the International Association of Scientific, Technical and Medical Publishers [ 9 ] and in 2025 by Wiley [ 10 ].",,,v3ab394664975; vaa84c4ab6a5c
+guidance,yes,final yes,gpt,2,"Please see the
+World Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts
+and the
+Committee on Publication Ethics (COPE)’s position statement on Authorship and AI tools
+.",,,v3ee3f08b548e; vffa3fb5bce58
+guidance,yes,final yes,claude,2,The investigation will be undertaken in accordance with guidance issued by COPE and our internal,,,v7cb6ccdda770; vff63a7fea6b9
+guidance,yes,final yes,gpt,2,Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article. The investigation will be undertaken in accordance with guidance issued by COPE and our internal policies.,,,v7cb6ccdda770; vff63a7fea6b9
+guidance,yes,final yes,claude,2,Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.,,,vbe28febab3bf; ve7dc3f97a88a
+guidance,yes,final yes,gpt,2,"Clinical trials and artificial intelligence (AI)
+: Clinical trials with AI components should adhere to the
+Consolidated Standards of Reporting Trials-Artificial Intelligence extension
+.",,,vbe28febab3bf; ve7dc3f97a88a
+guidance,yes,final yes,gpt,2,"Clinical study protocols and artificial intelligence (AI):
+Clinical study protocols evaluating interventions with an AI component, should conform to the
+Standard Protocol Items: Recommendations for Interventional Trials–Artificial Intelligence
+(SPIRIT-AI) extension.",,,vbe28febab3bf; ve7dc3f97a88a
+guidance,yes,final yes,gpt,2,"For Study Protocols of Clinical Trials that use AI components, please follow the
+Standard Protocol Items: Recommendations for Interventional Trials–Artificial Intelligence
+extension.",,,vbe28febab3bf; ve7dc3f97a88a
+guidance,yes,final yes,gpt,2,Authors should not list a generative AI technology as a co-author or author of any submitted manuscript. Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.,,,vbe28febab3bf; ve7dc3f97a88a
+guidance,yes,final yes,claude,1,MDPI follows the Committee on Publication Ethics (COPE),,,v00a0f82ec0e8
+guidance,yes,final yes,gpt,1,"MDPI follows the Committee on Publication Ethics (COPE)
+position statement
+when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation.",,,v00a0f82ec0e8
+guidance,yes,final yes,claude,1,COPE Authorship and AI tools,,,v02291149a248
+guidance,yes,final yes,claude,1,https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html,,,v02291149a248
+guidance,yes,final yes,gpt,1,"In line with COPE’s position (
+1",,,v02291149a248
+guidance,yes,final yes,gpt,1,"COPE Authorship and AI tools
+(last update February 2023)",,,v02291149a248
+guidance,yes,final yes,gpt,1,"Guidelines on the responsible use of generative AI in research developed by the European Research Area Forum
+(last update March 2024)",,,v02291149a248
+guidance,yes,final yes,gpt,1,"Living guidelines on the responsible use of generative AI in research European Union Commission
+(last update April 2025)",,,v02291149a248
+guidance,yes,final yes,gpt,1,"(4)
+https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+AI Policy updated on September 2025.",,,v02291149a248
+guidance,yes,final yes,claude,1,to mitigate biases in the training dataset and analytics in,,,v235e73ab6bbc
+guidance,yes,final yes,"claude,gpt",1,• Recommendations for a Classification of AI Use in Academic Manuscript Preparation - STM Association,,,v235e73ab6bbc
+guidance,yes,final yes,gpt,1,UK Research Integrity Office (UKRIO) have produced guidance on Embracing AI with Integrity. ‘Embracing AI with Integrity.’,,,v235e73ab6bbc
+guidance,yes,final yes,gpt,1,The European Commission have ‘Living Guidelines on the Responsible Use of Generative AI in Research.’,,,v235e73ab6bbc
+guidance,yes,final yes,gpt,1,"If concerns are raised about an article after publication, the publisher may launch an investigation in line with their policies and COPE guidelines.",,,v235e73ab6bbc
+guidance,yes,final yes,gpt,1,"In order to provide transparency to the academic community, MDPI has developed the following policies based on the general guidance provided by STM and the Committee on Publication Ethics (COPE) position statement .",,,v25b50c7ffd07
+guidance,yes,final yes,claude,1,Committee on Publication Ethics (COPE)’s,,,v28e9cafd46dd
+guidance,yes,final yes,claude,1,position statement on Authorship and AI tools,,,v28e9cafd46dd
+guidance,yes,final yes,claude,1,STM Whitepaper on,,,v28e9cafd46dd
+guidance,yes,final yes,claude,1,World Association of Medical Editors (WAME),,,v28e9cafd46dd
+guidance,yes,final yes,claude,1,"COPE has already provided detailed guidance on this matter, which is available here: [COPE Position Statement on AI and Authorship] (",,,v33c433eb70f6
+guidance,yes,final yes,gpt,1,"Additionally, GenAI tools cannot be listed as authors of the paper, as they do not possess the capability to create knowledge or assume academic responsibility. COPE has already provided detailed guidance on this matter, which is available here: [COPE Position Statement on AI and Authorship] (
+https://publicationethics.org/cope-position-statements/ai-author
+).",,,v33c433eb70f6
+guidance,yes,final yes,gpt,1,STM has general guidance for all stakeholders in scholarly publishing which addresses the role of generative AI technologies.,,,v398206446210
+guidance,yes,final yes,gpt,1,"The current standards for AI use in scholarly communications reflect position statements issued by the Committee on Publication Ethics and World Association of Medical Editors in 2023 [ 7 , 8 ]. They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability. Many journals and publisher policies followed suit (see Fig 1 for a summary of PLOS’s policies on AI use).",,,v3ab394664975
+guidance,yes,final yes,gpt,1,"It’s not yet clear how AI will affect publication ethics in the future, as the true scope and ability of AI when it comes to research publications have yet to be explored. However, we at MDPI are following the guidance set by
+COPE on the matter
+.",,,v424160f02731
+guidance,yes,final yes,gpt,1,"and is committed to ensuring that ACM’s Policy on Authorship is generally consistent with COPE’s definition of authorship, which can be found here . While there are many aspects of COPE’s definition of authorship that have influenced ACM’s Policy, there are three concepts in particular that impacted ACM’s updated Policy, including:",,,v45cdde4add16
+guidance,yes,final yes,gpt,1,"As the use of AI in writing sparks discussion, key themes and questions are arising. Please refer to the COPE website where they present an overview of the current debates.",,,v4faa92e3b0fc
+guidance,yes,final yes,gpt,1,Consult your Institutional Review Board (IRB) to determine if using AI Technologies with participant data requires additional approval. You may also need to review whether your original participant consent forms cover sharing data with third-party AI services.,,,v87e7977d422a
+guidance,yes,final yes,gpt,1,"Sensitive materials include:
+Data protected by regulations (like HIPAA or FERPA)
+Private institutional or personal information
+Content subject to confidentiality agreements or embargoes
+Novel research findings or unique methodologies
+When working with sensitive content, remove private details from text or data sets before using publicly available generative AI Technologies.",,,v87e7977d422a
+guidance,yes,final yes,"claude,gpt",1,"In line with COPE’s position statement and international best practice, this policy will be reviewed and updated regularly to reflect new developments in technology and regulation.",,,v8a966a281fb9
+guidance,yes,final yes,claude,1,It aligns with the Position statement on artificial intelligence (AI) use in evidence synthesis (Flemyng et al. 2025) and the principles of RAISE (Responsible AI in Evidence Synthesis;,,,va2c214cf6ec8
+guidance,yes,final yes,claude,1,"“Position Statement on Artificial Intelligence (AI) Use in Evidence Synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025.”",,,va2c214cf6ec8
+guidance,yes,final yes,gpt,1,It aligns with the Position statement on artificial intelligence (AI) use in evidence synthesis (Flemyng et al. 2025) and the principles of RAISE  (Responsible AI in Evidence Synthesis; Thomas et al. 2025) – an international initiative to standardise recommendations for responsible AI use in evidence synthesis.,,,va2c214cf6ec8
+guidance,yes,final yes,gpt,1,"The current standards for AI use in scholarly communications reflect position statements issued by the Committee on Publication Ethics and World Association of Medical Editors in 2023 [
+7
+,
+8
+]. They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability.",,,vaa84c4ab6a5c
+guidance,yes,final yes,gpt,1,"As the use of AI in writing sparks discussion, key themes and questions are arising. Please refer to the COPE website where they present an overview of the current debates. COPE additionally has published a position statement which in summary states:",,,vb716fd41839c
+guidance,yes,final yes,"claude,gpt",1,Our new guideline is in line with the Committee on Publication Ethics (COPE) position statement on the use of AI and AI-assisted technology in manuscript preparation.,,,vbb7b1400bb56
+guidance,yes,final yes,gpt,1,"Frontiers adheres to
+WAME
+,
+EASE
+, and
+COPE
+guidelines on the use of AI in peer review.",,,vbe28febab3bf
+guidance,yes,final yes,gpt,1,"The current standard in the scholarly publishing community is that authors may use generative AI (genAI) in preparing submissions, (with some caveats; see this
+COPE position statement
+and the
+PLOS policy
+).",,,vbf37bb3073a6
+guidance,yes,final yes,"claude,gpt",1,"EDP Sciences, as a member of COPE, supports this position on authorship and AI tools, while also acknowledging that its stance may evolve as AI tools and practices continue to develop.",,,ve14a59aeefe7
+guidance,yes,final yes,claude,1,The Committee on Publication Ethics (COPE) has presented an,,,ve14a59aeefe7
+guidance,yes,final yes,gpt,1,EDP Sciences aligns with COPE's position on AI and authorship in research publications,,,ve14a59aeefe7
+guidance,yes,final yes,gpt,1,The Committee on Publication Ethics (COPE) has presented an overview of the current debates on its website and has recently published a position statement regarding the use of AI in research papers.,,,ve14a59aeefe7
+guidance,yes,final yes,claude,1,Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal,,,ve3a739e2da9b
+guidance,yes,final yes,gpt,1,Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .,,,ve3a739e2da9b
+guidance,yes,final yes,claude,1,SciOpen follows the COPE,,,vead229b61b41
+guidance,yes,final yes,claude,1,"TUP is a member of STM, so we also encourage journals on SciOpen follow the Ethical and Practical Guidelines released by STM",,,vead229b61b41
+guidance,yes,final yes,gpt,1,"SciOpen follows the COPE position statement when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation. TUP is a member of STM, so we also encourage journals on SciOpen follow the Ethical and Practical Guidelines released by STM Generative AI in Scholarly Communications .",,,vead229b61b41
+guidance,yes,final yes,gpt,1,IOS Press follows COPE in stating that AI tools cannot be listed as an author of a paper.,,,vf1a310cad559
+human_role,yes,"dispute, AI adjudication: reject",gpt,5,"This section should include the name(s) of any tools used, a description of how the authors used the tool(s) and evaluated the validity of the tool’s outputs, and a clear statement of which aspects of the study, article contents, data, or supporting files were affected/generated by AI tool usage.",,"describes how the tool was used and how validity was checked: purpose and verification, not the human role",v20ca28c05015; v3ee1e842da6c; v4be8e5531493; v6d29663c2628; vb3f47999eeec
+human_role,yes,"dispute, AI adjudication: reject",gpt,2,We suggest that authors follow this format when preparing their statement:,,template boilerplate: reviewed and edited as needed,v3f4da9ce77a4; vea376fc41caf
+human_role,yes,"dispute, AI adjudication: reject",gpt,1,"The declaration should state whether AI tools were used and, if so, specify the name of the tool, its purpose (e.g., language editing, data analysis), the extent of its use, and confirm that all content was reviewed and verified by the authors.",,confirming that content was reviewed is not describing the human role,v4aec969c4d35
+human_role,yes,"dispute, AI adjudication: reject",gpt,1,"Authors must disclose the use of generative AI and AI-assisted technologies in the writing process by adding a statement at the end of their manuscript in the core manuscript file, before the References list. The statement should be placed in a new section entitled ‘Declaration of Generative AI and AI-assisted technologies in the writing process’.",,placement of the declaration only,vc08a4041a59b
+human_role,yes,"dispute, AI adjudication: reject",gpt,1,"Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript:",,template introduction only,vd4929244ab6d
+human_role,yes,final yes,"claude,gpt",5,"Authors should document their use of AI, including the name of the AI Tool used, the purpose of the use, and the extent of their oversight.",,,v0fbc7892df95; v2f0f9de10b7c; v7668701f5069; v7739489a986c; v84f3dff11195
+human_role,yes,final yes,gpt,4,"Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",,,v2d0de45a441d; v30702742e6b7; v87e7977d422a; vea590d337055
+human_role,yes,final yes,claude,2,The author’s role in directing or reviewing the work of the AI Technology,,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,claude,2,"The author’s role in directing, reviewing, or editing the AI-generated output",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,"claude,gpt",2,"Your methodology, analysis, and conclusion must demonstrate that you directed the work using your expertise, made final decisions about content, and maintained intellectual control throughout the research process.",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,"claude,gpt",2,"Your manuscript must demonstrate that the substance and expression of the work are yours, with AI serving only as assistant at your direction.",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,gpt,2,"When disclosing AI use in your acknowledgements, we recommend sharing:
+AI Technology name and version
+Date/year of use
+The AI Technology's role in your work (language translation, substantial editing or text generation, organization of document or argument flow, etc.)
+Specific sections where the AI was used in the document
+The author’s role in directing or reviewing the work of the AI Technology",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,gpt,2,"When disclosing AI use in your methods, we require that you share:
+AI Technology name and version
+Date/year of use
+The AI Technology’s role in your work (image processing, code development, statistical analysis, etc.)
+The author’s role in directing or reviewing the work of the AI Technology
+For sensitive, proprietary, or human subject data describe how privacy and compliance requirements were maintained",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,gpt,2,"When disclosing AI we require that you share:
+AI Technology name and version
+Date/year of use
+The AI Technology's role in your work
+The author’s role in directing, reviewing, or editing the AI-generated output",,,v2d0de45a441d; v87e7977d422a
+human_role,yes,final yes,claude,1, Level of human oversight and verification,,,v57fd19bc16ce
+human_role,yes,final yes,gpt,1,"The declaration must include:
+ Name of the AI tool(s) used
+ Purpose and scope of use
+ Level of human oversight and verification
+ A statement confirming author responsibility for all content",,,v57fd19bc16ce
+limitations,yes,final yes,gpt,4,"Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",,,v2d0de45a441d; v30702742e6b7; v87e7977d422a; vea590d337055
+limitations,yes,final yes,claude,2,"Acknowledge the limitations of language models in the manuscript,",,,v3ee3f08b548e; vffa3fb5bce58
+limitations,yes,final yes,claude,2,"including the potential for bias, errors, and gaps in knowledge.",,,v3ee3f08b548e; vffa3fb5bce58
+limitations,yes,final yes,gpt,2,"Acknowledge the limitations of language models in the manuscript,
+including the potential for bias, errors, and gaps in knowledge.",,,v3ee3f08b548e; vffa3fb5bce58
+limitations,yes,final yes,"claude,gpt",1,"In your submission, if you have included AI-generated content, you should appropriately acknowledge the constraints of LLMs, including the potential for bias, inaccuracies, and knowledge gaps.",,,v28e9cafd46dd
+limitations,yes,final yes,claude,1,Disclose any known limitations of the AI system’s performance and the steps taken to mitigate these.,,,va2c214cf6ec8
+limitations,yes,final yes,"claude,gpt",1,"Discuss any ethical considerations, such as privacy concerns or potential impacts on the integrity of the evidence synthesis process.",,,va2c214cf6ec8
+limitations,yes,final yes,gpt,1,Disclose any known limitations of the AI system’s performance and the steps taken to mitigate these. Report how errors or misclassifications were identified and addressed.,,,va2c214cf6ec8
+records,yes,final yes,"claude,gpt",13,"Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",,,v0fbc7892df95; v2f0f9de10b7c; v3f4da9ce77a4; v429e4108d01a; v460bbdb86bd1; v7668701f5069; v7739489a986c; v84f3dff11195; v864195568b40; vb9e463f8e385; vc3d808e41057; vea376fc41caf; vf4e529f4e58e
+records,yes,final yes,"claude,gpt",6,We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.,,,v27f5960a3663; v5bad3dfead08; v9ea472af11f4; vb973d8c2f3bb; vbe28febab3bf; ve7dc3f97a88a
+records,yes,final yes,"claude,gpt",4,"Authors are also encouraged to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.",,,v20f6661d3a24; v62df3b858c23; vd026e6498e09; vf9e8ad6b9852
+records,yes,final yes,"claude,gpt",3,"If entire sections of a Work, including tables, graphs, images, and other content were generated by one of these tools, you should disclose which sections and which tools and tool versions you used to generate those sections by preparing an Appendix or a Supplementary Material document that describes the use, including but not limited to the specific tools and versions, the text of the prompts provided as input, and any post-generation editing (such as rephrasing the generated text).",,,v286f60eea420; v4bd21060a530; vfe3fdc7e2f64
+records,yes,final yes,"claude,gpt",2,"We encourage authors to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.",,,v2617cfb4d116; vaeedd21ba520
+records,yes,final yes,claude,2,"If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,"claude,gpt",2,"Maintaining clear records of your AI use allows you to adapt disclosures to meet different journal, funder, or institutional requirements without compromising integrity.",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,claude,2,"Some researchers find it useful to keep notes on what they tested, how Technologies performed, and which prompts or settings produced strong results.",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,"claude,gpt",2,"Document your AI use consistently throughout your project so you can adapt disclosures as needed (AI Technology and version, month accessed, why it was used)",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,gpt,2,"Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content. Authors must disclose the use of AI Technologies when submitting their Material to a Wiley-published journal. If not provided, the journal may request this documentation.",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,gpt,2,"If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:
+Prompts or parameters used
+AI settings or configurations
+Code repository
+Data protection approach
+Compliance with institutional requirements",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,gpt,2,"Creation of composite images:
+AI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,gpt,2,"Keep track of your results (optional):
+Some researchers find it useful to keep notes on what they tested, how Technologies performed, and which prompts or settings produced strong results. This can be especially valuable if you’re comparing several tools or need to document your methodology. However, many researchers quickly develop preferences through regular use without maintaining a detailed log",,,v2d0de45a441d; v87e7977d422a
+records,yes,final yes,gpt,2,"Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content.",,,v30702742e6b7; vea590d337055
+records,yes,final yes,claude,2,Provide a list of sources used to generate content,,,v3ee3f08b548e; vffa3fb5bce58
+records,yes,final yes,"claude,gpt",2,"However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",,,v4d484f31958a; vd6923be83bd1
+records,yes,final yes,"claude,gpt",1,Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.,,,v28e9cafd46dd
+records,yes,final yes,gpt,1,"Rather than trying to anticipate every possible requirement, focus on transparency and documentation. Maintaining clear records of your AI use allows you to adapt disclosures to meet different journal, funder, or institutional requirements without compromising integrity.",,,v87e7977d422a
+records,yes,final yes,"claude,gpt",1,Report any modifications or custom parameters applied to the AI system.,,,va2c214cf6ec8
+records,yes,final yes,claude,1,"For AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.",,,va2c214cf6ec8
+records,yes,final yes,claude,1,"Provide all code and scripts, used to generate or analyse results.",,,va2c214cf6ec8
+records,yes,final yes,gpt,1,"Additional files
+Include validation studies conducted to evaluate AI performance.
+Provide all code and scripts, used to generate or analyse results.
+For AI tools that rely on prompts, supply the exact prompts used along with a brief rationale for the wording and structure of the final prompt.",,,va2c214cf6ec8
+venue_checks,yes,"dispute, AI adjudication: reject",gpt,3,Images and videos that are directly referenced in a piece that is specifically about AI and such cases will be reviewed on a case-by-case basis.,,"exception for images in pieces about AI, not a check",v20392eefac02; v7b68ab7e7b03; v9db439f629f0
+venue_checks,yes,"dispute, AI adjudication: reject",gpt,2,Other exceptions to this policy include images and video that are directly referenced in a piece that is specifically about AI and will be reviewed on a case-by-case basis.,,"exception for images in pieces about AI, not a check",v79761a514439; vae73a4251b59
+venue_checks,yes,final yes,"claude,gpt",13,"Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",,,v0fbc7892df95; v2f0f9de10b7c; v3f4da9ce77a4; v429e4108d01a; v460bbdb86bd1; v7668701f5069; v7739489a986c; v84f3dff11195; v864195568b40; vb9e463f8e385; vc3d808e41057; vea376fc41caf; vf4e529f4e58e
+venue_checks,yes,final yes,"claude,gpt",13,Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.,,,v0fbc7892df95; v2f0f9de10b7c; v3f4da9ce77a4; v429e4108d01a; v460bbdb86bd1; v7668701f5069; v7739489a986c; v84f3dff11195; v864195568b40; vb9e463f8e385; vc3d808e41057; vea376fc41caf; vf4e529f4e58e
+venue_checks,yes,final yes,claude,6,"If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.",,,v0fbc7892df95; v460bbdb86bd1; v84f3dff11195; v864195568b40; vc3d808e41057; vea376fc41caf
+venue_checks,yes,final yes,claude,5,"MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s",,,v00a0f82ec0e8; v25b50c7ffd07; vd7a959d5299d; ve48df8bcb6ab; vf5b6269cb422
+venue_checks,yes,final yes,gpt,5,"The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",,,v20392eefac02; v79761a514439; v7b68ab7e7b03; v9db439f629f0; vae73a4251b59
+venue_checks,yes,final yes,"claude,gpt",5,MDPI’s AI team are developing and deploying a range of tools to help address concerns about detecting AI-generated content and dealing with the large volume of articles being produced.,,,v40d028c0636c; v472004615cf3; v690fe4c11b93; v933e55ab7fbb; vf7067b62e5e5
+venue_checks,yes,final yes,claude,4,"Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s",,,v00c080899383; v43d28685cdd7; v745e61b922f2; vf14edc4003a7
+venue_checks,yes,final yes,gpt,4,"Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s editorial process and our terms and conditions.",,,v00c080899383; v43d28685cdd7; v745e61b922f2; vf14edc4003a7
+venue_checks,yes,final yes,gpt,4,"MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s Editorial Process and Terms and Conditions.",,,v25b50c7ffd07; vd7a959d5299d; ve48df8bcb6ab; vf5b6269cb422
+venue_checks,yes,final yes,gpt,3,The presentations focused on the various MDPI-developed and industry tools that enable automatic ethics checks. Detecting AI-generated submissions was identified as a major challenge and Chief Editors shared their experiences and tips in identifying these manuscripts.,,,v1f8b7a7f038c; v677e337059da; vba9ffcce2fb2
+venue_checks,yes,final yes,gpt,3,"Unfortunately, there is an increase in unethical use of AI to manipulate or create seemingly authentic images of actual scientific data. However, this same technology could also be part of the solution to detecting fraudulent content. Following the success of a pilot study, MDPI has partnered with Proofig AI, an AI-powered automated image proofing tool that will help screen manuscripts and flag individual instances of image duplication, manipulation or plagiarism.",,,v1f8b7a7f038c; v677e337059da; vba9ffcce2fb2
+venue_checks,yes,final yes,gpt,3,MDPI’s AI team are developing and deploying a range of tools to help address concerns about detecting AI-generated content and dealing with the large volume of articles being produced. They seek to generally help and assist us during the editorial process to improve the quality of our journals.,,,v40d028c0636c; v690fe4c11b93; vf7067b62e5e5
+venue_checks,yes,final yes,claude,3,Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should flag their concerns with the Journal Editor.,,,v7cb6ccdda770; ve3a739e2da9b; vff63a7fea6b9
+venue_checks,yes,final yes,"claude,gpt",2,"Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",,,v179782caa6c8; vdb1e5d8fee1b
+venue_checks,yes,final yes,claude,2,"If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,claude,2,Focus your conversation on the specific problems you've identified and seek clarity from the author,,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,claude,2,"If not provided, the journal may request this documentation.",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,gpt,2,"Authors should maintain documentation of all AI Technology used, including its purpose, whether it impacted key arguments or conclusions, and how they personally reviewed and verified AI-generated content. Authors must disclose the use of AI Technologies when submitting their Material to a Wiley-published journal. If not provided, the journal may request this documentation.",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,gpt,2,"If AI contributed substantially to your analysis or methodology, you may be asked to provide supplemental documentation to support reproducibility and transparency, such as:
+Prompts or parameters used
+AI settings or configurations
+Code repository
+Data protection approach
+Compliance with institutional requirements",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,gpt,2,"Creation of composite images:
+AI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,gpt,2,"Rather than asking “was AI used here?”, the more important questions are: “Does this manuscript meet the editorial policies of my journal and the expectations of its readers? and “Are the disclosures regarding AI use consistent with what’s presented in the manuscript?”",,,v2d0de45a441d; v87e7977d422a
+venue_checks,yes,final yes,gpt,2,This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly.,,,v6633ec435b7a; vc4bb4c77a604
+venue_checks,yes,final yes,claude,2,"If Editors suspect the use of ChatGPT or any other generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",,,v7cb6ccdda770; vff63a7fea6b9
+venue_checks,yes,final yes,gpt,2,"If your submission was primarily or partially generated using AI, this must be disclosed upon submission so the Editorial team can evaluate the content generated.",,,v7cb6ccdda770; vff63a7fea6b9
+venue_checks,yes,final yes,gpt,2,"Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should flag their concerns with the Journal Editor. If Editors suspect the use of ChatGPT or any other generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",,,v7cb6ccdda770; vff63a7fea6b9
+venue_checks,yes,final yes,"claude,gpt",2,"Editors reserve the right to reject any article that appears to be generated by artificial intelligence (AI) tools, whether identified by AI detection software or exhibiting characteristics commonly associated with AI-generated content, including but not limited to lack of original insights, and unnatural tone or style.",,,va1fc0e2ecd77; vb716fd41839c
+venue_checks,yes,final yes,gpt,1,"MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI’s
+Editorial Process
+and our
+Terms and Conditions
+.",,,v00a0f82ec0e8
+venue_checks,yes,final yes,claude,1,"Reviewers should also flag any ethical concerns, such as plagiarism, duplicate publication, data fabrication or inappropriate use of AI.",,,v02291149a248
+venue_checks,yes,final yes,claude,1,"If an editor suspects inappropriate AI use by an author or reviewer, they should report it to the publisher.",,,v02291149a248
+venue_checks,yes,final yes,"claude,gpt",1,"To ensure integrity, submitted images may be screened using specialized software that identifies potential alterations.",,,v02291149a248
+venue_checks,yes,final yes,gpt,1,Authors may be asked to submit original or unprocessed images for verification.,,,v02291149a248
+venue_checks,yes,final yes,gpt,1,Reviewers should follow up any suspected AI.,,,v179782caa6c8
+venue_checks,yes,final yes,gpt,1,"The publishing industry and research communities are grappling with numerous large-scale integrity threats, including paper mills, authorship-for-sale, peer review manipulation, and problematic usage of AI-generated content. These issues can evade publishers’ checks and be damaging on multiple levels if published: they can quickly litter the published record with high volumes of unreliable content, fracture researchers’ trust in peer review and publishing processes, and diminish public trust in science.
+PLOS and other publishers are taking multi-pronged approaches to detect and address large-scale integrity issues.",,,v229502417f58
+venue_checks,yes,final yes,gpt,1,"This work includes cross-industry efforts such as the ongoing
+United2Act
+and
+STM Integrity Hub
+projects, as well as internal publisher-level efforts to improve detection and pre-publication resolution of large-scale issues. At a practical level, policies can be powerful tools in supporting these efforts and enabling editors to take decisive action in response to integrity concerns, particularly for cases involving concerns about paper mill involvement, peer review integrity, authorship manipulation, and AI-generated content.",,,v229502417f58
+venue_checks,yes,final yes,claude,1,and the undeclared use of AI.,,,v235e73ab6bbc
+venue_checks,yes,final yes,gpt,1,"Most publishers have staff, technology and processes in place to detect potential ethics and integrity issues in new manuscripts submitted to their journals. This includes software to spot plagiarism, image manipulation and the undeclared use of AI.",,,v235e73ab6bbc
+venue_checks,yes,final yes,gpt,1,"Authors must also disclose use of AI Technologies upon submission to a Wiley journal. If not provided, this may be requested during the submission and peer review process, or after publication.",,,v30702742e6b7
+venue_checks,yes,final yes,"claude,gpt",1,"While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked.",,,v44185b9413b8
+venue_checks,yes,final yes,claude,1,When you submit your work to a Taylor & Francis journal you may be asked to confirm that you have disclosed within your manuscript any use of AI tools.,,,v460d4a640b42
+venue_checks,yes,final yes,gpt,1,"PLOS and other publishers are taking multi-pronged approaches to detect and address large-scale integrity issues. This work includes cross-industry efforts such as the ongoing
+United2Act
+and
+STM Integrity Hub
+projects, as well as internal publisher-level efforts to improve detection and pre-publication resolution of large-scale issues. At a practical level, policies can be powerful tools in supporting these efforts and enabling editors to take decisive action in response to integrity concerns, particularly for cases involving concerns about paper mill involvement, peer review integrity, authorship manipulation, and AI-generated content.",,,v539f8fff8286
+venue_checks,yes,final yes,gpt,1,Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article.,,,v7cb6ccdda770
+venue_checks,yes,final yes,gpt,1,"If you notice issues that concern you, or concerns are raised to you by a peer reviewer—whether you suspect AI involvement or not—reach out to the author to discuss them directly. Focus your conversation on the specific problems you've identified and seek clarity from the author",,,v87e7977d422a
+venue_checks,yes,final yes,gpt,1,"Reviewers should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",,,vdb1e5d8fee1b
+venue_checks,yes,final yes,claude,1,"To help with identification of AI-generated content, an SPE workgroup on paper quality is currently evaluating AI tools, much like the plagiarism-checker that is currently used on all SPE papers.",,,vdf67dc5a413e
+venue_checks,yes,final yes,"claude,gpt",1,"SPE staff administer and guide the committees of the numerous SPE conferences, run the plagiarism and AI checks and communicate with authors who may be in violation, implement the formatting and uploading of the 5,500 annual SPE papers into OnePetro, and perform other related tasks.",,,vdf67dc5a413e
+venue_checks,yes,final yes,gpt,1,"To help with identification of AI-generated content, an SPE workgroup on paper quality is currently evaluating AI tools, much like the plagiarism-checker that is currently used on all SPE papers. This tool will be rolled out later in 2026 and used on all SPE manuscripts published in the OnePetro library.",,,vdf67dc5a413e
+venue_checks,yes,final yes,gpt,1,"Implement an AI pre-checker tool (as discussed above). SPE currently publishes approximately 5,500 conference papers per year, and the AI pre-check will help immediately identify papers that do not meet certain minimum quality criteria.",,,vdf67dc5a413e
+venue_checks,yes,final yes,gpt,1,"The primary or partial use of AI tools and/or LLMs that produce content such as references, text, images, or any other content that directly impacts the research methodology, analysis, results and/or conclusions must be disclosed upon submission so the editorial team can evaluate the content generated.",,,ve3a739e2da9b
+venue_checks,yes,final yes,gpt,1,"Reviewers suspecting the inappropriate or undisclosed use of generative AI in a submission should flag their concerns with the journal editor. If editors suspect the use of Generative AI in a submitted manuscript or a submitted review, they should consider this policy in undertaking an editorial assessment of the matter or contact their Sage representative for advice.",,,ve3a739e2da9b
+venue_checks,yes,final yes,gpt,1,Sage and the journal editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of GenAI in a published article in accordance with guidance issued by COPE and our internal policies .,,,ve3a739e2da9b
+venue_checks,yes,final yes,gpt,1,"We do not permit the use of Generative AI or AI-assisted tools to create or alter images in submitted manuscripts. This may include enhancing, obscuring, moving, removing, or introducing a specific feature within an image or figure. Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original. Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",,,vea376fc41caf
+venue_checks,yes,final yes,gpt,1,Sage and the Journal Editor will lead a joint investigation into concerns raised about the inappropriate or undisclosed use of Generative AI in a published article. The investigation will be undertaken in accordance with guidance issued by COPE and our internal policies.,,,vff63a7fea6b9
+venue_checks,yes,final yes,gpt,1,Editors and reviewers should evaluate the appropriateness of the use of LLMs and ensure that the generated content is accurate and valid.,,,vffa3fb5bce58
+which_outputs,specific outputs or decisions,"dispute, AI adjudication: parts or sections only",gpt,2,"When disclosing AI use in your acknowledgements, we recommend sharing:
+AI Technology name and version
+Date/year of use
+The AI Technology's role in your work (language translation, substantial editing or text generation, organization of document or argument flow, etc.)
+Specific sections where the AI was used in the document
+The author’s role in directing or reviewing the work of the AI Technology",,"the list asks for specific sections, not specific outputs",v2d0de45a441d; v87e7977d422a
+which_outputs,specific outputs or decisions,"dispute, AI adjudication: reject",gpt,3,"Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact checked, and disclosed.",,"asks to disclose AI-generated content, not to identify which",v09aa6c1aa535; v20511647f822; va361d36a70d2
+which_outputs,specific outputs or decisions,"dispute, AI adjudication: reject",gpt,1,"Any AI-generated content that is used within a manuscript should be thoroughly vetted, fact-checked, and disclosed with published references by the authors.",,"asks to disclose AI-generated content, not to identify which",vd160cfb0c8fe
+which_outputs,specific outputs or decisions,final yes,gpt,15,"The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",,,v0b0640c64e65; v147c60da4f01; v20392eefac02; v32f9aa5f6cab; v3cd88e7fd005; v5ea72fd80feb; v61b99f1cbbca; v79761a514439; v7b68ab7e7b03; v9459024b3087; v9db439f629f0; vae73a4251b59; vbb3cb06e0455; vc5ed0a2eb4eb; vea3f8bdec62e
+which_outputs,specific outputs or decisions,final yes,gpt,10,*All exceptions must be labelled clearly as generated by AI within the image field.,,,v0b0640c64e65; v147c60da4f01; v20392eefac02; v32f9aa5f6cab; v61b99f1cbbca; v7b68ab7e7b03; v9db439f629f0; vbb3cb06e0455; vc5ed0a2eb4eb; vea3f8bdec62e
+which_outputs,parts or sections only,final yes,"claude,gpt",9,"The AI system used shall be identified, and specific sections of the article that use AI-generated content shall be identified and accompanied by a brief explanation regarding the level at which the AI system was used to generate the content.",,,v04f44030218b; v24ef84971d8b; v30afed5ab012; v43a09d4a742b; v5baa6352fb34; vb11ef369e70d; vb20385ba624d; vde8a5578bc9b; vebb7c7c05d82
+which_outputs,parts or sections only,final yes,gpt,9,"The use of AI systems for editing and grammar enhancement is common practice and, as such, is generally outside the intent of the above policy. In this case, disclosure as noted above is recommended.",,,v04f44030218b; v24ef84971d8b; v30afed5ab012; v43a09d4a742b; v5baa6352fb34; v81bac6ae47e4; v8d75f1c99698; v8fd356bd97de; vebb7c7c05d82
+which_outputs,specific outputs or decisions,final yes,gpt,7,"Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.",,,v0c3bda8da3e3; v20f6661d3a24; v2617cfb4d116; v62df3b858c23; vaeedd21ba520; vd026e6498e09; vf9e8ad6b9852
+which_outputs,specific outputs or decisions,final yes,"claude,gpt",6,"If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",,,v0fbc7892df95; v460bbdb86bd1; v84f3dff11195; v864195568b40; vc3d808e41057; vea376fc41caf
+which_outputs,specific outputs or decisions,final yes,"claude,gpt",5,"This section should include the name(s) of any tools used, a description of how the authors used the tool(s) and evaluated the validity of the tool’s outputs, and a clear statement of which aspects of the study, article contents, data, or supporting files were affected/generated by AI tool usage.",,,v20ca28c05015; v3ee1e842da6c; v4be8e5531493; v6d29663c2628; vb3f47999eeec
+which_outputs,parts or sections only,final yes,gpt,5,"The use of content generated by artificial intelligence (AI) in an article (including but not limited to text, figures, images, and code) shall be disclosed in the acknowledgments section of any article submitted to an IEEE publication. The AI system used shall be identified, and specific sections of the article that use AI-generated content shall be identified and accompanied by a brief explanation regarding the level at which the AI system was used to generate the content.",,,v24ef84971d8b; v30afed5ab012; v43a09d4a742b; v8d75f1c99698; vebb7c7c05d82
+which_outputs,parts or sections only,final yes,"claude,gpt",4,Where and how the AI tool was used should be fully disclosed in the materials and methods section.,,,v00c080899383; v43d28685cdd7; v745e61b922f2; vf14edc4003a7
+which_outputs,specific outputs or decisions,final yes,gpt,4,"The only exception is if the use of AI or AI-assisted tools in the creation or alteration of images is part of the research design or research methods. If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.",,,v460bbdb86bd1; v864195568b40; vc3d808e41057; vea376fc41caf
+which_outputs,parts or sections only,final yes,gpt,4,The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.,,,v492cdab27ffc; v4e92303cd329; v96cda68a7471; vfa74ca43ab50
+which_outputs,parts or sections only,final yes,claude,3,"shall be identified, and specific sections of the article that use",,,v04f44030218b; v8d75f1c99698; v8fd356bd97de
+which_outputs,parts or sections only,final yes,"claude,gpt",3,"If entire sections of a Work, including tables, graphs, images, and other content were generated by one of these tools, you should disclose which sections and which tools and tool versions you used to generate those sections by preparing an Appendix or a Supplementary Material document that describes the use, including but not limited to the specific tools and versions, the text of the prompts provided as input, and any post-generation editing (such as rephrasing the generated text).",,,v286f60eea420; v4bd21060a530; vfe3fdc7e2f64
+which_outputs,parts or sections only,final yes,"claude,gpt",3,"If the amount of text being generated is small (limited to phrases or sentences), then it would be sufficient to add a footnote to the relevant section of the submission utilizing the system(s) and include a general disclaimer in the Acknowledgements section.",,,v286f60eea420; v4bd21060a530; vfe3fdc7e2f64
+which_outputs,parts or sections only,final yes,claude,2,Specific sections where the AI was used in the document,,,v2d0de45a441d; v87e7977d422a
+which_outputs,specific outputs or decisions,final yes,gpt,2,In your figure captions when AI generates or edits any visual content that appears in your manuscript.,,,v2d0de45a441d; v87e7977d422a
+which_outputs,parts or sections only,final yes,gpt,2,"When disclosing AI use in your acknowledgements, we recommend sharing:
+AI Technology name and version
+Date/year of use
+The AI Technology's role in your work (language translation, substantial editing or text generation, organization of document or argument flow, etc.)
+Specific sections where the AI was used in the document
+The author’s role in directing or reviewing the work of the AI Technology",,,v2d0de45a441d; v87e7977d422a
+which_outputs,specific outputs or decisions,final yes,gpt,2,"Creation of composite images:
+AI is used to create composite images collected during the course of your research; this should be clearly explained in the image caption or legend. Original images may be requested upon submission",,,v2d0de45a441d; v87e7977d422a
+which_outputs,specific outputs or decisions,final yes,gpt,2,"We do permit use of non-generative machine learning tools to manipulate existing images, but we require this to be disclosed in the figure caption.",,,v469467acb21c; vb663a5ba13b3
+which_outputs,specific outputs or decisions,final yes,"claude,gpt",2,"However, such citations are no substitute for a more detailed disclosure within the work itself, including identification of prompts and the resulting generated content.",,,v4d484f31958a; vd6923be83bd1
+which_outputs,parts or sections only,final yes,"claude,gpt",2,"The AI system used shall be identified, and specific sections of the paper that use AI-generated content shall be identified and accompanied by a brief explanation regarding the level at which the AI system was used to generate the content.",,,v81bac6ae47e4; v88c85e187eba
+which_outputs,parts or sections only,final yes,gpt,2,"The use of AI systems for editing and grammar enhancement is common practice and, as such, is generally outside the intent of the above policy. In this case, disclosure as noted above is not required, but recommended.",,,vb11ef369e70d; vb20385ba624d
+which_outputs,specific outputs or decisions,final yes,"claude,gpt",1,"If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected.",,,v19730dbdd791
+which_outputs,parts or sections only,final yes,claude,1,"Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",,,v28e9cafd46dd
+which_outputs,parts or sections only,final yes,"claude,gpt",1,Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.,,,v28e9cafd46dd
+which_outputs,parts or sections only,final yes,gpt,1,"You are required to inform us of any AI-generated content appearing in your work (including text, images, or translations) when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals.",,,v28e9cafd46dd
+which_outputs,parts or sections only,final yes,gpt,1,"As outlined above you must clearly reveal any AI-generated content within your submission. Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",,,v28e9cafd46dd
+which_outputs,specific outputs or decisions,final yes,"claude,gpt",1,Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author’s own text.,,,v44185b9413b8
+which_outputs,parts or sections only,final yes,gpt,1,"The AI system used shall be identified, and specific sections of the article that use
+IEEE PSPB Operations Manual, Amended 06 October 2023 (231006)
+98
+SECTION 8
+Subsections 8.2.1 & 8.2.2
+11.
+12.
+13.
+14.
+15.
+16.
+AI-generated content shall be identified and accompanied by a
+brief explanation regarding the level at which the AI system was
+used to generate the content.",,,v8fd356bd97de
+which_outputs,specific outputs or decisions,final yes,claude,1,"Describe where, how, and why AI is used in the overall evidence synthesis workflow, specifying the automated or semi-automated tasks involved (e.g., for search strategy planning, screening, data extraction, critical appraisal).",,,va2c214cf6ec8
+which_outputs,specific outputs or decisions,final yes,gpt,1,"For graphics, a brief description of AI use should be included in the figure caption to explain to readers how the image was created.",,,va95000114d06
+which_outputs,specific outputs or decisions,final yes,gpt,1,The use of AI tools for image generation in cover artwork is permitted but should be disclosed in the cover art caption submitted alongside the artwork file.,,,va95000114d06

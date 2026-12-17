@@ -1,0 +1,41 @@
+Abstract
+Full text
+PDF
+References
+Request permissions
+Open access
+On Using AI‐Based Large‐Sample Emulators for Land/Hydrology Model Calibration and Regionalization
+Guoqiang Tang
+,
+Andrew W. Wood
+,
+Sean Swenson
+,
+[...]
+&nbsp8558-8593
+First Published:
+&nbsp30 August 2018
+Key Points
+Deep learning (DL) is transforming many scientific disciplines, but its adoption in hydrology is gradual
+DL can help tackle interdisciplinarity, data deluge, unrecognized linkages, and long-standing challenges such as scaling and equifinality
+The new field of AI neuroscience opens up many opportunities for scientists to use DL as an exploratory tool for scientific advancement
+Abstract
+Full text
+PDF
+References
+Request permissions
+Open access
+[...]
+Advertisers & Corporate Partners
+Connect with Wiley
+The Wiley Network
+Wiley Press Room
+Copyright © 1999-2025
+John Wiley & Sons, Inc
+or related companies. All rights reserved, including rights for text and data mining and training of artificial intelligence technologies or similar technologies.
+Log in with AGU
+Log in with AGU
+Log in to Wiley Online Library
+Email or Customer ID
+Password
+Forgot password?

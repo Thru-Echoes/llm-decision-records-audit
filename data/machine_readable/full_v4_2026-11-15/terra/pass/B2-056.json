@@ -1,0 +1,104 @@
+{
+ "paper_key": "B2-056",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, Table II",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "What is the purpose of the",
+   "evidence_note": "The table gives two evaluation questions submitted to the assistant.",
+   "coverage": "partial",
+   "coverage_reason": "Two questions are shown from the 100-question evaluation; any accompanying prompt template or instructions are not provided."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Table II",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The plan aims to speed up the",
+   "evidence_note": "The table reports two system-generated answers to evaluation questions.",
+   "coverage": "partial",
+   "coverage_reason": "Only two responses are shown, rather than the responses for the full evaluation."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 4, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows an example question about government funding for heat network zones and when construction will begin.",
+   "coverage": "example_only",
+   "coverage_reason": "The figure illustrates an assistant interaction; it does not establish that the question was part of the evaluation."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Figure 1",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows an example answer stating that £5.8 million will be allocated and construction is expected to start from 2026.",
+   "coverage": "example_only",
+   "coverage_reason": "One answer is shown as an illustration of the assistant interface."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 2, Section III.B",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we chose to customize Llama 3.2",
+   "evidence_note": "The paper identifies the model version and describes the RAG implementation.",
+   "coverage": "partial",
+   "coverage_reason": "The model family and version are given, but the specific model variant and detailed generation parameters are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3, Sections III.B–C",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we configured the LLM with minimal",
+   "evidence_note": "The paper describes minimal creativity and names Langchain-Ollama, FAISS and RetrievalQA in the system setup.",
+   "coverage": "partial",
+   "coverage_reason": "The setup and creativity goal are described, but numerical settings and complete configuration are absent."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section contains no entries. The implementation prose and Figure 1 describe a workflow but do not provide runnable code.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Two evaluation questions and an illustrative interface question are given; the remaining evaluation questions and any application prompt template are missing.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Two evaluation responses and an illustrative figure answer are shown; the remaining responses underlying the evaluation are not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper describes the implementation workflow but does not provide or point to runnable AI-step code.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Llama 3.2, the retrieval setup and minimal creativity are reported; the model variant and exact generation parameters are missing.",
+   "form": "text"
+  }
+ ]
+}

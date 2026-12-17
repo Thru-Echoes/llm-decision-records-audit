@@ -1,0 +1,107 @@
+Generative AI policies for journals
+Skip to main content
+Unfortunately we don't fully support your browser. If you have the option to, please upgrade to a newer version or use
+Mozilla Firefox
+,
+Microsoft Edge
+,
+[...]
+Open Search
+Location Selector
+Show Menu
+Home
+About
+Elsevier Policies
+Generative AI policies for journals
+Generative AI policies for journals
+About
+For authors
+For reviewers
+For editors
+Frequently asked questions
+Slide
+Slide
+These policies have been triggered by the rise of generative AI* and AI-assisted technologies, which are expected to increasingly be used by content creators. These policies aim to provide greater transparency and guidance to authors, reviewers, editors, readers and contributors. Elsevier will monitor this development and will adjust or refine policies when appropriate.
+For authors
+The use of generative AI and AI-assisted technologies in scientific writing
+Please note this policy only refers to the writing process, and not to the use of AI tools to analyze and draw insights from data as part of the research process.
+Where authors use generative AI and AI-assisted technologies in the writing process, these technologies should only be used to improve readability and language of the work. Applying the technology should be done with human oversight and control and authors should carefully review and edit the result, because AI can generate authoritative-sounding output that can be incorrect, incomplete or biased. The authors are ultimately responsible and accountable for the contents of the work.
+Authors should disclose in their manuscript the use of AI and AI-assisted technologies and a statement will appear in the published work. Declaring the use of these technologies supports transparency and trust between authors, readers, reviewers, editors and contributors and facilitates compliance with the terms of use of the relevant tool or technology.
+Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author. Authorship implies responsibilities and tasks that can only be attributed to and performed by humans. Each (co-) author is accountable for ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved and authorship requires the ability to approve the final version of the work and agree to its submission. Authors are also responsible for ensuring that the work is original, that the stated authors qualify for authorship, and the work does not infringe third party rights, and should familiarize themselves with our
+Ethics in Publishing policy
+before they submit.
+The use of generative AI and AI-assisted tools in figures, images and artwork
+We do not permit the use of Generative AI or AI-assisted tools to create or alter images in submitted manuscripts. This may include enhancing, obscuring, moving, removing, or introducing a specific feature within an image or figure. Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original. Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.
+The only exception is if the use of AI or AI-assisted tools is part of the research design or research methods (such as in AI-assisted imaging approaches to generate or interpret the underlying research data, for example in the field of biomedical imaging). If this is done, such use must be described in a reproducible manner in the methods section. This should include an explanation of how the AI or AI-assisted tools were used in the image creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer. Authors should adhere to the AI software’s specific usage policies and ensure correct content attribution. Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.
+The use of generative AI or AI-assisted tools in the production of artwork such as for graphical abstracts is not permitted. The use of generative AI in the production of cover art may in some cases be allowed, if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution.
+View Elsevier’s generative AI author policies for books
+.
+For reviewers
+The use of generative AI and AI-assisted technologies in the journal peer review process
+When a researcher is invited to review another researcher’s paper, the manuscript must be treated as a confidential document. Reviewers should not upload a submitted manuscript or any part of it into a generative AI tool as this may violate the authors’ confidentiality and proprietary rights and, where the paper contains personally identifiable information, may breach data privacy rights.
+This confidentiality requirement extends to the peer review report, as it may contain confidential information about the manuscript and/or the authors. For this reason, reviewers should not upload their peer review report into an AI tool, even if it is just for the purpose of improving language and readability.
+Peer review is at the heart of the scientific ecosystem and Elsevier abides by the highest standards of integrity in this process. Reviewing a scientific manuscript implies responsibilities that can only be attributed to humans. Generative AI or AI-assisted technologies should not be used by reviewers to assist in the scientific review of a paper as the critical thinking and original assessment needed for peer review is outside of the scope of this technology and there is a risk that the technology will generate incorrect, incomplete or biased conclusions about the manuscript. The reviewer is responsible and accountable for the content of the review report.
+Elsevier’s AI author policy states that authors are allowed to use generative AI and AI-assisted technologies in the writing process before submission, but only to improve the language and readability of their paper and with the appropriate disclosure, as per our instructions in Elsevier’s
+Guide for Authors
+opens in new tab/window
+. Reviewers can find such disclosure at the bottom of the paper in a separate section before the list of references.
+Please note that Elsevier owns identity protected AI-assisted technologies which conform to the
+RELX Responsible AI Principles
+opens in new tab/window
+, such as those used during the screening process to conduct completeness and plagiarism checks and identify suitable reviewers. These in-house or licensed technologies respect author confidentiality. Our programs are subject to rigorous evaluation of bias and are compliant with data privacy and data security requirements.
+Elsevier embraces new AI-driven technologies that support reviewers and editors in the editorial process, and we continue to develop and adopt in-house or licensed technologies that respect authors’, reviewers’ and editors’ confidentiality and data privacy rights.
+View Elsevier's generative AI reviewer policies for books
+.
+For editors
+The use of generative AI and AI-assisted technologies in the journal editorial process
+A submitted manuscript must be treated as a confidential document. Editors should not upload a submitted manuscript or any part of it into a generative AI tool as this may violate the authors’ confidentiality and proprietary rights and, where the paper contains personally identifiable information, may breach data privacy rights.
+This confidentiality requirement extends to all communication about the manuscript including any notification or decision letters as they may contain confidential information about the manuscript and/or the authors. For this reason, editors should not upload their letters into an AI tool, even if it is just for the purpose of improving language and readability.
+Peer review is at the heart of the scientific ecosystem and Elsevier abides by the highest standards of integrity in this process. Managing the editorial evaluation of a scientific manuscript implies responsibilities that can only be attributed to humans. Generative AI or AI-assisted technologies should not be used by editors to assist in the evaluation or decision-making process of a manuscript as the critical thinking and original assessment needed for this work is outside of the scope of this technology and there is a risk that the technology will generate incorrect, incomplete or biased conclusions about the manuscript. The editor is responsible and accountable for the editorial process, the final decision and the communication thereof to the authors.
+Elsevier’s AI author policy
+states that
+authors
+are allowed to use generative AI and AI-assisted technologies in the writing process before submission, but only to improve the language and readability of their paper and with the appropriate disclosure, as per our instructions in Elsevier’s
+Guide for Authors
+opens in new tab/window
+. Editors can find such disclosure at the bottom of the paper in a separate section before the list of references. If an editor suspects that an author or a reviewer has violated our AI policies, they should inform the publisher.
+Please note that Elsevier owns identity protected AI-assisted technologies which conform to the
+RELX Responsible AI Principles
+opens in new tab/window
+, such as those used during the screening process to conduct completeness and plagiarism checks and identify suitable reviewers. These in-house or licensed technologies respect author confidentiality. Our programs are subject to rigorous evaluation of bias and are compliant with data privacy and data security requirements.
+Elsevier embraces new AI-driven technologies that support reviewers and editors in the editorial process, and we continue to develop and adopt in-house or licensed technologies that respect authors’, reviewers’ and editors’ confidentiality and data privacy rights.
+View Elsevier's generative AI editor policies for books
+.
+*Generative AI is a type of artificial intelligence technology that can produce various types of content including text, imagery, audio and synthetic data. Examples include ChatGPT, NovelAI, Jasper AI, Rytr AI, DALL-E, etc.
+Frequently asked questions
+Why has Elsevier decided that AI and AI-assisted tools cannot be credited as an author on published work?
+Authorship implies responsibilities and tasks that can only be attributed to and performed by humans. Each (co-) author is accountable for ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved and authorship requires the ability to approve the final version of the work and agree to its submission. Authors are also responsible for ensuring that the work is original, that the stated authors qualify for authorship, and the work does not infringe third party rights.
+Elsevier will monitor developments around generative AI and AI-assisted technologies and will adjust or refine this policy should it be appropriate.
+Does this policy cover tools that are used to check grammar and spelling, and reference managers that enable authors to collect and organize references to scholarly articles?
+No, this policy does not cover tools such as spelling or grammar checkers. In addition, the policy does not cover reference managers that enable authors to collect, organize, annotate and use references to scholarly articles — such as Mendeley, EndNote, Zotero and others. These tools can be used by authors without disclosure. This policy is specific to AI and AI-assisted tools, such as Large Language Models, which can generate output that may be used to create a scientific work.
+Does this policy refer to AI and AI-assisted tools that are used in the research process, for example to process data?
+No, this policy refers to generative AI and AI-assisted technologies, such as Large Language Models, when they are used during the scientific writing process. This policy does not prevent the use of AI and AI-assisted tools in formal research design or research methods. We recognize that this is common in many fields. Where AI or AI-assisted tools are used in this context, they should be described as part of the methodology of the work, with details provided in the Methods section.
+In which section of the manuscript should authors disclose the use of AI-assisted technologies, and where will this statement appear in the article if it is accepted for publication?
+We ask authors who have used AI or AI-assisted tools to insert a statement at the end of their manuscript, immediately above the references, entitled ‘Declaration of Generative AI and AI-assisted technologies in the writing process’. In that statement, we ask authors to specify the tool that was used and the reason for using the tool. We suggest that authors follow this format when preparing their statement:
+During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+Can authors use AI-assisted tools to create or alter images that they publish in their work?
+It is not acceptable to enhance, obscure, move, remove, or introduce a specific feature within an image. Adjustments of brightness, contrast, or color balance are acceptable if and as long as they do not obscure or eliminate any information present in the original. Manipulating images for improved clarity is accepted, but manipulation for other purposes could be seen as scientific ethical abuse and will be dealt with accordingly. In consideration of this, we do not permit the use of AI or AI-assisted tools to create or alter images in submitted manuscripts. The only exception is if the use of AI or AI-assisted tools in the creation or alteration of images is part of the research design or research methods. If this is done, we require a clear description of the content that was created or altered, an explanation of how the AI or AI-assisted tools were used in the creation or alteration process, and the name of the model or tool, version and extension numbers, and manufacturer.
+How does Elsevier handle copyright if the authors credit an AI or AI-assisted tool in their article?
+AI and AI-assisted tools do not qualify for authorship under Elsevier’s authorship policy. Authors who use AI or AI-assisted tools during the manuscript writing process are asked to disclose their use in a separate section of the manuscript. The publishing agreement process works as usual, with the author transferring copyright to Elsevier or the society partner for subscription articles, and retaining copyright, granting a license to Elsevier and selecting an end user Creative Commons license for open access articles.
+Useful links
+Submit your paper
+Shop Books & Journals
+Open access
+View all products
+Elsevier Connect
+[...]
+LinkedIn opens in new tab/window
+Twitter opens in new tab/window
+Facebook opens in new tab/window
+YouTube opens in new tab/window
+opens in new tab/window
+opens in new tab/window
+Copyright © 2024 Elsevier, its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Terms & Conditions
+Privacy policy
+Accessibility
+Cookie settings

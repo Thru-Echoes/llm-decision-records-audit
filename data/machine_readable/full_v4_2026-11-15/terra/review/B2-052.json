@@ -1,0 +1,213 @@
+{
+ "settled": {
+  "paper_key": "B2-052",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 3, Knowledge extraction and integration",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the large language model is prompted to recognize and extract the \"entity-\nrelationship-entity\" triads contained within the text.",
+    "evidence_note": "Describes the extraction instruction, but does not give the prompt wording.",
+    "coverage": "description_only",
+    "coverage_reason": "The extraction task is described, not the prompt template."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Intent recognition module",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "a carefully designed prompt containing task\ndescriptions and examples",
+    "evidence_note": "Describes the intent-classification prompt without reproducing it.",
+    "coverage": "description_only",
+    "coverage_reason": "Neither the task instructions nor the examples in the prompt are supplied."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4, Knowledge graph query module",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the system uses a carefully designed prompt to ask the\nlarge language model to review the semantic validity of the\ngenerated Cypher statement.",
+    "evidence_note": "Describes Cypher generation, validation and corrective retry, without their prompt templates.",
+    "coverage": "description_only",
+    "coverage_reason": "The validation task and retry inputs are described, but their instructions are not reproduced."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, case 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "would like to understand the status of water resources in the",
+    "evidence_note": "The paper gives the case-study user question, which enters the model-based intent recognition process.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one user question, not the surrounding application prompt."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, case 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "has been the average sunshine in the Sanjiangyuan region over",
+    "evidence_note": "The paper gives a second case-study user question.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one user question, not the surrounding application prompt."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, Figure 11",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The screenshot shows the case 1 user question about 2020 water resources as an application input.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one user question, not the surrounding application prompt."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, Figure 12",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The screenshot shows the case 2 user question about average sunshine over the past decade as an application input.",
+    "coverage": "example_only",
+    "coverage_reason": "This is one user question, not the surrounding application prompt."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 3, Knowledge extraction and integration",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "extract the \"entity-\nrelationship-entity\" triads contained within the text.",
+    "evidence_note": "Describes extracted triples used to construct the graph, without giving actual extracted records.",
+    "coverage": "description_only",
+    "coverage_reason": "The model's extracted records are not supplied."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 4, Intent recognition module and Knowledge graph query module",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the\nsystem first invokes large language model to generate an initial\nCypher query.",
+    "evidence_note": "Describes generated intent labels, Cypher queries and validation results, but provides no specific model-produced instances.",
+    "coverage": "description_only",
+    "coverage_reason": "The possible intent labels and workflow are described; actual classifications and generated Cypher statements are not reported."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, Assessment Indicator and Figure 10",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the quality of the answers provided by the large language \nmodel",
+    "evidence_note": "The paper describes model answers evaluated by semantic similarity. Figure 10 reports aggregate scores rather than individual answers.",
+    "coverage": "description_only",
+    "coverage_reason": "The evaluated model answers are not given as individual outputs in the results chart."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 2, Large Language Model",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "DeepSeek-chat model is chosen",
+    "evidence_note": "Names the model and says it is invoked through an API.",
+    "coverage": "partial",
+    "coverage_reason": "The model name and API use are given, but version details and generation parameters are not."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, Table I",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "PyTorch \ntransformer \n2.0.1 \n4.30.2",
+    "evidence_note": "Lists hardware and software environment information for development and implementation.",
+    "coverage": "partial",
+    "coverage_reason": "The environment is listed, but the table does not provide the LLM's generation settings."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Figures 11 and 12 show system answers, but do not establish that the displayed text was generated by the LLM rather than returned by retrieval. Figure 10 is an aggregate score chart, not individual outputs. Workflow diagrams and prose are not runnable code.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "example_only",
+    "reason": "Two case-study user questions are given in text and screenshots. Extraction, intent classification, Cypher generation, validation and retry prompts are described but not reproduced.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "Extracted triples, intent classifications, Cypher queries and evaluated answers are described, but individual model outputs are not established as supplied. The case screenshots show system answers without establishing LLM authorship.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "No runnable AI-step code or code listing is supplied or specifically pointed to; the paper gives workflow descriptions and diagrams.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "DeepSeek-chat, API use and the implementation environment are named. The specific model version and generation parameters are not given.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 7, Figure 11",
+   "reason": "The page picture also shows the case 1 user question in the application screenshot, a separate image-form occurrence."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 7, Figure 12",
+   "reason": "The page picture also shows the case 2 user question in the application screenshot, a separate image-form occurrence."
+  },
+  {
+   "action": "removed",
+   "item": "output, main, main p. 7, Figure 11",
+   "reason": "The screenshot shows a system answer but does not establish LLM authorship; the search path can return ranked results as the final answer."
+  },
+  {
+   "action": "removed",
+   "item": "output, main, main p. 7, Figure 12",
+   "reason": "The screenshot shows a system answer but does not establish LLM authorship; the search path can return ranked results as the final answer."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 6, Assessment Indicator and Figure 10",
+   "reason": "The paper describes evaluated answers as provided by the large language model; Figure 10 supplies aggregate scores, not individual answer content."
+  },
+  {
+   "action": "corrected",
+   "item": "parts, prompt",
+   "reason": "The two example questions also appear in the case screenshots; the overall coverage and most complete form remain unchanged."
+  },
+  {
+   "action": "corrected",
+   "item": "parts, output",
+   "reason": "The case screenshots do not establish model-generated answer text. The established model outputs are described only, so the verdict is description_only and the form not_given."
+  }
+ ]
+}

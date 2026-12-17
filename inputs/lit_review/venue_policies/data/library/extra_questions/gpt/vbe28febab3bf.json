@@ -1,0 +1,109 @@
+{
+ "form": {
+  "version_id": "vbe28febab3bf",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "outputs"
+   ],
+   "records_how": [
+    "supplementary material"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Clinical trials and artificial intelligence (AI)\n: Clinical trials with AI components should adhere to the\nConsolidated Standards of Reporting Trials-Artificial Intelligence extension\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Clinical study protocols and artificial intelligence (AI):\nClinical study protocols evaluating interventions with an AI component, should conform to the\nStandard Protocol Items: Recommendations for Interventional Trials\u2013Artificial Intelligence\n(SPIRIT-AI) extension.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "For Study Protocols of Clinical Trials that use AI components, please follow the\nStandard Protocol Items: Recommendations for Interventional Trials\u2013Artificial Intelligence\nextension.",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "Authors should not list a generative AI technology as a co-author or author of any submitted manuscript. Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the ICMJE criteria required for authorship.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Frontiers adheres to\nWAME\n,\nEASE\n, and\nCOPE\nguidelines on the use of AI in peer review.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Consolidated Standards of Reporting Trials-Artificial Intelligence extension",
+    "Standard Protocol Items: Recommendations for Interventional Trials\u2013Artificial Intelligence",
+    "ICMJE",
+    "WAME",
+    "EASE",
+    "COPE"
+   ]
+  },
+  "notes": "Disclosure of AI-generated main text or written/visual content does not explicitly require identifying particular outputs or affected sections. Checking accuracy and plagiarism is required, but reporting human review, edits, or limitations is not. AIRA detects image manipulation, not explicitly AI-generated content; the associated investigations and sanctions are not linked to authors' AI use. The records provision is encouragement rather than a mandatory requirement."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 16.6,
+ "usage": {
+  "input": 4148,
+  "cached_input": 2270,
+  "output": 1069,
+  "reasoning": 320
+ }
+}

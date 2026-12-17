@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "European Council for Computing in Construction",
+  "pages": [
+   {
+    "url": "https://ec-3.org/publications/conferences/EC3-Ethics-and-Malpractice-Statement.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "EC\u00b3's publication ethics document addresses authors across its conferences and is linked from the conference submission instructions. It also includes reviewer and editor duties in the same document. Retained as an archive-check candidate; the retrieved text did not contain explicit AI guidance."
+   },
+   {
+    "url": "https://ec-3.org/instructions-and-templates/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-european-conference-on-computing-in-const"
+    ],
+    "reason": "The 2025 conference website links to this address as its Instructions and Templates page. It contains author submission guidelines and links to the publication ethics document and manuscript templates. Retained for historical archive checking; explicit AI guidance was not found in the current page text."
+   }
+  ],
+  "notes": "Searched the setter's name and ec-3.org for author guidelines, publication ethics, AI policy, generative AI, ChatGPT, and AI-assisted writing. Inspected the proceedings landing page, the 2025 conference's linked instructions, the society ethics PDF, and the 2026 instructions and PDF templates. No explicit author-facing AI policy or applicable hosting/co-publishing platform policy was verified. The listed pages are author-policy archive-check candidates, not confirmed AI-policy documents. The 2025 instructions page currently links to 2026 templates, indicating that its content has been reused or updated. Some linked documents returned inconsistent retrieval results, including the ethics PDF. Published papers containing authors' own AI-use declarations were excluded because they are not policy pages."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 46.8,
+ "usage": {
+  "input": 64189,
+  "cached_input": 5148,
+  "output": 1237,
+  "reasoning": 831
+ }
+}

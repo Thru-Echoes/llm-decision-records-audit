@@ -1,0 +1,45 @@
+All manuscripts must be submitted via our online submission system using the
+Submit manuscript
+link. Using this system, authors can upload manuscript files (text, figures, videos) directly to our office and check on the status of their manuscripts during the review process. In addition, Reviewers can access the manuscript online, which speeds up the review process. Revised manuscripts should be uploaded via the link provided in the Editor's decision letter. Please do not submit revisions as new manuscripts.
+Before a manuscript is submitted, please review our
+Editorial policies
+, and ensure that the submission complies with our policy requirements.
+Large Language Models (LLMs), such as
+ChatGPT
+, do not currently satisfy our
+authorship criteria
+. Notably an attribution of authorship carries with it accountability for the work, which cannot be effectively applied to LLMs. Use of an LLM should be properly documented in the Methods section (and if a Methods section is not available, in a suitable alternative part) of the manuscript. In response to emerging information, advice, guidance and policy around artificial intelligence (AI), we have created a dedicated AI section in our
+Editorial Policy page
+. Please familiarize yourself with this content and comply with relevant policies.
+ORCID
+ORCID for corresponding authors
+As part of our efforts to improve transparency in authorship, we ask all corresponding authors of accepted papers to provide their Open Researcher and Contributor Identifier (ORCID) ID,
+before submitting the final version of the manuscript
+[...]
+Unnecessary figures should be avoided: data presented in small tables or histograms, for instance, can generally be stated briefly in the text instead. Figures should not contain more than one panel unless the parts are logically connected; each panel of a multipart figure should be sized so that the whole figure can be reduced by the same amount and reproduced at the smallest size at which essential details are visible.
+Should your manuscript be accepted, you will receive more extensive instructions for final submission of display items. However, some guidelines for final figure preparation are included below if you wish to minimize later revisions and possible delays.
+Figures should be numbered separately with Arabic numerals in the order of occurrence in the text of the manuscript. When appropriate, figures should include error bars. A description of the statistical treatment of error analysis should be included in the figure legend. Please note that schemes are not used; sequences of chemical reactions or experimental procedures should be submitted as figures, with appropriate captions. A limited number of uncaptioned graphics depicting chemical structures—each labeled with their name, by a defined abbreviation, or by the bold Arabic numeral—may be included in a manuscript.
+Figure lettering should be in a clear, sans-serif typeface (for example, Helvetica); the same typeface in the same font size should be used for all figures in a paper. Use 'symbols' font for Greek letters. All display items should be on a white background, and should avoid excessive boxing, unnecessary colour, spurious decorative effects (such as three-dimensional 'skyscraper' histograms) and highly pixelated computer drawings. The vertical axis of histograms should not be truncated to exaggerate small differences. Labeling must be of sufficient size and contrast to be readable, even after appropriate reduction. The thinnest lines in the final figure should be no smaller than one point wide. Authors will see a proof that will include figures.
+Figures divided into parts should be labeled with a lower-case bold a, b, and so on, in the same type size as used elsewhere in the figure. Lettering in figures should be in lower-case type, with only the first letter of each label capitalized. Units should have a single space between the number and the unit, and follow SI nomenclature (for example, ms rather than msec) or the nomenclature common to a particular field. Thousands should be separated by commas (1,000). Unusual units or abbreviations should be spelled out in full or defined in the legend. Scale bars should be used rather than magnification factors, with the length of the bar defined. In legends, please use verbal explanations such as "open red triangles" rather than visual queues.
+Authors are encouraged to consider the needs of colourblind readers (a substantial minority of the male population) when choosing colours for figures. Many colourblind readers cannot interpret visuals that rely on discrimination of green and red, for example. Thus, we ask authors to recolor green-and-red heatmaps, graphs and schematics for which colours are chosen arbitrarily. Recoloring primary data, such as fluorescence or rainbow pseudo-coloured images, to colour-safe combinations such as green and magenta, turquoise and red, yellow and blue or other accessible colour palettes is strongly encouraged.
+Provide figure files individually (Figure 1, Figure 2, Figure 3...etc.). Figure panels should be included in single file (Figures 1a-d should be included in Figure 1 file). Supply better quality main figure images only, (at least 300 dpi resolution) and that are readable and are in a widely openable file format (e.g. .ai, .eps, .pdf, .ps, .psd, .jpeg, .tiff, .png, .gif, .ppt, .pptx, .cdx.).
+Figure legends
+Figure legends begin with a brief title for the whole figure and continue with a short description of each panel and the symbols used, focusing on describing what is shown in the figure and de-emphasizing methodological details. The meaning of all error bars and how they were calculated should be described.
+Figures should be cited in the text in the order in which they appear. Each figure should be accompanied by a brief title that summarizes the whole figure and does not refer to specific panels. This should be followed by the figure legend 'body' that includes more in-depth details about the figure, limited to 350 words.
+It is important that you define any new abbreviations, symbols or colors present in your figures in the associated legends. Do not use symbols in your legend, instead please write out the symbols in words (blue circles, red dashed line, etc.). Multi-panel figures should be presented on a single page and labeled using an a), b), c) convention and each panel should be described in the legend individually. Please note that this guidance also applies to any supplementary figures. Add the legends in the main manuscript file after references.
+Tables
+Please submit tables at the end of your text document (in Word or TeX/LaTeX, as appropriate). Tables that include statistical analysis of data should describe their standards of error analysis and ranges in a table legend.
+[...]
+Authors are responsible for obtaining permission to publish any figures or illustrations that are protected by copyright, including figures published elsewhere and pictures taken by professional photographers. The journal cannot publish images downloaded from the internet without appropriate permission.
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Provide images in RGB color and at 300 dpi or higher resolution.
+Use the same typeface (Arial or Helvetica) for all figures. Use symbol font for Greek letters.
+Use distinct colors with comparable visibility and avoid the use of red and green for contrast. Recoloring primary data, such as fluorescence images, to color-safe combinations such as green and magenta or other accessible color palettes is strongly encouraged. Use of the rainbow color scale should be avoided.
+Figures are best prepared at the size you would expect them to appear in print. At this size, the optimum font size is 8pt.
+We prefer vector files with editable layers. Acceptable formats are: ai, .eps, .pdf, .ps and .svg for fully editable vector-based art; layered .psd and .tif for editable layered art; .psd, .tif, .png and .jpg for bitmap images; .ppt if fully editable and without styling effects; ChemDraw (.cdx) for chemical structures.
+For reporting of new chemical structures, please refer to our
+Chemical Style Guide
+.
+If you would like to submit a suggestion for the featured image on our homepage with the final version of your manuscript, please also include the Image Licence to Publish form.
+Submitting video files as figures
+We encourage authors to submit videos as figures to support and showcase their research. Please consider the following guidelines when submitting videos:

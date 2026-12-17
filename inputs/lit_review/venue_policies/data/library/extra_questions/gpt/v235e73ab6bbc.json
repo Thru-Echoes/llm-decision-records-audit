@@ -1,0 +1,116 @@
+{
+ "form": {
+  "version_id": "v235e73ab6bbc",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Most publishers have staff, technology and processes in place to detect potential ethics and integrity issues in new manuscripts submitted to their journals. This includes software to spot plagiarism, image manipulation and the undeclared use of AI. A manuscript will most likely be rejected before publication if an ethical problem is identified.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "If concerns are raised about an article after publication, the publisher may launch an investigation in line with their policies and COPE guidelines.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "investigate",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Most publishers have staff, technology and processes in place to detect potential ethics and integrity issues in new manuscripts submitted to their journals. This includes software to spot plagiarism, image manipulation and the undeclared use of AI.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "UK Research Integrity Office (UKRIO) have produced guidance on Embracing AI with Integrity. \u2018Embracing AI with Integrity.\u2019",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "The European Commission have \u2018Living Guidelines on the Responsible Use of Generative AI in Research.\u2019",
+     "kind": "instruction",
+     "applies_to": [
+      "research"
+     ]
+    },
+    {
+     "quote": "If concerns are raised about an article after publication, the publisher may launch an investigation in line with their policies and COPE guidelines.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "\u2022 Recommendations for a Classification of AI Use in Academic Manuscript Preparation - STM Association",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "UK Research Integrity Office (UKRIO)",
+    "Embracing AI with Integrity",
+    "The European Commission",
+    "Living Guidelines on the Responsible Use of Generative AI in Research",
+    "COPE guidelines",
+    "Recommendations for a Classification of AI Use in Academic Manuscript Preparation - STM Association"
+   ]
+  },
+  "notes": "Transparency about when and how AI was used, and detailing use in methods or acknowledgements, do not require identifying particular outputs, reporting their disposition, describing human oversight, or supplying records. Risks and biases are discussed, but authors are not asked to report limitations or effects of their AI use. Screening and consequences describe what publishers generally do, rather than a commitment by one venue; undeclared AI use is explicitly included in that passage. The investigation sentence continues the same passage. EQUATOR guidance is not counted as outside guidance because the excerpt identifies an EQUATOR-hosted source."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 19.1,
+ "usage": {
+  "input": 3661,
+  "cached_input": 2270,
+  "output": 1244,
+  "reasoning": 415
+ }
+}

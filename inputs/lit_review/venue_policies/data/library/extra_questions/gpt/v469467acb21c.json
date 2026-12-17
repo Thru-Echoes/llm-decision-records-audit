@@ -1,0 +1,61 @@
+{
+ "form": {
+  "version_id": "v469467acb21c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "We do permit use of non-generative machine learning tools to manipulate existing images, but we require this to be disclosed in the figure caption.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Disclosure in the figure caption identifies the particular image manipulated using machine learning. General documentation of LLM use does not require prompts, outputs or other records. Critical review and author responsibility are required, but authors are not asked to describe their oversight, output revisions or AI limitations. The refusal to publish AI-generated visual content states a content prohibition, not an enforcement action for violating AI rules. The cited Nature policies and references do not name an outside basis for the rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.2,
+ "usage": {
+  "input": 3428,
+  "cached_input": 2270,
+  "output": 566,
+  "reasoning": 187
+ }
+}

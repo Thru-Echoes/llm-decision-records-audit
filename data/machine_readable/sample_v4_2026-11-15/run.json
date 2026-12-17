@@ -1,0 +1,20 @@
+{
+ "packet_version": 4,
+ "instructions_version": 4,
+ "papers": [
+  "PW13",
+  "B2-061",
+  "B2-058"
+ ],
+ "pipelines": {
+  "claude": [
+   "Sonnet pass",
+   "Opus review"
+  ],
+  "terra": [
+   "gpt-6.1-terra pass",
+   "gpt-6.1-terra review"
+  ]
+ },
+ "note": "Check of instructions version 4 on three papers before the full run (investigator, 2026-11-15)."
+}

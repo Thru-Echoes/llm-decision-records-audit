@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "PW14",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2024",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Over three days of historical data is analyzed by ChatGPT, focusing on weather, indoor climate, and AC usage patterns."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The performance of the ChatGPT-powered system in interpreting and responding to user utterances related to AC activation timing was thoroughly assessed. Specifically, the system was evaluated using a set of test utterances."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The integration of ChatGPT through OpenAI API enriches the project's user interaction layer, empowering users to communicate with the system through natural language voice commands and receive personalized AC recommendations."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ChatGPT",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The integration of ChatGPT through OpenAI API enriches the project's user interaction layer, empowering users to communicate with the system through natural language voice commands and receive personalized AC recommendations."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The integration of ChatGPT through OpenAI API enriches the project's user interaction layer, empowering users to communicate with the system through natural language voice commands and receive personalized AC recommendations."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "The integration of ChatGPT through OpenAI API enriches the project's user interaction layer, empowering users to communicate with the system through natural language voice commands and receive personalized AC recommendations."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "Analyse the following last three days data which is in json format and recommend a time period when the ac should be turn on in morning and afternoon. - give time period like (from when (AM or PM )to when(AM or PM) ) for each morning and afternoon. - give reasons also Data: \u201c\u201c\u201c"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Over three days of historical data is analyzed by ChatGPT, focusing on weather, indoor climate, and AC usage patterns. ChatGPT employs machine learning to discern correlations and formulate predictive models. These models forecast optimal AC activation times, considering user comfort and energy conservation."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The performance of the ChatGPT-powered system in interpreting and responding to user utterances related to AC activation timing was thoroughly assessed. Specifically, the system was evaluated using a set of test utterances."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Users interact with the system through natural language voice commands, leveraging the conversational capabilities of ChatGPT. User queries are transcribed into text and processed by the system, initiating data analysis and recommendations."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "III. METHODOLOGY",
+   "quote": "Over three days of historical data is analyzed by ChatGPT, focusing on weather, indoor climate, and AC usage patterns."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 3. Example of ChatGPT prompt and response",
+   "quote": "Fig. 3. Example of ChatGPT prompt and response"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "IV. RESULT",
+   "quote": "After getting the data from the database we are feeding past three days data to ChatGPT for its analytical skills."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "Publication year is taken from the printed 2024 conference/copyright information; no explicit publication day is given. Figure 3 reproduces an example prompt, input data and response, rather than an AI-generated image. Reference [5] is a research article about ChatGPT, not a citation of the tool used. Evaluation is described through test utterances and qualitative claims, without quantitative accuracy or energy-saving results. The displayed response reports humidity ranges that do not match the supplied data."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 24.0,
+ "usage": {
+  "input": 8786,
+  "cached_input": 1977,
+  "output": 1487,
+  "reasoning": 208
+ }
+}

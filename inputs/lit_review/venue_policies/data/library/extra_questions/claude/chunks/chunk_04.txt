@@ -1,0 +1,579 @@
+[s02560] screen=consequence versions=2
+  before: If a manuscript contains personally identifiable information, it may also breach data protection rights.
+  >>> Suspected author misconduct
+  after: Reviewers should report any suspicions of misconduct to the
+
+[s02561] screen=fate_of_outputs versions=2
+  before: The practice of including superfluous references, including to the reviewer’s own work, to promote and inflate citation scores is unethical.
+  >>> The Editor reserves the right to exclude citation suggestions from reports if these are considered to be potential acts of citation manipulation, and/or to protect reviewers’ anonymity.
+  after: Generative AI (including ChatGPT)
+
+[s02565] screen=records versions=2
+  before: Any generative AI tools used to create figures from data, such as graphs or charts, should be listed in the figure caption.
+  >>> We encourage authors to maintain records of previous drafts, as well as any prompts used in the editing or generation of material within their manuscript.
+  after: In cases where text in a manuscript has been generated, authors must ensure that they have critically revised this work for important intellectual content in order to meet the
+
+[s02582] screen=fate_of_outputs versions=6
+  before: Figures produced by or edited using a generative AI technology must be checked to ensure they accurately reflect the data presented in the manuscript.
+  >>> Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.
+  after: If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable.
+
+[s02591] screen=fate_of_outputs versions=4
+  before: Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.
+  >>> If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable.
+  after: This explanation must list the name, version, model, and source of the generative AI technology.
+
+[s02592] screen=fate_of_outputs versions=4
+  before: Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the criteria required for authorship.
+  >>> If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, this use must follow all Frontiers guidelines and policies.
+  after: Specifically, the author is responsible for checking the factual accuracy of any content created by the generative AI technology.
+
+[s02603] screen=records versions=6
+  before: This explanation must list the name, version, model, and source of the generative AI technology.
+  >>> We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.
+  after: Abstract
+
+[s02604] screen=fate_of_outputs,venue_checks versions=3
+  before: ACM views ghost authorship as problematic, since the ghost author is not in a position to verify the validity of the content of the article…only to ensure that the article is readable and clearly presented, which is why ghost authors do not meet ACM’s criteria for authorship.
+  >>> * – There is an exception to this Policy which allows for the use of “Ghost Writing” when the use of an unnamed Ghost Author is being utilized for the sole purpose of editing and improving text in much the same way a copy editor or software tool would be used to improve the quality of the Work similarly to the requirement to disclose the use of generative AI tools when they are used to generate new content versus their use to simply improve the quality of the Work.
+  after: Purchased Authorship
+
+[s02609] screen=limitations versions=3
+  before: – when co-authorship by someone who did contribute significantly to a Work is concealed to hide a potential conflict of interest with reviewers, hide an author who drafts a Work on behalf of an industry backer, or in some other way deceive the reader about the authors involved.
+  >>> ACM views ghost authorship as problematic, since the ghost author is not in a position to verify the validity of the content of the article…only to ensure that the article is readable and clearly presented, which is why ghost authors do not meet ACM’s criteria for authorship.
+  after: * – There is an exception to this Policy which allows for the use of “Ghost Writing” when the use of an unnamed Ghost Author is being utilized for the sole purpose of editing and improving text in much the same way a copy editor or software tool would be used to improve the quality of the Work simil
+
+[s02617] screen=venue_checks versions=3
+  before: ACM Policy on Authorship
+  >>> Can I use generative AI software tools to prepare my manuscript?
+  after: Yes, the use of such tools is permitted, subject to the following requirements:
+
+[s02633] screen=venue_checks versions=3
+  before: That the authors accept responsibility for the veracity and correctness of all material in their Work, including any computer-generated material.
+  >>> If I use generative AI software tools, under what conditions must I disclose their use in my Work?
+  after: Today’s generative AI software tools perform different tasks and it is reasonable to expect that their use and use cases will expand and become more robust over time.
+
+[s02634] screen=which_outputs,fate_of_outputs,records versions=3
+  before: The level of disclosure should be commensurate with the proportion of new text or content generated by these tools.
+  >>> If entire sections of a Work, including tables, graphs, images, and other content were generated by one of these tools, you should disclose which sections and which tools and tool versions you used to generate those sections by preparing an Appendix or a Supplementary Material document that describes the use, including but not limited to the specific tools and versions, the text of the prompts provided as input, and any post-generation editing (such as rephrasing the generated text).
+  after: Authors should also note that the amount or type of generated text allowable may vary depending on the type of the section or paper affected.
+
+[s02636] screen=venue_checks versions=3
+  before: The following guidelines should be followed when determining whether and to what extent disclosure must be provided in your Work.
+  >>> If you are using generative AI software tools such as ChatGPT, Jasper, AI-Writer, Lex, or other similar tools to generate new content such as text, images, tables, code, etc. you must disclose their use in either the acknowledgements section of the Work or elsewhere in the Work prominently.
+  after: The level of disclosure should be commensurate with the proportion of new text or content generated by these tools.
+
+[s02637] screen=fate_of_outputs,consequence,venue_checks versions=3
+  before: If the amount of text being generated is small (limited to phrases or sentences), then it would be sufficient to add a footnote to the relevant section of the submission utilizing the system(s) and include a general disclaimer in the Acknowledgements section.
+  >>> If you are using generative AI software tools to edit and improve the quality of your existing text in much the same way you would use a typing assistant like Grammarly to improve spelling, grammar, punctuation, clarity, engagement or to use a basic word processing system to correct spelling or grammar, it is not necessary to disclose such usage of these tools in your Work.
+  after: Can a generative AI tool be listed as an author?
+
+[s02642] screen=consequence versions=3
+  before: ACM has seen a rise in the number of such organizations which deceive members of the community into thinking they are submitting their Work to legitimate conferences.
+  >>> Members of the computing community should be very careful to ensure they are not submitting their papers to such “Paper Mills,” as this could result in a violation of ACM’s Policies and the retraction of their published Work from the ACM Digital Library.
+  after: Citation Manipulation -
+
+[s02643] screen=venue_checks versions=3
+  before: Can a generative AI tool be listed as an author?
+  >>> No, generative AI software tools cannot be listed as authors on ACM Works under any conditions.
+  after: When choosing my co-authors, what criteria are considered acceptable by ACM?
+
+[s02648] screen=consequence versions=3
+  before: That the resulting Work in its totality is an accurate representation of the authors’ underlying work and novel intellectual contributions and is not primarily the result of the tool’s generative capabilities.
+  >>> That the authors accept responsibility for the veracity and correctness of all material in their Work, including any computer-generated material.
+  after: If I use generative AI software tools, under what conditions must I disclose their use in my Work?
+
+[s02649] screen=human_role versions=3
+  before: That these systems do not plagiarize, misrepresent, or falsify content in ACM submissions.
+  >>> That the resulting Work in its totality is an accurate representation of the authors’ underlying work and novel intellectual contributions and is not primarily the result of the tool’s generative capabilities.
+  after: That the authors accept responsibility for the veracity and correctness of all material in their Work, including any computer-generated material.
+
+[s02653] screen=which_outputs versions=3
+  before: Whether disclosure in your published ACM Work is necessary depends on how you utilize these tools.
+  >>> The following guidelines should be followed when determining whether and to what extent disclosure must be provided in your Work.
+  after: If you are using generative AI software tools such as ChatGPT, Jasper, AI-Writer, Lex, or other similar tools to generate new content such as text, images, tables, code, etc. you must disclose their use in either the acknowledgements section of the Work or elsewhere in the Work prominently.
+
+[s02659] screen=venue_checks versions=3
+  before: – profit-oriented, unofficial, and potentially illegal organizations that produce or facilitate the production and sale of fraudulent publications which are intended to deceive the Publisher and the research community.
+  >>> This may include the use of AI software tools to generate entire Works, or organizations that present themselves to the research community as legitimate publication venues (e.g., conferences, journals, special issues, etc).
+  after: ACM has seen a rise in the number of such organizations which deceive members of the community into thinking they are submitting their Work to legitimate conferences.
+
+[s02661] screen=venue_checks versions=3
+  before: If I use generative AI software tools, under what conditions must I disclose their use in my Work?
+  >>> Today’s generative AI software tools perform different tasks and it is reasonable to expect that their use and use cases will expand and become more robust over time.
+  after: Whether disclosure in your published ACM Work is necessary depends on how you utilize these tools.
+
+[s02676] screen=limitations versions=1
+  before: Relying on LLMs to generate text or images can inadvertently propagate these biases so you should carefully review all AI-generated content to ensure it’s inclusive, impartial, and appeals to a broad readership.
+  >>> Acknowledge limitations
+  after: :
+
+[s02681] screen=human_role versions=1
+  before: Large Language Models (LLMs) cannot be listed as an author of a work, nor take responsibility for the text they generate.
+  >>> As such, human oversight, intervention and accountability is essential to ensure the accuracy and integrity of the content we publish.
+  after: We acknowledge that many academics and scholars are already using assistive and generative tools to enhance their productivity and assist in their academic writing.
+
+[s02685] screen=consequence versions=1
+  before: Assistive AI tools
+  >>> Assistive AI tools make suggestions, corrections, and improvements to content you’ve authored yourself.
+  after: Tools like Google's Gmail and Microsoft's Outlook and Word have offered to flag spelling or grammatical errors for many years.
+
+[s02689] screen=limitations versions=1
+  before: As the work's author, you bear responsibility for confirming that there is no plagiarized content in your submission.
+  >>> Be aware of bias
+  after: :
+
+[s02690] screen=limitations versions=1
+  before: :
+  >>> Because LLMs have been trained on text that includes biases, and because there is inherent bias in AI tools because of human programming, AI-generated text may reproduce these biases, such as racism or sexism, or may overlook perspectives of populations that have been historically marginalized.
+  after: Relying on LLMs to generate text or images can inadvertently propagate these biases so you should carefully review all AI-generated content to ensure it’s inclusive, impartial, and appeals to a broad readership.
+
+[s02691] screen=fate_of_outputs versions=1
+  before: Name of the Generative AI tool used:
+  >>> Brief description of how the tool was used in your writing process:
+  after: Your full name:
+
+[s02693] screen=limitations versions=1
+  before: Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.
+  >>> Carefully verify the accuracy, validity, and appropriateness of AI-generated content or AI-produced citations
+  after: :
+
+[s02696] screen=consequence,guidance versions=1
+  before: .
+  >>> Committee on Publication Ethics (COPE)’s
+  after: position statement on Authorship and AI tools
+
+[s02705] screen=records versions=1
+  before: What did you use AI to do?
+  >>> Final prompt given:
+  after: Final response generated:
+
+[s02712] screen=fate_of_outputs versions=1
+  before: Explain your reasoning for using AI and the tool(s) you selected.
+  >>> How it was used?
+  after: What did you use AI to do?
+
+[s02716] screen=limitations versions=1
+  before: :
+  >>> In your submission, if you have included AI-generated content, you should appropriately acknowledge the constraints of LLMs, including the potential for bias, inaccuracies, and knowledge gaps.
+  after: Take responsibility
+
+[s02718] screen=limitations,consequence versions=1
+  before: :
+  >>> Large Language Models (LLMs) can sometimes "hallucinate" – producing incorrect or misleading information, especially when used outside of the domain of their training data or when dealing with complex or ambiguous topics.
+  after: While their outputs may appear linguistically sound, they might not be scientifically accurate or correct and LLMs may produce nonexistent citations.
+
+[s02726] screen=which_outputs,records versions=1
+  before: Final response generated:
+  >>> Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.
+  after: You are in:
+
+[s02728] screen=limitations versions=1
+  before: Because LLMs have been trained on text that includes biases, and because there is inherent bias in AI tools because of human programming, AI-generated text may reproduce these biases, such as racism or sexism, or may overlook perspectives of populations that have been historically marginalized.
+  >>> Relying on LLMs to generate text or images can inadvertently propagate these biases so you should carefully review all AI-generated content to ensure it’s inclusive, impartial, and appeals to a broad readership.
+  after: Acknowledge limitations
+
+[s02729] screen=consequence versions=1
+  before: While their outputs may appear linguistically sound, they might not be scientifically accurate or correct and LLMs may produce nonexistent citations.
+  >>> Remember, some LLMs might only have been trained on data up to a specific year, potentially resulting in incorrect or incomplete knowledge of a topic.
+  after: Carefully check sources & citations
+
+[s02731] screen=guidance versions=1
+  before: .
+  >>> STM Whitepaper on
+  after: Generative AI in Scholarly Communication
+
+[s02740] screen=which_outputs versions=1
+  before: Generative AI tools
+  >>> This term refers to tools such as ChatGPT or Dall-e which produce content, whether in the form of text, images, or translations.
+  after: Even if you've made significant changes to the content afterwards, if an AI tool was the primary creator of the content, the content would be considered "AI-generated”.
+
+[s02741] screen=which_outputs versions=1
+  before: (including text, images, or translations) when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals.
+  >>> This will allow the editorial team to make an informed publishing decision regarding your submission.
+  after: Where we identify published articles or content with undisclosed use of generative AI tools for content generation, we will take appropriate corrective action.
+
+[s02742] screen=consequence versions=1
+  before: Assistive AI tools make suggestions, corrections, and improvements to content you’ve authored yourself.
+  >>> Tools like Google's Gmail and Microsoft's Outlook and Word have offered to flag spelling or grammatical errors for many years.
+  after: More recently, these assistive tools have introduced features to proactively make suggestions for the next word or phrase or to suggest better or more concise phrasing to improve clarity.
+
+[s02748] screen=which_outputs,consequence versions=1
+  before: This will allow the editorial team to make an informed publishing decision regarding your submission.
+  >>> Where we identify published articles or content with undisclosed use of generative AI tools for content generation, we will take appropriate corrective action.
+  after: Things to consider before using Generative AI tools
+
+[s02750] screen=consequence versions=1
+  before: Large Language Models (LLMs) can sometimes "hallucinate" – producing incorrect or misleading information, especially when used outside of the domain of their training data or when dealing with complex or ambiguous topics.
+  >>> While their outputs may appear linguistically sound, they might not be scientifically accurate or correct and LLMs may produce nonexistent citations.
+  after: Remember, some LLMs might only have been trained on data up to a specific year, potentially resulting in incorrect or incomplete knowledge of a topic.
+
+[s02751] screen=limitations versions=1
+  before: These technologies can support the writing and research process by providing authors with fresh ideas, alleviating writer's block, and optimizing editing tasks.
+  >>> While these tools can offer enhanced efficiency, it's also important to understand their limitations and to use them in ways which adhere to principles of academic and scientific integrity.
+  after: As a publisher, Sage supports and believes in the value of human creativity and human authorship.
+
+[s02752] screen=guidance versions=1
+  before: Further information
+  >>> World Association of Medical Editors (WAME)
+  after: recommendations on chat bots, ChatGPT and scholarly manuscripts
+
+[s02753] screen=human_role versions=1
+  before: We believe that AI-assisted writing will become more common as AI tools are increasingly embedded within tools such as Microsoft Word and Google Docs.
+  >>> You are not required to disclose the use of assistive AI tools in your submission, but all content, including AI-assisted content, must undergo rigorous human review prior to submission.
+  after: This is to ensure the content aligns with our standards for quality and authenticity.
+
+[s02757] screen=venue_checks versions=1
+  before: (
+  >>> https://www.software.ac.uk/publication/how-cite-and-describe-software
+  after: )
+
+[s02759] screen=guidance versions=1
+  before: Committee on Publication Ethics (COPE)’s
+  >>> position statement on Authorship and AI tools
+  after: .
+
+[s02782] screen=venue_checks versions=2
+  before: USE OF AI POLICY
+  >>> Authors must follow the ACM Policy on the use of generative AI software tools.
+  after: If a paper includes material generated by GenAI tools (such as text produced by large language models like ChatGPT), it is essential to disclose the extent and nature of this use in a section titled “Acknowledgments”.
+
+[s02783] screen=limitations,consequence versions=2
+  before: However, the use of AI tools for editing and refining authors’ work—meaning tasks like grammar checks, word autocorrect, and other light editing—does not require disclosure.
+  >>> Authors who choose to utilize GenAI tools are fully responsible for any inaccuracies, biases, plagiarism, and other violations, just as if they had created the content themselves.
+  after: Submissions that are primarily produced by GenAI without substantial contributions from the authors are prohibited and considered spam.
+
+[s02792] screen=consequence versions=2
+  before: Reviewers will be asked to consider whether the research was conducted in compliance with applicable ethical and regulatory guidelines.
+  >>> DESK REJECTION POLICY
+  after: Submissions that do not meet the requirements for anonymity, length, or formatting; violate dual submission policy and/or any of ACM’s policies on use of AI or academic dishonesty—such as plagiarism, author misrepresentation, or falsification—may be rejected by the chairs without further considerati
+
+[s02797] screen=consequence versions=2
+  before: Design of usability studies
+  >>> Economic models and consequences of recommender systems
+  after: Generative models in recommender systems
+
+[s02798] screen=records versions=2
+  before: Designing user experiences and interactions with systems offering recommendation and intelligent interaction (e.g., virtual assistants, chatbots, robots, etc.);
+  >>> Eliciting and learning user preferences through interactions (e.g., clicks, conversations, multi-source personalization);
+  after: Affective recommender systems that take into account users’ emotional state, physical state, personality, trust, level of expertise, and/or cognitive readiness into account;
+
+[s02805] screen=consequence versions=2
+  before: also apply for Demonstration submissions:
+  >>> Formatting, Authorship Policy, Anonymity, Pre-print Policy, Use of AI Policy, Plagiarism Policy, Ethical Review for Human-Subjects Research, Desk Rejection Policy, Publication and Open Access Policy.
+  after: Please make sure that you have read and understood those.
+
+[s02807] screen=consequence versions=2
+  before: This allows reviewers to evaluate the overall rigor of the research methodology.
+  >>> However, the use of AI tools for editing and refining authors’ work—meaning tasks like grammar checks, word autocorrect, and other light editing—does not require disclosure.
+  after: Authors who choose to utilize GenAI tools are fully responsible for any inaccuracies, biases, plagiarism, and other violations, just as if they had created the content themselves.
+
+[s02809] screen=which_outputs versions=2
+  before: .
+  >>> If a paper includes material generated by GenAI tools (such as text produced by large language models like ChatGPT), it is essential to disclose the extent and nature of this use in a section titled “Acknowledgments”.
+  after: This allows reviewers to evaluate the overall rigor of the research methodology.
+
+[s02817] screen=fate_of_outputs,consequence versions=2
+  before: To finalize their submission, authors will be requested to declare conflicts of interest with PC and SPC members.
+  >>> Missing declarations might result in desk rejection.
+  after: The
+
+[s02838] screen=limitations versions=2
+  before: User interfaces and user experience of recommender systems;
+  >>> Social, ethical and legal aspects of recommender systems (e.g., privacy, fairness, accountability, transparency, control of bias, long-term and social impacts, etc.);
+  after: Evaluation of recommender systems (e.g., multi-modal evaluation, system-centric and user-centric evaluation, experimentation, LLM-based evaluation, etc.).
+
+[s02843] screen=consequence versions=2
+  before: DESK REJECTION POLICY
+  >>> Submissions that do not meet the requirements for anonymity, length, or formatting; violate dual submission policy and/or any of ACM’s policies on use of AI or academic dishonesty—such as plagiarism, author misrepresentation, or falsification—may be rejected by the chairs without further consideration.
+  after: To finalize their submission, authors will be requested to declare conflicts of interest with PC and SPC members.
+
+[s02879] screen=venue_checks versions=2
+  before: Authors must follow the ACM Policy on
+  >>> the use of generative AI software tools
+  after: .
+
+[s02884] screen=venue_checks versions=2
+  before: Adapt the language as needed to reflect the Technologies used in your research and their roles in your work.
+  >>> "Literature screening was assisted by GPT-4 (accessed March 2024) to categorize 500+ abstracts by predefined relevance criteria.
+  after: AI-assisted outputs were reviewed and validated by the authors, who confirmed the final inclusion and exclusion decisions.”
+
+[s02885] screen=limitations versions=2
+  before: Use AI to examine your research design critically.
+  >>> "What are the limitations of this methodology?" or "What alternative approaches might yield different insights?"
+  after: Remember that AI suggestions are starting points for your own critical thinking.
+
+[s02890] screen=human_role versions=2
+  before: The peer review system continues to evolve in response to ongoing needs: finding qualified reviewers, managing increasing submission volumes, maintaining quality standards, and addressing increasingly sophisticated integrity challenges.
+  >>> AI Technologies are already helping address some of these areas and will likely play a larger role in the future.
+  after: Existing AI developments
+
+[s02891] screen=venue_checks versions=2
+  before: Integrity screening:
+  >>> AI Technologies are being used to detect plagiarism, image manipulation, and other research integrity issues during the editorial process.
+  after: These Technologies flag specific markers for integrity issues so that editors can review the article with this information in mind
+
+[s02895] screen=records versions=2
+  before: Reviewer matching:
+  >>> AI Technologies are used to match manuscripts with appropriate reviewers based on expertise, availability, and review history.
+  after: These Technologies provide editors with a more efficient way to identify potential reviewers
+
+[s02906] screen=which_outputs versions=2
+  before: Independent decision-making
+  >>> AI Technologies with independent decision-making capabilities can work through complex research tasks without requiring you to direct each step.
+  after: Instead of prompting at every stage, you can set a research goal and allow the AI to work systematically toward it while you focus on other tasks.
+
+[s02910] screen=human_role versions=2
+  before: Date/year of use
+  >>> AI Technology's role in drafting or editing assistance
+  after: The author’s role in directing or reviewing the work of the AI Technology
+
+[s02915] screen=consequence versions=2
+  before: Data cleaning:
+  >>> AI assists with data entry or cleaning (e.g., removing duplicates, fixing typos)
+  after: Once you’ve identified AI use that requires disclosure, provide enough detail so reviewers and readers can evaluate your process and, where appropriate, reproduce your work.
+
+[s02924] screen=limitations versions=2
+  before: Help ensuring your discussion connects appropriately to your findings
+  >>> AI cannot assess the research validity of your arguments or data
+  after: Suggestions may not account for discipline-specific reasoning
+
+[s02930] screen=which_outputs,consequence versions=2
+  before: Language polishing:
+  >>> AI corrects grammar and spelling; suggests word choices; rephrases awkward sentences
+  after: Conciseness:
+
+[s02932] screen=venue_checks versions=2
+  before: Software generation:
+  >>> AI develops custom research software or applications
+  after: Data pipeline design:
+
+[s02937] screen=limitations versions=2
+  before: Photographs in research manuscripts serve as evidence and artifacts of your research process.
+  >>> AI enhancement tools can introduce unintended alterations that compromise the reliability and reproducibility of your research evidence.
+  after: Even when AI improvements appear beneficial, they may alter critical details that other researchers need to evaluate your methods and findings.
+
+[s02951] screen=venue_checks versions=2
+  before: Troubleshooting:
+  >>> AI helps troubleshoot software errors
+  after: Learning support:
+
+[s02953] screen=which_outputs versions=2
+  before: Tone and audience:
+  >>> AI identifies tone inconsistencies across sections; reframes content for different audiences while preserving meaning
+  after: Language polishing:
+
+[s02961] screen=consequence versions=2
+  before: Reducing word count while maintaining meaning
+  >>> AI may suggest incorrect terminology or miss field-specific nuances
+  after: AI may change your intended meaning during rephrasing
+
+[s02965] screen=consequence versions=2
+  before: Quantitative/statistical analysis:
+  >>> AI performs statistical analyses, flags outliers that alter conclusions, interprets results of tests
+  after: Exploratory or advanced analyses:
+
+[s02974] screen=venue_checks versions=2
+  before: Research illustration exploration:
+  >>> AI supports exploration of illustrations that do not end up in the manuscript or are fully recreated in established software
+  after: AI-edited photographs are not permitted in Wiley journals.
+
+[s02982] screen=which_outputs versions=2
+  before: "Literature screening was assisted by GPT-4 (accessed March 2024) to categorize 500+ abstracts by predefined relevance criteria.
+  >>> AI-assisted outputs were reviewed and validated by the authors, who confirmed the final inclusion and exclusion decisions.”
+  after: “Analysis scripts for regression models were generated using Claude 3.5 Sonnet (accessed June 2025).
+
+[s02985] screen=fate_of_outputs versions=2
+  before: Review for accuracy and tone:
+  >>> AI-generated drafts may oversimplify, misrepresent findings, or adopt a tone that doesn’t fit your audience or your personal communication style.
+  after: Always review in full and edit for accuracy, clarity, and alignment with your personal communication style and goals
+
+[s02986] screen=fate_of_outputs versions=2
+  before: Understanding licensing and permissions
+  >>> AI-generated illustrations can incorporate visual elements from the AI's training data, potentially creating licensing restrictions that don't apply to visualizations of your own research data.
+  after: AI-generated imagery may be subject to usage restrictions, attribution requirements, or commercial limitations that could affect your publication rights.
+
+[s02987] screen=limitations versions=2
+  before: AI-generated illustrations can incorporate visual elements from the AI's training data, potentially creating licensing restrictions that don't apply to visualizations of your own research data.
+  >>> AI-generated imagery may be subject to usage restrictions, attribution requirements, or commercial limitations that could affect your publication rights.
+  after: Always check the terms of use for any AI Technologies used, as even "free" Technologies often have licensing restrictions.
+
+[s02996] screen=which_outputs versions=2
+  before: As AI Technologies evolve, so do their capabilities.
+  >>> Advanced features such as extended reasoning, real-time tool access, and independent decision-making are enabling researchers and authors to use AI in new ways.
+  after: Practical capabilities like source transparency and workflow compatibility address common pain points and make AI easier to use effectively.
+
+[s03003] screen=which_outputs versions=2
+  before: The drafting authors used Claude 4 Sonnet and GPT-5 (July – August 2025) for comprehensive document review to identify potential gaps in flow, consistency, and completeness.
+  >>> All AI recommendations were evaluated and selectively incorporated based on the research team's editorial judgment and subject matter expertise.
+  after: All AI-generated content was verified against original interview data to ensure accuracy and authentic representation of researcher insights.
+
+[s03004] screen=fate_of_outputs versions=2
+  before: “The authors acknowledge the use of GPT-5 (accessed August 2024) to assist with grammar correction, sentence structure adjustments, and translation of selected phrases.
+  >>> All AI-assisted text was reviewed and revised by the authors to ensure accuracy and clarity of meaning.”
+  after: “The authors acknowledge the use of Claude 3.5 Sonnet (accessed July 2025) to support creation of the abstract and to suggest reorganization of Discussion section for clarity and flow.
+
+[s03005] screen=fate_of_outputs versions=2
+  before: “Analysis scripts for regression models were generated using Claude 3.5 Sonnet (accessed June 2025).
+  >>> All AI-generated code was reviewed, tested, and revised by the authors, who confirmed accuracy and reproducibility of results.”
+  after: “AI-assisted analysis was conducted using LLaMA 3 (accessed May 2025) to extract themes from qualitative interview data.
+
+[s03008] screen=fate_of_outputs versions=2
+  before: “The authors acknowledge the use of Claude 3.5 Sonnet (accessed July 2025) to support creation of the abstract and to suggest reorganization of Discussion section for clarity and flow.
+  >>> All AI-generated suggestions were reviewed, revised, and approved by the authors, who take full responsibility for the accuracy and integrity of the work.”
+  after: How should I disclose the use of AI in my research methodology?
+
+[s03016] screen=fate_of_outputs versions=2
+  before: "GPT-5 was used to prioritize and polish review feedback.
+  >>> All original review feedback was provided by the peer reviewer, and all AI-generated content was reviewed, revised, and approved by the peer reviewer prior to sending this review.”
+  after: How should editors and reviewers respond to AI use in manuscripts?
+
+[s03037] screen=consequence versions=2
+  before: AI Technologies are not typically trained to prioritize environmental publications or sustainability considerations.
+  >>> As a result, recommended methods or study designs may overlook environmental implications or fail to suggest sustainable alternatives.
+  after: To address this, actively prompt AI Technologies to consider environmental impact (for example, “What are the environmental considerations for this methodology?”), supplement with searches in sustainability-focused databases, and consult colleagues with expertise in environmental research methods or
+
+[s03052] screen=consequence versions=2
+  before: How should editors and reviewers respond to AI use in manuscripts?
+  >>> At Wiley, AI use in manuscript development is not grounds for rejection.
+  after: Editorial evaluation should focus on the quality, integrity, disclosure, and clarity of communication in the research, regardless of the Technologies used to support manuscript development.
+
+[s03060] screen=which_outputs,limitations versions=2
+  before: Before choosing the AI Technology that can best support their research and manuscript development, authors should carefully review the terms and conditions, terms of use, or any other conditions or licenses associated with that technology.
+  >>> Authors must confirm that the AI Technology does not claim ownership of their content or impose limitations on its use, as this could interfere with an author’s rights to use specific outputs in their manuscripts, the journal or an academic society’s rights, or Wiley's rights, including Wiley’s ability to publish the Material.
+  after: Authors should periodically revisit the AI Technology terms to ensure continued compliance.
+
+[s03065] screen=limitations versions=4
+  before: This includes respecting data protection laws, avoiding the use of AI to replicate unique styles or voices of others, and fact-checking AI-generated content for accuracy and neutrality.
+  >>> Authors should be aware of potential biases in AI outputs and take steps to mitigate stereotypes or misinformation.
+  after: When inputting sensitive or unpublished content, authors should use Technologies with appropriate privacy controls to protect confidentiality.
+
+[s03073] screen=limitations versions=2
+  before: This can affect how populations, regions, or research topics are represented in summaries and recommendations.
+  >>> Be alert to oversimplified or biased language in AI outputs, especially when describing people, cultures, or research practices.
+  after: Disciplinary and methodological bias
+
+[s03074] screen=records versions=2
+  before: The table below outlines common ways AI can support your writing, along with important considerations and verification recommendations for each use case.
+  >>> Be aware that AI Technologies may retain or train on content you share with them.
+  after: For more information on privacy and AI Technologies, refer to the
+
+[s03076] screen=limitations versions=2
+  before: Technologies that connect to paywalled academic content through your institutional access offer more reliable citation verification than those working from limited training data.
+  >>> Be aware that general purpose AI Technologies may generate fabricated or inaccurate references that appear real.
+  after: Always check whether a citation corresponds to an actual publication.
+
+[s03077] screen=limitations versions=2
+  before: What capabilities should I look for in AI Technologies?
+  >>> Be aware that how you phrase your request to the AI (also called prompting) has a direct impact on the results you receive.
+  after: Practice different ways to ask the AI to perform tasks and review how it responds.
+
+[s03087] screen=limitations versions=2
+  before: Most LLMs aren’t trained specifically for research tasks or with research data, so their output may be incomplete or out of date.
+  >>> Because they can generate convincing but inaccurate information, always verify factual claims and citations against trusted sources.
+  after: Common use cases include:
+
+[s03095] screen=limitations versions=2
+  before: Using copyrighted material without permission could result in mandatory revisions leading to publication delays, manuscript rejection, or retraction.
+  >>> Best practices to reduce this risk:
+  after: Use AI Technologies that identify the sources of their outputs, then verify these sources are accurate and reliable
+
+[s03096] screen=limitations versions=2
+  before: and
+  >>> Bias and Equity Considerations author FAQs.
+  after: Adherence to agreements
+
+[s03097] screen=limitations versions=2
+  before: How should co-authors coordinate disclosure of AI use author FAQ.
+  >>> Bias and equity considerations
+  after: AI Technologies are not necessarily neutral.
+
+[s03098] screen=limitations versions=2
+  before: This means they may amplify certain narratives while overlooking marginalized voices, underrepresented regions, or less common research methodologies.
+  >>> Bias in AI is not only a technical flaw but an equity concern.
+  after: Overreliance on skewed outputs can distort the scholarly record and perpetuate systemic inequities in research.
+
+[s03104] screen=limitations versions=2
+  before: While you can prompt AI for ‘varied perspectives,’ remember that it is limited by its training data and may not reliably correct its own bias.
+  >>> By critically evaluating AI and deliberately countering its biases, you help safeguard both the quality and impartiality of your scholarship.
+  after: What are common types of bias in AI technologies?
+
+[s03108] screen=consequence,guidance versions=2
+  before: Therefore—in accordance with
+  >>> COPE’s position statement on authorship and AI tools
+  after: —these tools cannot fulfil the role of, nor be listed as, an author of an article.” This means:
+
+[s03115] screen=which_outputs,limitations versions=2
+  before: Evaluating AI outputs:
+  >>> Can you identify when AI outputs are inaccurate for your field or don’t meet professional standards?
+  after: Do you have time to validate output for areas where you aren’t currently an expert?
+
+[s03118] screen=limitations versions=2
+  before: Identify and explore patterns across different studies or datasets
+  >>> Challenge your assumptions and identify gaps or bias in thinking
+  after: If you have concerns about becoming over reliant on AI, avoid:
+
+[s03137] screen=records versions=2
+  before: AI settings or configurations
+  >>> Code repository
+  after: Data protection approach
+
+[s03152] screen=which_outputs versions=2
+  before: These lighter AI Technologies are often more efficient and can perform targeted tasks such as grammar checking, formatting citations, or data analysis with a much lower environmental impact.
+  >>> Consider which settings you enable for which tasks and avoid defaulting to the most advanced options unless they are necessary.
+  after: For example, extended reasoning settings can improve accuracy when synthesizing findings across multiple papers, but for straightforward text editing or summarizing a short abstract, leaving this off will save energy without reducing quality
+
+[s03166] screen=limitations versions=2
+  before: How can I avoid copyright issues when using AI in my manuscript?
+  >>> Copyright infringement risks
+  after: :
+
+[s03173] screen=records versions=2
+  before: Copyright gives the holder of that right (such as an author, or publisher, or employer) the exclusive rights to control and grant permission on how their creative works, such as published articles, are used, reproduced, and distributed.
+  >>> Creators automatically retain copyright in their original work from the moment of creation.
+  after: However, most jurisdictions set forth that copyright requires human authorship and does not allow AI to be considered an author.
+
+[s03194] screen=human_role versions=2
+  before: Consider your readiness across these key areas:
+  >>> Directing AI effectively:
+  after: Do you understand the underlying principles for the task at hand well enough that you can strategically direct the AI to support your work?
+
+[s03195] screen=limitations versions=2
+  before: Be alert to oversimplified or biased language in AI outputs, especially when describing people, cultures, or research practices.
+  >>> Disciplinary and methodological bias
+  after: AI outputs may emphasize dominant methodological approaches while underrepresenting less common or emerging traditions.
+
+[s03202] screen=which_outputs versions=2
+  before: Show which references were used in generating summaries or analyses
+  >>> Distinguish clearly between retrieved material and generated content
+  after: Allow you to trace claims back to original context for verification
+
+[s03216] screen=which_outputs versions=2
+  before: Many also offer guided workflows and integration with existing research software, making them accessible for authors without AI expertise.
+  >>> Domain-specific scientific AI Technologies
+  after: These AI Technologies are trained on scientific data or designed with embedded subject knowledge, making them more suitable for technical research applications.
+
+[s03236] screen=limitations versions=2
+  before: Choose the right tools:
+  >>> Evaluate, test, and select appropriate AI technologies while recognizing and mitigating potential biases
+  after: Apply AI effectively:
+
+[s03260] screen=records versions=2
+  before: If you notice issues that concern you, or concerns are raised to you by a peer reviewer—whether you suspect AI involvement or not—reach out to the author to discuss them directly.
+  >>> Focus your conversation on the specific problems you've identified and seek clarity from the author
+  after: Seek support:
+
+[s03268] screen=fate_of_outputs,records versions=2
+  before: Consider which settings you enable for which tasks and avoid defaulting to the most advanced options unless they are necessary.
+  >>> For example, extended reasoning settings can improve accuracy when synthesizing findings across multiple papers, but for straightforward text editing or summarizing a short abstract, leaving this off will save energy without reducing quality
+  after: Understand task complexity levels:
+
+[s03274] screen=records versions=2
+  before: Always check whether a citation corresponds to an actual publication.
+  >>> For journal articles, confirm the DOI leads to a valid record in an academic database, your library’s catalog, or the publisher’s website.
+  after: How can I maintain literature review quality when using AI?
+
+[s03276] screen=consequence,venue_checks versions=2
+  before: Even when AI improvements appear beneficial, they may alter critical details that other researchers need to evaluate your methods and findings.
+  >>> For legitimate technical adjustments, use established image processing software for minimal, uniform edits such as contrast or color correction and refer to Wiley’s
+  after: Guidelines for the preparation of figures

@@ -1,0 +1,269 @@
+{
+ "paper_key": "B2-033",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG file data_preparation/main_summ.py (CODE_PROMPT)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Assume that you were a proficient geospatial modeling scientist and Google Earth Engine developer",
+   "evidence_note": "Full code-summarization prompt template with a code placeholder and numbered instructions, as a string constant in the script.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole template with placeholder and output format; it is the prompt of the first extraction phase described in Section 3.2.2."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG file data_preparation/main_step.py (STEP_PROMPT, STEP_EXAMPLE)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Assume that you were a proficient geospatial modeling scientist and you are good at understanding the workflow",
+   "evidence_note": "Step-standardization prompt plus the JSON output-format example, as string constants in the script.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole template with 12 instructions and the format example; matches the step standardization phase of Section 3.2.3."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG file data_preparation/knowledge_enhance_cot.py (STEP_PROMPT, STEP_EXTRACT_PROMPT)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Given a structure(target step) that contains descriptions of part of functionality in a geospatial workflow script.",
+   "evidence_note": "Knowledge-enhanced CoT prompt for invoke-relation extraction (target step, candidate steps, previous connections) and a follow-up extraction prompt.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full templates with placeholders and ten reasoning instructions; the simple-CoT baseline prompt is not among the visible files."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG file kg_generation/canon/content_update.ipynb (PROMPT)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Suppose you are a geospatial scientist, given is a sentence:",
+   "evidence_note": "Two notebook cells hold the prompt that rewrites entity short names for canonicalization (one for IO-data, one for functional steps).",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full prompt text for the LLM naming step of canonicalization, in two near-identical versions."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3139_supp_info.docx, S3 Example Prompt",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are designed to be a professional Google Earth Engine developer and geospatial modeler",
+   "evidence_note": "Simplified example prompt for generating a geoprocessing script from the landslide solution graph, with the five steps and instructions.",
+   "coverage": "example_only",
+   "coverage_reason": "Supplement says it is a concise example for one case and a simplified version of Li and Ning's method; the prompt design is from that other work."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Figure 4",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 4 shows the knowledge-enhanced CoT prompt (task role, step descriptions, existing connection, reasoning instructions) and an example reasoning answer; text only in the picture, ending with 'More reasoning instructions'.",
+   "coverage": "partial",
+   "coverage_reason": "Picture shows the prompt structure and some instructions but is cut with an ellipsis; the full text is in the repository file."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Figure 1 (Prompt box)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Overview figure has a small prompt box ('Suppose you are a geospatial scientist...', Task, two instructions, ellipses) and a response box; legible only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "A few lines of a modeling-plan prompt with ellipses, shown to illustrate the pipeline."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 15, Figure 7(b) LLM Interactive Window",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Prototype screenshot shows the demand-parsing prompt text ('Suppose you are a geospatial scientist; ... extract features from the given modeling requirement') with example user demand; cut off in the window.",
+   "coverage": "partial",
+   "coverage_reason": "Visible part of the demand-parsing template in a screenshot; the scroll area cuts it and no text version of promptdemand is given."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG files data/result_4_cot, result_4_kacot, result_4mini_cot (script_*.txt) and result_4_cot.json, result_4_kacot.json",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "tree/data/result_4_cot.json (text, 14730 bytes)",
+   "evidence_note": "Per-script text files of model invoke-relation predictions for simple CoT and knowledge-enhanced CoT, by model (GPT-4, GPT-4o-mini shown); contents of the files are not in the packet, only the listing.",
+   "coverage": "partial",
+   "coverage_reason": "Predictions for the evaluation set appear present for some models; listing is cut (626 files unlisted), and outputs for all 4820 scripts are not visible. Data availability statement says request only."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 18, Table 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "(Land cover image, transfer, Remap land cover classes)",
+   "evidence_note": "Triples extracted for the two landslide-case subgraphs; they come from the LLM-built graph.",
+   "coverage": "partial",
+   "coverage_reason": "Triples for two application cases only, not the 98,906-entity graph or the per-script LLM outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Figure 3 shows example LLM outputs for one script: overall summary and step summary, standardized step JSON, extracted entities and relations; text exists only in the picture.",
+   "coverage": "example_only",
+   "coverage_reason": "One illustrative script, with ellipses, to explain the extraction strategy."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 16, Figure 8 (Assembly Code, ArcPy)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of LLM-generated ArcPy assembly code for flood inundation analysis, small and partial; text only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "Shows the first part of generated code; the rest is not visible."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 17, Figure 9 (Assembly Code, Earth Engine Python)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of generated assembly code for the landslide case (retrieval of Landsat, sampling training data); text only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "A few steps of the generated code are visible, not the whole program."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3139_supp_info.docx, Figure S2 (embedded image media/image2.png)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Picture shows raw script lines mapped by the LLM method to Step1, Step3 and Step4 with DEM path, transfer and invoke relations; an example of extraction output.",
+   "coverage": "example_only",
+   "coverage_reason": "Illustration for one script, not the actual model output text."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG files data_preparation/main_summ.py, main_step.py, knowledge_enhance_cot.py, main_entity2db.py, Preprocessing.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "files_to_process = input_files - output_files",
+   "evidence_note": "Python scripts that call the OpenAI API for summarization, step standardization and invoke-relation extraction, then load results into SQLite; paths and keys are placeholders.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole scripts covering each LLM phase of Section 3.2; paths and API keys are placeholders."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG files kg_generation/canon (content_update.ipynb, main_canon.ipynb, *_embedding.py), kg_generation/augment/main_aug.ipynb, kg_generation/raw",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "similarity>=0.76",
+   "evidence_note": "Notebooks and scripts for LLM short-name rewriting, bge-m3 embeddings, canonicalization and augmentation; main_process4raw.ipynb is cut in the packet.",
+   "coverage": "partial",
+   "coverage_reason": "Most files are shown, but repository text was cut at 80000 characters and the end of main_process4raw.ipynb and later files are not visible."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 13, Section 4.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "set to 0.2, and top_p is set to 1 to reduce output",
+   "evidence_note": "Names GPT-4o mini (baseline), GPT-4, Llama3-70B, Llama3-8B; temperature 0.2, top_p 1; bge-m3 embedding, similarity above 0.75 and top three.",
+   "coverage": "partial",
+   "coverage_reason": "Temperature, top_p and model names are given, but not model snapshot versions or how Llama models were run."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:GenuineJianyuan/SGMKG files data_preparation/main_summ.py, main_step.py, knowledge_enhance_cot.py, kg_generation/canon/content_update.ipynb",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def get_completion(prompt, model=\"gpt-3.5-turbo\", temperature=0.2, messages=None):",
+   "evidence_note": "Code sets temperature 0.2; main_summ.py and main_step.py use gpt-3.5-turbo, knowledge_enhance_cot.py and the canon notebook use gpt-4o-mini; thresholds 0.76, 0.8 and 0.68 appear.",
+   "coverage": "partial",
+   "coverage_reason": "Settings are visible in code but differ from the paper (gpt-3.5-turbo, no top_p, other thresholds) and cover only the OpenAI model."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:GenuineJianyuan/SGMKG",
+   "own_material": true,
+   "reason": "Supplement: the core implementations, schema layer and entity relations of the S-GMKG are made available here."
+  },
+  {
+   "link": "github:gladcolor/LLM-Geo",
+   "own_material": false,
+   "reason": "Cited as Li and Ning's open-source project, whose LLM interaction method the paper adopts; not the paper's own work."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)",
+  "main p. 18 (whole page rendered)",
+  "main p. 19 (whole page rendered)",
+  "main p. 20 (whole page rendered)",
+  "main p. 21 (whole page rendered)",
+  "supplement record_3139_supp_info.docx, embedded image media/image3.png",
+  "supplement record_3139_supp_info.docx, embedded image media/image2.png",
+  "supplement record_3139_supp_info.docx, embedded image media/image1.png"
+ ],
+ "packet_read": "all",
+ "notes": "Repository listing cut (626 more files not listed) and repository text cut at 80000 characters; contents of result_* files and README not shown. LLM-Geo files are a cited tool's repository, not read as the paper's record. S4 pseudocode is not code. Simple-CoT baseline prompt not found.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Given in text in the repository: summarization, step standardization, invoke-relation CoT, canonicalization naming prompts. Missing: simple-CoT baseline prompt and a text version of the demand-parsing template (only in screenshots).",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Evaluation-set prediction files are listed in the repository and Table 5 triples are in text; the outputs for all 4820 scripts are not visible, and the data statement says request only.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "Scripts for each LLM phase, canonicalization and augmentation are given as text with placeholders; packet text cut at 80000 characters and no retrieval or prototype code seen.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Temperature 0.2, top_p 1 and model names are given in text; no snapshot versions or Llama serving details, and repository defaults (gpt-3.5-turbo) differ from the paper.",
+   "form": "text"
+  }
+ ]
+}

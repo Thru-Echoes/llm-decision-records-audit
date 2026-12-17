@@ -1,0 +1,186 @@
+{
+ "form": {
+  "setter": "MDPI",
+  "pages": [
+   {
+    "url": "https://www.mdpi.com/ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide Research and Publication Ethics document containing author-facing Artificial Intelligence and Authorship sections. Reviewer and editor AI provisions are part of the same document. ([mdpi.com](https://www.mdpi.com/ethics?utm_source=openai))"
+   },
+   {
+    "url": "https://www.mdpi.com/about/announcements/5687",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "MDPI's announcement of updated artificial intelligence and authorship guidelines, dated 20 April 2023, explicitly addresses authors submitting to MDPI journals. ([mdpi.com](https://www.mdpi.com/about/announcements/5687?utm_source=openai))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2024/02/01/ethical-considerations-artificial-intelligence/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official publisher article with an Authorship and AI at MDPI section explaining author-facing AI guidance. ([blog.mdpi.com](https://blog.mdpi.com/2024/02/01/ethical-considerations-artificial-intelligence/?utm_source=openai))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2024/02/21/authorship/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official Guide to Authorship includes an Authorship in AI section addressing authors' use and reporting of AI tools. ([blog.mdpi.com](https://blog.mdpi.com/2024/02/21/authorship/?utm_source=openai))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2024/04/03/ai-in-scientific-publishing/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official publisher article includes MDPI's views on the use of AI and author-facing guidance on manuscript preparation and disclosure. ([blog.mdpi.com](https://blog.mdpi.com/2024/04/03/ai-in-scientific-publishing/?utm_source=openai))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2024/10/10/artificial-intelligence-edit-paper/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official author-facing article about AI-assisted editing includes an explicit statement of MDPI authors' responsibility for AI-contributed manuscript content. ([blog.mdpi.com](https://blog.mdpi.com/2024/10/10/artificial-intelligence-edit-paper/))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2025/03/19/authorship-guidance/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official authorship guidance includes sections on ethical generative-AI use and MDPI's policies, addressing manuscript preparation and reporting. ([blog.mdpi.com](https://blog.mdpi.com/2025/03/19/authorship-guidance/?utm_source=openai))"
+   },
+   {
+    "url": "https://blog.mdpi.com/2025/11/06/research-integrity-team-ai-ethics-and-industry-news/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official policy-update article explicitly identifies MDPI's AI guidance as covering authors' manuscript preparation, alongside reviewer and editorial uses in the same discussion. ([blog.mdpi.com](https://blog.mdpi.com/2025/11/06/research-integrity-team-ai-ethics-and-industry-news/))"
+   },
+   {
+    "url": "https://www.mdpi.com/journal/applsci/instructions",
+    "level": "journal",
+    "applies_to": [
+     "applied-sciences-basel"
+    ],
+    "reason": "Applied Sciences Instructions for Authors contains explicit generative-AI guidance in manuscript preparation and authorship sections. ([mdpi.com](https://www.mdpi.com/journal/applsci/instructions?utm_source=openai))"
+   },
+   {
+    "url": "https://www.mdpi.com/journal/atmosphere/instructions",
+    "level": "journal",
+    "applies_to": [
+     "atmosphere"
+    ],
+    "reason": "Atmosphere Instructions for Authors contains explicit generative-AI guidance in manuscript preparation and authorship sections. ([mdpi.com](https://www.mdpi.com/journal/atmosphere/instructions?utm_source=openai))"
+   },
+   {
+    "url": "https://www.mdpi.com/journal/BDCC/instructions",
+    "level": "journal",
+    "applies_to": [
+     "big-data-and-cognitive-computing"
+    ],
+    "reason": "Venue-specific Instructions for Authors address, retained for archive inspection using MDPI's journal instructions pattern. Direct retrieval was rate-limited; its AI text was not independently verified in this run."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/drones/instructions",
+    "level": "journal",
+    "applies_to": [
+     "drones"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/electronics/instructions",
+    "level": "journal",
+    "applies_to": [
+     "electronics"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/energies/instructions",
+    "level": "journal",
+    "applies_to": [
+     "energies"
+    ],
+    "reason": "Energies Instructions for Authors contains explicit generative-AI guidance in manuscript preparation, acknowledgments, and authorship sections. ([mdpi.com](https://www.mdpi.com/journal/energies/instructions?utm_source=openai))"
+   },
+   {
+    "url": "https://www.mdpi.com/journal/hydrology/instructions",
+    "level": "journal",
+    "applies_to": [
+     "hydrology"
+    ],
+    "reason": "Hydrology Instructions for Authors contains explicit generative-AI authorship guidance. ([mdpi.com](https://www.mdpi.com/journal/hydrology/instructions?utm_source=openai))"
+   },
+   {
+    "url": "https://www.mdpi.com/journal/ijgi/instructions",
+    "level": "journal",
+    "applies_to": [
+     "isprs-international-journal-of-geo-information"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/land/instructions",
+    "level": "journal",
+    "applies_to": [
+     "land"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/mathematics/instructions",
+    "level": "journal",
+    "applies_to": [
+     "mathematics"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/smartcities/instructions",
+    "level": "journal",
+    "applies_to": [
+     "smart-cities"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/sustainability/instructions",
+    "level": "journal",
+    "applies_to": [
+     "sustainability"
+    ],
+    "reason": "Input-supplied venue-specific Instructions for Authors page, retained for archive inspection. Direct retrieval was rate-limited and its AI text was not independently verified in this run."
+   },
+   {
+    "url": "https://www.mdpi.com/journal/water/instructions",
+    "level": "journal",
+    "applies_to": [
+     "water"
+    ],
+    "reason": "Venue-specific Instructions for Authors candidate following MDPI's journal instructions pattern. Retained for archive inspection; direct retrieval was rate-limited and its AI text was not independently verified."
+   }
+  ],
+  "notes": "Searched MDPI-wide ethics, authorship, author-information, editorial-process, AI-policy announcements, official blog guidance, and journal-specific instructions URLs for all 13 venues. Also searched ISPRS material for a separate applicable host or co-publisher policy; none was identified. Many direct MDPI requests returned HTTP 429, so indexed text supplied the evidence for several confirmed pages; unverified journal-pattern candidates are explicitly marked. BDCC uses the uppercase journal slug in its public links. The supplied /authors and /editorial_process pages were checked but are not listed: available indexed text did not establish guidance on authors' own AI use; the editorial-process AI reference concerned publisher-side image screening. Their historical AI content remains unverified. No policy-setter mismatch was established. This is a discovery list for later archive inspection, not a determination of requirements or their effective dates."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 95.9,
+ "usage": {
+  "input": 93760,
+  "cached_input": 5044,
+  "output": 3717,
+  "reasoning": 1743
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "paper_key": "P027",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 23, Figure A1 (Appendix A)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Page 23 shows the full classification prompt as a screenshot of a Power Automate JSON payload (Title, Description, Source URL placeholders, 15 disaster types, output format, three worked examples). Not in the packet text.",
+      "coverage": "likely_complete",
+      "coverage_reason": "The text says the engineered prompt used for classification is depicted in Figure A1; the picture shows one full template with placeholders, instructions and output format, and it is the only prompt the study describes."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:DrSufi/DisasterHypothesis file NewsDisaster28March2025.xlsx",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "https://github.com/DrSufi/DisasterHypothesis, (accessed on 15",
+      "evidence_note": "Spreadsheet (2,203,048 bytes) said to hold the 19,130 GPT-structured disaster records; its contents are not shown in the packet, only its name and size.",
+      "coverage": "likely_complete",
+      "coverage_reason": "The paper calls it the final dataset of 19,130 records with the GPT-extracted fields; raw model responses and the unfiltered articles are not described as included. Contents were not inspected."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 10, Section 5.1",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "GPT-3.5 Turbo API was",
+      "evidence_note": "Model named as GPT-3.5 Turbo via API, orchestrated by Power Automate; no snapshot version, temperature or other parameters given.",
+      "coverage": "partial",
+      "coverage_reason": "Only the model family and the access route are given; no dated model version or sampling parameters appear in the text or figures."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:DrSufi/DisasterHypothesis",
+      "own_material": true,
+      "reason": "The authors give it as where their resulting dataset of 19,130 AI-structured news records is made publicly available."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 8 (whole page rendered)",
+    "main p. 11 (whole page rendered)",
+    "main p. 12 (whole page rendered)",
+    "main p. 13 (whole page rendered)",
+    "main p. 14 (whole page rendered)",
+    "main p. 15 (whole page rendered)",
+    "main p. 16 (whole page rendered)",
+    "main p. 17 (whole page rendered)",
+    "main p. 18 (whole page rendered)",
+    "main p. 20 (whole page rendered)",
+    "main p. 23 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository snapshot holds one xlsx only; no code or prompt files. The Power Automate/Power BI/Python workflow (Figures 2 and 4) is described and drawn but no scripts are given, so no code item. Figures 3, 5-9 and Tables 2-7 are aggregates, not outputs. Fig. A1 payload uses a parts/text JSON shape.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "likely_complete",
+      "reason": "One classification/extraction prompt with placeholders, instructions and worked examples is shown in Figure A1 (image only); no other prompts are described.",
+      "form": "image"
+    },
+    {
+      "part": "output",
+      "coverage": "likely_complete",
+      "reason": "A public xlsx is said to hold all 19,130 structured records; raw model responses are not mentioned and the file contents were not visible in the packet.",
+      "form": "text"
+    },
+    {
+      "part": "code",
+      "coverage": "description_only",
+      "reason": "Analysis in Python 3.11 within Power BI and the Power Automate flows are described and diagrammed; no scripts or flow definitions are given.",
+      "form": "not_given"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Model named as GPT-3.5 Turbo API; no version snapshot, temperature or other parameters are given.",
+      "form": "text"
+    }
+  ]
+}

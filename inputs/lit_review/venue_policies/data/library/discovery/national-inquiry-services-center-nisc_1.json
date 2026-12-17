@@ -1,0 +1,82 @@
+{
+ "form": {
+  "setter": "National Inquiry Services Center (NISC)",
+  "pages": [
+   {
+    "url": "https://nisc.com/media/docs/168120427311.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "NISC's Ethical Considerations in Research Publication document, directly linked from this journal's author instructions, contains author-facing text about LLMs, generative AI and chatbots."
+   },
+   {
+    "url": "https://www.nisc.co.za/media/docs/168120410511.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "A separately indexed copy of NISC's Ethical Considerations in Research Publication contains the same author-facing AI passage; retained as a distinct document address for archive discovery."
+   },
+   {
+    "url": "https://nisc.com/products/4/journals/african-journal-of-range-and-forage-science",
+    "level": "journal",
+    "applies_to": [
+     "african-journal-of-range-and-forage-science"
+    ],
+    "reason": "Contains the journal's Instructions for Authors and editorial policy, which explicitly incorporates and links NISC's ethical considerations document containing AI guidance."
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tarf20",
+    "level": "journal",
+    "applies_to": [
+     "african-journal-of-range-and-forage-science"
+    ],
+    "reason": "Journal-specific Instructions for Authors address on co-publisher Taylor & Francis Online; retained for archived inspection, although live retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Taylor & Francis co-publishes this journal with NISC. Its AI policy includes an author-facing section; editor and reviewer provisions are part of the same document."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Co-publisher's journal-wide authorship policy includes sections addressing authors' use of AI-based tools and technologies for content generation."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Co-publisher's author-facing editorial guidance specifically addresses AI use in research and manuscript preparation."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Co-publisher's images and figures policy applies to its journals and contains author-facing guidance about AI-generated or AI-modified images and figures."
+   }
+  ],
+  "notes": "Searched both nisc.co.za and nisc.com for AI, authorship, publication ethics and author instructions; inspected the journal's NISC instructions and linked ethics PDF; searched Taylor & Francis author policies and journal-specific instructions. NISC's journal address redirects from nisc.co.za to nisc.com. The two listed ethics PDFs have distinct filenames but currently contain matching AI passages. No separate NISC-wide AI announcement was found. NISC's general Author Information page was inspected but contained no explicit AI text. Taylor & Francis identifies the journal as co-published with NISC in association with the Grassland Society of Southern Africa. The Taylor & Francis journal-specific instructions could not be inspected live and remain an unverified archive candidate."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 46.6,
+ "usage": {
+  "input": 42869,
+  "cached_input": 5044,
+  "output": 1392,
+  "reasoning": 555
+ }
+}

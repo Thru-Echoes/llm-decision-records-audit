@@ -1,0 +1,204 @@
+{
+ "form": {
+  "setter": "IEEE",
+  "pages": [
+   {
+    "url": "https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IEEE Publication Services and Products Board Operations Manual, the overarching publication-policy document referenced by IEEE's author-facing AI guidance. It includes author provisions alongside editorial and review provisions. ([pspb.ieee.org](https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://www.ieee-pels.org/wp-content/uploads/2024/01/opsmanual.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IEEE society-hosted copy of the IEEE-wide PSPB Operations Manual, amended October 6, 2023. This distinct PDF contains author-facing AI-generated-content provisions and is useful for historical retrieval. ([ieee-pels.org](https://www.ieee-pels.org/wp-content/uploads/2024/01/opsmanual.pdf))"
+   },
+   {
+    "url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/",
+    "level": "publisher",
+    "applies_to": [
+     "ieee-geoscience-and-remote-sensing-magazine",
+     "ieee-transactions-on-geoscience-and-remote-sensing"
+    ],
+    "reason": "IEEE Author Center policy page for periodical submissions, containing an explicit AI-generated-content section addressed to authors. Reviewer provisions appear in the same policy document. ([journals.ieeeauthorcenter.ieee.org](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/))"
+   },
+   {
+    "url": "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/",
+    "level": "publisher",
+    "applies_to": [
+     "2024-international-conference-on-decision-aid-sciences-and-a",
+     "2024-ist-africa-conference",
+     "2025-5th-asia-pacific-conference-on-communications-technolog",
+     "2025-8th-international-conference-on-computer-information-sc",
+     "2025-ieee-international-conference-on-consumer-technology-eu",
+     "2025-international-conference-on-information-and-communicati",
+     "international-conference-on-electrical-computer-communicat",
+     "proceeding-of-2025-ieee-2nd-international-conference-on-deep",
+     "tqcebt-2024-2nd-ieee-international-conference-on-trends-in"
+    ],
+    "reason": "IEEE Author Center conference submission-policy page containing author-facing guidelines for AI-generated content. ([conferences.ieeeauthorcenter.ieee.org](https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/))"
+   },
+   {
+    "url": "https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IEEE's April 16, 2024 author-guidance announcement explicitly addresses AI-generated material in articles submitted to IEEE publications. ([open.ieee.org](https://open.ieee.org/author-guidelines-for-artificial-intelligence-ai-generated-text/?utm_source=openai))"
+   },
+   {
+    "url": "https://open.ieee.org/protecting-research-integrity-best-practices-for-authors-using-ai-assisted-research/",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IEEE author-facing guidance on AI-assisted research, source verification, citations, and manuscript preparation; it also directs IEEE authors to the AI-generated-text guidelines. This is a newer discovery, not evidence of what applied in 2024\u20132025. ([open.ieee.org](https://open.ieee.org/protecting-research-integrity-best-practices-for-authors-using-ai-assisted-research/?utm_source=openai))"
+   },
+   {
+    "url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/video-tutorials/",
+    "level": "publisher",
+    "applies_to": [
+     "ieee-geoscience-and-remote-sensing-magazine",
+     "ieee-transactions-on-geoscience-and-remote-sensing"
+    ],
+    "reason": "Author tutorial page with a dedicated IEEE AI-policy item and author-facing text about AI-content disclosure and AI-assisted editing. ([journals.ieeeauthorcenter.ieee.org](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/video-tutorials/?utm_source=openai))"
+   },
+   {
+    "url": "https://conferences.ieeeauthorcenter.ieee.org/become-an-ieee-conference-author/video-tutorials/",
+    "level": "publisher",
+    "applies_to": [
+     "2024-international-conference-on-decision-aid-sciences-and-a",
+     "2024-ist-africa-conference",
+     "2025-5th-asia-pacific-conference-on-communications-technolog",
+     "2025-8th-international-conference-on-computer-information-sc",
+     "2025-ieee-international-conference-on-consumer-technology-eu",
+     "2025-international-conference-on-information-and-communicati",
+     "international-conference-on-electrical-computer-communicat",
+     "proceeding-of-2025-ieee-2nd-international-conference-on-deep",
+     "tqcebt-2024-2nd-ieee-international-conference-on-trends-in"
+    ],
+    "reason": "Conference-author tutorial page with a dedicated IEEE AI-policy item and accompanying author-facing guidance text. ([conferences.ieeeauthorcenter.ieee.org](https://conferences.ieeeauthorcenter.ieee.org/become-an-ieee-conference-author/video-tutorials/?utm_source=openai))"
+   },
+   {
+    "url": "https://forms1.ieee.org/rs/682-UPB-550/images/IEEE_Authorship_China_Slides_Presentation.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IEEE-hosted author-training presentation containing an ethical-publishing section on AI-generated text that explicitly addresses papers submitted to IEEE conferences and periodicals. ([forms1.ieee.org](https://forms1.ieee.org/rs/682-UPB-550/images/IEEE_Authorship_China_Slides_Presentation.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://www.cisat.org/GuidelinesforAITools",
+    "level": "conference",
+    "applies_to": [
+     "2025-8th-international-conference-on-computer-information-sc"
+    ],
+    "reason": "CISAT's dedicated author-facing generative-AI guidelines. The rolling conference site currently displays a later edition, while its history page identifies CISAT 2025; retain this policy address for archive checking rather than assume its current wording applied in 2025. ([cisat.org](https://www.cisat.org/GuidelinesforAITools))"
+   },
+   {
+    "url": "https://www.cisat.org/submission",
+    "level": "conference",
+    "applies_to": [
+     "2025-8th-international-conference-on-computer-information-sc"
+    ],
+    "reason": "CISAT's own rolling submission-instructions address, retained as a venue-level archive candidate. Its navigation links to the dedicated AI guidelines; current body text was not confirmed to contain author AI rules. ([cisat.org](https://www.cisat.org/submission))"
+   },
+   {
+    "url": "https://www.grss-ieee.org/instructions-for-authors/",
+    "level": "journal",
+    "applies_to": [
+     "ieee-geoscience-and-remote-sensing-magazine"
+    ],
+    "reason": "GRSS's official submission-resource page links this address as the instructions for GRSM authors. Direct retrieval timed out, so its AI-policy text remains unverified; retained for venue-level archive inspection. ([grss-ieee.org](https://www.grss-ieee.org/publications/author-resources/submit-your-paper/))"
+   },
+   {
+    "url": "https://www.grss-ieee.org/publications/author-resources/tgrs-information-for-authors/",
+    "level": "journal",
+    "applies_to": [
+     "ieee-transactions-on-geoscience-and-remote-sensing"
+    ],
+    "reason": "Official TGRS information-for-authors page. Retained as the venue-specific instructions candidate requested for historical inspection; no explicit AI provision was found in the retrieved current body. ([grss-ieee.org](https://www.grss-ieee.org/publications/author-resources/tgrs-information-for-authors/))"
+   },
+   {
+    "url": "https://www.acctcs.org/submission.html",
+    "level": "conference",
+    "applies_to": [
+     "2025-5th-asia-pacific-conference-on-communications-technolog"
+    ],
+    "reason": "Official ACCTCS rolling submission-guidelines address. The site currently displays the 2026 edition and records the completion of ACCTCS 2025. Retained for historical inspection; no explicit AI rule was found in the retrieved current instructions. ([acctcs.org](https://www.acctcs.org/submission.html))"
+   },
+   {
+    "url": "https://www.icdlcv.org/author/",
+    "level": "conference",
+    "applies_to": [
+     "proceeding-of-2025-ieee-2nd-international-conference-on-deep"
+    ],
+    "reason": "Official DLCV author-guide address, also identified in a 2025 conference announcement. The rolling page currently displays 2026 instructions; no explicit AI rule was found in its current body. ([icdlcv.org](https://www.icdlcv.org/author/))"
+   },
+   {
+    "url": "https://www.iceccme.com/2024/submission",
+    "level": "conference",
+    "applies_to": [
+     "international-conference-on-electrical-computer-communicat"
+    ],
+    "reason": "Edition-specific ICECCME 2024 submission and camera-ready instructions. Retained as the venue-level archive candidate; the indexed text did not show an explicit author AI provision. ([iceccme.com](https://www.iceccme.com/2024/submission?utm_source=openai))"
+   },
+   {
+    "url": "https://tqcebt.christuniversity.in/guidelines.html",
+    "level": "conference",
+    "applies_to": [
+     "tqcebt-2024-2nd-ieee-international-conference-on-trends-in"
+    ],
+    "reason": "TQCEBT's rolling conference-guidelines address. It now presents the 2026 edition, so applicability to the 2024 edition requires archived copies. No explicit AI rule was found in the retrieved current body. ([tqcebt.christuniversity.in](https://tqcebt.christuniversity.in/guidelines.html))"
+   },
+   {
+    "url": "https://tqcebt.christuniversity.in/submission.html",
+    "level": "conference",
+    "applies_to": [
+     "tqcebt-2024-2nd-ieee-international-conference-on-trends-in"
+    ],
+    "reason": "Separate TQCEBT submission-instructions address on the rolling conference site. Retained for historical inspection; current text addresses the 2026 edition and did not show explicit AI rules. ([tqcebt.christuniversity.in](https://tqcebt.christuniversity.in/submission.html))"
+   },
+   {
+    "url": "https://dasa24.asu.edu.bh/",
+    "level": "conference",
+    "applies_to": [
+     "2024-international-conference-on-decision-aid-sciences-and-a"
+    ],
+    "reason": "Historically advertised official DASA 2024 author-information site. It now redirects to DASA 2026, so the original edition-specific address is retained for archive retrieval rather than replaced with the unrelated current-edition destination. AI text could not be verified. ([bh.linkedin.com](https://bh.linkedin.com/in/husein-bani-issa-661a911a2?utm_source=openai))"
+   },
+   {
+    "url": "https://attend.ieee.org/icct-europe/",
+    "level": "conference",
+    "applies_to": [
+     "2025-ieee-international-conference-on-consumer-technology-eu"
+    ],
+    "reason": "Official ICCT-Europe 2025 conference address advertised by IEEE Consumer Technology Society material. Robots restrictions prevented inspection and discovery of a reliable author-instructions subpage; retained as an unresolved author-information archive candidate. ([faculty.eng.ufl.edu](https://faculty.eng.ufl.edu/sandip/wp-content/uploads/sites/681/2025/01/icem25.pdf?utm_source=openai))"
+   },
+   {
+    "url": "https://2025.icoict.org/",
+    "level": "conference",
+    "applies_to": [
+     "2025-international-conference-on-information-and-communicati"
+    ],
+    "reason": "Official ICoICT 2025 site identified by IEEE Indonesia Section's author-facing conference announcement. The site currently returns an account-suspended page, so author-instructions paths and AI wording could not be verified. The mapping from the truncated input title is probable rather than certain. ([ieee.id](https://ieee.id/2025-international-conference-on-information-and-communication-technology-icoict/?utm_source=openai))"
+   }
+  ],
+  "notes": "Searched IEEE-wide AI, publication ethics, authorship, submission policies, PSPB manuals, announcements, and author tutorials first, then searched each venue name and inspected available conference and GRSS author-resource navigation. Confirmed AI-bearing pages are distinguished in reasons from venue-instructions/archive candidates whose current text has no confirmed AI provision. Identified truncated titles as DASA, ACCTCS, CISAT, ICCT-Europe, DLCV, and probably ICECCME and ICoICT; the ICoICT mapping is not uniquely established by the supplied truncated title. IST-Africa 2024 was searched, but its official site was inaccessible and no independently verified, edition-specific author-policy URL was established; therefore no guessed IST-Africa URL is listed. DASA's 2024 domain redirects to the 2026 event; CISAT, ACCTCS, DLCV, and TQCEBT use rolling sites now displaying later editions. ICCT-Europe blocked retrieval and ICoICT 2025 was suspended. The old DASA address is intentionally preserved for historical archives despite its current redirect. No external hosting or co-publishing company's author-AI policy was verified as applicable to these particular venues, so no platform-level page is asserted. Pages belonging only to unrelated IEEE journals or conferences were excluded, even when they reproduce IEEE-wide policy. This discovery is not exhaustive where sites were inaccessible, and current pages do not establish policy wording at the input years."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 148.4,
+ "usage": {
+  "input": 120616,
+  "cached_input": 5789,
+  "output": 5625,
+  "reasoning": 2558
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "paper_key": "P036",
+ "task": "pass",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-16T02:36:34Z",
+ "finished": "2026-11-16T02:39:23Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 173475,
+ "subagent_tokens": 265338,
+ "tool_uses": 51,
+ "notice_matches_file": true
+}

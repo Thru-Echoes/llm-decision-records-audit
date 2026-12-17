@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P038",
+  "received_date": "2024-03-18",
+  "revised_date": "2024-04-30",
+  "accepted_date": "2024-05-19",
+  "published_date": "2024",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "These photos served as input into FloodDepth-GPT, and the floodwater depth estimation for each photo was obtained using the model."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The primary objective of this study is to explore the potential of GPT-4 in estimating floodwater depth, effectively positioning it as a potential human equivalent in this task."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "This framework, FloodDepth-GPT, uses a GPT-4 model Python API to estimate the floodwater depth."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4 Vision",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "GPT-4 Vision (GPT-4 hereafter), a large-scale multimodal model, has demonstrated several impressive abilities of vision-language understanding and generation (OpenAI, 2023)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "This framework, FloodDepth-GPT, uses a GPT-4 model Python API to estimate the floodwater depth."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "GPT-4 Vision (GPT-4 hereafter), a large-scale multimodal model, has demonstrated several impressive abilities of vision-language understanding and generation (OpenAI, 2023)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "The GPT-4 model, developed by OpenAI, was trained using increasingly large amounts of data and has proven to be highly effective at extracting valuable information from images, even without requiring a separate training dataset."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "- Flood related photos will be an input. Estimate the floodwater depth based on visible reference points in this image. In estimating the flood water depth, consider the following height metrics for common features:"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "This framework, FloodDepth-GPT, uses a GPT-4 model Python API to estimate the floodwater depth."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "To evaluate the performance of the GPT model, this study compared the floodwater depth estimated by FloodDepth-GPT (GPT Estimation) and floodwater depth estimated manually by five individuals (manual estimation). The manual estimation processes were conducted independently, and used the average heights detailed in Tables 1, 2 and 3."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "These photos served as input into FloodDepth-GPT, and the floodwater depth estimation for each photo was obtained using the model."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.1 Overview of the proposed approach",
+   "quote": "This framework, FloodDepth-GPT, uses a GPT-4 model Python API to estimate the floodwater depth."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI (2023). GPT-4 technical report. 4, 1\u2013100."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 5",
+   "quote": "Sample of FloodDepth-GPT response (Appendix 2 provides more samples)"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4 Discussion and future research",
+   "quote": "This study introduces a new approach to estimate floodwater depth by leveraging the ability of GPT-4. This method utilizes structured prompts to analyze flood photos and estimate floodwater depth."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "FloodDepth-GPT is the authors\u2019 customized GPT-4-based framework, not a separately identified underlying model. Appendix 1 supplies the prompt; Appendix 2 presents sample responses, although response content embedded in images is not transcribed in the supplied text. No exact API snapshot, inference settings, or dates of use are reported. Only the publication year is printed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 39.5,
+ "usage": {
+  "input": 31403,
+  "cached_input": 17047,
+  "output": 2528,
+  "reasoning": 228
+ }
+}

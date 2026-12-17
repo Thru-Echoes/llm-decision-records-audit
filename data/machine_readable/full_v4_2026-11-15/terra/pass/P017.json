@@ -1,0 +1,141 @@
+{
+ "paper_key": "P017",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "combining real-time data, emergency protocols, and",
+   "evidence_note": "Describes the ingredients of the AI agent's engineered prompts.",
+   "coverage": "description_only",
+   "coverage_reason": "The ingredients are described, but the prompt wording is not given here."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Using structured feedback via semantic prompts",
+   "evidence_note": "Describes prompts used for expert feedback during collaborative refinement.",
+   "coverage": "description_only",
+   "coverage_reason": "The feedback prompts and their wording are not supplied."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "generate and prioritize 3 critical response actions. Justify each action.",
+   "evidence_note": "A prompt with an expert role and placeholders for fire location, wind speed and threatened residents.",
+   "coverage": "example_only",
+   "coverage_reason": "The paper introduces this as an example of the prompt structure; it does not establish that it is the full set used in simulation and feedback."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "AI-generated plans, and",
+   "evidence_note": "The paper says the system produces step-by-step logs including AI-generated plans.",
+   "coverage": "description_only",
+   "coverage_reason": "The logs and full generated plans are not reproduced here."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 13, Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Conventional deployment + manual command",
+   "evidence_note": "The table summarizes four candidate schemes and their scores; it does not reproduce the generated plans themselves.",
+   "coverage": "description_only",
+   "coverage_reason": "The scheme descriptions and scoring table summarize the candidates rather than provide the underlying model responses."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we developed a tailored simulation using a Python",
+   "evidence_note": "The paper describes a Python simulation and its LLM-integrated agent, but supplies no code listing.",
+   "coverage": "description_only",
+   "coverage_reason": "The implementation is described in prose; no runnable AI-step code is provided."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "(v3.13) ABM platform.",
+   "evidence_note": "Identifies the Python version used for the simulation platform.",
+   "coverage": "partial",
+   "coverage_reason": "The platform version is supplied, but LLM invocation and generation settings are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 11",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "including GPT, DeepSeek, and Kimi, which serve",
+   "evidence_note": "Names model families used as semantic understanding and strategy generation engines.",
+   "coverage": "partial",
+   "coverage_reason": "The model families are named without complete versions or inference configuration."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 12",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "specifically the DeepSeek-R1, generates multiple candidate",
+   "evidence_note": "Identifies DeepSeek-R1 as the model generating candidate strategies in the case study.",
+   "coverage": "partial",
+   "coverage_reason": "The model is identified, but temperature, other generation parameters and deployment details are not reported."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 13 (whole page rendered)",
+  "main p. 15 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section contains no link entries. Figures 2 and 3 are workflow diagrams, not code. Table 2 summarizes candidate schemes and scores rather than reproducing full model outputs. Raw data are available on request, but the paper does not specify that they include LLM outputs.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "One illustrative strategy-generation prompt is provided. The complete prompts for simulation rounds and expert feedback are not given.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "The paper describes generated plans and summarizes candidate schemes and scores, but does not reproduce the underlying model responses or logs.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "The Python simulation and LLM-agent workflow are described, but no runnable AI-step code is supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "DeepSeek-R1, other model families and Python 3.13 are identified; generation parameters and deployment details are missing.",
+   "form": "text"
+  }
+ ]
+}

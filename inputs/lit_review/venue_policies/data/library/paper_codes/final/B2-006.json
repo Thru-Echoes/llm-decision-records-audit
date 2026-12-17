@@ -1,0 +1,151 @@
+{
+ "paper_key": "B2-006",
+ "received_date": "2025-05-29",
+ "revised_date": "",
+ "accepted_date": "2025-07-25",
+ "published_date": "2025-07-31",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "yes",
+  "quote": "SpeciMate offers the option to use multimodal AI models that can process images directly, potentially performing OCR, translation and entity extraction in a single pass."
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "SpeciMate extracts structured metadata from unstructured label text using large language models (LLMs)."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Sample \"a\" demonstrates results from using a multimodal model (openAI GPT-4.1) to extract the data without the OCR process, correctly extracting and formatting almost all requested columns, with notable errors on the hard-to-read handwriting on determiner name and determination date."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "Our work has resulted in an easy-to-use application which incorporates diverse AI models, including LLMs, such as OpenAI\u2019s GPT-4 and others, for no-shot named entity recognition of OCR text combined with an interactive human-AI collaborative workflow specifically designed for natural history collections."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "GPT-4",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Our work has resulted in an easy-to-use application which incorporates diverse AI models, including LLMs, such as OpenAI\u2019s GPT-4 and others, for no-shot named entity recognition of OCR text combined with an interactive human-AI collaborative workflow specifically designed for natural history collections."
+  },
+  {
+   "name": "GPT-4.1",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The application currently accesses OpenAI models, ranging from GPT-4.1 to GPT-4o-mini, with the option to use multimodal models that can perform multiple processes on the images simultaneously."
+  },
+  {
+   "name": "GPT-4o-mini",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The application currently accesses OpenAI models, ranging from GPT-4.1 to GPT-4o-mini, with the option to use multimodal models that can perform multiple processes on the images simultaneously."
+  },
+  {
+   "name": "GPT-4.1-mini",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "For example, using openAI\u2019s high-quality GPT-4.1 model is usually preferred to the GPT-4.1-mini model, although the faster and cheaper \u201cmini\u201d model may be quite usable in some cases."
+  },
+  {
+   "name": "Phi-3.1-mini-4k-instruct-Q4_K_M.gguf",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "This was tested successfully using the LM Studio application (https://lmstudio.ai/) to host a local LLM (Phi-3.1-mini-4k-instruct-Q4_K_M.gguf) on a Macbook Pro with M1 Pro chip and 16 GB memory running macOS 13.7.5."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The application currently accesses OpenAI models, ranging from GPT-4.1 to GPT-4o-mini, with the option to use multimodal models that can perform multiple processes on the images simultaneously."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "This was tested successfully using the LM Studio application (https://lmstudio.ai/) to host a local LLM (Phi-3.1-mini-4k-instruct-Q4_K_M.gguf) on a Macbook Pro with M1 Pro chip and 16 GB memory running macOS 13.7.5."
+ },
+ "provider_given": {
+  "value": "partial",
+  "quote": "The application currently accesses OpenAI models, ranging from GPT-4.1 to GPT-4o-mini, with the option to use multimodal models that can perform multiple processes on the images simultaneously."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "A temperature setting of 0 is used with openAI LLMs to reduce the likelihood of random results (or \u201challucinations\u201d) during the metadata extraction process."
+ },
+ "prompts_disclosed": {
+  "value": "partial",
+  "quote": "You are an expert botanist with taxonomic and curatorial expertise. The OCR data from this herbarium specimen may have errors, so use all your knowledge about plant species, biological collections, curators, collectors, locations and dates to correct them, when possible, to provide accurate data as requested. Use modern names for location data."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "SpeciMate extracts structured metadata from unstructured label text using large language models (LLMs)."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Following batch processing of specimen image sets, each specimen can be curated using a dedicated specimen metadata curation screen, which allows the user to check and edit the results while viewing the specimen image."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The development and use of SpeciMate shows how human-AI collaboration can effectively extract metadata from biological specimens through two key phases: prompt engineering, where human domain expertise guides AI models to extract metadata of interest and data curation, where human review ensures accuracy, while AI models provide scalable pattern recognition."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "Project description",
+  "quote": "SpeciMate extracts structured metadata from unstructured label text using large language models (LLMs)."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Table 1.",
+  "quote": "Example LLM prompt details to extract metadata from herbarium specimens, including column specifications and formatting instructions, for use in the SpeciMate application."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "Hallucinations and Other Errors",
+  "quote": "A temperature setting of 0 is used with openAI LLMs to reduce the likelihood of random results (or \u201challucinations\u201d) during the metadata extraction process."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "This is a software-description paper reporting LLM integration and qualitative evaluation of extraction capabilities, not manuscript-writing assistance. Google Vision OCR and Google Translate are also reported, but are not identified as generative AI and are excluded from the generative-AI tool inventory. LM Studio is described as hosting infrastructure for the named local Phi model. Table 1 supplies an example herbarium prompt, not all prompts used for the different specimen types and multimodal workflows. Verification is described as an application workflow; sample outputs are explicitly presented without user curation. A GitHub software repository is linked, but no missing supplement containing AI-use prompts, logs or outputs is explicitly identified."
+}

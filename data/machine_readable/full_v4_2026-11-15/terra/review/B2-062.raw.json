@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-EkgpOgkzapvHxnTYdZaGIgHknFxxZ",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\n  \"settled\": {\n    \"paper_key\": \"B2-062\",\n    \"items\": [\n      {\n        \"part\": \"prompt\",\n        \"source\": \"main\",\n        \"where\": \"main p. 10–11, Section 2.3.3\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"The API interface was prompted with the description: “Urban relevance refers to whether\",\n        \"evidence_note\": \"The quoted API description defines urban relevance and visual sensitivity and specifies a 0–1 scoring range.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The paper quotes a scoring description, but does not establish that it contains the full request or provide the separate screening instructions.\"\n      },\n      {\n        \"part\": \"prompt\",\n        \"source\": \"main\",\n        \"where\": \"main p. 5, Section 2.2.2\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"After preliminary text sentiment analysis using GPT-4o to eliminate\",\n        \"evidence_note\": \"The paper describes GPT-4o screening for relevance but does not give the screening prompt.\",\n        \"coverage\": \"description_only\",\n        \"coverage_reason\": \"The screening task is described without its instructions or template.\"\n      },\n      {\n        \"part\": \"output\",\n        \"source\": \"main\",\n        \"where\": \"main p. 5, Section 2.2.2\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"images and their corresponding textual reviews remained.\",\n        \"evidence_note\": \"The text reports that 920 images and corresponding reviews remained after GPT-4o screening, but gives no individual screening labels.\",\n        \"coverage\": \"description_only\",\n        \"coverage_reason\": \"The retained count summarizes screening results; the individual model decisions are not supplied.\"\n      },\n      {\n        \"part\": \"output\",\n        \"source\": \"main\",\n        \"where\": \"main p. 10–11, Section 2.3.3\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"language model, was employed to extract visual sensitivity scores from social media\",\n        \"evidence_note\": \"The paper describes numerical sentiment scores produced from comments, without reporting individual GPT-4o scores.\",\n        \"coverage\": \"description_only\",\n        \"coverage_reason\": \"The scores are described but no individual model outputs are provided.\"\n      },\n      {\n        \"part\": \"settings\",\n        \"source\": \"main\",\n        \"where\": \"main p. 10–11, Section 2.3.3\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"For processing textual evaluations, the GPT-4o model, an advanced generative\",\n        \"evidence_note\": \"The paper identifies GPT-4o and an API interface for comment analysis.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The model family and interface are identified, but the precise model snapshot and inference parameters are not.\"\n      },\n      {\n        \"part\": \"settings\",\n        \"source\": \"main\",\n        \"where\": \"main p. 7, Figure 4\",\n        \"form\": \"image\",\n        \"own_material\": true,\n        \"evidence_quote\": \"\",\n        \"evidence_note\": \"The framework diagram labels the text-sentiment analysis component GPT-3, unlike the prose identifying GPT-4o.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The diagram names a model but does not provide an exact version or inference parameters.\"\n      }\n    ],\n    \"links\": [\n      {\n        \"link\": \"dataverse:DVN/GIYGJU\",\n        \"own_material\": false,\n        \"reason\": \"The paper cites this as the source of an external nighttime-light dataset.\"\n      },\n      {\n        \"link\": \"zenodo:12779975\",\n        \"own_material\": false,\n        \"reason\": \"The paper cites this record as the source of the China land-cover dataset.\"\n      }\n    ],\n    \"images_viewed\": [\n      \"Picture: main p. 1 (whole page rendered)\",\n      \"Picture: main p. 4 (whole page rendered)\",\n      \"Picture: main p. 5 (whole page rendered)\",\n      \"Picture: main p. 6 (whole page rendered)\",\n      \"Picture: main p. 7 (whole page rendered)\",\n      \"Picture: main p. 9 (whole page rendered)\",\n      \"Picture: main p. 10 (whole page rendered)\",\n      \"Picture: main p. 11 (whole page rendered)\",\n      \"Picture: main p. 12 (whole page rendered)\",\n      \"Picture: main p. 13 (whole page rendered)\",\n      \"Picture: main p. 14 (whole page rendered)\",\n      \"Picture: main p. 16 (whole page rendered)\",\n      \"Picture: main p. 17 (whole page rendered)\",\n      \"Picture: main p. 18 (whole page rendered)\"\n    ],\n    \"packet_read\": \"all\",\n    \"notes\": \"The raw data are available on request, but the statement does not specify whether GPT outputs are included. Figure 2 shows input comments, not model outputs; the MLP diagram is not runnable code. The Dataverse snapshot returned HTTP 202 with no files, and most Zenodo files were not downloaded; both are external datasets.\",\n    \"parts\": [\n      {\n        \"part\": \"prompt\",\n        \"coverage\": \"partial\",\n        \"reason\": \"The paper quotes an API scoring description, but does not provide the complete screening instructions or establish that the scoring description is the full request.\",\n        \"form\": \"text\"\n      },\n      {\n        \"part\": \"output\",\n        \"coverage\": \"description_only\",\n        \"reason\": \"The paper describes GPT-generated scores and screening decisions and reports a retained count, but gives no individual scores or labels.\",\n        \"form\": \"not_given\"\n      },\n      {\n        \"part\": \"code\",\n        \"coverage\": \"none\",\n        \"reason\": \"No runnable code for the GPT-4o step is provided or specifically identified.\",\n        \"form\": \"not_given\"\n      },\n      {\n        \"part\": \"settings\",\n        \"coverage\": \"partial\",\n        \"reason\": \"The prose names GPT-4o and an API interface; Figure 4 instead labels GPT-3. An exact snapshot and inference parameters are not given.\",\n        \"form\": \"text\"\n      }\n    ]\n  },\n  \"changes\": []\n}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794796426,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 1640,
+  "prompt_tokens": 44535,
+  "total_tokens": 46175,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 228,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "Applied Energy Innovation Institute (AEii)",
+  "pages": [
+   {
+    "url": "https://www.energy-proceedings.org/instructions-for-authors/",
+    "level": "journal",
+    "applies_to": [
+     "energy-proceedings"
+    ],
+    "reason": "Venue-specific Instructions for Authors, including publication ethics and authorship provisions. Included as the requested author-guidelines page for archival checking; its current text contains no explicit AI-tool guidance."
+   },
+   {
+    "url": "https://www.energy-proceedings.org/wp-content/uploads/2022/03/Publication-Ethics-and-Malpractice-Statement.pdf",
+    "level": "journal",
+    "applies_to": [
+     "energy-proceedings"
+    ],
+    "reason": "The venue's Publication Ethics and Malpractice Statement addresses authorship and author responsibilities alongside editorial and review procedures. Included as an archival policy candidate; its current text contains no explicit AI-tool guidance."
+   }
+  ],
+  "notes": "Searched AEii, Energy Proceedings, and applied-energy.org for AI policies, generative AI, ChatGPT, AI-assisted writing, authorship, publication ethics, and author instructions; also searched for Scanditale policies. No explicit author-facing AI policy or applicable third-party platform AI policy was located. The listed documents are general author-policy candidates, not confirmed AI-policy pages. Publisher attribution is potentially important: the venue's ethics statement identifies AEii as its supporter and Scanditale AB, Sweden, as its publisher."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.7,
+ "usage": {
+  "input": 46637,
+  "cached_input": 5044,
+  "output": 927,
+  "reasoning": 593
+ }
+}

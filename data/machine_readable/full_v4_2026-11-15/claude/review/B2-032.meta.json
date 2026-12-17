@@ -1,0 +1,12 @@
+{
+ "paper_key": "B2-032",
+ "task": "review",
+ "model": "opus",
+ "started": "2026-11-16T02:26:55Z",
+ "finished": "2026-11-16T02:30:25Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 231609,
+ "subagent_tokens": 122709,
+ "tool_uses": 25,
+ "notice_matches_file": true
+}

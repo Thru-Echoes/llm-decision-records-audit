@@ -1,0 +1,202 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vd514f8dda941",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications.",
+       "operative_phrase": "does not permit",
+       "phrase_form": "declarative",
+       "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research",
+        "code"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Taylor & Francis currently does not permit the use of Generative AI in the creation and manipulation of images and figures, or original research data for use in our publications.",
+       "operative_phrase": "does not permit",
+       "phrase_form": "declarative",
+       "scope_quote": "in the creation and manipulation of images and figures, or original research data for use in our publications",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images",
+        "research",
+        "code"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "For more information, read this guide on Taylor & Francis AI policy .",
+       "operative_phrase": "read",
+       "phrase_form": "imperative",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "For more information, read this guide on Taylor & Francis AI policy ."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The prohibition is also coded under other_instruction because it covers original research data. Code is included in its scope because the following definition expressly includes computer code within images and figures. The definitions of images and figures and manipulation clarify the prohibition but do not define AI or provide separate instructions. The instruction to read the AI policy guide is coded under other_instruction as well as the referral marker. The reference to publications does not explicitly establish coverage of every publisher journal. The AIATSIS reference concerns indigenous research and publishing, not AI use. The excerpt ends mid-sentence."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "code,images,research",
+    "coder2": "code,images,research,unspecified",
+    "final": "code,images,research,unspecified",
+    "status": "coder2 correct",
+    "reason": "The sentence beginning \"For more information, read this guide\" is an additional author-facing AI instruction and names no particular AI use. It therefore adds an unspecified-scope clause alongside the prohibition covering images, research and code."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no scope wording,yes",
+    "final": "no scope wording,yes",
+    "status": "coder2 correct",
+    "reason": "The prohibition names creation and manipulation of images, figures and research data, while the instruction to read the AI policy guide supplies no scope wording. Both values are therefore represented in this topic."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "0",
+    "coder2": "2",
+    "final": "Not assigned; compute later from the corrected operative phrases.",
+    "status": "unresolved",
+    "reason": "The source supplies the operative phrases \"does not permit\" and \"read\", both retained in the corrected form. The supplied rules do not define the numeric strength scale and explicitly reserve binding-strength computation for later, so neither numeric value can be adjudicated here."
+   }
+  ],
+  "notes": "Started from coder 2's form; no agreed fields were changed. The listed strength_max field is absent from the form schema and is a downstream computation, so no numeric strength judgment was added."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 45.9,
+ "usage": {
+  "input": 5924,
+  "cached_input": 3672,
+  "output": 2336,
+  "reasoning": 786
+ }
+}

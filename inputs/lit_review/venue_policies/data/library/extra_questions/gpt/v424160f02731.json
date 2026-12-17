@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "v424160f02731",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "It\u2019s not yet clear how AI will affect publication ethics in the future, as the true scope and ability of AI when it comes to research publications have yet to be explored. However, we at MDPI are following the guidance set by\nCOPE on the matter\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ICMJE",
+    "COPE"
+   ]
+  },
+  "notes": "The excerpt prohibits AI authorship and permits assistance with study design and drafting, but requests no reporting of outputs, human roles, records or limitations. AI\u2019s inability to approve or be accountable for the work is not a request to describe human involvement. The authorship-dispute procedures are not linked to AI misuse."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.7,
+ "usage": {
+  "input": 2791,
+  "cached_input": 2270,
+  "output": 612,
+  "reasoning": 188
+ }
+}

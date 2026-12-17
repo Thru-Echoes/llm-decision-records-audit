@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vde56e1a5b1a0",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use in an appropriate manuscript section, but no specific outputs, records, human roles, or treatment of outputs are requested. The transparency discussion does not require authors to report AI limitations or effects on results. Developing detection technologies does not explicitly say the venue will or may screen submissions. Prohibiting LLM authorship names no consequence for author noncompliance. The linked guide is the publisher's own."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.4,
+ "usage": {
+  "input": 3818,
+  "cached_input": 2270,
+  "output": 497,
+  "reasoning": 179
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-025",
+  "received_date": "2025-09-02",
+  "revised_date": "",
+  "accepted_date": "2025-10-10",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "The AI model GPT\u20104 was used to summarize and extract insights from the most relevant abstracts of each topic and asked to provide a literature review on expert\u2010selected themes."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "First, GPT\u20104 was used to generate titles and summaries for the top\u20105 most representative abstracts of the topics identified with LDA (SUM\u2010LDA). The goal of this experiment was to assess GPT\u20104 proficiency in topic identification and summarization accuracy."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Three sets of experiments were conducted to evaluate GPT\u20104 capabilities."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "For experiment GPT\u2010REV, GPT\u20104 was asked to produce literature reviews on fundamental connectivity themes using the prompt requests E1 to E6 (see below)."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT\u20104",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To this end, experiments with the Generative Pretrained Transformer version 4.0 (GPT\u20104, not to be confused with GPT\u20104o, o1 or other variants) were conducted through its graphical interface (ChatGPT), which has an input token limit of 8,192."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To this end, experiments with the Generative Pretrained Transformer version 4.0 (GPT\u20104, not to be confused with GPT\u20104o, o1 or other variants) were conducted through its graphical interface (ChatGPT), which has an input token limit of 8,192."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "To this end, experiments with the Generative Pretrained Transformer version 4.0 (GPT\u20104, not to be confused with GPT\u20104o, o1 or other variants) were conducted through its graphical interface (ChatGPT), which has an input token limit of 8,192."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "OpenAI. (2023). Gpt\u20104 technical report. ArXiv, abs/2303.08774. Retrieved from https://arxiv.org/abs/2303.08774"
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "In experiment SUM\u2010LDA, the top\u20105 most representative study abstracts per topic obtained by LDA represented the input for newly initialized GPT\u20104 chats, along with prompt request R1 (see below)."
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "R2 \u201cCreate a joint, coherent summary of the following research publications using only one sentence.\u201d R3 \u201cSynthesize the following publications by giving insight into specific aspects of river restoration.\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "First, GPT\u20104 was used to generate titles and summaries for the top\u20105 most representative abstracts of the topics identified with LDA (SUM\u2010LDA). The goal of this experiment was to assess GPT\u20104 proficiency in topic identification and summarization accuracy. Second, to assess GPT\u20104's critical reasoning on a specific domain, a prompt optimization scheme was tested (OPT). Finally, the third test consisted of asking GPT\u20104 to produce reviews on the expert\u2010selected themes of a traditional literature review (GPT\u2010REV)."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "The accuracy of the AI summaries was determined using standard NLP metrics, notably the ROUGE\u20101 and ROUGE\u2010L (Recall\u2010Oriented Understudy for Gisting Evaluation) metrics (Lin, 2004; Lin, 2004), which compute the agreement between AI and expert summaries."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "First, GPT\u20104 was used to generate titles and summaries for the top\u20105 most representative abstracts of the topics identified with LDA (SUM\u2010LDA). The goal of this experiment was to assess GPT\u20104 proficiency in topic identification and summarization accuracy. Second, to assess GPT\u20104's critical reasoning on a specific domain, a prompt optimization scheme was tested (OPT). Finally, the third test consisted of asking GPT\u20104 to produce reviews on the expert\u2010selected themes of a traditional literature review (GPT\u2010REV)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.3. GPT\u20104 Implementation",
+   "quote": "Three sets of experiments were conducted to evaluate GPT\u20104 capabilities."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI. (2023). Gpt\u20104 technical report. ArXiv, abs/2303.08774. Retrieved from https://arxiv.org/abs/2303.08774"
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 2",
+   "quote": "Prevalent Topic Titles in River Connectivity Research From Corpora C1 and C2 According to Expert Judgment and GPT\u20104"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1. Introduction",
+   "quote": "The AI model GPT\u20104 was used to summarize and extract insights from the most relevant abstracts of each topic and asked to provide a literature review on expert\u2010selected themes."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Only the main text was supplied. Supporting Information S1 is referenced for full GPT\u2010REV outputs and other experimental details. Prompt requests R1\u2013R3, E1\u2013E7, and OPT follow-up requests appear in the main text, but full abstract inputs are not supplied. GPT\u20104 and its ChatGPT interface are treated as one tool. LDA is excluded as ordinary statistical topic modeling. Discussion of writing improvements describes potential benefits, not an explicit report of manuscript editing. Corpus collection dates are not dates of GPT\u20104 use. The provider is identified in the references; no temperature or sampling settings are reported."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 63.0,
+ "usage": {
+  "input": 59698,
+  "cached_input": 58122,
+  "output": 3385,
+  "reasoning": 314
+ }
+}

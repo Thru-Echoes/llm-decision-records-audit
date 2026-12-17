@@ -1,0 +1,68 @@
+{
+ "form": {
+  "version_id": "vc08a4041a59b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors must disclose the use of generative AI and AI-assisted technologies in the writing process by adding a statement at the end of their manuscript in the core manuscript file, before the References list. The statement should be placed in a new section entitled \u2018Declaration of Generative AI and AI-assisted technologies in the writing process\u2019.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Human role is supported by the required declaration and its supplied wording identifying the authors as reviewing and editing the content. That generic wording does not identify what outputs were kept, changed or rejected, or how they were edited, so fate_of_outputs is no. The disclosure requests the tool and reason, not particular outputs or manuscript portions. The warning about incorrect, incomplete or biased output does not require authors to discuss those limitations. Elsevier\u2019s own AI policy is not outside guidance; SAGER concerns sex- and gender-based analyses, not AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 18.5,
+ "usage": {
+  "input": 3127,
+  "cached_input": 2270,
+  "output": 931,
+  "reasoning": 422
+ }
+}

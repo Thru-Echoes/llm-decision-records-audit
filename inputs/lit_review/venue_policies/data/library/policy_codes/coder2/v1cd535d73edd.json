@@ -1,0 +1,141 @@
+{
+ "form": {
+  "version_id": "v1cd535d73edd",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Visit the generative AI policies for journals page to review our generative AI policies for authors.",
+      "operative_phrase": "Visit",
+      "phrase_form": "imperative",
+      "scope_quote": "in scientific writing and in figures, images and artwork",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers must also respect the confidentiality of the peer review process by complying with Elsevier\u2019s policy on the use of generative AI and AI assisted technologies in the peer review process."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Visit the generative AI policies for journals page to review our generative AI policy for editors."
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Visit the generative AI policies for journals page to review our generative AI policies for authors."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The author-facing AI text directs authors to another policy page without reproducing substantive requirements. This referral is coded as other_instruction, with its scope taken from the immediately preceding heading. No requirements from the linked page are inferred. General authorship responsibility, editorial discretion, confidentiality, and map rules are not treated as AI-specific requirements or markers. The copyright footer mentions AI training but gives no instruction about authors\u2019 use of AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.3,
+ "usage": {
+  "input": 4702,
+  "cached_input": 4699,
+  "output": 1051,
+  "reasoning": 224
+ }
+}

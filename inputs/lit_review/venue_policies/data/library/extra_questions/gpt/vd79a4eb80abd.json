@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "vd79a4eb80abd",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "However, we at MDPI are following the guidance set by\nCOPE on the matter\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ICMJE",
+    "COPE"
+   ]
+  },
+  "notes": "The excerpt prohibits AI authorship but does not request disclosures about outputs, human roles, records or limitations. Its discussion of AI's inability to approve or be accountable for the work does not ask authors to describe their own role. No enforcement action or AI screening is named."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.9,
+ "usage": {
+  "input": 2796,
+  "cached_input": 2270,
+  "output": 584,
+  "reasoning": 202
+ }
+}

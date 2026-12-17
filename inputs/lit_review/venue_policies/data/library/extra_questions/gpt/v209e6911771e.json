@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v209e6911771e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires documenting LLM use in the Methods or another suitable manuscript section, but does not specify outputs, human roles, or records to report. The accountability statement concerns LLM ineligibility for authorship, not a request to describe human contributions. Springer\u2019s image-policy links are to the publisher\u2019s own policy. The final COPE passage is cut off and is not explicitly linked to AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.3,
+ "usage": {
+  "input": 2896,
+  "cached_input": 2270,
+  "output": 361,
+  "reasoning": 51
+ }
+}

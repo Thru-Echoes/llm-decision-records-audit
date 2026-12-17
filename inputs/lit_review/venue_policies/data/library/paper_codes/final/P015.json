@@ -1,0 +1,123 @@
+{
+ "paper_key": "P015",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2026",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "model processed the data and generated an empathetic, clear, and structured response for the user"
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "It takes advantage of the customization capability of the ChatGPT-4o language model, speci\ufb01cally tailored to the domain of natural emergencies."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT-4o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Subsequently, this information is structured into a message sent to the ChatGPT-4o model through the OpenAI API, thus generating a natural and personalized response for the user."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "It takes advantage of the customization capability of the ChatGPT-4o language model, speci\ufb01cally tailored to the domain of natural emergencies."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "It takes advantage of the customization capability of the ChatGPT-4o language model, speci\ufb01cally tailored to the domain of natural emergencies."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "Subsequently, this information is structured into a message sent to the ChatGPT-4o model through the OpenAI API, thus generating a natural and personalized response for the user."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "full",
+  "quote": "You are a guide for emergency situations. Your purpose is to provide quick and e\ufb00ective assistance to prepare for, respond to, and recover from natural disasters."
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Based on this enriched context, the model generates personalized recommendations for evacuation or decision-making, taking into account both the semantics of the emergency and the user\u2019s speci\ufb01c location."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "The system validation was carried out through a case study focused on a \ufb02ood scenario in the United States, using real data from NOAA and FEMA."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "It takes advantage of the customization capability of the ChatGPT-4o language model, speci\ufb01cally tailored to the domain of natural emergencies."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "4.1 Conversational Module",
+  "quote": "It takes advantage of the customization capability of the ChatGPT-4o language model, speci\ufb01cally tailored to the domain of natural emergencies."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "5 Results",
+  "quote": "Based on these data, the input message for the ChatGPT-4o conversational model was dynamically constructed using the customized general prompt for emergency situations, with case-speci\ufb01c information appended in the following format:"
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The study evaluates an LLM-enabled assistant rather than the language model in isolation. Generated responses are operational system outputs; the paper does not report using them as research data. The general prompt, case-specific prompt, and additional prompt recommendations are printed. Validation is explicitly preliminary; quantitative comparisons and user testing are future work. Other models appear in descriptions of cited research, not as tools reported used by the authors. The map visualization uses the Google Maps JavaScript API."
+}

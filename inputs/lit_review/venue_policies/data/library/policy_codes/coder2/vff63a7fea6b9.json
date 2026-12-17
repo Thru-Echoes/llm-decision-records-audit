@@ -1,0 +1,402 @@
+{
+ "form": {
+  "version_id": "vff63a7fea6b9",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools that make suggestions to improve or enhance your own work, such as tools to improve language, grammar or structure, are considered assistive AI tools and do not require disclosure by authors or reviewers.",
+      "operative_phrase": "do not require disclosure",
+      "phrase_form": "declarative",
+      "scope_quote": "AI tools that make suggestions to improve or enhance your own work, such as tools to improve language, grammar or structure",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The use of AI tools that can produce content such as generating references, text, images or any other form of content must be disclosed when used by authors or reviewers.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI tools that can produce content such as generating references, text, images or any other form of content",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "when used by authors or reviewers"
+     },
+     {
+      "quote": "If your submission was primarily or partially generated using AI, this must be disclosed upon submission so the Editorial team can evaluate the content generated.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "your submission was primarily or partially generated using AI",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "If your submission was primarily or partially generated using AI"
+     },
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If your submission was primarily or partially generated using AI, this must be disclosed upon submission so the Editorial team can evaluate the content generated.",
+      "operative_phrase": "must be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "your submission was primarily or partially generated using AI",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "If your submission was primarily or partially generated using AI"
+     },
+     {
+      "quote": "Clearly indicate the use of language models in the manuscript, including which model was used and for what purpose.",
+      "operative_phrase": "Clearly indicate",
+      "phrase_form": "imperative",
+      "scope_quote": "in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "Please use the methods or acknowledgements section, as appropriate.",
+      "operative_phrase": "Please use",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of language models in the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "as appropriate"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please note that AI bots such as ChatGPT should not be listed as an author on your submission.",
+      "operative_phrase": "should not be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on your submission",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should cite original sources, rather than Generative AI tools as primary sources within the references.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "as primary sources within the references",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "references_citation"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, authors are responsible for ensuring their submission is accurate and meets the standards for rigorous scholarship\n.",
+      "operative_phrase": "are responsible for ensuring",
+      "phrase_form": "declarative",
+      "scope_quote": "AI tools that make suggestions to improve or enhance your own work, such as tools to improve language, grammar or structure",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are required to follow\nSage guidelines\n, and in particular to:",
+      "operative_phrase": "are required to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Verify the accuracy, validity, and appropriateness of the content and any citations generated by language models and correct any errors, biases or inconsistencies.",
+      "operative_phrase": "Verify",
+      "phrase_form": "imperative",
+      "scope_quote": "the content and any citations generated by language models",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Be conscious of the potential for plagiarism where the LLM may have reproduced substantial text from other sources.",
+      "operative_phrase": "Be conscious",
+      "phrase_form": "imperative",
+      "scope_quote": "where the LLM may have reproduced substantial text from other sources",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where the LLM may have reproduced substantial text from other sources"
+     },
+     {
+      "quote": "Check the original sources to be sure you are not plagiarising someone else\u2019s work.",
+      "operative_phrase": "Check",
+      "phrase_form": "imperative",
+      "scope_quote": "where the LLM may have reproduced substantial text from other sources",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Be conscious of the potential for fabrication where the LLM may have generated false content, including getting facts wrong, or generating citations that don\u2019t exist.",
+      "operative_phrase": "Be conscious",
+      "phrase_form": "imperative",
+      "scope_quote": "where the LLM may have generated false content, including getting facts wrong, or generating citations that don\u2019t exist",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where the LLM may have generated false content, including getting facts wrong, or generating citations that don\u2019t exist"
+     },
+     {
+      "quote": "Ensure you have verified all claims in your article prior to submission.",
+      "operative_phrase": "Ensure",
+      "phrase_form": "imperative",
+      "scope_quote": "where the LLM may have generated false content, including getting facts wrong, or generating citations that don\u2019t exist",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "AI tools that make suggestions to improve or enhance your own work, such as tools to improve language, grammar or structure, are considered assistive AI tools and do not require disclosure by authors or reviewers."
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "While submissions will not be rejected because of the disclosed use of generative AI, if the Editor becomes aware that Generative AI was inappropriately used in the preparation of a submission without disclosure, the Editor reserves the right to reject the submission at any time during the publishing process."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "While submissions will not be rejected because of the disclosed use of generative AI, if the Editor becomes aware that Generative AI was inappropriately used in the preparation of a submission without disclosure, the Editor reserves the right to reject the submission at any time during the publishing process."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Reviewers using ChatGPT or other Generative AI tools to generate review reports inappropriately will not be invited to review for the journal and their review will not be included in the final decision."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors must not use ChatGPT or other Generative AI to generate decision letters, or summaries of unpublished research."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "However, authors are responsible for ensuring their submission is accurate and meets the standards for rigorous scholarship\n."
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "AI tools that make suggestions to improve or enhance your own work, such as tools to improve language, grammar or structure, are considered assistive AI tools and do not require disclosure by authors or reviewers."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Assistive and Generative AI Guidelines for Authors \u2014 Sage (sagepub.com)"
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The assistive-AI disclosure exemption is included under disclose_use. The text distinguishes assistive suggestions from generative content; it does not exempt all AI-assisted writing. Generative-content disclosure explicitly includes text and images but does not impose an image prohibition. 'Which model' identifies the tool, not an explicitly requested version. General manuscript disclosure is coded as place 'other', followed by the more specific choice of methods or acknowledgements. 'Upon submission' is coded as a submission location, not a date-of-use requirement. Verification commands require checking output, not disclosing that checking occurred. Confidentiality discussion is confined to reviewers and editors and is not coded as an author upload restriction. Rejection provisions are recorded in the consequence and discretion markers. The definition marker reflects the explicit characterization of assistive AI tools. The introductory requirement to follow linked Sage guidelines ends with a colon introducing the subsequent instructions."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 3561.5,
+ "usage": {
+  "input": 4250,
+  "cached_input": 4247,
+  "output": 4217,
+  "reasoning": 946
+ }
+}

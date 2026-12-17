@@ -1,0 +1,136 @@
+{
+ "paper_key": "P002",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "providing one-shot examples and copy-pasting relevant technical documentation directly into prompts",
+   "evidence_note": "The paper describes iterative instructions, examples, documentation and feedback, but does not reproduce the prompts.",
+   "coverage": "description_only",
+   "coverage_reason": "The conversational prompts and their exact wording are not provided."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "with the LLM subsequently generating the corresponding code",
+   "evidence_note": "The paper describes generated GUI code and iterative refinement, rather than reproducing a model response.",
+   "coverage": "description_only",
+   "coverage_reason": "The description does not include the generated responses or their original wording."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:Adiyasa2000/Cloudburst-Risk-Assessment-Application file tree/CatchmentRunoff.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def run_geospatial_analysis(input_directory, num_top_stream_order_values_1, num_top_stream_order_values_2, selected_rainfall_scenario, crs, qgis_project_name, shp_extract_path, shp_id15_path, input_raster_path, dtm_raster_path, grid_spacing):",
+   "evidence_note": "Final AI-assisted hydrological application code; the packet's file text cuts off before the end.",
+   "coverage": "partial",
+   "coverage_reason": "The excerpt is cut off, and the final, manually refined application is not the full record of original model responses."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:Adiyasa2000/Cloudburst-Risk-Assessment-Application file tree/GUI.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "root.title(\"Geospatial Analysis Tool\")",
+   "evidence_note": "GUI source from the final AI-assisted application, which the authors also tested and manually corrected.",
+   "coverage": "partial",
+   "coverage_reason": "The final file is available, but individual generated responses and the boundary between model and human edits are not identified."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:Adiyasa2000/Cloudburst-Risk-Assessment-Application file tree/create_qgis.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def create_qgis_project(resampled_points_path, upstream_resampled_points_path, clipped_accumulation_grid_path, shp_extract_path, upstream_catchment_path, selected_ID15_path, dtm_raster_path, qgis_project_path, crs, qml_styles):",
+   "evidence_note": "QGIS project automation source in the final AI-assisted application.",
+   "coverage": "partial",
+   "coverage_reason": "The file is a final artifact, not an identifiable unedited model response or complete development transcript."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:Adiyasa2000/Cloudburst-Risk-Assessment-Application file tree/plot_results.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def create_plot(rainfall_values, max_volumes, result_directory):",
+   "evidence_note": "Plotting source in the final AI-assisted application.",
+   "coverage": "partial",
+   "coverage_reason": "The final file does not identify original model responses or separate generated code from human changes."
+  },
+  {
+   "part": "output",
+   "source": "repository",
+   "where": "repository github:Adiyasa2000/Cloudburst-Risk-Assessment-Application file tree/utils.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "def delineate_streams(ldd_raster_path, temporary_directory, num_top_stream_order_values):",
+   "evidence_note": "Utility source in the final AI-assisted application.",
+   "coverage": "partial",
+   "coverage_reason": "The final file does not identify original model responses or separate generated code from human changes."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "specifically GPT-4 [17]",
+   "evidence_note": "The study identifies the model used as GPT-4.",
+   "coverage": "partial",
+   "coverage_reason": "The model family is named, but an exact snapshot, temperature and other generation settings are not reported."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:Adiyasa2000/Cloudburst-Risk-Assessment-Application",
+   "own_material": true,
+   "reason": "The data availability statement identifies it as the developed application code."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The repository contains the final AI-assisted application, not scripts invoking the LLM; its code may include human corrections. The CatchmentRunoff.py text in the packet is truncated. The maps and plot show hydrological, not generative-model, outputs.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "The paper describes objectives, examples, documentation and iterative feedback, but gives no actual prompt wording.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Final AI-assisted application source is available, but it includes iterative human refinement and does not identify the original responses; the conversation and discarded outputs are missing.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code or scripts for invoking the LLM are mentioned. The repository holds the resulting hydrological application, not code for the AI step.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-4 is identified, but the exact model snapshot and generation parameters are not given.",
+   "form": "text"
+  }
+ ]
+}

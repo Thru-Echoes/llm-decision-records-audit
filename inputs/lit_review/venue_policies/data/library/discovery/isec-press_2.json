@@ -1,0 +1,17 @@
+{
+ "form": {
+  "setter": "ISEC Press",
+  "pages": [],
+  "notes": "No qualifying page explicitly addressing authors' use of AI tools was found. Searched ISEC Press and isec-society.org for AI, artificial intelligence, generative AI, ChatGPT, AI-assisted writing, authorship, publication ethics, and author guidelines. Inspected the publisher's Instructions to Authors, Originality and Plagiarism, General Policies, the 2025 proceedings' Publication Ethics page, and the ISEC 2025/ASEA SEC 7 submission instructions and linked manuscript-guidelines PDF; none contained explicit author-facing AI guidance in the retrieved text. These general instructions and ethics pages remain possible archival-check targets, but are not listed as confirmed AI-policy pages. ([isec-society.org](https://isec-society.org/author_instructions.php)) Search results for TIB Open Publishing's International Sustainable Energy Conference proceedings concern a different venue and were excluded. No applicable external hosting or co-publishing platform AI policy was identified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.6,
+ "usage": {
+  "input": 42057,
+  "cached_input": 5134,
+  "output": 883,
+  "reasoning": 629
+ }
+}

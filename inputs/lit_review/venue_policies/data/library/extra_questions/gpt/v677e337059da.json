@@ -1,0 +1,80 @@
+{
+ "form": {
+  "version_id": "v677e337059da",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The presentations focused on the various MDPI-developed and industry tools that enable automatic ethics checks. Detecting AI-generated submissions was identified as a major challenge and Chief Editors shared their experiences and tips in identifying these manuscripts.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Unfortunately, there is an increase in unethical use of AI to manipulate or create seemingly authentic images of actual scientific data. However, this same technology could also be part of the solution to detecting fraudulent content. Following the success of a pilot study, MDPI has partnered with Proofig AI, an AI-powered automated image proofing tool that will help screen manuscripts and flag individual instances of image duplication, manipulation or plagiarism.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The Directory of Open Access Journals (DOAJ) announced upcoming changes to their guides for journals applying for inclusion. These guidelines are aligned with COPE as well as STM policies.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "The Directory of Open Access Journals (DOAJ)",
+    "COPE",
+    "STM"
+   ]
+  },
+  "notes": "This is an industry-news update, not a detailed author policy. It reports forthcoming DOAJ requirements for author disclosure and confirmation of output validation, but does not require descriptions of specific outputs, their disposition, or human roles. The external-guidance evidence concerns DOAJ's guidelines; the excerpt does not expressly say MDPI adopted them. Image screening is linked to AI misuse by the preceding discussion of AI-created or manipulated scientific images."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 26.4,
+ "usage": {
+  "input": 3642,
+  "cached_input": 2270,
+  "output": 1344,
+  "reasoning": 754
+ }
+}

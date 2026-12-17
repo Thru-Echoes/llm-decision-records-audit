@@ -1,0 +1,89 @@
+{
+ "form": {
+  "version_id": "v179782caa6c8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "investigate",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Reviewers should follow up any suspected AI.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In line with COPE\u2019s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE\u2019s position on AI"
+   ]
+  },
+  "notes": "Authors must declare AI use, but no detailed disclosure covered by questions 1\u20135 is requested. Full responsibility does not require describing the human role. General correction and retraction duties are not linked to AI. Following up suspected AI misuse is counted as investigation; reporting it to the publisher is the other named action. Venue checks are supported by follow-up instructions, not by an explicit detection-tool requirement."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 12.4,
+ "usage": {
+  "input": 3859,
+  "cached_input": 2270,
+  "output": 809,
+  "reasoning": 265
+ }
+}

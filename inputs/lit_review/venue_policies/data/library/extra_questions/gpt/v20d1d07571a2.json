@@ -1,0 +1,118 @@
+{
+ "form": {
+  "version_id": "v20d1d07571a2",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Authors are responsible for plagiarism, misrepresentation, fabrication or falsification of content and/or references by AI tools, and could be sanctioned with penalties, such as a publication ban.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences , as noted in the ACM Penalties for Publication Violations Policy. Level III violations (i.e., when an action violates ACM Policy in a way that a reasonable person would have known that the conduct was inappropriate) result in a publication ban for one year and a letter to each author\u2019s Dean, chair, or supervisor.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "bar or sanction",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The Association for Computing Machinery (ACM) released an updated publication policy in April, 2023.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "To assist conference and journal volunteers, the SIGCHI Publications Committee has discussed the policy and worked with the ACM to ensure accurate interpretation within the context of our typical SIGCHI processes.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Through significant consultation, the ACM has taken a position on the use of generative AI tools within research publication, and has issued the following guidance:",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "As mentioned earlier, all authors agree to be held responsible and accountable for any issues relating to the correctness or integrity of their submitted work and such policy violation may carry serious consequences , as noted in the ACM Penalties for Publication Violations Policy.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "The ACM Policy on Plagiarism, Misrepresentation, and Falsification outlines numerous ways in which authors must be responsible for their work, and should be careful with the use of generative AI tools, to avoid potential violation sanctions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Association for Computing Machinery (ACM)",
+    "ACM Penalties for Publication Violations Policy",
+    "ACM Policy on Plagiarism, Misrepresentation, and Falsification"
+   ]
+  },
+  "notes": "Full disclosure is required, but the excerpt does not specify identifying particular outputs or sections, reporting output handling or human roles, or retaining AI records. Warnings about fabricated references and caution in generating content do not ask authors to discuss limitations. The named additional consequence is a letter to each author\u2019s Dean, chair, or supervisor. ACM is identified as the source of the SIGCHI guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 16.1,
+ "usage": {
+  "input": 3791,
+  "cached_input": 2270,
+  "output": 1268,
+  "reasoning": 338
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v504d9a71fafd",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "You can also upload your manuscript and get a free language check from our partner AJE.",
+       "operative_phrase": "can",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "get a free language check",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Try the tool for free now\n.",
+       "operative_phrase": "Try",
+       "phrase_form": "imperative",
+       "scope_quote": "get a free language check",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Please note that using these tools, or any other service, is not a requirement for publication and does not imply or guarantee that editors will accept the article, or even select it for peer review.",
+       "operative_phrase": "Please note",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "get a free language check",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "no",
+     "quote": ""
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "This is promotional author-services guidance rather than a substantive AI policy. The upload invitation, tool invitation, and optional-service disclaimer are coded as other instructions because the language checker is explicitly AI-powered. The disclaimer also covers other services, but the excerpt identifies only the language checker as using AI; the translation service is not identified as AI-based. Software capabilities and turnaround descriptions are not coded as instructions. The disclaimer neither exempts language editing from disclosure nor states a consequence for noncompliance. Its reference to acceptance is not an explicit grant of AI-policy discretion to editors."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "writing",
+    "coder2": "translation,writing",
+    "final": "writing",
+    "status": "coder1 correct",
+    "reason": "The explicit AI use is the language checker: \u201cThe software uses AI to make suggestions that can improve writing quality.\u201d Although the disclaimer also covers other services, the excerpt does not identify the separately listed translation service as an AI use."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "no,yes",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The disclaimer's \u201cthese tools\u201d refers back to the preceding services; for its AI-related scope, the earlier wording \u201cget a free language check\u201d names a kind of use. The rules call for copying the earlier scope wording when a clause refers back, rather than retaining only the generic reference to tools."
+   }
+  ],
+  "notes": "Started from coder 1's form. Restored the source's separate-line full stop in \u201cTry the tool for free now\u201d so the clause includes the complete sentence, as in coder 2's quotation. No agreed topic or marker values were changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 55.3,
+ "usage": {
+  "input": 5752,
+  "cached_input": 3672,
+  "output": 2592,
+  "reasoning": 1209
+ }
+}

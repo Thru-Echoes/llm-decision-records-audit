@@ -1,0 +1,155 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "B2-002",
+   "received_date": "2023-07-06",
+   "revised_date": "",
+   "accepted_date": "2025-02-18",
+   "published_date": "2025-03-17",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "In this study, we evaluate a deep generative method, specifically the DeepSDF model [14], for analyzing 3D morphology, and apply the results to a downstream task."
+   },
+   "use_content_generation_as_data": {
+    "value": "yes",
+    "quote": "This allowed us to create a model where we can generate hypothetical samples of bird beaks by sampling latent vectors from an independent Gaussian distribution, running them through the VAE decoder, then running the results of this, in turn, through the DeepSDF decoder to get the final bird beak mesh."
+   },
+   "use_code_generation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_images_figures": {
+    "value": "yes",
+    "quote": "Some example reconstructions from the DeepSDF model, chosen randomly. Top row is the original 3D meshes, bottom row is the reconstruction of the same bird bill from the fitted DeepSDF model."
+   },
+   "use_llm_object_of_study": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_in_built_system": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "",
+   "tools": [
+    {
+     "name": "DeepSDF",
+     "version_given": "no",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "In this study, we evaluate a deep generative method, specifically the DeepSDF model [14], for analyzing 3D morphology, and apply the results to a downstream task."
+    },
+    {
+     "name": "conditional variational autoencoder (VAE)",
+     "version_given": "no",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "We mitigate the second problem by using a second-stage conditional variational autoencoder (VAE) model that we fit on the estimated z vectors"
+    }
+   ],
+   "all_tools_named": {
+    "value": "full",
+    "quote": "Probablistic generative samples from a conditional variational autoencoder trained on the latent space of the bird beak DeepSDF model, and conditioned on the trophic niche of the bird species each beak belonged to."
+   },
+   "versions_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "provider_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "date_of_use_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "parameters_given": {
+    "value": "full",
+    "quote": "In the version of VAEs as detailed in Dai and Wipf (2019), a trainable Gamma parameter is introduced in the reconstruction loss term, which we follow in this study."
+   },
+   "prompts_disclosed": {
+    "value": "none",
+    "quote": ""
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "This allowed us to create a model where we can generate hypothetical samples of bird beaks by sampling latent vectors from an independent Gaussian distribution, running them through the VAE decoder, then running the results of this, in turn, through the DeepSDF decoder to get the final bird beak mesh."
+   },
+   "verification_described": {
+    "value": "full",
+    "quote": "Here we find that this is also the case when fitting a VAE on the results of our autodecoder architecture, the second-stage VAE estimated latent space conformed strongly to an independent Gaussian distribution (S1B Fig)."
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "The R pretrained model can be used to generate 3D beak meshes for any inputted latent vector, and was used for all downstream analysis reported in this study, which were conducted using R."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "Materials and methods",
+    "quote": "We mitigate the second problem by using a second-stage conditional variational autoencoder (VAE) model that we fit on the estimated z vectors"
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "yes",
+    "section_heading": "References",
+    "quote": "Park JJ, Florence P, Straub J, Newcombe R, Lovegrove S. DeepSDF: learning continuous signed distance functions for shape representation."
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Fig 1.",
+    "quote": "Some example reconstructions from the DeepSDF model, chosen randomly. Top row is the original 3D meshes, bottom row is the reconstruction of the same bird bill from the fitted DeepSDF model."
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "Results",
+    "quote": "A DeepSDF model was successfully trained on the 3D bird beak mesh dataset, using a single GPU"
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "yes",
+   "supplement_referenced_not_in_text": "yes",
+   "notes": "Reported AI use concerns custom-trained generative shape models, not language models or manuscript assistance. DeepSDF settings include a 64-dimensional latent space, 512-neuron hidden layers and a clamping parameter of 0.1. The conditional VAE uses a trainable Gamma parameter, and Supporting information specifies 15 second-stage latent dimensions. Verification includes examination of DeepSDF reconstructions, downstream predictive tests and checks of VAE latent distributions. Supplementary distribution plots, an animation, all-beak reconstructions on figshare and model/code repositories are referenced but their contents are not supplied."
+  },
+  "resolutions": [
+   {
+    "slot": "parameters_given",
+    "coder1": "full",
+    "coder2": "partial",
+    "final": "full",
+    "status": "coder1 correct",
+    "reason": "DeepSDF has reported settings including 64 latent dimensions, 512-neuron hidden layers and a clamping parameter set to 0.1; the VAE uses a trainable Gamma parameter, and Supporting information specifies 15 latent dimensions. Thus parameters or settings are given for both reported models, meeting the rule for full without requiring exhaustive numerical hyperparameters."
+   }
+  ],
+  "notes": "Started from coder1; no agreed categorical values were changed. Evidence quotations in tools, all_tools_named, parameters_given, verification_described, sections_affected_described, in_methods and in_other_place were shortened or replaced with contiguous source passages to avoid changing words split by line-break hyphenation."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 81.1,
+ "usage": {
+  "input": 27367,
+  "cached_input": 2473,
+  "output": 4773,
+  "reasoning": 3106
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "form": {
+  "version_id": "v504d9a71fafd",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "You can also upload your manuscript and get a free language check from our partner AJE.",
+      "operative_phrase": "can",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "get a free language check",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Try the tool for free now",
+      "operative_phrase": "Try",
+      "phrase_form": "imperative",
+      "scope_quote": "get a free language check",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Please note that using these tools, or any other service, is not a requirement for publication and does not imply or guarantee that editors will accept the article, or even select it for peer review.",
+      "operative_phrase": "Please note",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "get a free language check",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is promotional author-services guidance rather than a substantive AI policy. The invitation to upload a manuscript, the invitation to try the tool, and the service-use disclaimer are coded as other instructions because they concern an explicitly AI-powered language checker. Descriptions of software capabilities and turnaround time are not coded as instructions. The disclaimer also covers non-AI services; its AI-related scope is the preceding language checker. It does not exempt language editing from disclosure or state a consequence for noncompliance. Its reference to editorial acceptance is not treated as an explicit grant of policy discretion to editors."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 26.1,
+ "usage": {
+  "input": 3409,
+  "cached_input": 3175,
+  "output": 1371,
+  "reasoning": 285
+ }
+}

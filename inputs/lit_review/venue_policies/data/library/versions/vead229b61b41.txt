@@ -1,0 +1,49 @@
+The support of editors and reviewers who add value by working closely with you to improve your papers.
+A wide and established readership which ensures that your research reaches as much audience as possible.
+Various ways to maximize the impact of your article.
+Duties of Authors
+Authors are encouraged to value the opportunity for publication and uphold the esteemed reputation of SciOpen journals. Before submitting their work, authors should carefully read and adhere to the following responsibilities
+Authorship
+Authors should be limited to those who have made a significant intellectual contribution to the theoretical development, system or experimental design, prototype development, execution, and/or the analysis and interpretation of data associated with the work contained in the paper, and contributed to drafting the paper or reviewing and/or revising it for intellectual content. The others who have participated in certain substantive aspects of the research project, should be acknowledged or listed as contributors. AI or AI-assisted technology should not be listed as an author.
+Please indicate one author as the corresponding author in the case of papers with multiple authors. The corresponding author should ensure that all authors have seen and approved the final version of the manuscript and have agreed to its submission for publication. Besides, the corresponding author has responsibility for communication with the editorial office, overseeing the publication process and ensuring the integrity of the final document.
+Any change to the author list during the editorial process should be approved by all authors, including any who have been removed. The corresponding author should put forward a written application including the consent of all authors before the Editor-in-Chief (EIC) makes final decision for the paper. It can be modified after EIC approval. Requests for a change in authorship will be evaluated and require the publication of a Correction for published papers.
+Duplication, plagiarism and, originality
+SciOpen only publishes original content and authors should ensure the originality of their works. Reuse of text work should be appropriately cited or quoted and permission should be obtained.
+Plagiarism is not acceptable in SciOpen journals. All SciOpen submissions are checked for plagiarism by the software CrossCheck, powered by iThenticate. If plagiarism is detected during the peer review process, the manuscript would be regarded as plagiarism and rejected. If plagiarism is detected after publication, an investigation or action would be taken based on the
+COPE
+[...]
+Examples of potential conflicts of interest which should be disclosed include but are not limited to financial interests (employment, consultancies, stock ownership, honoraria, paid expert testimony, patent applications/registrations, grants or other funding) and non-financial interests (such as personal or professional relationships, affiliations, and personal beliefs).
+Multiple, redundant publication
+Publication of very similar papers based on the same experiment or study constitutes unethical behavior and is unacceptable. Authors should avoid undue fragmentation of their work, that is, unnecessarily splitting a body of work into several shorter papers.
+Previous publication on a preprint server such as arXiv, bioRxiv and ChemRxiv could be considered as a subsequent publication in SciOpen journals, but authors should fully disclose the fact at the time of submission and cite the preprint in the reference. When the paper is published, authors are encouraged to link from the preprint server to the SciOpen publication to enable readers to find, access, and cite the final peer-reviewed version.
+The content could be published which first appeared in an author's thesis or dissertation so long as this is the only form in which it has appeared. It should be noted in the Acknowledgements section of the manuscript and cited accordingly in the Reference section.
+The conference paper or abstract should expand the content in order to be considered as original work. Authors should get the permission for reuse if they do not hold its copyright, and it should be cited in the Reference section before submission.
+The use of AI or AI-assisted technologies
+SciOpen follows the COPE
+position statement
+when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation. TUP is a member of STM, so we also encourage journals on SciOpen follow the Ethical and Practical Guidelines released by STM
+Generative AI in Scholarly Communications
+.
+Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author. TUP will monitor this development and will adjust or refine this policy when appropriate.
+Authors should disclose the use of AI and AI-assisted technologies with sufficient details at submission via the cover letter. Authors should carefully review and edit the AI generative materials, and be responsible for any submitted materials containing AI technologies. Furthermore, authors should declare the use of these tools or technology and disclose details of how the AI tool was used within Method, Acknowledgement or other related sections.
+Article Processing Charge
+Most contents published in SciOpen are Open Access, and are freely available online upon publication. As an alternative model to subscription, article processing charge (APC) is required to make the Open Access possible. Journals charge APC to cover the publishing service, allowing a sustainable service provision and development of the journal.
+APC is payable when your manuscript is editorially accepted and before publication. Journal-specific APC and how to pay for it can be found on journal’s guide to authors. You can also contact the journal editorial offices for more details.
+For Publishing
+What you can expect from SciOpen
+SciOpen is a professional open access resource for discovery of scientific and technical content published by the Tsinghua University Press (TUP) and its publishing partners, providing the scholarly publishing community with innovative technology and market-leading capabilities. SciOpen provides end-to-end services across manuscript submission, peer review, content hosting, analytics, and identity management and expert advice to ensure each journal’s continued and optimal development by offering a range of options across all functions as Journal Layout, Production Services, Editorial Services, Marketing and Promotions, Online Functionality, etc. The whole process digital solutions are provided for publishers, from Manuscript Submission, Peer Review, Production, to Academic Promotion, Academic Evaluation. Many of project and account managers are also technologists, and they keep you up to speed on how to apply the newest platform features and how to make the best use of the existing ones.
+[...]
+Editors are required to declare any conflict of interests and they should exclude themselves from handling manuscripts and the peer review process if a competing interest exists.
+The manuscript submitted by editors themselves should be handled by other editors who have no conflict of interest. The manuscript submitted by the EIC or an EBM shall be handled and reviewed by another EIC or EBM.
+Editors may not use the content in the manuscripts for their own work, and if the topic is too close, the manuscript must be handled by other editors.
+Fair play and timely evaluation
+Editors should treat all manuscripts fairly and timely. Editors should evaluate manuscripts for their intellectual content without regarding to ethnic, religion, nationality, gender, age, or affiliation of the authors. However, the editor may consider the history record of the previous manuscripts submitted by the same authors. Editors can directly reject the manuscript if it is not in accordance with the requirement of a specific journal in the theme, breadth, depth, and English expression.
+Editors should follow up on any indications or allegations of questionable research practice timely and consider the appeals which are against editorial decisions fairly and seriously.
+The use of AI or AI-assisted technologies
+The manuscript before publication is a confidential document. Reviewers and editors should not upload the manuscript or any part of it to a public generative AI platform. This confidentiality requirement extends to all communication about the manuscript including any notification or decision letters as they may contain confidential information about the manuscript and/or the authors.
+Duties of Reviewers
+Manuscript review is an essential stage in the process of publishing, and peer review is an essential component of formal scholarly communication. Reviewers have the following responsibilities.
+Alertness to ethical issues
+Referees should inform the editor of any similarity between the submitted manuscript and work that is already published or under consideration at other journals.
+Referees should alert the editor if there is any indication of potential ethical problems including but not limited to ethical concerns regarding animal experiments or studies involving human subjects, scientific misconduct.
+Confidentiality and anonymity

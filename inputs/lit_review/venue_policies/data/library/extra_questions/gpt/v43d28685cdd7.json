@@ -1,0 +1,98 @@
+{
+ "form": {
+  "version_id": "v43d28685cdd7",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "parts or sections only",
+   "quotes": [
+    {
+     "quote": "Where and how the AI tool was used should be fully disclosed in the materials and methods section.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If authors do not disclose when AI has been used in the manuscript, this could lead to rejection of their manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s editorial process and our terms and conditions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Furthermore, MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s editorial process and our terms and conditions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI guidelines for AI follow the COPE position statement.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE position statement"
+   ]
+  },
+  "notes": "\u201cWhere\u201d AI was used supports identifying parts or sections, but no particular outputs or decisions are requested. The right to request further information appears directly in the AI-disclosure passage, supporting venue_checks; it does not specify prompts, outputs or other records. The sentence saying authors who use AI \u201cshould be listed\u201d is awkwardly worded. ICMJE and other COPE references concern general authorship rather than explicitly establishing the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.0,
+ "usage": {
+  "input": 3596,
+  "cached_input": 2270,
+  "output": 755,
+  "reasoning": 163
+ }
+}

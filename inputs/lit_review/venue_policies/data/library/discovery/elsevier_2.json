@@ -1,0 +1,170 @@
+{
+ "form": {
+  "setter": "Elsevier",
+  "pages": [
+   {
+    "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier's dedicated journal AI policy addresses authors' manuscript preparation, research methods, authorship, disclosure, and images. Reviewer and editor sections are part of the same policy document. ([elsevier.com](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals))"
+   },
+   {
+    "url": "https://www.elsevier.com/about/policies-and-standards/publishing-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide publishing ethics document includes an author-facing section on generative AI in scientific writing and images; editor and reviewer provisions occur in the same document. ([elsevier.com](https://www.elsevier.com/about/policies-and-standards/publishing-ethics))"
+   },
+   {
+    "url": "https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Historical address for Elsevier's author-facing AI writing policy, retained for archive discovery. Its live redirect now leads to the books and commissioned-content AI policy, so historical scope needs checking."
+   },
+   {
+    "url": "https://www.elsevier.com/researcher/author/policies-and-guidelines",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide author policy page contains an author-facing generative AI policy section and directs authors to the journal AI policy. ([elsevier.com](https://www.elsevier.com/researcher/author/policies-and-guidelines))"
+   },
+   {
+    "url": "https://www.elsevier.com/publishing/publish-in-a-journal/manuscript-preparation",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide manuscript preparation guidance includes an AI section and an author FAQ about using AI tools for writing. ([elsevier.com](https://www.elsevier.com/publishing/publish-in-a-journal/manuscript-preparation))"
+   },
+   {
+    "url": "https://www.elsevier.support/publishing/answer/how-do-i-submit-a-manuscript-in-editorial-manager",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier's journal submission support instructions contain a specific note to authors about declaring generative AI or AI-assisted technology use. Relevant when submitting through Editorial Manager. ([elsevier.support](https://www.elsevier.support/publishing/answer/how-do-i-submit-a-manuscript-in-editorial-manager))"
+   },
+   {
+    "url": "https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/using-generative-ai-manuscript-preparation",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Elsevier's author training page provides written guidance about AI-assisted manuscript preparation, verification, data protection, accountability, and disclosure, alongside a policy module and downloadable resources. ([researcheracademy.elsevier.com](https://researcheracademy.elsevier.com/writing-research/fundamentals-manuscript-preparation/using-generative-ai-manuscript-preparation))"
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/ecological-indicators/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "ecological-indicators"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard journal guidance address; retained as an archive candidate. Direct retrieval returned HTTP 403, preventing inspection of its AI text."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/environmental-modelling-and-software/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "environmental-modelling-and-software"
+    ],
+    "reason": "Journal-specific Guide for Authors, a candidate for the journal's AI writing and image guidance. Direct retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/environmental-science-and-ecotechnology/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "environmental-science-and-ecotechnology"
+    ],
+    "reason": "Journal-specific Guide for Authors on ScienceDirect. Direct retrieval returned HTTP 403; the journal's separately hosted SciOpen submission guidelines contain an explicit author-facing AI section."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/expert-systems-with-applications/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "expert-systems-with-applications"
+    ],
+    "reason": "Journal-specific Guide for Authors, a candidate for the journal's AI writing and image guidance. Direct retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-african-earth-sciences/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-african-earth-sciences"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard journal guidance address; retained as an archive candidate. Direct retrieval returned HTTP 403, preventing inspection of its AI text."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-cleaner-production/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-cleaner-production"
+    ],
+    "reason": "Journal-specific Guide for Authors, a candidate for author-facing AI declaration and figure guidance. Direct retrieval returned HTTP 403."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-environmental-management/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-environmental-management"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard journal guidance address; retained as an archive candidate. Direct retrieval returned HTTP 403, preventing inspection of its AI text."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "journal-of-hazardous-materials"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard journal guidance address; retained as an archive candidate. Direct retrieval returned HTTP 403, preventing inspection of its AI text."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/knowledge-based-systems/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "knowledge-based-systems"
+    ],
+    "reason": "Journal-specific Guide for Authors at Elsevier's standard journal guidance address; retained as an archive candidate. Direct retrieval returned HTTP 403, preventing inspection of its AI text."
+   },
+   {
+    "url": "https://www.sciencedirect.com/journal/nexus/publish/guide-for-authors",
+    "level": "journal",
+    "applies_to": [
+     "nexus"
+    ],
+    "reason": "ScienceDirect Guide for Authors address following Elsevier's journal pattern. Included as an unverified archive candidate because direct retrieval returned HTTP 403 and Nexus also uses Cell Press author pages."
+   },
+   {
+    "url": "https://www.cell.com/nexus/authors",
+    "level": "journal",
+    "applies_to": [
+     "nexus"
+    ],
+    "reason": "Candidate Nexus author instructions address following the Cell Press journal pattern. Direct retrieval returned HTTP 403; its AI content and historical availability require archive verification."
+   },
+   {
+    "url": "https://www.sciopen.com/journal/join_journal/submission_guidelines?id=1821007358524555265&issn=2069-9643",
+    "level": "platform",
+    "applies_to": [
+     "environmental-science-and-ecotechnology"
+    ],
+    "reason": "SciOpen hosts this journal's submission guidelines, including an explicit 'Declaration of generative AI in scientific writing' section addressed to authors and links to Elsevier's author policy. ([sciopen.com](https://www.sciopen.com/journal/join_journal/submission_guidelines?id=1821007358524555265&issn=2069-9643))"
+   }
+  ],
+  "notes": "Searched Elsevier's central AI, publishing ethics, author policies, manuscript preparation, submission support, and policy announcement material; searched and attempted the ScienceDirect Guide for Authors address for every listed venue; additionally searched Cell Press/Nexus and external hosting partners. ScienceDirect guide pages consistently returned HTTP 403, so their inclusion distinguishes archive candidates from directly inspected AI text. Nexus was treated as the Cell Press journal published in partnership with The Hong Kong Polytechnic University, not PNAS Nexus or Energy Nexus. Cell Press author pages were also inaccessible, and I could not establish a separate Nexus journal-policy URL with sufficient confidence. Environmental Science and Ecotechnology has a SciOpen-hosted guide with directly readable AI provisions; its URL unusually contains issn=2069-9643, retained exactly as served. The historical Elsevier AI-writing URL now redirects to a books policy, so it is included for historical retrieval rather than as evidence of current journal scope. The former publishing-ethics address under /about/policies/ redirects to the listed /about/policies-and-standards/ address. No distinct policy-announcement page was confirmed. Discovery is incomplete where access restrictions prevented verification."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 121.2,
+ "usage": {
+  "input": 115525,
+  "cached_input": 0,
+  "output": 4175,
+  "reasoning": 2142
+ }
+}

@@ -1,0 +1,41 @@
+Learn more about open access funding
+.
+Open access pricing
+A book or chapter processing charge (BPC/CPC) covers all the costs of copyediting, proofreading, production, dissemination and promotion of our authors’ work, including online hosting and indexing.
+Learn more about open access pricing
+.
+The table below shows you the open access fees for contributions to be published in one of the following series or subseries: Lecture Notes in Computer Science (LNCS), Lecture Notes in Artificial Intelligence (LNAI), Lecture Notes in Business Information Processing (LNBIP), Communications in Computer and Information Science (CCIS), Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering (LNICST), and IFIP Advances in Information and Communication Technology (IFIP AICT), formerly known as the IFIP Series.
+Type
+€ EUR
+$ USD
+£ GBP
+Open access (up to 200 pages*)
+6,400
+[...]
+Open access pricing
+The chapter processing charge (CPC) covers all the costs of copyediting and proofreading, production, dissemination and promotion of our authors’ work, including online hosting and indexing.
+Learn more about open access pricing
+.
+The table below shows you the open access fees for contributions to be published in one of the following series or subseries:
+Lecture Notes in Computer Science (LNCS)
+Lecture Notes in Artificial Intelligence (LNAI)
+Lecture Notes in Business Information Processing (LNBIP)
+Communications in Computer and Information Science (CCIS)
+Lecture Notes of the Institute for Computer Sciences, and Social Informatics and Telecommunications Engineering (LNICST)
+IFIP Advances in Information and Communication Technology (IFIP AICT)
+Series
+Open access
+[...]
+Write alternative text (alt text) for all figures, illustrations and tables.
+Alternative text, also known as 'alt text', is a brief description that explains how an image looks or what purpose it serves in a digital format. Alt text is crucial for individuals using screen reader technology, as well as for those trying to comprehend the content of an image in case it doesn't load.
+Alt text is not the same as a caption, which typically provides information that is not already in the visual element itself.
+For more tips on how to write good alt text, please visit the
+Poet Tool
+.
+Please note that if you are not able/not willing to create alt text, this will be created for you during the production process by an AI supported tool. You will be asked to edit/approve this text during the proofing stage.
+Ensure that the figures display adequate color contrast and refrain from relying solely on color to
+communicate important or essential information.
+Use the table feature of your editor to create tables. Keep tables simple and avoid nesting tables.
+When writing a URL, consider users who must speak it out loud and who must listen to a screen reader announce it.
+Do not capitalize all letters in the link text
+Do not use the word ‘link’ as part of the link text.

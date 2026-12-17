@@ -1,0 +1,148 @@
+{
+ "settled": {
+  "paper_key": "B2-046",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Figure 4 is a picture of the chain-of-thought classification prompt: a product_type_descriptions dictionary of five product types and a system_prompt_type with numbered steps. The text is not in the packet text for p. 5.",
+    "coverage": "partial",
+    "coverage_reason": "The system prompt appears whole with its placeholder, but the user message carrying the document text and suggested type is not shown, and the five listed types do not cover tested products such as roof rafter insulation and a concrete product."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6, section 4 Targeted Data Extraction per Product Type",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "validation prompt in which the LLM is asked to check the",
+    "evidence_note": "The extraction system prompt and the validation prompt are described in prose (returns JSON; replies OK or value|unit) but their wording is not given.",
+    "coverage": "description_only",
+    "coverage_reason": "The text says what the extraction and validation prompts ask for, without their wording."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 7, Example Query 1 and Example Query 2 (Question lines)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Question: Which sand-lime brick (product type) with a",
+    "evidence_note": "Two questions typed into the GraphRAG pipeline, printed as text; they are the inputs from which the LLM generates the Cypher queries, shown as samples.",
+    "coverage": "example_only",
+    "coverage_reason": "Two sample questions a user might ask the application; the prompt template the GraphRAG LLM receives is not given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 7, Example Query 1 and Example Query 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Answer: The sand-lime brick that meets all the criteria",
+    "evidence_note": "Two sample GraphRAG queries with the generated Cypher and the LLM answer, printed as text.",
+    "coverage": "example_only",
+    "coverage_reason": "Two illustrative queries out of an unstated number; they are samples, not all outputs the results rest on."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 6, Results",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "with multiple dimensional variants, a total of 29 JSON",
+    "evidence_note": "The extracted JSON objects (29 objects, 208 fields) and classification results are reported only as counts and an average confidence score, not shown.",
+    "coverage": "description_only",
+    "coverage_reason": "Only counts and a mean confidence of 0.986 are given; the extracted records themselves are not reproduced."
+   },
+   {
+    "part": "code",
+    "source": "main",
+    "where": "main p. 6, section 4 and p. 5 sections 1-2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Specialized Python scripts are employed during data",
+    "evidence_note": "Python scripts (scraping, pdfplumber/camelot, LangChain, extraction, validation loop, Cypher matching) are described in prose; no code listing or link.",
+    "coverage": "description_only",
+    "coverage_reason": "The workflow is described in words; no source code is given."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, section 3 Product Classification Using LLM",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "model (OpenAI 2025) is employed as an LLM via API,",
+    "evidence_note": "Model GPT-4o-mini via API through LangChain is named; no temperature or other parameters.",
+    "coverage": "partial",
+    "coverage_reason": "Model name and library are given; sampling parameters and the model used for extraction, validation and GraphRAG are not stated."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6, section 4 Targeted Data Extraction per Product Type",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "validation occur after the maximum number of iterations",
+    "evidence_note": "Validation loop configuration: maximum 10 iterations, confidence 1.0 after two identical results, 0.5 otherwise.",
+    "coverage": "partial",
+    "coverage_reason": "Pipeline settings are given in prose, but no model parameters or configuration file."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The packet has no 'links found' entries, so links is empty. No repository or supplement. Figure 4 is written as Python assignments but holds only the prompt definition, so it is recorded as prompt, not code; the code that calls the model is not given. The GraphRAG (Cypher-generation) prompt is not given or described. Figure 2 is a JSON requirements schema and Figure 5 a knowledge-graph picture; neither is model output. Page 7 was not rendered; its text is in the packet.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Classification system prompt given only as an image (Figure 4), without its user message; extraction, validation and GraphRAG prompts are described without wording; two example user questions are given as text.",
+    "form": "image"
+   },
+   {
+    "part": "output",
+    "coverage": "example_only",
+    "reason": "Two sample Cypher queries with answers are given as text; the 29 extracted JSON objects and classifications are only summarised by counts.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "Python scripts and libraries are described in prose; no code or repository is given.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model name (GPT-4o-mini), LangChain and the validation-loop limits are given; temperature and other parameters are not.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "prompt, main, main p. 5, Figure 4",
+   "reason": "Coverage likely_complete -> partial: Figure 4 shows the system prompt but not the user message with the document text and suggested type, and its five types omit tested products (roof rafter insulation, concrete product; main p. 6 Results)."
+  },
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 7, Example Query 1 and Example Query 2 (Question lines)",
+   "reason": "Missed: the pass recorded these examples only as outputs; the questions typed into the GraphRAG pipeline are example prompts by definition ('Question: Which sand-lime brick (product type) with a'); example_only, text."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict: prompt",
+   "reason": "Reason updated to name the example user questions and the missing user message; coverage partial and form image unchanged."
+  }
+ ]
+}

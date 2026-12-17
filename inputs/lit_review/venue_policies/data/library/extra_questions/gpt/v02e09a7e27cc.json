@@ -1,0 +1,71 @@
+{
+ "form": {
+  "version_id": "v02e09a7e27cc",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "AI cannot be cited as an author as it cannot fulfil some of the ICMJE criteria.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "However, we at MDPI are following the guidance set by\nCOPE on the matter\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ICMJE",
+    "COPE"
+   ]
+  },
+  "notes": "The excerpt prohibits AI authorship and permits assistance with study design and drafting, but requests no reporting about outputs, human roles, records or limitations. The authorship prohibition does not name an enforcement action. The separate COPE reference concerning authorship disputes is not linked to AI."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.3,
+ "usage": {
+  "input": 2824,
+  "cached_input": 2270,
+  "output": 396,
+  "reasoning": 0
+ }
+}

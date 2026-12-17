@@ -1,0 +1,92 @@
+{
+ "paper_key": "P042",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, Figure 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Act as a Tamagotchi named Infi who gets its life force from the",
+   "evidence_note": "Adapted excerpt of the GPT 3.5 API context (system) prompt for the Infi chatbot, set in code font as text; ends with an ellipsis.",
+   "coverage": "partial",
+   "coverage_reason": "Caption says 'adapted excerpt' and the text says the final prompt was 241 words long; the excerpt is six bullets plus '...', so the full prompt is not given."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, section 3.3 Demonstration",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "used the default 0.7 setting to strike a balance between predictable",
+   "evidence_note": "Model named as OpenAI's GPT 3.5 API with temperature 0.7 and an initial prompt; the 80-token response limit sits inside the Figure 5 prompt.",
+   "coverage": "partial",
+   "coverage_reason": "Temperature and model family are stated; no exact model snapshot, API date, top_p, max-token API parameter or other settings are given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 3, Figure 1 (repeated in Figure 6, p. 7)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Fantastic! This not only",
+   "evidence_note": "Short sample chat exchange between a user and Infi shown in the interface screenshot; its words are also in the packet text.",
+   "coverage": "example_only",
+   "coverage_reason": "A single illustrative exchange in the interface figure, not the model outputs the results rest on."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9-10, section 6.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Living in a house provides great opportunities for",
+   "evidence_note": "A few quoted system replies (questions, a tip with '[...]', an off-topic redirect) from the 1161 user messages' conversations.",
+   "coverage": "partial",
+   "coverage_reason": "Verbatim but only a handful of excerpts; the chat transcripts of the GenAI group are not given, and no data or repository is linked."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 2 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 16 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The 'links found in the paper' section of the packet is empty; no repository, supplement or data link. No code for the AI step is given (the system is described as a web prototype). Figure 11 is a chart of message counts, not recorded as output. Prompt in Figure 5 extracts intact.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Figure 5 gives an adapted excerpt of the 241-word GPT 3.5 context prompt; the rest is missing. No other prompts (e.g. for the tips) given.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "One sample exchange (Figure 1) and a few quoted system replies in section 6.1; the 1161-message conversations are described and counted but not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code, script or repository for the chat integration is mentioned beyond a prose description of a web prototype linked to the GPT 3.5 API.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model family (OpenAI GPT 3.5 API) and temperature 0.7 are given; exact model version, other parameters and the API call setup are not.",
+   "form": "text"
+  }
+ ]
+}

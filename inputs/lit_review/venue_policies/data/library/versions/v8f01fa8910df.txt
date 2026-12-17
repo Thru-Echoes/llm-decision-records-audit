@@ -1,0 +1,27 @@
+COMPASS explicitly promotes multi-disciplinary and cross-disciplinary research and practice that address key challenges for sustainable societies including, but not limited to, equity, health, education, poverty, accessibility, conservation, climate change, energy, infrastructure and economic growth. We also welcome research on the ethics of technology, especially from a critical perspective, that explores limitations and concerns with technology-led solutions for sustainable societies. COMPASS also has a particular commitment to approaches and research that address the challenges faced by under-represented and marginalized communities.
+Late-Breaking Works are invited on topics of interest to the COMPASS 2024 community, focussing on applications of computing for sustainability or social development. The theme of the conference will be
+Computing in Place
+. We also invite submissions that speak to that theme and/or contribute to one or more of the following areas:
+Systems and IoT for Sustainable Societies
+HCI, Design and Critical Perspectives
+AI, ML and Data Science for Sustainable Societies
+Development, Economics and Policy
+Environment, Sustainability and Climate Change
+Technology, Media, and Social Practice
+Accepted Late-Breaking Works submissions will be included in the ACM Archives. Authors must therefore expand or otherwise significantly modify versions of these works as papers to COMPASS or any other venue.
+Important Dates for Authors
+This year, COMPASS is accepting late-breaking work submissions in multiple rounds. Authors who need visas to travel to Canada may consider submitting to the early round.
+[...]
+Accessibility
+We ask that authors create accessible submissions when submitting their PDF. Please follow the guidance in the SIGCHI Accessibility Guide for Authors, particularly Section 1: Authoring an Accessible Document, and Section 2: Submitting Accessible Documents for Review.
+https://sigchi.org/resources/guides-for-authors/accessibility/
+Authorship and AI
+We will be following the
+ACM Policy on Authorship
+, which states that Authors must be the “creator or originator of an idea” and/or Work; Authors must make a substantial contribution to the Work; and Authors must be accountable for the work that was done and its presentation in a publication. Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy. Papers found in violation of this policy may be rejected.
+Review Process
+The COMPASS organizing team is committed to providing supportive and high-quality reviews to all submissions, regardless of research method or topic. Submissions will undergo a single-blind review process. Reviewers will focus on the contribution and originality of your work. Given the scope of a Late-Breaking Work submission, provide a brief background and focus on the contribution of your work. Some of the guiding questions to assist with drafting your poster submission include: What is the problem? What is the motivation for your work? Why is this work important to COMPASS? What is the contribution you are making?
+Accepted papers will be included in the Proceedings of COMPASS 2025, and will become available in ACM Digital Library.
+Upon Acceptance of Your Late-Breaking Work
+Authors will be notified of conditional acceptance or rejection of their submission on or before the notification date listed above. Meta reviews will describe any further changes that the authors are expected to make to the paper prior to its publication. These should be made as part of a “camera ready submission” and
+submitted to the papers submission site by the deadline listed above. Final changes will be checked by members of the Program Committee prior to making a final acceptance of the paper. If authors are unable to meet the requirements for changes, the program chairs will be notified and may reject the paper.

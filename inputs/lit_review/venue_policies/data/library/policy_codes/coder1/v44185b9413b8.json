@@ -1,0 +1,174 @@
+{
+ "form": {
+  "version_id": "v44185b9413b8",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text.",
+      "operative_phrase": "must be clearly marked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Text generated from a large-scale language model (LLM)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where such tools are used for purposes beyond editing the author\u2019s own text"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text.",
+      "operative_phrase": "must be clearly marked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Text generated from a large-scale language model (LLM)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where such tools are used for purposes beyond editing the author\u2019s own text"
+     }
+    ]
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "We recommend that authors read the following two policies before submitting:\nThe April 2023\nACM Policy on Authorship\nand use of large language models (LLMs), and the\nSIGCHI blog post\nabout it.",
+      "operative_phrase": "We recommend",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked."
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "We recommend that authors read the following two policies before submitting:\nThe April 2023\nACM Policy on Authorship\nand use of large language models (LLMs), and the\nSIGCHI blog post\nabout it."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "Requiring generated text itself to be clearly marked is coded as identifying the affected portions, as well as disclosing use; no named disclosure location is given. The writing exclusion denotes only editing the author\u2019s own text, not all writing. The investigation and desk-rejection sentence is recorded as a consequence rather than a separate author instruction. ChatGPT is an example, not a definition or a request to disclose a tool name. The linked policies are not incorporated beyond what this excerpt states."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.1,
+ "usage": {
+  "input": 3514,
+  "cached_input": 3175,
+  "output": 1728,
+  "reasoning": 435
+ }
+}

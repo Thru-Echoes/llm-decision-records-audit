@@ -1,0 +1,144 @@
+{
+ "paper_key": "B2-011",
+ "received_date": "2025-08-01",
+ "revised_date": "",
+ "accepted_date": "2025-12-03",
+ "published_date": "2026-01-20",
+ "use_writing_editing": {
+  "value": "yes",
+  "quote": "the authors used ChatGPT to improve the \ufb02ow of the text"
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The core architecture of the AI-DE system demonstrates how a centralized LLM can support multiple intelligent agents by modifying their system prompts and embedding contexts."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "the authors used ChatGPT to improve the \ufb02ow of the text"
+  },
+  {
+   "name": "gpt-4o mini",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+  },
+  {
+   "name": "gpt-4o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+  },
+  {
+   "name": "OpenAI\u2019s embeddings model",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database."
+  }
+ ],
+ "all_tools_named": {
+  "value": "partial",
+  "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database."
+ },
+ "versions_given": {
+  "value": "partial",
+  "quote": "This feature, operating on the backend, dictates the model used to generate responses \u2013 either gpt-4o mini (Fastest) or gpt-4o (Most Detailed)."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "partial",
+  "quote": "Speci\ufb01cally, the GPT model runs at a temperature setting of 0 and a low top-p value (0.1), which minimizes random variation in generated text."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database. The database is queried during interactions to retrieve semantically relevant content and maintain continuity between user queries."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication."
+ },
+ "sections_affected_described": {
+  "value": "partial",
+  "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.2. System architecture",
+  "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "yes",
+  "section_heading": "DECLARATION OF GENERATIVE AI AND AI-ASSISTED TECHNOLOGIES IN THE WRITING PROCESS",
+  "quote": "the authors used ChatGPT to improve the \ufb02ow of the text"
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 5",
+  "quote": "Figure 5 | (a) User queries AI-DE for local WQ data and (b) user is presented with example questions upon entering interpretation mode conversationally."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "3. RESULTS",
+  "quote": "Speci\ufb01cally, the GPT model runs at a temperature setting of 0 and a low top-p value (0.1), which minimizes random variation in generated text."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The paper reports both a built conversational system and separate manuscript editing with ChatGPT. The embeddings model is identified only generically, without its specific model name. Multilingual input and output are described, but explicit translation use is not. Prompt purposes and constraints are described without actual prompt text in the supplied text. Human review is reported for manuscript editing; conference feedback is reported for the system, but systematic output validation is not described. Figures show system outputs and interfaces, not AI-generated images. The acceptance date is printed as 'accepted in revised form'; no separate revision date is given."
+}

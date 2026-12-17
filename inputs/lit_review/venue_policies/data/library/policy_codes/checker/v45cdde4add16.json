@@ -1,0 +1,466 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v45cdde4add16",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of generative AI tools and technologies to create content is permitted but must be fully disclosed in the Work.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to create content",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.).",
+       "operative_phrase": "could",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research",
+        "code",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "If you are uncertain \u00adabout the need to disclose the use of a particular tool, err on the side of caution, and include a disclosure in the acknowledgements section of the Work.",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "the use of a particular tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If you are uncertain \u00adabout the need to disclose the use of a particular tool"
+      },
+      {
+       "quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations are to be considered exceptions to this disclosure requirement and are generally permitted and need not be disclosed in the Work.",
+       "operative_phrase": "need not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "translation"
+       ],
+       "excludes": [
+        "writing",
+        "translation"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.).",
+       "operative_phrase": "could",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research",
+        "code",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.).",
+       "operative_phrase": "could",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research",
+        "code",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.).",
+       "operative_phrase": "could",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research",
+        "code",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of generative AI tools and technologies to create content is permitted but must be fully disclosed in the Work.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to create content",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.).",
+       "operative_phrase": "could",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "research",
+        "code",
+        "images"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "If you are uncertain \u00adabout the need to disclose the use of a particular tool, err on the side of caution, and include a disclosure in the acknowledgements section of the Work.",
+       "operative_phrase": "include",
+       "phrase_form": "imperative",
+       "scope_quote": "the use of a particular tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "If you are uncertain \u00adabout the need to disclose the use of a particular tool"
+      },
+      {
+       "quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations are to be considered exceptions to this disclosure requirement and are generally permitted and need not be disclosed in the Work.",
+       "operative_phrase": "need not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "translation"
+       ],
+       "excludes": [
+        "writing",
+        "translation"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Generative AI tools and technologies, such as ChatGPT, may not be listed as authors of an ACM published Work.",
+       "operative_phrase": "may not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "The use of generative AI tools and technologies to create content is permitted but must be fully disclosed in the Work.",
+       "operative_phrase": "is permitted",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "to create content",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      },
+      {
+       "quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations are to be considered exceptions to this disclosure requirement and are generally permitted and need not be disclosed in the Work.",
+       "operative_phrase": "are generally permitted",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "translation"
+       ],
+       "excludes": [
+        "writing",
+        "translation"
+       ],
+       "places": [
+        "other"
+       ],
+       "place_logic": "any of",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "yes",
+     "quote": "Basic word processing systems that recommend and insert replacement text, perform spelling or grammar checks and corrections, or systems that do language translations are to be considered exceptions to this disclosure requirement and are generally permitted and need not be disclosed in the Work."
+    },
+    "template_wording_given": {
+     "value": "yes",
+     "quote": "For example, the authors could include the following statement in the Acknowledgements section of the Work: ChatGPT was utilized to generate sections of this Work, including text, tables, graphs, code, data, citations, etc.)."
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "and is committed to ensuring that ACM\u2019s Policy on Authorship is generally consistent with COPE\u2019s definition of authorship, which can be found here ."
+    },
+    "covers_all_publisher_journals": {
+     "value": "yes",
+     "quote": "This policy applies to all submitted, accepted, and published articles and abstracts in all ACM Publication venues, including ACM journals, ACM conferences, ICPS conferences, ACM magazines, and ACM books."
+    }
+   },
+   "notes": "The excerpt begins mid-sentence and omits some general authorship criteria. General authorship accountability is not expressly about AI output and is not coded as authors_responsible. The suggested disclosure addresses affected content through its reference to generated sections and its list of content types; the topic does not require particular section titles. An acknowledgement statement is not a dedicated AI declaration section. 'To create content' names an activity without specifying a use category, so applies_to is unspecified. The uncertainty instruction is scoped by its own general wording about use of a particular tool. The editing and translation exclusions are recorded on the exception sentence only and are limited to the described systems, not all writing or translation. Those exclusions concern disclosure, not the permission also expressed in that sentence. The COPE authorship-definition referral counts as a reference to another policy page; the marker does not require an AI-specific destination. ChatGPT is an example rather than a definition of AI. Generic locations in the Work are coded as other. The unmatched closing parenthesis in the example and the soft hyphen before 'about' are retained."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_sections_affected.addressed",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The suggested statement describes generating 'sections of this Work' and identifies affected content types, including text, tables, graphs, code, and data. This addresses parts of the work without needing to name particular manuscript section titles."
+   },
+   {
+    "slot": "disclose_sections_affected.applies_to",
+    "coder1": "code,images,research,writing",
+    "coder2": "",
+    "final": "code,images,research,writing",
+    "status": "coder1 correct",
+    "reason": "The retained example explicitly lists text, graphs, code, and data, supporting writing, images, code, and research."
+   },
+   {
+    "slot": "disclose_sections_affected.scope_names_uses",
+    "coder1": "yes",
+    "coder2": "",
+    "final": "yes",
+    "status": "coder1 correct",
+    "reason": "The scope wording names kinds of generated content: 'text, tables, graphs, code, data, citations'. It therefore names uses rather than referring only to the Work generally."
+   },
+   {
+    "slot": "disclose_sections_affected.strength_max",
+    "coder1": "unclassified",
+    "coder2": "none",
+    "final": "unclassified",
+    "status": "coder1 correct",
+    "reason": "The example introduced by 'could include' is retained as a clause, so the topic is not absent. The operative wording is preserved without assigning it a binding-force category."
+   },
+   {
+    "slot": "disclose_use.excludes",
+    "coder1": "",
+    "coder2": "translation,writing",
+    "final": "translation,writing",
+    "status": "coder2 correct",
+    "reason": "The sentence expressly calls the described word-processing and language-translation systems 'exceptions to this disclosure requirement' and says they 'need not be disclosed'. These exclusions are recorded on that sentence, not added to every disclosure clause."
+   },
+   {
+    "slot": "disclose_use.scope_names_uses",
+    "coder1": "no,yes",
+    "coder2": "yes",
+    "final": "no,yes",
+    "status": "coder1 correct",
+    "reason": "The uncertainty instruction refers generally to 'the use of a particular tool' without naming a kind of use. Other disclosure clauses name content creation or particular content and editing activities, giving both no and yes."
+   },
+   {
+    "slot": "disclosure_location.excludes",
+    "coder1": "",
+    "coder2": "translation,writing",
+    "final": "translation,writing",
+    "status": "coder2 correct",
+    "reason": "The exception sentence says the described writing and translation systems 'need not be disclosed in the Work'. Its explicit exemption remains applicable when the sentence is also coded for disclosure location."
+   },
+   {
+    "slot": "disclosure_location.scope_names_uses",
+    "coder1": "no,yes",
+    "coder2": "yes",
+    "final": "no,yes",
+    "status": "coder1 correct",
+    "reason": "The acknowledgement-location instruction for uncertain authors uses the general scope 'the use of a particular tool'. The other location clauses name activities or content types, so the topic contains both scope values."
+   },
+   {
+    "slot": "markers.points_to_other_page",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "The excerpt directs readers to COPE\u2019s authorship definition with 'which can be found here'. The marker is not restricted to referrals to AI-specific policies."
+   },
+   {
+    "slot": "other_instruction.excludes",
+    "coder1": "",
+    "coder2": "translation,writing",
+    "final": "translation,writing",
+    "status": "coder2 correct",
+    "reason": "The sentence retained for its permission also explicitly identifies the described writing and translation systems as 'exceptions to this disclosure requirement'. The exclusions describe that disclosure exemption, not an exclusion from permission."
+   }
+  ],
+  "notes": "Started from coder 1's form, adding the explicit writing/translation exclusions to the exception sentence and recognizing the COPE referral. Operative phrases were shortened to exact minimal forms: must, could, include, need not, and may not. No additional agreed substantive slots were changed. The listed strength_max slot is a derived comparison field absent from the supplied form schema; its resolution records the retained clause without adding a strength field or independently rating binding force."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 117.8,
+ "usage": {
+  "input": 10373,
+  "cached_input": 3672,
+  "output": 6157,
+  "reasoning": 2070
+ }
+}

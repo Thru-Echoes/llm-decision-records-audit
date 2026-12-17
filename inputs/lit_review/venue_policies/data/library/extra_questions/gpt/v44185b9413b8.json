@@ -1,0 +1,91 @@
+{
+ "form": {
+  "version_id": "v44185b9413b8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author\u2019s own text.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "investigate",
+    "reject or return"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We recommend that authors read the following two policies before submitting: The April 2023 ACM Policy on Authorship and use of large language models (LLMs), and the SIGCHI blog post about it.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ACM Policy on Authorship",
+    "SIGCHI blog post"
+   ]
+  },
+  "notes": "Marking generated text identifies specific content, rather than merely naming a tool or purpose. Venue checks are supported by the stated investigation of submissions brought to its attention, despite the explicit decision not to use detection tools. The external AI guidance is recommended reading; the excerpt does not explicitly state that its wording is adopted."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.7,
+ "usage": {
+  "input": 2609,
+  "cached_input": 2270,
+  "output": 852,
+  "reasoning": 279
+ }
+}

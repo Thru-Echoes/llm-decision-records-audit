@@ -1,0 +1,242 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v4faa92e3b0fc",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in their paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in their paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "COPE, along with other organizations, state that AI tools cannot be listed as author of a paper.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "of a paper",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "AI tools cannot meet the requirements for authorship and cannot take responsibility for the submitted work, assert conflicts of interest, or manage copyright and license agreements.",
+       "operative_phrase": "cannot meet",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the submitted work",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Please refer to the COPE website where they present an overview of the current debates.",
+       "operative_phrase": "Please refer",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "the use of AI in writing",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+       "operative_phrase": "are fully responsible",
+       "phrase_form": "declarative",
+       "scope_quote": "the content of their manuscript, even parts produced by an AI tool",
+       "scope_names_uses": "no",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "COPE additionally has published a position statement which in summary states:"
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "The COPE referral appears twice and is recorded once. It is included as an author-facing instruction in the AI guidance, with writing scope supplied by the preceding sentence. The summarized COPE instructions are coded because EDP Sciences explicitly states its alignment with that position. The introductory writing scope does not restrict the subsequent, more broadly worded instructions about AI tools in papers. 'How AI tools were used' addresses disclosure of use and purpose, not tool identity or affected sections. 'In their paper' describes scope, not a disclosure location. General responsibility and liability do not specify a consequence for noncompliance with the AI policy. The editor-authority and journal-policy wording concerns advertisements, not AI. The excerpt starts mid-sentence."
+  },
+  "resolutions": [
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "unspecified",
+    "coder2": "unspecified,writing",
+    "final": "unspecified,writing",
+    "status": "coder2 correct",
+    "reason": "The instruction 'Please refer to the COPE website where they present an overview of the current debates.' refers back to 'the use of AI in writing' and belongs in other_instruction. The separate author-responsibility clause does not name a particular kind of AI use."
+   },
+   {
+    "slot": "other_instruction.scope_names_uses",
+    "coder1": "no",
+    "coder2": "no,yes",
+    "final": "no,yes",
+    "status": "coder2 correct",
+    "reason": "The referral's scope, 'the use of AI in writing', explicitly names a kind of use and therefore receives 'yes'. The responsibility clause refers to manuscript content generally and retains 'no'."
+   },
+   {
+    "slot": "other_instruction.strength_max",
+    "coder1": "unclassified",
+    "coder2": "2",
+    "final": "not assigned",
+    "status": "unresolved",
+    "reason": "The supplied rules do not define a strength scale and explicitly prohibit judging how binding an instruction is. The final form records 'Please refer' as the operative phrase without assigning a strength_max value."
+   }
+  ],
+  "notes": "Coder 2's form is retained. No agreed substantive slot was changed. The listed strength_max difference cannot be adjudicated under the supplied coding rules and is not a field in the required final-form schema."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 53.1,
+ "usage": {
+  "input": 6657,
+  "cached_input": 3672,
+  "output": 2885,
+  "reasoning": 913
+ }
+}

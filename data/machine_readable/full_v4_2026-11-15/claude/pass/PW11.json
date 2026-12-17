@@ -1,0 +1,123 @@
+{
+ "paper_key": "PW11",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement data-processing-pipeline-27092024.ipynb (in mmc1.zip) cell 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "system_prompt = \"You are a Thematic Extractor.",
+   "evidence_note": "Full system prompt and the user-prompt template with placeholders for subtitle and project description, in the notebook code cell that calls GPT-4o.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Single extraction step used one system prompt and one user template for every row; both are given verbatim with placeholders. Zero-shot, so no examples are missing."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, Figure 1 (Methodological overview)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Fig. 1 on p. 3 shows the system_prompt and user_prompt text inside the flow diagram; the packet text for p. 3 holds only the caption, so the wording exists only in the picture.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Figure reproduces the same system and user prompts as the notebook (user prompt shown with its placeholders), apparently the whole prompt pair."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479725016263-mmc4.csv (column Extracted Topics)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Subtitle,Project Description,Extracted Topics",
+   "evidence_note": "CSV, 1241 lines, with GPT-4o's five key terms for each ecovillage entry; packet shows only the first rows (cut at 40000 characters of 1887145).",
+   "coverage": "likely_complete",
+   "coverage_reason": "One row per CEDD entry (about 1239) matches the dataset size the BERTopic step used; the file is the saved output of the extraction loop. Packet cut means rows past the first few were not seen."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement 1-s2.0-S0301479725016263-mmc2.csv (column Extracted Topics, plus Topic)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Subtitle,Project Description,Extracted Topics,Topic",
+   "evidence_note": "CSV, 1241 lines: the same extracted key terms with the BERTopic topic number appended; packet cut at 40000 of 1890325 characters.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Final results file of the pipeline, one row per entry, holding the model outputs together with topic assignment."
+  },
+  {
+   "part": "code",
+   "source": "supplement",
+   "where": "supplement data-processing-pipeline-27092024.ipynb (in mmc1.zip) cells 2-8",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "completion = api.chat.completions.create(",
+   "evidence_note": "Notebook with scraping, translation, the GPT-4o extraction loop (cell 7) and BERTopic (cell 8) as readable code. Stored cell outputs are not shown. API key is replaced by a placeholder.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole pipeline from scraping to topic modeling is given as runnable code; the AI step (cell 7) is complete except the hidden key and its input file translated_23092024.csv (similar data is in mmc3/mmc5)."
+  },
+  {
+   "part": "settings",
+   "source": "supplement",
+   "where": "supplement data-processing-pipeline-27092024.ipynb (in mmc1.zip) cell 7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "temperature=0.1,",
+   "evidence_note": "Call sets model=\"gpt-4o\", temperature 0.1, max_tokens 4096 via an aimlapi.com base_url; no dated model snapshot or other parameters stated.",
+   "coverage": "likely_complete",
+   "coverage_reason": "All parameters passed in the single API call are visible, along with the endpoint; only the exact model snapshot and date of runs are not stated."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 4, section 3.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Thus, we prompted GPT-4o with pairs of descriptions",
+   "evidence_note": "Text names GPT-4o, zero-shot prompting and the choice of five keywords after trying 1 to 15, but gives no temperature or other parameters.",
+   "coverage": "description_only",
+   "coverage_reason": "Main text describes model and prompting approach but not the numeric settings, which appear only in the notebook."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 14 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Packet's links-found section is empty. Notebook appears twice in the packet (zip and extracted); counted once. CSVs mmc2-mmc5 were cut at 40000 chars; mmc6 is a URL list, cut. Data statement says data on request, yet supplements are provided. Table 2 (BERTopic themes) is topic-model output, not LLM output.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "likely_complete",
+   "reason": "System prompt and user template for the one GPT-4o extraction step given verbatim in notebook and Fig. 1; no other prompts used (zero-shot).",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "likely_complete",
+   "reason": "Extracted key terms for every entry given in mmc4.csv and mmc2.csv; packet showed only the first rows because of a cut, but file has about 1240 lines.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "likely_complete",
+   "reason": "Full notebook from scraping through GPT-4o call to BERTopic; only the API key and intermediate input file are missing.",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "likely_complete",
+   "reason": "Model name, temperature 0.1, max_tokens 4096 and endpoint given in code; no dated model snapshot.",
+   "form": "text"
+  }
+ ]
+}

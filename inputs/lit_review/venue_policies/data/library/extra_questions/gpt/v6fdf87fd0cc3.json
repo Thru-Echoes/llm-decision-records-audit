@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v6fdf87fd0cc3",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Disclosure of when and how AI tools were used, and full details for substantial use, does not explicitly require identifying particular outputs or sections, reporting output edits or human roles, supplying records, or discussing limitations. Manuscript rejection is linked to authorship changes, not AI-rule violations. The cited ethical guidelines and AI policies are the publisher's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 5.3,
+ "usage": {
+  "input": 3189,
+  "cached_input": 2270,
+  "output": 355,
+  "reasoning": 51
+ }
+}

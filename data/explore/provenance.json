@@ -1,0 +1,16 @@
+{
+ "rows": 92,
+ "columns": 211,
+ "inputs": {
+  "lit_review/scores/final-scores-nov-2026/combined_cells.csv": "eea6860800ba3ef80d95442a462e94d71249e38ac911736f7ad75d4c99a68705",
+  "lit_review/scores/final-scores-sept-2026/coder_3_scores_2026-09-15.xlsx": "bd27bf1820b7707d5ffdf74d029a0da0288594d6e53a157e8ba69ab28a77759d",
+  "lit_review/scores/single_coder_review_2026-11/second-human-codes-nov-15-2026.xlsx": "35476de59cfffde612b56dedd7175c78c804172b0b2902d5b30ad19b0ab956cb",
+  "lit_review/papers/batch2/combined_usable_papers.csv": "d33772d553f0500d6ce45571a645be4a2307a9ebaa47fe24d39dee83070e8089",
+  "lit_review/venue_policies/data/library/out/chapter/paper_variables.csv": "81834ec51535dbc05369aead8def716618eca41d18f20a717cb6098208eeed9a",
+  "lit_review/venue_policies/data/library/extra_questions/out/paper_answers.csv": "6e3cb99d105be9102ff4e98f648b3f90e87a6fefca058f726656237ec401c08e",
+  "lit_review/author_metrics/snapshots/2026-09-08/paper_author_aggregates.csv": "3c8c229f9020d63827a2f13901a9433eb55c53297005d4ade2c579d1c91f7689",
+  "chapter1_analysis/data/machine_readable/results_v4_machine_readability/mr_papers.csv": "d02429d5194403ec3da9c45f03549f15cff8f5433e7e700d15fa93055e949114",
+  "chapter1_analysis/data/machine_readable/results_v4_full_with_completeness/papers.csv": "6ffdae0c905b190a1bf2fc2229c619516d381b9e4594379c2a9fb7b07c828aad"
+ },
+ "bundles": "chapter1_analysis/data/machine_readable/bundles/<paper>/manifest.json"
+}

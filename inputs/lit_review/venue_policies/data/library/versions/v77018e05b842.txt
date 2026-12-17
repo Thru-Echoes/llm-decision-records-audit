@@ -1,0 +1,16 @@
+ACS Guide
+'s References section offers guidance and examples for citing a wide range of works. To help authors easily reference diverse research formats, the spring 2025 updates include:
+Expanded
+ACS Style Quick Guide
+(Open Access)
+Added twice the number of examples.
+Added new citations covering artificial intelligence/generative AI, datasets, software and program code, and social media.
+Updated citations: large language models and generative AI chatbots
+Citing Large Language Models and Generative AI Chatbots section now a part of 4.3.6. ACS Policy regarding transparency, authorship, graphics, journal cover art, and Table of Contents graphics now included.
+The timely section also covers how to write about AI in scholarly research, with examples of citing it in methods, acknowledgments, and supporting information with ten real-world examples.
+Simplified formatting guidelines to support students new to citations
+Article title capitalization rules are more relaxed.
+Journal titles names are allowed in full name or abbreviated format.
+Access dates for URL-based sources are no longer required.
+Patent number commas have been removed for consistency among patent offices.
+DOI hyperlinks are now required to improve efficiency.

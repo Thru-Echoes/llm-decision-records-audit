@@ -1,0 +1,9 @@
+question,versions,agree,agree_pct,claude no / gpt no,claude no / gpt parts or sections only,claude no / gpt specific outputs or decisions,claude no / gpt yes,claude parts or sections only / gpt parts or sections only,claude parts or sections only / gpt specific outputs or decisions,claude specific outputs or decisions / gpt no,claude specific outputs or decisions / gpt specific outputs or decisions,claude yes / gpt no,claude yes / gpt yes
+which_outputs,288,252,87.5,216,4,29,,21,2,1,15,,
+fate_of_outputs,288,284,98.6,280,,,4,,,,,,4
+human_role,288,276,95.8,268,,,12,,,,,,8
+records,288,284,98.6,250,,,2,,,,,2,34
+limitations,288,284,98.6,280,,,4,,,,,,4
+consequence,288,265,92.0,220,,,22,,,,,1,45
+venue_checks,288,273,94.8,233,,,14,,,,,1,40
+guidance,288,266,92.4,203,,,20,,,,,2,63

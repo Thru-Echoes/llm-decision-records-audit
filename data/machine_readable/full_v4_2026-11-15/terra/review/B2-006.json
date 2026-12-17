@@ -1,0 +1,245 @@
+{
+ "settled": {
+  "paper_key": "B2-006",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Table 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert botanist with taxonomic and curatorial expertise.",
+    "evidence_note": "Herbarium role, extraction instructions and metadata columns are printed as extractable text.",
+    "coverage": "example_only",
+    "coverage_reason": "The paper presents a complete-looking herbarium prompt as an example for use in the application, without identifying it as the prompt for every reported run."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 6, Figure 1",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The processing-screen screenshot shows a selected herbarium role, prompt and columns, including wording not extracted in the packet text.",
+    "coverage": "partial",
+    "coverage_reason": "The screenshot shows one selected configuration, not all prompts used for the different specimen types or multimodal runs."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 10, Figure 5",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The prompt-management screenshot shows a selected herbarium prompt and a list of other prompt configurations.",
+    "coverage": "partial",
+    "coverage_reason": "Only the selected prompt's details are displayed; the other listed configurations are not shown in full."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 16, Multimodal Capabilities",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Note that the prompts and templates used for multimodal LLMs will differ",
+    "evidence_note": "The paper describes separate prompts and templates for multimodal processing without giving their wording here.",
+    "coverage": "description_only",
+    "coverage_reason": "The multimodal prompts and templates are mentioned but not reproduced."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:alanstenhouse/SpeciMate file tree/Documentation/SpeciMate User Guide.md",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Instruction example: *Convert any dates to DD-Mmm-YYYY or Mmm-YYYY or YYYY depending on the data supplied.*",
+    "evidence_note": "The user guide gives a date-formatting instruction as a prompt customisation example.",
+    "coverage": "example_only",
+    "coverage_reason": "This is an illustrative instruction, not a complete prompt for a processing run."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 11, Table 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ID: 32-065524",
+    "evidence_note": "Extracted metadata for two insect specimens is reported as text, without user curation.",
+    "coverage": "partial",
+    "coverage_reason": "These are two actual sample records, not all specimen outputs produced in the study."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12, Table 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ID: CANB33693.1",
+    "evidence_note": "Extracted metadata for the first herbarium sample is reported as text.",
+    "coverage": "partial",
+    "coverage_reason": "This is one actual sample record; other processed specimens are not all provided."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 13, Table 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ID: CANB358732.1",
+    "evidence_note": "Extracted metadata for the second and third herbarium samples is reported as text.",
+    "coverage": "partial",
+    "coverage_reason": "These are sample records, and the third continues on the following page; outputs for the broader processing run are missing."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 14, Table 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Replicates to: LAE, L, A, K, BRI",
+    "evidence_note": "Text continuation of the third herbarium sample's extracted metadata.",
+    "coverage": "partial",
+    "coverage_reason": "This is the end of one sample record, not the full collection of outputs."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:alanstenhouse/SpeciMate file tree/Data/OCR.livecode",
+    "form": "not_retrievable",
+    "own_material": true,
+    "evidence_quote": "This contains all the working code for *SpeciMate*",
+    "evidence_note": "The guide identifies this LiveCode stack as the core program, but the snapshot lists it as non-text and does not expose its code for inspection.",
+    "coverage": "description_only",
+    "coverage_reason": "The repository identifies the core program, but the packet does not expose its AI-step source code as text."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6, Figure 1",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The processing-screen screenshot shows a selected LLM in the model selector.",
+    "coverage": "example_only",
+    "coverage_reason": "The screenshot illustrates a selected model, not the configurations for all reported runs."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 11, Herbarium Specimens",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "multimodal model (openAI GPT-4.1) to",
+    "evidence_note": "Identifies the model used for herbarium sample a.",
+    "coverage": "partial",
+    "coverage_reason": "The model is named for one sample, but the complete configuration for all specimen runs is not given."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 15, Processing Time and Cost",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "openAI gpt-4.1  LLM  model.",
+    "evidence_note": "Names the model used for the 100-specimen processing example.",
+    "coverage": "partial",
+    "coverage_reason": "The model is named but the complete request configuration and settings for all runs are not specified."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 16, Hallucinations and Other Errors",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "A temperature setting of 0 is used with openAI LLMs",
+    "evidence_note": "States the temperature used with OpenAI models.",
+    "coverage": "partial",
+    "coverage_reason": "Temperature is stated, but other request parameters and settings for all models are not fully specified."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 10, Service Configuration",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "macOS 13.7.5.",
+    "evidence_note": "Describes a local test with LM Studio and Phi-3.1-mini-4k-instruct-Q4_K_M.gguf on a MacBook Pro with M1 Pro and 16 GB memory.",
+    "coverage": "partial",
+    "coverage_reason": "The local model and host are identified, but its full inference configuration is not reported."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:alanstenhouse/SpeciMate",
+    "own_material": true,
+    "reason": "The paper names this GitHub repository as the homepage of its SpeciMate application."
+   },
+   {
+    "link": "osf:s2p73",
+    "own_material": false,
+    "reason": "This is a reference to the separate ALICE insect specimen digitisation work, not SpeciMate's own record."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 13 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 19 (whole page rendered)",
+   "main p. 20 (whole page rendered)",
+   "main p. 21 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The repository text was cut at 80,000 characters; later text files are not shown. The core LiveCode stack is listed but its contents are not exposed in the snapshot. Figure 2 and the dataset screens show editable records whose uncurated model-output status is not established. The OSF snapshot failed, but it concerns cited work.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "An herbarium example is extractable as text and selected configurations appear in screenshots. The prompts for all insect, multimodal and other processing runs are not given.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Tables provide uncurated extracted records for two insect and three herbarium samples, but not all outputs from the broader specimen processing.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "The repository identifies a LiveCode stack as the core program, but its AI-step source is not exposed as text in the snapshot; the workflow descriptions are not code.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "GPT-4.1, OpenAI temperature 0 and the local Phi model and host are identified, but complete request parameters and configurations for every run are missing.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "prompt, main, main p. 16, Multimodal Capabilities",
+   "reason": "The paper describes distinct multimodal prompts: \"Note that the prompts and templates used for multimodal LLMs will differ\"."
+  },
+  {
+   "action": "added",
+   "item": "prompt, repository, repository github:alanstenhouse/SpeciMate file tree/Documentation/SpeciMate User Guide.md",
+   "reason": "The guide provides an illustrative instruction: \"Convert any dates to DD-Mmm-YYYY or Mmm-YYYY or YYYY depending on the data supplied.\""
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 6, Figure 1",
+   "reason": "The processing-screen picture displays a selected model in its model selector; it is an illustrative configuration."
+  }
+ ]
+}

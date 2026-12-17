@@ -1,0 +1,17 @@
+Under no circumstances should authors submit previously published work, submit the same work simultaneously to multiple venues, or submit papers that plagiarize the work of other authors.
+These rules also apply to self-plagiarization without proper attribution. Like other conferences and journals, ACM PEARC prohibits these practices and may take action against authors who engage in them. In some cases, the program committee may share information about submitted papers with other conference chairs and journal editors to ensure the integrity of the papers under consideration. If the Technical Program Committee discovers a violation of these principles, sanctions may include but are not limited to, contacting the authors’ institutions and publicizing the details of the case.
+The
+ACM policy on simultaneous submissions
+does not consider technical reports to be concurrent publication.
+Generative AI Policy
+The use of generative AI tools to prepare the manuscript is permitted, and it is the authors’ responsibility to ensure that this does not result in plagiarized or false content. Additionally, authors must disclose the use of generative AI in the acknowledgments or appendix section. Please review the
+ACM Policy on Authorship
+and the
+Frequently Asked Questions
+section for policies for using generative AI, authorship criteria, and unacceptable authorship practices.
+Student Papers
+To qualify as a student paper (either Full Paper or Short Paper),
+the following conditions must be satisfied:
+The first author must be a student, and there can be other student collaborators. Additional staff and faculty collaborators are allowed.
+The first author must be responsible for the majority of the work.
+The first author must be enrolled as a full-time student when the work is done.

@@ -1,0 +1,156 @@
+{
+ "form": {
+  "paper_key": "PW02",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "To evaluate alignment at the feature level, we leverage the same LLM used in Stage 1 as a zero-shot text classifier, taking three inputs: (i) the original TCFD query, (ii) the retrieved content, and (iii) the knowledge table (see Figure 1)."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "For each recommendation, the LLM is provided with the query and the retrieved chunks from the corresponding climate report. The LLM is prompted to perform three tasks: (i) conduct a chain-of-thought analysis of the disclosure, assessing its comprehensiveness, quality, and gaps with respect to the TCFD recommendation; (ii) assign an alignment score ranging from 0 to 5 that reflects the overall adequacy of the disclosure; and (iii) extract structured key points grounded in the reasoning from step (i), each supported by contextual evidence from the retrieved content as key point\u2019s description."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Second, the framework is designed to distill the logic of a \"teacher\" LLM, not to establish an objective ground truth."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3). DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "gemini-embedding-001",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "For the retrieval module of our con- structed RAG system, we use gemini-embedding-001 [11] to em- bed both queries and document chunks into dense vector represen- tations."
+   },
+   {
+    "name": "Cohere rerank-v3.5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The top-15 relevant chunks are retrieved and subsequently re-ranked with the Cohere rerank-v3.53."
+   },
+   {
+    "name": "Gemini 2.5 Flash",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3)."
+   },
+   {
+    "name": "DeepSeek-R1",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3). DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3). DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "The top-15 relevant chunks are retrieved and subsequently re-ranked with the Cohere rerank-v3.53."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "Following the batch-wise aggregation strategy described in Section 3, we set the batch size to 8. All LLM calls are used a temperature of 0.0 for deterministic outputs."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3). DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "After all batches are processed, a final validation step is performed to refine the knowledge table by merging semantically redundant factors and removing out-of-scope ones."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3). DeepSeek- R1 [8] is utilized to perform consolidation and knowledge table generation (Stage 2), where it processes unstructured outputs into a structured and validated knowledge table."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "4.1.2 Models and Parameters.",
+   "quote": "Gemini 2.5 Flash [6] is used for initial assessment genera- tion (Stage 1) and factor-alignment judgment (Stage 3)."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning."
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "This paper introduces a novel framework that har- nesses large language models (LLMs) for transparent assessment construction rather than direct, opaque evaluation."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The tool list includes the named embedding and reranking models supporting the generative-AI pipeline; ordinary downstream classifiers and Docling are not included. The trailing 3 in the extracted reranker name is a footnote marker. Prompt tasks are described, but actual prompt templates are not supplied. Knowledge-table validation is automated within Stage 2; human expert curation and validation are proposed as future work. Classifier tests measure agreement with LLM-generated assessments, not independent ground truth. A code repository and working demo are linked, but their contents are not supplied. The publication year is printed; conference dates are not treated as a publication date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 66.1,
+ "usage": {
+  "input": 25206,
+  "cached_input": 22936,
+  "output": 4263,
+  "reasoning": 548
+ }
+}

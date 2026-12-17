@@ -1,0 +1,27 @@
+COMPASS explicitly promotes multi-disciplinary and cross-disciplinary research and practice that address key challenges for sustainable societies including, but not limited to, equity, health, education, poverty, accessibility, conservation, climate change, energy, infrastructure and economic growth. We also welcome research on the ethics of technology, especially from a critical perspective, that explores limitations and concerns with technology-led solutions for sustainable societies. COMPASS also has a particular commitment to approaches and research that address the challenges faced by under-represented and marginalized communities.
+The theme of the conference will be
+Computing in Place.
+We also invite submissions that speak to that theme and/or contribute to one or more of the following areas:
+Systems and IoT for Sustainable Societies
+HCI, Design and Critical Perspectives
+AI, ML and Data Science for Sustainable Societies
+Development, Economics and Policy
+Environment, Sustainability and Climate Change
+Technology, Media, and Social Practice
+Authors will have the opportunity to present their work as part of either in-person and hybrid paper sessions.
+In our papers track, we welcome a variety of submission types, including deployment experiences, practitioner reports, user studies, ethnographies, design research, and systems building. We invite contributions from a range of fields, practices, and individuals who may not see themselves as traditionally members of ‘computing’ disciplines, including the humanities and social sciences, climate and sustainability research, and community advocacy.
+Important Dates for Authors:
+[...]
+of reviewing. We use a relaxed model that does not attempt to conceal all traces of identity from the body of the paper.
+Authors are expected to remove author and institutional identities from the title and header areas, as noted in the submission instructions (Note: changing the text color of the author information is not sufficient). Make sure that no description that can easily reveal authors’ names and/or affiliations is included in the submission (e.g., too detailed descriptions of where user studies were conducted). Authors should also remove any information in the acknowledgements section that reveals authors or the institution (e.g., specific supporting grant information). Also, please make sure that identifying information does not appear in the document’s meta-data (e.g., the ‘Authors’ field in your word processor’s ‘Save As’ dialog box). In addition, we require that the acknowledgments section be left blank as it could also easily identify the authors and/or their institution.
+Further suppression of identity in the body of the submission is left to the authors’ discretion. We do expect that authors leave citations to their previous work unanonymized so that reviewers can ensure that all previous research has been taken into account by the authors. However, authors are required to cite their own work in the third person, e.g., avoid “As described in our previous work [10], … ” and use instead “As described by Jones et al. [10], …”
+Authorship and AI
+We will be following the
+ACM Policy on Authorship
+, which states that Authors must be the “creator or originator of an idea” and/or Work; Authors must make a substantial contribution to the Work; and Authors must be accountable for the work that was done and its presentation in a publication. Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy. Papers found in violation of this policy may be rejected.
+Review Process
+The COMPASS organizing team is committed to providing supportive and high-quality reviews to all submissions, regardless of research method or topic. Papers will be reviewed by a Program Committee that collectively represent expertise across all contribution types. Papers will be reviewed in a double-anonymized process. Each paper will be assigned a primary Associate Chair from the Program Committee (1AC), as well as 2 reviewers from the Program Committee by the Papers Chairs. All three reviewers will write a detailed review of their assigned submissions and assess the contribution of the research to the field. The 1AC will then write a separate meta review of the paper that summarizes the three reviews. These meta-reviews support the Papers Chairs in acceptance decisions.
+Papers will be evaluated on the following:
+Relevance to the conference topic and chosen area:
+see topic areas above;
+Quality of submission:

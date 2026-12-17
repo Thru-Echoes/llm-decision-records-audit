@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "v398206446210",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The final decision about whether use of a GenAI tool is appropriate or permissible in the circumstances of a submitted manuscript or a published article lies with the journal\u2019s editor or other party responsible for the publication\u2019s editorial policy.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "STM has general guidance for all stakeholders in scholarly publishing which addresses the role of generative AI technologies.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Therefore\u2014in accordance with COPE\u2019s position statement on Authorship and AI tools \u2014these tools cannot fulfil the role of, nor be listed as, an author of an article.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "STM",
+    "COPE\u2019s position statement on Authorship and AI tools"
+   ]
+  },
+  "notes": "The requirement to describe AI use transparently and in detail does not explicitly require identifying particular outputs or manuscript sections, reporting how outputs were incorporated, describing human involvement, supplying records, or discussing limitations. Responsibility for accuracy does not require reporting human review. Consequence is yes for the expressly reserved editorial decision on permissibility; no specific sanction is named."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.6,
+ "usage": {
+  "input": 3500,
+  "cached_input": 2270,
+  "output": 675,
+  "reasoning": 161
+ }
+}

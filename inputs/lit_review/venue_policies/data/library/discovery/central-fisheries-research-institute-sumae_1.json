@@ -1,0 +1,42 @@
+{
+ "form": {
+  "setter": "Central Fisheries Research Institute (SUMAE)",
+  "pages": [
+   {
+    "url": "https://www.trjfas.org/static.php?id=4",
+    "level": "journal",
+    "applies_to": [
+     "turkish-journal-of-fisheries-and-aquatic-sciences"
+    ],
+    "reason": "Official Author Instructions for this journal. The graphical-abstract instructions contain an ambiguous reference to third-party '(including IA)' copyrights. Included for archival checking; the page does not clearly define IA or explicitly identify it as artificial intelligence."
+   },
+   {
+    "url": "https://www.trjfas.org/static.php?id=5",
+    "level": "journal",
+    "applies_to": [
+     "turkish-journal-of-fisheries-and-aquatic-sciences"
+    ],
+    "reason": "Official Publication Ethics and Malpractice Statement, including Ethical Responsibilities of Authors alongside editor and reviewer responsibilities. Included as an author-policy archival candidate; no explicit AI-specific language was found in the currently indexed text."
+   },
+   {
+    "url": "https://www.trjfas.org/uploads/author_info.pdf",
+    "level": "journal",
+    "applies_to": [
+     "turkish-journal-of-fisheries-and-aquatic-sciences"
+    ],
+    "reason": "Official author-instructions PDF linked as 'For Authors' from the journal's Author Instructions page. Included as a separate archival candidate; no explicit AI-specific language was found in the retrieved PDF."
+   }
+  ],
+  "notes": "Searched for SUMAE-wide publication and AI policies, journal-specific ethics and author instructions, and combinations of the journal name/domain with artificial intelligence, AI tools, AI-assisted, generative AI, and ChatGPT. Also searched the institute's government domain using the Turkish term 'yapay zeka'. No unambiguous author-facing AI policy, AI-policy announcement, or applicable publishing-partner/platform AI policy was located. The listed pages are archival candidates rather than confirmed explicit AI policies. The HTML author instructions contain the unexplained wording '(including IA)'; its meaning remains uncertain. The ethics page identifies the journal as owned and managed by the Central Fisheries Research Institute, consistent with the supplied setter. ([trjfas.org](https://www.trjfas.org/static.php?id=4))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 39.6,
+ "usage": {
+  "input": 43384,
+  "cached_input": 5044,
+  "output": 1230,
+  "reasoning": 721
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v576d535ef72a",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must acknowledge AI use, but need not identify specific outputs or manuscript parts. Rigorous revision is required for AI-generated text, but authors are not asked to report their revisions or human role. The training-data retention restriction does not require keeping or supplying records. Limitations are mentioned without a requirement to discuss them. Rejection or retraction is linked to undeclared competing interests, not AI. Links to the publisher\u2019s own guidance do not establish an outside basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.7,
+ "usage": {
+  "input": 2864,
+  "cached_input": 2270,
+  "output": 399,
+  "reasoning": 73
+ }
+}

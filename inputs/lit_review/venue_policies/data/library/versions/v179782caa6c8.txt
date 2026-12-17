@@ -1,0 +1,63 @@
+. For the domain of biodiversity-related publications Pensoft has specially developed extended
+Data Publishing Policies and Guidelines for Biodiversity Data
+. Specific data publishing guidelines are available on the journal website.
+Data can be published in various ways, such as preservation in data repositories linked to the respective article or as data files or packages supplementary to the article. Datasets should be deposited in an appropriate, trusted repository and the associated identifier (URL or DOI) of the dataset(s) must be included in the data resources section of the article. Reference(s) to datasets should also be included in the reference list of the article with DOIs (where available). Where no discipline-specific data repository exists authors should deposit their datasets in a general repository such as, for example
+Zenodo
+or others.
+Artificial Intelligence (AI) use
+In line with COPE’s position on AI, Pensoft and ARPHA do not recognise AI as an author and do not credit AI tools with responsibility or accountability. AI tools cannot assert the presence or absence of conflicts of interest, nor can they manage copyright or license agreements.
+Pensoft and ARPHA require authors to take full responsibility for their submitted work. Authors need to declare their use of AI upon submission. AI use will be published as part of the metadata of their articles if/when published.
+Pensoft and ARPHA require editors and reviewers to take full responsibility for their assessment. They must not use AI to evaluate and suggest/make decisions.
+Submission, peer review and editorial process
+The peer review and editorial processes are facilitated through an online editorial system and a set of email notifications. Pensoft journals’ websites display stepwise description of the editorial process and list all necessary instructions and links. These links are also included in the respective email notification.
+General: Publication and authorship
+All submitted papers are subject to a rigorous peer review process by at least two international reviewers who are experts in the scientific field of the particular paper.
+The factors that are taken into account in review are relevance, soundness, significance, originality, readability and language.
+The journals allow a maximum of two rounds of review of a manuscript. The ultimate responsibility for editorial decisions lies with the respective Subject Editor and, in some cases, with the Editor-in-Chief. All appeals should be directed to the Editor-in-Chief, who may decide to seek advice among the Subject Editors and Reviewers.
+[...]
+Authors must certify that the manuscript is not currently being considered for publication elsewhere.
+Authors should submit the manuscript in linguistically and grammatically correct English and formatted in accordance with the journal’s Author Guidelines.
+Authors must participate in the peer review process.
+Authors are obliged to provide retractions or corrections of mistakes.
+All Authors mentioned are expected to have significantly contributed to the research.
+Authors must notify the Editors of any conflicts of interest.
+Authors must declare any AI use upon manuscript submission.
+Authors must identify all sources used in the creation of their manuscript.
+Authors must report any errors they discover in their published paper to the Editors.
+Authors should acknowledge all significant funders of the research pertaining to their article and list all relevant competing interests.
+Other sources of support for publications should also be clearly identified in the manuscript, usually in an acknowledgement (e.g. funding for the article processing charge; language editing or editorial assistance).
+The Corresponding author should provide the declaration of any conflicts of interest on behalf of all Authors. Conflicts of interest may be associated with employment, sources of funding, personal financial interests, membership of relevant organisations or others.
+Responsibility of Reviewers
+[...]
+Further, Reviewers are asked to comment on originality, structure and previous research: (1) Is the paper sufficiently novel and does it contribute to a better understanding of the topic under scrutiny? Is the work rather confirmatory and repetitive? (2) Is the introduction clear and concise? Does it place the work into the context that is necessary for a reader to comprehend the aims, hypotheses tested, experimental design or methods? Are Material and Methods clearly described and sufficiently explained? Are reasons given when choosing one method over another one from a set of comparable methods? Are the results clearly but concisely described? Do they relate to the topic outlined in the introduction? Do they follow a logical sequence? Does the discussion place the paper in scientific context and go a step beyond the current scientific knowledge on the basis of the results? Are competing hypotheses or theories reasonably related to each other and properly discussed? Do conclusions seem reasonable? Is previous research adequately incorporated into the paper? Are references complete, necessary and accurate? Is there any sign that substantial parts of the paper were copies of other works?
+Reviewers should not review manuscripts in which they have conflicts of interest resulting from competitive, collaborative, or other relationships or connections with any of the authors, companies, or institutions connected to the papers.
+Reviewers should keep all information regarding papers confidential and treat them as privileged information.
+Reviewers should express their views clearly with supporting arguments.
+Reviewers should identify relevant published work that has not been cited by the authors.
+Reviewers should also call to the Editors’ attention any substantial similarity or overlap between the manuscript under consideration and any other published paper of which they have personal knowledge.
+Reviewers must not upload unpublished manuscripts to generative AI tools.
+Reviewers must not upload any confidential correspondence - including editorial decision letters and review reports - to generative AI tools.
+Reviewers must not use AI tools to create review content.
+Reviewers should follow up any suspected AI.
+Responsibility of Editors
+Editors in Pensoft’s journals carry the main responsibility for the scientific quality of the published papers and base their decisions solely on the papers' importance, originality, clarity and relevance to publication's scope.
+The Subject Editor takes the final decision on a manuscript’s acceptance or rejection and his/her name is listed as "Academic Editor" in the header of each article.
+The Subject Editors are not expected to provide a thorough linguistic editing or copyediting of a manuscript, but to focus on its scientific quality, as well as the overall style, which should correspond to the good practices in clear and concise academic writing.
+Editors are expected to spot small errors in orthography or stylistic during the editing process and correct them.
+Editors should always consider the needs of the Authors and the Readers when attempting to improve the publication.
+Editors should guarantee the quality of the papers and the integrity of the academic record.
+Editors should preserve the anonymity of Reviewers, unless the later decide to disclose their identities.
+Editors should ensure that all research material they publish conforms to internationally accepted ethical guidelines.
+Editors should act if they suspect misconduct and make all reasonable attempts to obtain a resolution to the problem.
+Editors should not reject papers based on suspicions, they should have proof of misconduct.
+Editors should not allow any conflicts of interest between Authors, Reviewers and Board Members.
+Editors must not upload unpublished manuscripts to generative AI tools.
+Editors must not upload any confidential correspondence - including editorial decision letters and review reports - to generative AI tools.
+Editors must not use AI for editorial evaluation and decision making.
+Editors should follow up any suspected AI misuse with the authors and, where appropriate, report it to the publisher.
+Research ethics
+Neutrality to geopolitical disputes
+General
+The strict policy of Pensoft and its journals is to stay neutral to any political or territorial dispute. Authors should depoliticize their studies by avoiding provoking remarks, disputable geopolitical statements and controversial map designations. In case that this is unavoidable, the journal reserves the right to mark such at least as disputable at or after publication, to publish editor's notes or to reject/retract the papers.
+Authors' affiliations
+Pensoft does not take decisions regarding the actual affiliations of institutions. Authors are advised to provide their affiliation as indicated on the official internet site of their institution.

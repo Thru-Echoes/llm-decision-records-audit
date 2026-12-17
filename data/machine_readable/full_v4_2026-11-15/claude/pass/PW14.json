@@ -1,0 +1,82 @@
+{
+ "paper_key": "PW14",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3-4, Figure 3 (ChatGPT prompt box)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Analyse the following last three days data which is in json format and",
+   "evidence_note": "Prompt text with three days of sensor data, ending 'Question: What is the Suitable time to Turn ON the AC today?'. Introduced as 'the example of a prompt'. Page 3 image shows the same text; extracts intact.",
+   "coverage": "example_only",
+   "coverage_reason": "The paper calls Fig. 3 'the example of a prompt given to ChatGPT'; one instance with one set of data, not every prompt used."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 3, Section IV Result, test utterances",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "System What is the recommended time to turn on the",
+   "evidence_note": "Five example user utterances (voice queries) used to test the system; they are user inputs that trigger the ChatGPT call, not the full model prompt.",
+   "coverage": "example_only",
+   "coverage_reason": "Introduced as 'examples of the utterance' from a larger 'set of test utterances'; the set is not given in full."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 4, Figure 3 (ChatGPT response box)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Recommendation: The recommended time for turning on the AC in the",
+   "evidence_note": "One ChatGPT response recommending AC times (7-9 AM, 3-7 PM) with reasons. Extracts intact and is visible in the page 4 image.",
+   "coverage": "example_only",
+   "coverage_reason": "A single response shown as the example; the paper gives no other responses, only a summary that responses were 'examined and validated'."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 3, Section III software services",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The integration of ChatGPT through OpenAI API enriches",
+   "evidence_note": "States only that ChatGPT is used through the OpenAI API; no model version, temperature or other parameter is given. Not recorded as a settings item.",
+   "coverage": "description_only",
+   "coverage_reason": "Names the product and the API only; no model version or parameters."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's 'links found' section is empty; the references include URLs for InfluxDB and an Arduino blog but they are cited tools, not listed as links. No code is given: the system is described in prose and diagrams (Fig. 1, Fig. 2) only. The settings item is a mention, not a setting.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "One example prompt with three days of data and a question is given in full, plus example voice utterances; the full set of prompts and test utterances used is not given.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "One example ChatGPT response is shown; other responses and the evaluation results are only described.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code, script or repository is given; the pipeline (sensors, MQTT, InfluxDB, OpenAI API, Telegram) is described in prose and diagrams.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "description_only",
+   "reason": "Only 'ChatGPT through OpenAI API' is stated; no model version, temperature or other parameters.",
+   "form": "not_given"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "form": {
+  "paper_key": "B2-005",
+  "received_date": "2025-07-21",
+  "revised_date": "2025-09-01",
+  "accepted_date": "2025-09-05",
+  "published_date": "2025-09-10",
+  "use_writing_editing": {
+   "value": "yes",
+   "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "This deployment stands as a proof-of-concept for ForestGPT Level 1, a domain-tuned chatbot delivering accurate logistical and educational support in a real-world, multilingual setting."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "AI assistant\u2014The core innovation. Powered by gpt-3.5-mini via Chatbase and trained on \u22481 MB of curated data: (a) exhibitor and technology descriptions; (b) fair logistics; (c) educational notes on all 17 categories."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ForestGPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "yes",
+    "quote": "This deployment stands as a proof-of-concept for ForestGPT Level 1, a domain-tuned chatbot delivering accurate logistical and educational support in a real-world, multilingual setting."
+   },
+   {
+    "name": "Chatbase",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "yes",
+    "quote": "Development relied on two no-code tools, Glide (Glide Apps v3.46.0) and Chatbase(v2.1), which together produced a mobile interface with integrated AI."
+   },
+   {
+    "name": "gpt-3.5-mini",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "yes",
+    "quote": "AI assistant\u2014The core innovation. Powered by gpt-3.5-mini via Chatbase and trained on \u22481 MB of curated data: (a) exhibitor and technology descriptions; (b) fair logistics; (c) educational notes on all 17 categories."
+   },
+   {
+    "name": "Writefull",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+   },
+   {
+    "name": "Grammarly",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+   },
+   {
+    "name": "DeepL",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Development relied on two no-code tools, Glide (Glide Apps v3.46.0) and Chatbase(v2.1), which together produced a mobile interface with integrated AI."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "partial",
+   "quote": "To test the practical value of a Level 1 forestry-specific GPT, an app was built and deployed during Futa Expo, the forestry-machinery trade fair in Barberino di Mugello, Italy (4\u20136 July 2025)."
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "The chatbot guided visitors with queries such as \u201cWhere is the skidder demonstration?\u201d or \u201cWhich exhibitors are showing firewood processors?\u201d."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The chatbot guided visitors with queries such as \u201cWhere is the skidder demonstration?\u201d or \u201cWhich exhibitors are showing firewood processors?\u201d. Beyond orientation it acted as a didactic aide, placing mechanised forest operations within the wider wood-production chain and explaining benefits such as improved environmental performance, worker safety, mitigation of labour shortages and higher productivity."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "User-centred iteration. Daily log reviews during the fair allowed rapid prompt-template tweaks, noticeably reducing hallucinations."
+  },
+  "sections_affected_described": {
+   "value": "partial",
+   "quote": "AI assistant\u2014The core innovation. Powered by gpt-3.5-mini via Chatbase and trained on \u22481 MB of curated data: (a) exhibitor and technology descriptions; (b) fair logistics; (c) educational notes on all 17 categories."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "5.5. Methodology",
+   "quote": "(iii) a formative field evaluation via a Level-1 prototype at Futa Expo 2025 (multilingual, curated scope) to assess feasibility and usability;"
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "yes",
+   "section_heading": "Conflicts of Interest:",
+   "quote": "The authors did not use any generative AI for producing text; they only used standard tools such as Writefull, Grammarly, and DeepL to check spelling and improve language."
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI. Introducing OpenAI o3 and o4-mini. Updated 10 June 2025: O3-pro Availability. 2025."
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4. Level 1 Demonstration at Futa Expo 2025",
+   "quote": "AI assistant\u2014The core innovation. Powered by gpt-3.5-mini via Chatbase and trained on \u22481 MB of curated data: (a) exhibitor and technology descriptions; (b) fair logistics; (c) educational notes on all 17 categories."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The writing tools are described as standard spelling/language tools, with an explicit denial of generative text production; their generative features are not identified. DeepL is not reported as being used for translation. The deployed model is named exactly as printed: gpt-3.5-mini. Numerous other models are discussed as background or future options, not reported as used. General training settings and illustrative RAG templates are not clearly settings or system prompts of the deployed prototype. The abstract, discussion and conclusions describe open-weight adaptation, whereas the deployment section specifies Chatbase and gpt-3.5-mini. The text says the chatbot is unavailable for online testing, but the Data Availability Statement links a publicly available chatbot, accessed on 14 April 2025, before the July deployment. This is not identified as supplementary prompts, logs or outputs."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 86.0,
+ "usage": {
+  "input": 53517,
+  "cached_input": 51220,
+  "output": 4333,
+  "reasoning": 724
+ }
+}

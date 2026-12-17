@@ -1,0 +1,163 @@
+{
+ "form": {
+  "paper_key": "B2-013",
+  "received_date": "2025-05",
+  "revised_date": "",
+  "accepted_date": "2025-07",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "To analyze the textual data in a useful manner, we developed a Python script with Google\u2019s Gemini, enabling semantic interpretation rather than just keyword counting."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "unclear",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "This allowed us to identify documents containing useful speci\ufb01cs like groundwater level data or aquifer details, beyond simply \ufb01nding the term \u2018aquifer\u2019 (as an example)."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "Google\u2019s Gemini",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To analyze the textual data in a useful manner, we developed a Python script with Google\u2019s Gemini, enabling semantic interpretation rather than just keyword counting."
+   },
+   {
+    "name": "Ollama",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+   },
+   {
+    "name": "Gemma",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+   },
+   {
+    "name": "LLaMA 2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+   },
+   {
+    "name": "Mistral",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Building on this (Step 4), we implemented the open-source platform Ollama to run LLMs such as Gemma and other compatible models (e.g., LLaMA 2, Mistral) locally, with \ufb01ne-tuning based on our Arequipa groundwater corpus."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "To analyze the textual data in a useful manner, we developed a Python script with Google\u2019s Gemini, enabling semantic interpretation rather than just keyword counting."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Our multi-step methodology commenced with optical character recognition (OCR) and Python scripts for keyword scoring, followed by the employment of Large Language Models (LLMs), notably Google\u2019s Gemini and the locally hosted Ollama, to semantically analyze content. This facilitated the identi\ufb01cation and extraction of pertinent data (e.g., water quality parameters, well locations) and its organization into usable formats such as Excel spreadsheets; subsequent manual checks con\ufb01rmed a high level of accuracy."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "The script\u2019s ability to generate Excel summary tables offered signi\ufb01cant time savings. Veri\ufb01cation via manual spot-checks con\ufb01rmed excellent agreement, dramatically accelerating our work\ufb02ow."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Our multi-step methodology commenced with optical character recognition (OCR) and Python scripts for keyword scoring, followed by the employment of Large Language Models (LLMs), notably Google\u2019s Gemini and the locally hosted Ollama, to semantically analyze content. This facilitated the identi\ufb01cation and extraction of pertinent data (e.g., water quality parameters, well locations) and its organization into usable formats such as Excel spreadsheets; subsequent manual checks con\ufb01rmed a high level of accuracy."
+  },
+  "in_methods": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 1.",
+   "quote": "Figure 1. Work\ufb02ow for AI-driven knowledge synthesis from university repositories."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "Our multi-step methodology commenced with optical character recognition (OCR) and Python scripts for keyword scoring, followed by the employment of Large Language Models (LLMs), notably Google\u2019s Gemini and the locally hosted Ollama, to semantically analyze content."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The article is labeled \u201cMethods Brief/\u201d, but its main methodological narrative has no separate methods or approach heading; AI use appears throughout that unheaded narrative. The issue date is November-December 2025; no precise publication date is printed. \u201cDeveloped a Python script with Google\u2019s Gemini\u201d does not clearly distinguish code generation from integration of Gemini into the script. Automated translation is proposed as a future adaptation, not reported as performed. Gemma, LLaMA 2 and Mistral are presented as examples of locally run compatible models, without a definitive model inventory. Microsoft Copilot is mentioned only for comparison. Fine-tuning is reported without settings. Technical scripts and pipeline details are promised in future publications or upon request, not supplied through a current supplement or repository. The Data Availability Statement says no datasets were generated or analysed, despite the main text describing thesis analysis, extraction and manual verification."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 58.9,
+ "usage": {
+  "input": 14729,
+  "cached_input": 6408,
+  "output": 3786,
+  "reasoning": 331
+ }
+}

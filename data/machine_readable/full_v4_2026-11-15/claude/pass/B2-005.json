@@ -1,0 +1,137 @@
+{
+ "paper_key": "B2-005",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, step 4 Context assembly (RAG template)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "[SYSTEM] You are a forestry assistant. Cite your sources in [x]",
+   "evidence_note": "A generic RAG prompt template with SYSTEM, USER QUESTION and SOURCE slots, introduced as 'a typical template might read'. RAG is a planned future level, not used in the prototype.",
+   "coverage": "example_only",
+   "coverage_reason": "Presented as a typical illustration for a RAG layer the paper says is future work; not a prompt used in the Level-1 prototype."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 16, Step 5 Evaluate on Forestry Tasks (Yield check, Reg-trace, Geo-reason)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Calculate volume removal under XYZ Thinning Guideline for a",
+   "evidence_note": "Three example test questions for a proposed evaluation set; the Reg-trace item is stated to be just an example. No evidence they were run.",
+   "coverage": "example_only",
+   "coverage_reason": "Illustrative questions for a proposed small test set; the text says it is just an example."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 21, Functionality (chatbot queries)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Where is the skidder demonstration?",
+   "evidence_note": "Two example visitor queries given for the Futa Expo chatbot; not the chatbot's system prompt or its full set of queries.",
+   "coverage": "example_only",
+   "coverage_reason": "Two sample visitor questions ('such as'); the chatbot's own instructions and the visitor query log are not given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 24, 6.1 item c (prompt-template tweaks)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Daily log reviews during the fair allowed rapid prompt-template",
+   "evidence_note": "The paper says the chatbot's prompt template was tweaked daily during the fair but gives no wording of the template or the changes.",
+   "coverage": "description_only",
+   "coverage_reason": "Mentions prompt-template tweaks and refusal behaviour without giving any wording."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 20 (Glide, Chatbase versions) and p. 21, item 7 AI assistant",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Powered by gpt-3.5-mini via Chatbase and",
+   "evidence_note": "Model named as gpt-3.5-mini via Chatbase v2.1 and Glide v3.46.0, trained on about 1 MB of curated data. No temperature, system prompt or other parameters given.",
+   "coverage": "partial",
+   "coverage_reason": "Model and tool versions are given; sampling parameters, instructions and configuration fields of the chatbot are not."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 21, Functionality and Result",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Beyond orientation it acted as a",
+   "evidence_note": "The chatbot's behaviour and a user-reported outcome are described in prose; no actual chatbot answers or logs are shown.",
+   "coverage": "description_only",
+   "coverage_reason": "Only a prose description of what the chatbot did; no answers, transcripts or logs given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 27, Data Availability Statement (Chatbase link); p. 20 says chatbot not available online",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "Everything is available for public use here: https://www.chatbase.co/",
+   "evidence_note": "Link to the live Chatbase chatbot iframe; page 20 says the chatbot was only used during the expo and is not available for online testing. Not in the packet's retrieved links.",
+   "coverage": "description_only",
+   "coverage_reason": "Only a live chatbot is pointed to, which the paper itself says is not available; no stored outputs, prompts or code."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:QwenLM/Qwen3",
+   "own_material": false,
+   "reason": "Cited in Table 2 and references [26] as the Qwen 3 open-weight model family repository; a model the paper only mentions, not used in its study."
+  },
+  {
+   "link": "huggingface:deepseek-ai/DeepSeek-R1",
+   "own_material": false,
+   "reason": "Cited as DeepSeek-R1 model card in references [23]; an outside model the paper only discusses."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 19 (whole page rendered)",
+  "main p. 20 (whole page rendered)",
+  "main p. 21 (whole page rendered)",
+  "main p. 22 (whole page rendered)",
+  "main p. 25 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "No bundled-environment files in the packet. The Qwen3 repository text was cut at 80000 characters; it is a cited model's repo, not the paper's record. No code for the chatbot: paper says no code was used. LoRA settings on p. 15 are a recommendation for readers, not the prototype's setup. Figure 6 screenshots show app UI and Chatbase file upload, not prompts.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "example_only",
+   "reason": "Only an illustrative RAG template, example test questions and two sample visitor queries are given; the chatbot's actual instructions and prompt-template tweaks are not.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Chatbot behaviour and a user-reported outcome are described in prose; no answers or logs are given, and the live chatbot is not available.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper says the prototype used no-code tools and no code was used; no scripts are given.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model (gpt-3.5-mini via Chatbase v2.1) and Glide version are named; sampling parameters and chatbot configuration are not given.",
+   "form": "text"
+  }
+ ]
+}

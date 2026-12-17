@@ -1,0 +1,23 @@
+digraph sampling_flow {
+  graph [rankdir=TB, nodesep=0.4, ranksep=0.35, fontname="Arial", splines=ortho, newrank=true];
+  node [shape=box, style="rounded", fontname="Arial", fontsize=11, margin="0.16,0.08", width=3.2];
+  edge [arrowsize=0.6, color="#444444"];
+
+  ident [label="Records identified (19 March 2026)\nWeb of Science 2,627, Scopus 4,106\nn = 6,733"];
+  dup [label="Duplicates removed: 2,478\l", style="", width=3.0];
+  uniq [label="Unique records\nn = 4,255"];
+  scx [label="Excluded: 3,708\l  keyword pre-scoring: 915\l  AI-assisted title and abstract\l  screening: 2,793\l", style="", width=3.0];
+  pool [label="Passed title and abstract screening\nn = 547"];
+  samp [label="Random sample\nn = 100"];
+  rem [label="Removed after full-text reading: 8\l  not environmental science\l  no generative language model used\l  not in English\l", style="", width=3.0];
+  fin [label="Final sample\nn = 92 papers (2024-2026)", penwidth=2];
+
+  ident -> uniq; ident -> dup [constraint=false];
+  uniq -> pool; uniq -> scx [constraint=false];
+  pool -> samp;
+  samp -> fin; samp -> rem [constraint=false];
+
+  { rank=same; ident; dup; }
+  { rank=same; uniq; scx; }
+  { rank=same; samp; rem; }
+}

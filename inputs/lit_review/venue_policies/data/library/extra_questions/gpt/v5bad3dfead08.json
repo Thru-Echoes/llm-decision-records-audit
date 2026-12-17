@@ -1,0 +1,67 @@
+{
+ "form": {
+  "version_id": "v5bad3dfead08",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "outputs"
+   ],
+   "records_how": [
+    "supplementary material"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Acknowledgment of AI use and identification of the technology are required, but the excerpt does not ask authors to identify particular outputs or manuscript sections. Authors must check accuracy and plagiarism, but need not describe their review role, report changes to outputs, or discuss limitations. Uploading prompts and outputs is encouraged rather than mandatory. HGNC is mentioned for gene nomenclature, not as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.2,
+ "usage": {
+  "input": 2877,
+  "cached_input": 2270,
+  "output": 498,
+  "reasoning": 100
+ }
+}

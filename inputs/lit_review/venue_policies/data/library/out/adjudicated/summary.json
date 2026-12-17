@@ -1,0 +1,159 @@
+{
+ "source": "adjudicated",
+ "venues": 78,
+ "papers": 93,
+ "paper_category": {
+  "no disclosure requirement at any strength": 8,
+  "misses an obligation": 36,
+  "meets obligations, misses softer requests": 20,
+  "no policy text": 4,
+  "meets everything asked": 23,
+  "unknown": 2
+ },
+ "paper_category_with_platform": {
+  "no disclosure requirement at any strength": 8,
+  "misses an obligation": 37,
+  "meets obligations, misses softer requests": 20,
+  "meets everything asked": 23,
+  "no policy text": 3,
+  "unknown": 2
+ },
+ "paper_category_wide_scope": {
+  "no disclosure requirement at any strength": 8,
+  "misses an obligation": 36,
+  "meets obligations, misses softer requests": 20,
+  "no policy text": 4,
+  "meets everything asked": 23,
+  "unknown": 2
+ },
+ "paper_category_open_list": {
+  "misses an obligation": 43,
+  "meets everything asked": 24,
+  "meets obligations, misses softer requests": 20,
+  "no policy text": 4,
+  "unknown": 2
+ },
+ "paper_category_liberal": {
+  "no disclosure requirement at any strength": 8,
+  "meets everything asked": 60,
+  "no policy text": 4,
+  "meets obligations, misses softer requests": 12,
+  "misses an obligation": 7,
+  "unknown": 2
+ },
+ "paper_category_liberal_narrow_scope": {
+  "no disclosure requirement at any strength": 22,
+  "meets everything asked": 49,
+  "no policy text": 4,
+  "meets obligations, misses softer requests": 10,
+  "misses an obligation": 6,
+  "unknown": 2
+ },
+ "paper_category_liberal_open_list": {
+  "misses an obligation": 9,
+  "meets everything asked": 66,
+  "no policy text": 4,
+  "meets obligations, misses softer requests": 12,
+  "unknown": 2
+ },
+ "paper_category_any_disclosure": {
+  "no disclosure requirement at any strength": 8,
+  "meets everything asked": 79,
+  "no policy text": 4,
+  "unknown": 2
+ },
+ "paper_category_narrow_scope": {
+  "no disclosure requirement at any strength": 22,
+  "misses an obligation": 24,
+  "meets everything asked": 28,
+  "no policy text": 4,
+  "meets obligations, misses softer requests": 13,
+  "unknown": 2
+ },
+ "paper_category_own_pages": {
+  "no disclosure requirement at any strength": 8,
+  "misses an obligation": 35,
+  "meets obligations, misses softer requests": 20,
+  "no policy text": 5,
+  "meets everything asked": 23,
+  "unknown": 2
+ },
+ "paper_category_name_plus_version": {
+  "no disclosure requirement at any strength": 8,
+  "misses an obligation": 37,
+  "meets obligations, misses softer requests": 20,
+  "no policy text": 4,
+  "meets everything asked": 22,
+  "unknown": 2
+ },
+ "g4b_strict": {
+  "1": 4,
+  "2": 47,
+  "0": 36,
+  "NA": 4,
+  "unknown": 1,
+  "": 1
+ },
+ "g4b_broad": {
+  "1": 4,
+  "2": 27,
+  "0": 56,
+  "NA": 4,
+  "unknown": 1,
+  "": 1
+ },
+ "R2025_venues_policy_status": {
+  "policy text found": 71,
+  "no policy text": 5,
+  "unknown": 1
+ },
+ "R2025_disclosure_clause_wording": {
+  "obligation": 801,
+  "exemption [inline]": 116,
+  "request (after exemption)": 22,
+  "request": 219,
+  "expectation": 469,
+  "permission (sufficiency) [inline]": 18,
+  "exemption": 42,
+  "permission (example) [inline]": 45,
+  "imperative": 19,
+  "permission": 30,
+  "polite directive": 53,
+  "polite directive [inline]": 196,
+  "template field (lead-in is a polite directive) [inline]": 35,
+  "expectation (implied) [inline]": 3,
+  "contingent request": 5,
+  "book-only instruction, not for journal articles [inline]": 8,
+  "scope statement, not an instruction [inline]": 1,
+  "unclassified": 2,
+  "obligation (reported requirement) [inline]": 4,
+  "obligation (necessity) [inline]": 3
+ },
+ "R2025_venues_with_pages_disagreeing": 41,
+ "R2025_venues_consequence_stated": 30,
+ "R2025_venues_defines_ai": 38,
+ "R2025_disclose_use_strength": {
+  "obligation": 70,
+  "none": 6,
+  "expectation": 1
+ },
+ "R2025_disclosure_location_strength": {
+  "obligation": 69,
+  "none": 7,
+  "expectation": 1
+ },
+ "review_items": {
+  "unclassified wording": 19,
+  "exemption in a disclosure topic": 27,
+  "mixed wording": 1,
+  "obligation (prohibition) in a disclosure topic": 1,
+  "unclear status": 1
+ },
+ "conduct_topics": [
+  "no_ai_author",
+  "no_ai_images",
+  "no_confidential_upload",
+  "no_ai_as_cited_source",
+  "other_instruction"
+ ]
+}

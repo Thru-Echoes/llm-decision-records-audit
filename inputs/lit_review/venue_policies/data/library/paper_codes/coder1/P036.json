@@ -1,0 +1,142 @@
+{
+ "form": {
+  "paper_key": "P036",
+  "received_date": "2025-06-26",
+  "revised_date": "",
+  "accepted_date": "2026-02-09",
+  "published_date": "2026-02-23",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Then the user asks a natural language question, which the LLM decomposes into ontology-grounded concepts. Using these concepts, the LLM generates a valid SPARQL query."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "For each question we recorded the expected operator, common incorrect operator, and whether the generated GeoSPARQL and SQL queries were executable, schema-compliant, and semantically valid."
+  },
+  "use_code_generation": {
+   "value": "yes",
+   "quote": "We repeated the same evaluation using GPT-4o. Compared to the previous experiment with GPT-3.5-turbo, both SQL and SPARQL queries achieved higher overall accuracy, especially under medium and high complexity."
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "The experiment evaluates how the ontology-enhanced semantic framework improves LLM-driven query generation compared to traditional text-to-SQL approaches."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "We implemented the GKC framework using the OBDA approach to support LLM-driven semantic querying."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-3.5-turbo",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Compared to the previous experiment with GPT-3.5-turbo, both SQL and SPARQL queries achieved higher overall accuracy, especially under medium and high complexity."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We repeated the same evaluation using GPT-4o."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "We repeated the same evaluation using GPT-4o. Compared to the previous experiment with GPT-3.5-turbo, both SQL and SPARQL queries achieved higher overall accuracy, especially under medium and high complexity."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We repeated the same evaluation using GPT-4o. Compared to the previous experiment with GPT-3.5-turbo, both SQL and SPARQL queries achieved higher overall accuracy, especially under medium and high complexity."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "natural language queries are processed using OpenAI GPT models."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "full",
+   "quote": "Specifically, across temperatures 0.0, 0.5, and 0.8, GKC-based text-to-SPARQL yields lower median RMSE and a narrower spread than text-to-SQL, consistently across all nine evaluation groups."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "You are provided with a database schema, expressed in either SQL DDL or RDF Turtle syntax:\n[Schema and ontology content omitted for brevity.]"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "The experiment evaluates how the ontology-enhanced semantic framework improves LLM-driven query generation compared to traditional text-to-SQL approaches."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "For each question we recorded the expected operator, common incorrect operator, and whether the generated GeoSPARQL and SQL queries were executable, schema-compliant, and semantically valid."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The interaction layer is designed to support natural language input, making the GKC accessible to non-expert users."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3. Methodology",
+   "quote": "We also use prompt engineering to harness LLMs for efficient knowledge retrieval and interaction."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 3.",
+   "quote": "Figure 3. General schematic view of ontology-guided NL-to-SPARQL translation. The LLM performs adaptive intent decomposition (V/E/A/T), maps each component to ontology vocabulary, fills a SPARQL template, and executes."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5.3.1. Results for accuracy test",
+   "quote": "We repeated the same evaluation using GPT-4o. Compared to the previous experiment with GPT-3.5-turbo, both SQL and SPARQL queries achieved higher overall accuracy, especially under medium and high complexity."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Appendices B and C provide prompt templates and an example generated query, but the injected schema and ontology content is omitted. A Figshare repository is referenced for supporting data and code; its contents are not supplied. The sentence-embedding model multilingual-e5-large is reported for label retrieval but is not counted as a generative AI tool. Natural-language-to-query conversion is coded as code generation, not linguistic translation; generated queries also serve as evaluated experimental outputs. The example generated SPARQL and golden SQL in Appendix C do not visibly include a flooding condition despite that condition appearing in the case-study question."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 51.5,
+ "usage": {
+  "input": 46417,
+  "cached_input": 24399,
+  "output": 3057,
+  "reasoning": 351
+ }
+}

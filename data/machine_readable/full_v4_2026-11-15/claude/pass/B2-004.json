@@ -1,0 +1,100 @@
+{
+ "paper_key": "B2-004",
+ "items": [
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 23-24, Table 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Action 5.3—Develop a green infrastructure",
+   "evidence_note": "Table 4 lists, for six hexagon cells, the SOFIA and ChatGPT 4.0 Web outputs as short fields (catalyst, design principle, action, case reference, academic support, stakeholders). Text in the packet, order intact.",
+   "coverage": "partial",
+   "coverage_reason": "Verbatim but condensed fields for only 6 cells; the paper says SOFIA generates narrative recommendations per cell and that only six typical points were compared, so full outputs are not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 22-25, Section 4.5 prose and Table 4 discussion",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "context-aware, narrative planning recommendations",
+   "evidence_note": "SOFIA's per-hexagon narrative outputs (suggestions, cited sources, case analogies) are described and summarised in prose, not reproduced in full.",
+   "coverage": "description_only",
+   "coverage_reason": "Section 3.6 and 4.5 describe the narrative outputs and paraphrase findings for cells 1192 and 1528, but the full generated narratives are not given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 12-13, Section 3.6 and p. 22 Section 4.5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "workflow that interprets GeoJSON outputs from ABS and GIS platforms",
+   "evidence_note": "SOFIA's input module and the ChatGPT 4.0 Web comparison are described, but no system prompt, instruction template or user prompt is given for either.",
+   "coverage": "description_only",
+   "coverage_reason": "The inputs are described as GeoJSON attributes parsed by an input module; no prompt wording for SOFIA or for ChatGPT appears in the main text or the supplement."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 12-13, Section 3.6; p. 27 Acknowledgments",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the authors compared manual analysis, SOFIA (with DeepSeek",
+   "evidence_note": "Models named: DeepSeek LLM with a Pinecone vector database (RAG), OpenAI's API as reasoning engine, ChatGPT-4o Web. No version strings for DeepSeek or the OpenAI model, no temperature or other parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Platform and model families are named verbatim; model versions, parameters and the system configuration are not. Text is also inconsistent about DeepSeek vs OpenAI API as the core."
+  }
+ ],
+ "links": [
+  {
+   "link": "google:drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf",
+   "own_material": true,
+   "reason": "Supplementary Materials: 'complete set of data, tables, and maps'; snapshot returned HTTP 200 but 0 files, so its contents (including any SOFIA or ChatGPT records) cannot be seen."
+  }
+ ],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)",
+  "main p. 18 (whole page rendered)",
+  "main p. 19 (whole page rendered)",
+  "main p. 20 (whole page rendered)",
+  "main p. 21 (whole page rendered)",
+  "main p. 23 (whole page rendered)",
+  "main p. 24 (whole page rendered)",
+  "main p. 32 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "Lines 1-1921 (main text) read in full. Supplement spreadsheets (lines 1922-4553: Hexagon Result.xlsx, Integration and Connectivity.xlsx) are numeric agent-based-simulation outputs, not AI-model records; read by structure and headers, rest were numeric rows cut by the packet. Figure 2 is an architecture diagram, not code. ChatGPT-4o use for editing and translation is writing assistance, not a study record.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "description_only",
+   "reason": "SOFIA and ChatGPT 4.0 Web were prompted, but no prompt, system prompt or template wording is given anywhere in the main text or supplement.",
+   "form": "not_given"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Condensed SOFIA and ChatGPT outputs for 6 cells are in Table 4; full narrative outputs for those cells and any beyond are not given. Drive folder not retrievable.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No code for the SOFIA n8n workflow, RAG setup or ChatGPT use is given; Figure 2 is a conceptual diagram and the workflow is described in prose only.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model families named (DeepSeek, OpenAI API, ChatGPT-4o Web, Pinecone, n8n) but no versions, temperature or parameters.",
+   "form": "text"
+  }
+ ]
+}

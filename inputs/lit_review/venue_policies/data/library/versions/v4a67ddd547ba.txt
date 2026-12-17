@@ -1,0 +1,55 @@
+Digital presence guide
+Transform your research visibility
+Research has demonstrated a clear relationship between digital visibility and citation rates in academic publishing.
+Did you know
+there is a
+robust, positive relationship between the number of social media mentions and Web of Science citation
+. Now the digital landscape for researchers is evolving rapidly with artificial intelligence transforming how academic work is discovered, shared, and measured. This guide offers practical steps to build a strong digital presence that leverages both traditional and AI-enhanced approaches to amplify research impact.
+‘
+Analysis found that papers with a strong online presence receive up to 8 times more attention than those without strategic digital promotion
+‘
+Altmetric, 2022
+AI Disclaimer – Utilise AI tools without compromising your research
+Remember
+you must
+always check the terms and conditions of any AI tool before use, and make sure that you retain all copyright, IPR,
+AND
+the AI tool cannot reuse your input (e.g. to improve the AI tool itself). Check out our official AI policy
+here
+.
+Understanding your digital identity
+In today’s academic landscape, your digital footprint is the sum of all traces you leave online. From published articles and citations to social media mentions and institutional profiles, digital identity has become crucial for research visibility.
+Step 1: Establish a cohesive digital identity
+Strategic keyword optimization
+[...]
+18
+Research impact
+4
+Taylor & Francis news and updates
+Your digital presence matters because it determines how discoverable your work is to peers, potential collaborators, funding bodies, and the media. With social media now being the third largest source of traffic to Taylor & Francis Online—bringing over 6 million people annually to research content—establishing a cohesive online identity is no longer optional but essential for academic success.
+Step 2: Amplify your research impact with smart dissemination
+Employ AI with caution
+. You must never upload your entire articles to any AI tool. However for different content formats—such as visual abstracts for social media, PDFs for academic networks, or video summaries for broader audiences— it is ok to input article title and abstract as they are public metadata. Check out our AI policies under the
+Taylor & Francis editorial policies on authorship
+section.
+Create accessible research summaries
+for non-specialist audiences using plain language
+Explore multimedia formats
+(infographics, short videos, podcasts)
+[...]
+Check out our data sharing policy for authors
+Explore multimedia formats
+(infographics, short videos, podcasts) to present research in engaging ways.
+Communicate your research with confidence
+Collaborate with colleagues digitally
+on platforms like GitHub, OSF, or collaborative writing tools
+Acknowledge and share any use of generative AI tools in your work as stipulated in Taylor and Francis’
+editorial policy
+Step 4: Monitor and optimize your digital impact
+Create AI-readable structured data about your publications for improved search engine visibility
+. Platforms like
+schema.org
+create machine-readable metadata and help identify publication dates, co-authors, keywords, and research methodologies so your work can be more accurately indexed
+Use
+SEO Analytics
+on personal websites to understand audience engagement

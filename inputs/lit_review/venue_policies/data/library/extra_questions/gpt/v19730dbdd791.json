@@ -1,0 +1,62 @@
+{
+ "form": {
+  "version_id": "v19730dbdd791",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "If AI tools were used in conducting the study or preparing the manuscript, their usage must be disclosed transparently in the Methods section (or the Acknowledgements for article types lacking a Methods section) and the article must clearly report which content was affected.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "writing"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement to report \u201cwhich content was affected\u201d asks for affected content, rather than merely the tool or its purpose. ICMJE is cited for general authorship and group-authorship criteria, not explicitly as the basis of the AI rules. The linked Artificial Intelligence Tools and Technologies policy is the publisher\u2019s own policy; its contents are not included."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.3,
+ "usage": {
+  "input": 2715,
+  "cached_input": 2270,
+  "output": 464,
+  "reasoning": 83
+ }
+}

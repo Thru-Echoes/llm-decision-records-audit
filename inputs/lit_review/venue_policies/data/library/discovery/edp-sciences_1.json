@@ -1,0 +1,74 @@
+{
+ "form": {
+  "setter": "EDP Sciences",
+  "pages": [
+   {
+    "url": "https://www.edpsciences.org/en/publishing-policies-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide Publishing Policies & Ethics document containing an author-facing AI and Ethics section. Reviewer and editor guidance forms part of the same document."
+   },
+   {
+    "url": "https://www.edpsciences.org/fr/politique-de-publication-et-ethique",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "French-language-address counterpart of the publisher's ethics document; its current text includes the author-facing AI and Ethics section."
+   },
+   {
+    "url": "https://www.edpsciences.org/fr/actualites/2848-edp-sciences-aligns-with-cope-s-position-on-ai-and-authorship-in-research-publications",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher announcement dated March 14, 2023, explicitly addressing authors' use of AI tools and linking to EDP Sciences' publishing policies."
+   },
+   {
+    "url": "https://www.edpsciences.org/en/news-highlights/3035-edp-sciences-updates-its-policy-on-ai-and-ethics",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher announcement dated October 23, 2025, describing its updated AI policy and explicitly addressing authors."
+   },
+   {
+    "url": "https://www.bio-conferences.org/for-authors",
+    "level": "series",
+    "applies_to": [
+     "bio-web-of-conferences"
+    ],
+    "reason": "BIO Web of Conferences' own author-instructions address, retained as a venue-specific archival candidate as requested. Direct retrieval returned HTTP 403, so current AI wording could not be verified."
+   },
+   {
+    "url": "https://www.bio-conferences.org/about-the-journal/publishing-policies-ethics",
+    "level": "series",
+    "applies_to": [
+     "bio-web-of-conferences"
+    ],
+    "reason": "BIO Web of Conferences' own publishing-ethics address, explicitly identified in its editorial guidelines as applying to authors. Direct retrieval returned HTTP 403, so current AI wording could not be verified."
+   },
+   {
+    "url": "https://www.bio-conferences.org/images/stories/ethics/Publishing-Ethics-BIO.pdf",
+    "level": "series",
+    "applies_to": [
+     "bio-web-of-conferences"
+    ],
+    "reason": "Official BIO Web of Conferences publishing-ethics PDF with author-facing text confirmed by search indexing. Retained as an archival policy-document candidate; direct retrieval returned HTTP 403 and AI-specific wording remains unverified."
+   }
+  ],
+  "notes": "Searched EDP Sciences' central ethics policies and AI announcements, BIO Web of Conferences author instructions and ethics documents, and Web of Conferences for series-wide AI guidance. Confirmed author-facing AI text in the central English and French-address ethics pages and the 2023 and 2025 announcements. Several search results used unrelated EDP journal subdomains that mirror the corporate site; these were normalized to the central corporate addresses rather than listed as separate policies. The 2023 announcement was accessible at its French-language address with English article text; the corresponding guessed English address could not be retrieved and was not included. BIO and Web of Conferences pages repeatedly returned HTTP 403; the three BIO entries are therefore explicitly unverified archival candidates, not confirmed AI-policy pages. No separate hosting or co-publishing company's applicable author AI policy was found. No policy-setter mismatch was identified."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54.6,
+ "usage": {
+  "input": 61527,
+  "cached_input": 5044,
+  "output": 1801,
+  "reasoning": 1001
+ }
+}

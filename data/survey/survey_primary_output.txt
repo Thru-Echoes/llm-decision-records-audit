@@ -1,0 +1,74 @@
+=== EXCLUSIONS (at-analysis deviation, see docstring; preview marker OR started before 2026-05-29 14:00 ) ===
+  row   0  2026-04-06 10:44  qualtrics preview
+  row   1  2026-04-14 13:15  qualtrics preview
+  row   2  2026-04-14 13:17  qualtrics preview
+  row   3  2026-04-14 16:46  pre-recruitment (trial era)
+  row   4  2026-04-14 18:06  pre-recruitment (trial era)
+  row   5  2026-04-15 09:19  pre-recruitment (trial era)
+  row   6  2026-04-15 20:18  pre-recruitment (trial era)
+  row   7  2026-04-17 13:17  pre-recruitment (trial era)
+  row   8  2026-04-14 16:42  pre-recruitment (trial era)
+  row   9  2026-04-14 20:25  pre-recruitment (trial era)
+  row  10  2026-04-29 17:48  pre-recruitment (trial era)
+  row  11  2026-05-12 09:09  pre-recruitment (trial era)
+  row  41  2026-06-20 14:36  qualtrics preview
+  excluded: 13   retained raw: 62
+
+analytic completes (Finished & 100%): 53; consented: 53
+waves (by StartDate, descriptive only): ESPM-era 25, campus-era 28
+Q1 AI users (analysis population): 44 of 53
+
+=== REGISTERED PRIMARY (prereg s13: Q4 'inform analytical choices' x 'Documenting or sharing'; confirmatory) ===
+  2x2 (n=44): both=<5  use-only(b)=17  doc-only(c)=6  neither=19
+  discordant b+c=23: b+c>=10: inferential
+  exact McNemar: one-sided (b>c) p=0.0173; two-sided p=0.0347
+  paired diff P(use)-P(doc) = +0.250  Newcombe m10 95% CI [+0.041, +0.432]
+  discordant OR b/c = 2.83  exact 95% CI [1.07, 8.78]
+
+=== REGISTERED ROBUSTNESS: engagement-restricted (non-blank Q4; n=36 of 44) ===
+  2x2 (n=36): both=<5  use-only(b)=17  doc-only(c)=6  neither=11
+  discordant b+c=23: b+c>=10: inferential
+  exact McNemar: one-sided (b>c) p=0.0173; two-sided p=0.0347
+  paired diff P(use)-P(doc) = +0.306  Newcombe m10 95% CI [+0.051, +0.515]
+  discordant OR b/c = 2.83  exact 95% CI [1.07, 8.78]
+
+=== EXPLORATORY composite (USE = any of 4 decision items; analysis-time definition, NOT the registered pair) ===
+  2x2 (n=44): both=8  use-only(b)=23  doc-only(c)=0  neither=13
+  discordant b+c=23: b+c>=10: inferential
+  exact McNemar: one-sided (b>c) p=1.19e-07; two-sided p=2.38e-07
+  paired diff P(use)-P(doc) = +0.523  Newcombe m10 95% CI [+0.347, +0.648]
+  discordant OR b/c = inf  exact 95% CI [5.75, inf]
+
+=== EXPLORATORY broad use (USE = any of 6 substantive-use items; analysis-time definition) ===
+  2x2 (n=44): both=8  use-only(b)=28  doc-only(c)=0  neither=8
+  discordant b+c=28: b+c>=10: inferential
+  exact McNemar: one-sided (b>c) p=3.73e-09; two-sided p=7.45e-09
+  paired diff P(use)-P(doc) = +0.636  Newcombe m10 95% CI [+0.456, +0.750]
+  discordant OR b/c = inf  exact 95% CI [7.10, inf]
+
+=== REGISTERED SECONDARIES (two-sided McNemar vs registered USE_DECISION; Holm m=2) ===
+  S1 Q6-Always:    2x2=('<5', '16', '5', '20')  p=0.0266  holm=0.0532
+  S2 Q8-Disclosed: 2x2=('<5', '16', '6', '19')  p=0.0525  holm=0.0532
+
+=== DESCRIPTIVES (Wilson 95% CI; among Q1=Yes AI users; n<5 suppressed) ===
+  registered USE_DECISION (inform analytical choices): 19/44  (43.2%, CI 29.7%-57.8%)
+  any-of-4 decision items (exploratory composite): 31/44  (70.5%, CI 55.8%-81.8%)
+  DOCUMENT (Q4 opt 7): 8/44  (18.2%, CI 9.5%-32.0%)
+  Q6 Always logs AI-vs-own: 8/44  (18.2%, CI 9.5%-32.0%)
+  Q6 Never distinguishes (in records): 10/44  (22.7%, CI 12.8%-37.0%)
+  Q7 saves most/all logs: 18/44  (40.9%, CI 27.7%-55.6%)
+  Q7 unaware could/should save: 5/44  (11.4%, CI 5.0%-24.0%)
+  Q8 disclosed (Methods or Ack): 9/44  (20.5%, CI 11.2%-34.5%)
+  Q8 did not disclose: 5/44  (11.4%, CI 5.0%-24.0%)
+  Q8 N/A (no write-up yet): 29/44  (65.9%, CI 51.1%-78.1%)
+  -- per-wave discordant counts, REGISTERED pair (descriptive 'present across channels' framing) --
+  ESPM-era: n=21  use-only(b)=9  doc-only(c)=<5
+  campus-era: n=23  use-only(b)=8  doc-only(c)=<5
+  -- Q4 activity endorsement --
+  Q4 model/tool selection: 14/44  (31.8%, CI 20.0%-46.6%)
+  Q4 prompt/parameter design: 16/44  (36.4%, CI 23.8%-51.1%)
+  Q4 AI-informed analytical choices: 19/44  (43.2%, CI 29.7%-57.8%)
+  Q4 iteration + selection: 16/44  (36.4%, CI 23.8%-51.1%)
+  Q4 validation of outputs: 27/44  (61.4%, CI 46.6%-74.3%)
+  Q4 incorporated into claims: 5/44  (11.4%, CI 5.0%-24.0%)
+  Q4 documents/shares for repro: 8/44  (18.2%, CI 9.5%-32.0%)

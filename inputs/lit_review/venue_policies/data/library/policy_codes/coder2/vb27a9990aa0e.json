@@ -1,0 +1,223 @@
+{
+ "form": {
+  "version_id": "vb27a9990aa0e",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript preparation processes.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "If no AI tools were used, a clear statement confirming this is still recommended.",
+      "operative_phrase": "is still recommended",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If no AI tools were used"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript preparation processes.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Declaration of Generative AI Usage The declaration of AI use aims to ensure transparency, research integrity, and accountability in scholarly publishing. Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript preparation processes.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Declaration of Generative AI Usage The declaration of AI use aims to ensure transparency, research integrity, and accountability in scholarly publishing. Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript preparation processes.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "If no AI tools were used, a clear statement confirming this is still recommended.",
+      "operative_phrase": "is still recommended",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "during the research and manuscript preparation processes",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If no AI tools were used"
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The dedicated declaration section and its location are identified by the heading 'Declaration of Generative AI Usage'; the location/declaration quote includes that heading and intervening context. Research is explicitly named, while manuscript preparation does not specify particular AI uses, so scope is coded as research and unspecified rather than assuming writing alone. The non-use recommendation inherits this scope. Mandatory disclosure of whether AI was used sits alongside a recommendation to state non-use. General references to accountability and editors assessing AI's role do not explicitly assign responsibility for AI output or give editors a discretionary decision. The excerpt begins and ends with truncated non-AI material."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54453.1,
+ "usage": {
+  "input": 3438,
+  "cached_input": 3175,
+  "output": 1848,
+  "reasoning": 335
+ }
+}

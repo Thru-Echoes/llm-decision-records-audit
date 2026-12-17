@@ -1,0 +1,82 @@
+{
+ "form": {
+  "version_id": "vf4e529f4e58e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ],
+   "records_what": [
+    "inputs"
+   ],
+   "records_how": [
+    "on request"
+   ]
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Image forensics tools or specialized software might be applied to submitted manuscripts to identify suspected image irregularities.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    },
+    {
+     "quote": "Where applicable, authors could be asked to provide pre-AI-adjusted versions of images and/or the composite raw images used to create the final submitted versions, for editorial assessment.",
+     "kind": "instruction",
+     "applies_to": [
+      "research",
+      "images"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The methods requirements ask how AI was used, not which particular outputs or decisions it produced. Human oversight and careful review/editing are required, but authors are not asked to describe the human role or report which outputs they retained or changed. The sample declaration mentions review and editing without requesting those details. Warnings about incorrect, incomplete or biased output do not ask authors to discuss limitations. Requests for original images are editorial checks, not stated consequences for violating AI rules. No named external guidance is given."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 17.3,
+ "usage": {
+  "input": 3886,
+  "cached_input": 2270,
+  "output": 809,
+  "reasoning": 277
+ }
+}

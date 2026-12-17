@@ -1,0 +1,172 @@
+{
+ "form": {
+  "version_id": "vba9ffcce2fb2",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Disclosure by authors of use beyond grammar or spellcheck use;",
+      "operative_phrase": "Disclosure",
+      "phrase_form": "other",
+      "scope_quote": "use beyond grammar or spellcheck use",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "beyond grammar or spellcheck use"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Confirmation by authors of output validation;",
+      "operative_phrase": "Confirmation",
+      "phrase_form": "other",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authorship requirements and not including tools as authors;",
+      "operative_phrase": "not including",
+      "phrase_form": "other",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Disclosure by the journal regarding AI tools and human validation of results."
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Disclosure by authors of use beyond grammar or spellcheck use;"
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "MDPI\u2019s policies regarding artificial intelligence cover use during manuscript preparation by authors, by reviewers, and in editorial decision-making."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a blog news update, not a standalone author policy. The coded author requirements appear in a report of upcoming DOAJ requirements for journals' policies; they are not presented as newly enacted MDPI author instructions. The nominal list items were coded as the shortest instruction units, with phrase_form 'other'. The writing exclusion represents only grammar or spellcheck use, not all writing assistance. Output validation is a disclosure requirement here, not an explicit statement of authors' responsibility for AI output. The journal disclosure item was treated as addressing editors at journal level. The reviewer item merely names a policy topic without specifying a rule, so addresses_reviewers is 'no'. Likewise, the mention of citing GenAI tools gives no citation requirement or prohibition. Discussion of unethical image manipulation does not state an author-facing image rule. The linked MDPI policy is referenced, but its contents are not supplied and were not inferred."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 32.3,
+ "usage": {
+  "input": 4448,
+  "cached_input": 4445,
+  "output": 1658,
+  "reasoning": 489
+ }
+}

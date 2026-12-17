@@ -1,0 +1,68 @@
+{
+ "form": {
+  "version_id": "vd4929244ab6d",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Note to authors : If you have used Generative AI or AI assisted technology, include the following statement directly before the references at the end of your manuscript:",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+     "kind": "example",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The mandatory disclosure identifies the authors as reviewing and editing the content, supporting human_role. It does not ask which outputs were kept, changed or rejected, or how they were edited or incorporated, so fate_of_outputs is no. Naming the tool and reason does not identify particular outputs or manuscript sections."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 18.6,
+ "usage": {
+  "input": 2713,
+  "cached_input": 2270,
+  "output": 987,
+  "reasoning": 584
+ }
+}

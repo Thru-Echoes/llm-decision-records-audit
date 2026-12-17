@@ -1,0 +1,156 @@
+{
+ "form": {
+  "paper_key": "B2-011",
+  "received_date": "2025-08-01",
+  "revised_date": "",
+  "accepted_date": "2025-12-03",
+  "published_date": "2026-01-20",
+  "use_writing_editing": {
+   "value": "yes",
+   "quote": "the authors used ChatGPT to improve the \ufb02ow of the text"
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The AI-DE system introduced in this study extends this legacy by integrating modern AI capabilities \u2013 especially those enabled by large language models (LLMs) \u2013 with environmental data systems."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "Conversational responses, geocoding, and multilingual interaction within the AI-DE system.",
+  "tools": [
+   {
+    "name": "ChatGPT",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The integration of ChatGPT and its API facilitates the swift development of water quality chatbots."
+   },
+   {
+    "name": "gpt-4o mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+   },
+   {
+    "name": "gpt-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+   },
+   {
+    "name": "OpenAI\u2019s embeddings model",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database."
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "This feature, operating on the backend, dictates the model used to generate responses \u2013 either gpt-4o mini (Fastest) or gpt-4o (Most Detailed)."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "This delay was contingent on various factors, including the length of the retrieved data, the length of the response text, and the choice of the underlying OpenAI model (gpt-4o mini vs. gpt-4o)."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Speci\ufb01cally, the GPT model runs at a temperature setting of 0 and a low top-p value (0.1), which minimizes random variation in generated text."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "For contextual memory and data linkage, text embeddings are generated using OpenAI\u2019s embeddings model and stored in a Chroma vector database. The database is queried during interactions to retrieve semantically relevant content and maintain continuity between user queries."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication."
+  },
+  "sections_affected_described": {
+   "value": "partial",
+   "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.2. System architecture",
+   "quote": "Named entity recognition (NER) and geocoding are conducted through ChatGPT\u2019s built-in natural language understanding capabilities, allowing the system to identify locations, parameters, and relevant contextual terms directly from user input."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "yes",
+   "section_heading": "DECLARATION OF GENERATIVE AI AND AI-ASSISTED TECHNOLOGIES IN THE WRITING PROCESS",
+   "quote": "the authors used ChatGPT to improve the \ufb02ow of the text"
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 6",
+   "quote": "Figure 6 | (a) User asks AI-DE about collection-site-level data and (b) user asks AI-DE about county-level aggregate statistics."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3. RESULTS",
+   "quote": "Speci\ufb01cally, the GPT model runs at a temperature setting of 0 and a low top-p value (0.1), which minimizes random variation in generated text."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The paper studies an LLM-based application rather than evaluating a language model itself. Multilingual input and output are reported, but explicit translation use is not. The embeddings model is identified only generically, without a model name or release. Manuscript editing is disclosed without identifying affected sections or the ChatGPT version. Output review is described for manuscript editing; system hallucination mitigations are described, but systematic output validation is not. The printed phrase 'accepted in revised form' supplies an acceptance date, not a separate revision date."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 37.2,
+ "usage": {
+  "input": 16584,
+  "cached_input": 16581,
+  "output": 1990,
+  "reasoning": 359
+ }
+}

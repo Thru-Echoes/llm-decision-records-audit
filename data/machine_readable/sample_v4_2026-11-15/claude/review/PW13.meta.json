@@ -1,0 +1,12 @@
+{
+ "paper_key": "PW13",
+ "task": "review",
+ "model": "claude-opus (subagent)",
+ "started": "2026-11-16T01:59:37Z",
+ "finished": "2026-11-16T02:02:55Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 208612,
+ "subagent_tokens": 147495,
+ "tool_uses": 32,
+ "notice_matches_file": true
+}

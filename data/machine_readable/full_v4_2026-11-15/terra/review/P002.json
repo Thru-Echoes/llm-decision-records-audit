@@ -1,0 +1,115 @@
+{
+ "settled": {
+  "paper_key": "P002",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "providing one-shot examples and copy-pasting relevant technical documentation directly into prompts",
+    "evidence_note": "The paper describes iterative instructions, examples, documentation and feedback, but does not reproduce the prompts.",
+    "coverage": "description_only",
+    "coverage_reason": "The conversational prompts and their exact wording are not provided."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "with the LLM subsequently generating the corresponding code",
+    "evidence_note": "The paper describes generated GUI code and iterative refinement, rather than reproducing a model response.",
+    "coverage": "description_only",
+    "coverage_reason": "The description does not include the generated responses or their original wording."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "specifically GPT-4 [17]",
+    "evidence_note": "The study identifies the model used as GPT-4.",
+    "coverage": "partial",
+    "coverage_reason": "The model family is named, but an exact snapshot, temperature and other generation settings are not reported."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:Adiyasa2000/Cloudburst-Risk-Assessment-Application",
+    "own_material": true,
+    "reason": "The data availability statement identifies it as the developed application code."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The repository contains the final AI-assisted application, not scripts invoking the LLM; generated passages cannot be distinguished from human corrections. The CatchmentRunoff.py text in the packet is truncated. The maps and plot show hydrological, not generative-model, outputs.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "description_only",
+    "reason": "The paper describes objectives, examples, documentation and iterative feedback, but gives no actual prompt wording.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "The paper describes generated code, but the final application includes human refinement and does not identify verbatim model responses. The conversation and discarded outputs are missing.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "No code or scripts for invoking the LLM are mentioned. The repository holds the resulting hydrological application, not code for the AI step.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "GPT-4 is identified, but the exact model snapshot and generation parameters are not given.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "removed",
+   "item": "output, repository, tree/CatchmentRunoff.py",
+   "reason": "The final application was subject to “guided refinements and manual corrections”; the file does not identify verbatim model output, and its packet text is truncated."
+  },
+  {
+   "action": "removed",
+   "item": "output, repository, tree/GUI.py",
+   "reason": "The GUI is a final AI-assisted artifact, not an identified verbatim response. The paper describes “guided refinements and manual corrections”."
+  },
+  {
+   "action": "removed",
+   "item": "output, repository, tree/create_qgis.py",
+   "reason": "The final source does not distinguish generated text from human edits; the paper describes “guided refinements and manual corrections”."
+  },
+  {
+   "action": "removed",
+   "item": "output, repository, tree/plot_results.py",
+   "reason": "The final source does not identify verbatim model output; the paper describes “guided refinements and manual corrections”."
+  },
+  {
+   "action": "removed",
+   "item": "output, repository, tree/utils.py",
+   "reason": "The final source does not identify verbatim model output; the paper describes “guided refinements and manual corrections”."
+  },
+  {
+   "action": "corrected",
+   "item": "output verdict",
+   "reason": "Changed to description_only and not_given: the paper describes generated code, but the final repository does not identify unedited model responses."
+  }
+ ]
+}

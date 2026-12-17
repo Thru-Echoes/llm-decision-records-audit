@@ -1,0 +1,64 @@
+{
+ "form": {
+  "version_id": "v0bf8c8aa2ab9",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If AI-generated content is included within a manuscript without explanation, this will be grounds for rejection of the work at the discretion of the Editorial Board.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement to clearly explain AI use in the methodology section does not explicitly ask authors to identify specific outputs or manuscript parts, describe human roles, or report how outputs were incorporated. Liability for errors is not a requirement to discuss AI limitations. The statement that authorship must be verifiable does not name a venue checking procedure."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.6,
+ "usage": {
+  "input": 2629,
+  "cached_input": 2270,
+  "output": 359,
+  "reasoning": 0
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "form": {
+  "version_id": "v9459024b3087",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "specific outputs or decisions",
+   "quotes": [
+    {
+     "quote": "The use of non-generative machine learning tools to manipulate, combine or enhance existing images or figures should be disclosed in the relevant caption upon submission to allow a case-by-case review.",
+     "kind": "instruction",
+     "applies_to": [
+      "images"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Disclosure in the relevant caption identifies the particular AI-manipulated image or figure. General documentation of LLM use in Methods does not explicitly require records or identification of particular outputs. Case-by-case image review concerns permissibility, not an explicit check to detect AI use. The prohibition on publishing generative AI images names no consequence for noncompliance. Existing copyright law and publication-ethics best practices are mentioned generically, without naming an outside body, guideline or law."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.4,
+ "usage": {
+  "input": 2974,
+  "cached_input": 2270,
+  "output": 546,
+  "reasoning": 157
+ }
+}

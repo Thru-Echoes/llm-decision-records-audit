@@ -1,0 +1,104 @@
+{"agent":"a00088586f277500f","paper":"B2-034","stage":"pass","reported":"3 items, 3 of 3 pictures, B2-034.json 2835 bytes","duration_ms":31152,"tokens":82721,"tool_uses":10}
+{"agent":"adc0a22b410290d6a","paper":"B2-004","stage":"pass","reported":"6 items, 14 of 14 pictures, B2-004.json 4849 bytes; the agent edited the file once to fix a quote","duration_ms":75811,"tokens":141726,"tool_uses":27}
+{"agent":"aead72548e257613e","paper":"B2-012","stage":"pass","reported":"12 items, 14 of 14 pictures, B2-012.json 8754 bytes","duration_ms":78120,"tokens":133071,"tool_uses":25}
+{"agent":"ad5f29ceeebbd5737","paper":"B2-026","stage":"pass","reported":"12 items, 11 of 11 pictures, B2-026.json 7637 bytes; the agent edited the file once with sed to fix a quote","duration_ms":82499,"tokens":131232,"tool_uses":25}
+{"agent":"a82171166d2850d77","paper":"B2-001","stage":"pass","reported":"5 items, 21 of 21 pictures, B2-001.json 6678 bytes","duration_ms":102698,"tokens":229536,"tool_uses":39}
+{"agent":"a31694a178500965f","paper":"B2-044","stage":"pass","reported":"9 items, 8 of 8 pictures, B2-044.json 8805 bytes","duration_ms":85518,"tokens":216070,"tool_uses":25}
+{"agent":"aec0dd248037a45d4","paper":"B2-043","stage":"pass","reported":"21 items, 5 of 137 pictures viewed, lines 7451-9156 (a vendored .venv in the repository snapshot) checked by header only, B2-043.json 11526 bytes","duration_ms":93478,"tokens":278271,"tool_uses":23}
+{"agent":"ab4337a095ebfdbaf","paper":"B2-027","stage":"pass","reported":"17 items, 15 of 15 pictures, B2-027.json 13786 bytes","duration_ms":147018,"tokens":200685,"tool_uses":33}
+{"agent":"ac23aee292369a0c4","paper":"B2-034","stage":"review","reported":"3 items kept, 3 corrections; 705 lines, 3 of 3 pictures; B2-034.json 4417 bytes","duration_ms":109191,"tokens":94456,"tool_uses":16}
+{"agent":"a4a254edcfd9fc397","paper":"B2-023","stage":"pass","reported":"2 items, 4 of 4 pictures, B2-023.json 2690 bytes","duration_ms":28779,"tokens":85141,"tool_uses":13}
+{"agent":"aef7dd883c2519df0","paper":"B2-032","stage":"pass","reported":"4 items, 9 of 9 pictures, B2-032.json 3958 bytes","duration_ms":39134,"tokens":100151,"tool_uses":19}
+{"agent":"ad02a6b066a28d798","paper":"B2-045","stage":"pass","reported":"8 items, 5 of 5 pictures, B2-045.json 6020 bytes; written with a shell heredoc","duration_ms":52147,"tokens":102558,"tool_uses":17}
+{"agent":"ae7c314f77fbb4112","paper":"B2-005","stage":"pass","reported":"7 items, 13 of 13 pictures, B2-005.json 6382 bytes","duration_ms":77215,"tokens":188925,"tool_uses":29}
+{"agent":"ae9be0bff77f0051a","paper":"B2-011","stage":"pass","reported":"10 items, 17 of 17 pictures, B2-011.json 7596 bytes","duration_ms":75268,"tokens":178260,"tool_uses":31}
+{"agent":"a30a6158715892347","paper":"B2-004","stage":"review","reported":"8 items, 4 changes, 14 of 14 pictures, 1928 lines, B2-004.json 7471 bytes","duration_ms":182614,"tokens":155824,"tool_uses":29}
+{"agent":"affc31ea3fad6a3dc","paper":"B2-042","stage":"pass","reported":"6 items, 6 of 6 pictures, B2-042.json 5445 bytes; written twice (first write lacked parts)","duration_ms":76557,"tokens":159649,"tool_uses":21}
+{"agent":"afbda37875cc117f2","paper":"B2-033","stage":"pass","reported":"9 items, 21 of 21 pictures, B2-033.json 7957 bytes; one edit after writing removed a stray field","duration_ms":90135,"tokens":151649,"tool_uses":37}
+{"agent":"a1d945ed7278fc424","paper":"B2-026","stage":"review","reported":"15 items, 7 changes, 11 of 11 pictures, 2347 lines, B2-026.json 11927 bytes","duration_ms":242048,"tokens":159216,"tool_uses":27}
+{"agent":"a45d96e1b04992eec","paper":"B2-035","stage":"pass","reported":"20 items, 35 of 35 pictures, B2-035.json 16925 bytes","duration_ms":144048,"tokens":214519,"tool_uses":48}
+{"agent":"a5e93aed675edbba9","paper":"B2-044","stage":"review","reported":"10 items, 3 changes, 8 of 8 pictures, 6251 lines, B2-044.json 11067 bytes","duration_ms":245297,"tokens":241083,"tool_uses":31}
+{"agent":"af7cbad106441ef51","paper":"B2-001","stage":"review","reported":"7 items, 6 changes, 21 of 21 pictures, 4367 lines, B2-001.json 10816 bytes","duration_ms":298247,"tokens":252888,"tool_uses":42}
+{"agent":"aad29531377567148","paper":"B2-012","stage":"review","reported":"17 items, 13 changes, 14 of 14 pictures, 1535 lines, B2-012.json 15890 bytes","duration_ms":300361,"tokens":163344,"tool_uses":34}
+{"agent":"aa3b69e9e0935ff60","paper":"B2-027","stage":"review","reported":"19 items, 10 changes, 15 of 15 pictures, 4454 lines, B2-027.json 17928 bytes","duration_ms":382131,"tokens":239165,"tool_uses":39}
+{"agent":"a132d7d08ed96ec19","paper":"B2-059","stage":"pass","reported":"3 items, 4 of 4 pictures, B2-059.json 3010 bytes","duration_ms":27748,"tokens":85391,"tool_uses":12}
+{"agent":"a1a984d77eb5661f4","paper":"B2-046","stage":"pass","reported":"7 items, 5 of 5 pictures, B2-046.json 5251 bytes","duration_ms":39115,"tokens":93256,"tool_uses":14}
+{"agent":"a7136df7f88bd71e5","paper":"B2-064","stage":"pass","reported":"5 items, 8 of 8 pictures, B2-064.json 4434 bytes","duration_ms":41598,"tokens":101491,"tool_uses":19}
+{"agent":"a5ccf70c0886a071d","paper":"P009","stage":"pass","reported":"3 items, 9 of 9 pictures, P009.json 3578 bytes","duration_ms":37448,"tokens":88325,"tool_uses":21}
+{"agent":"acebc87fb102127d0","paper":"P005","stage":"pass","reported":"8 items, 10 of 10 pictures, P005.json 6571 bytes","duration_ms":59264,"tokens":114681,"tool_uses":22}
+{"agent":"aa768a5fa00a4ea54","paper":"P001","stage":"pass","reported":"9 items, 13 of 13 pictures, 4445 lines, P001.json 8215 bytes","duration_ms":80876,"tokens":178319,"tool_uses":30}
+{"agent":"ab0d626215e41d94b","paper":"B2-067","stage":"pass","reported":"11 items, 7 of 7 pictures, B2-067.json 8650 bytes; JSON built by a scratch script, written once","duration_ms":95889,"tokens":123796,"tool_uses":21}
+{"agent":"a28e18b6831e59c00","paper":"B2-023","stage":"review","reported":"3 items, 3 changes, 4 of 4 pictures, 561 lines, B2-023.json 4637 bytes","duration_ms":126684,"tokens":100578,"tool_uses":22}
+{"agent":"a28e4efdac54bcf4c","paper":"P003","stage":"pass","reported":"13 items, 14 of 14 pictures, P003.json 10710 bytes","duration_ms":96342,"tokens":170233,"tool_uses":27}
+{"agent":"aad481567665fe8ba","paper":"B2-043","stage":"review","reported":"25 items, 23 changes, 145 of 145 pictures, vendored .venv lines 6893-9156 checked by header and keyword scan, B2-043.json 29627 bytes","duration_ms":529767,"tokens":555683,"tool_uses":176}
+{"agent":"a126d08e3cca6715d","paper":"P016","stage":"pass","reported":"5 items, 7 of 7 pictures, P016.json 4127 bytes","duration_ms":38414,"tokens":116318,"tool_uses":19}
+{"agent":"a9ec30af370ea8007","paper":"B2-032","stage":"review","reported":"6 items, 8 changes, 9 of 9 pictures, 786 lines, B2-032.json 8120 bytes","duration_ms":231609,"tokens":122709,"tool_uses":25}
+{"agent":"a92ce3ee7ed7c2d82","paper":"B2-042","stage":"review","reported":"6 items, 3 changes, 6 of 6 pictures, 2984 lines, B2-042.json 6878 bytes","duration_ms":230635,"tokens":177181,"tool_uses":29}
+{"agent":"a9544cab418cee9aa","paper":"P023","stage":"pass","reported":"3 items, 2 of 2 pictures, P023.json 2518 bytes","duration_ms":23661,"tokens":80331,"tool_uses":12}
+{"agent":"a2a068354d83b8d20","paper":"B2-005","stage":"review","reported":"7 items, 6 changes, 13 of 13 pictures, 4526 lines, B2-005.json 8684 bytes","duration_ms":269785,"tokens":211603,"tool_uses":42}
+{"agent":"a4078b54aff461d8b","paper":"P011","stage":"pass","reported":"6 items, 22 of 22 pictures, P011.json 6770 bytes","duration_ms":85525,"tokens":154115,"tool_uses":35}
+{"agent":"ae73faf541ac71c25","paper":"P019","stage":"pass","reported":"7 items, 20 of 20 pictures, P019.json 6178 bytes","duration_ms":83802,"tokens":137908,"tool_uses":33}
+{"agent":"a7e6b448408dd4c38","paper":"P018","stage":"pass","reported":"10 items, 16 of 16 pictures, P018.json 7542 bytes","duration_ms":90361,"tokens":184904,"tool_uses":33}
+{"agent":"a4dd2fcaa7ea7125e","paper":"B2-059","stage":"review","reported":"4 items, 1 added, 4 of 4 pictures, 435 lines, B2-059.json 4619 bytes; written twice (first lacked a change entry)","duration_ms":121258,"tokens":99587,"tool_uses":17}
+{"agent":"a58dc4cf57ff5455f","paper":"P020","stage":"pass","reported":"15 items, 13 of 13 pictures, P020.json 11653 bytes","duration_ms":115103,"tokens":205227,"tool_uses":29}
+{"agent":"a60f8a486d05f5c80","paper":"B2-045","stage":"review","reported":"11 items, 8 changes, 5 of 5 pictures, 1078 lines, B2-045.json 11416 bytes","duration_ms":298371,"tokens":132482,"tool_uses":26}
+{"agent":"a4f2ca0f0b40084ab","paper":"B2-046","stage":"review","reported":"8 items, 3 changes, 5 of 5 pictures, 1011 lines, B2-046.json 7300 bytes","duration_ms":165367,"tokens":109051,"tool_uses":21}
+{"agent":"a1c039ce160ead324","paper":"B2-064","stage":"review","reported":"4 items, 5 changes, 8 of 8 pictures, 742 lines, B2-064.json 5993 bytes","duration_ms":210959,"tokens":125218,"tool_uses":27}
+{"agent":"aefd9185f368d0d67","paper":"P005","stage":"review","reported":"9 items, 5 changes, 10 of 10 pictures, 1356 lines, P005.json 9594 bytes","duration_ms":179484,"tokens":128257,"tool_uses":27}
+{"agent":"ac50419c0d580bad3","paper":"B2-011","stage":"review","reported":"17 items, 11 changes, 17 of 17 pictures, 3710 lines, B2-011.json 15215 bytes","duration_ms":358725,"tokens":218707,"tool_uses":45}
+{"agent":"ad2d1c8926fec2548","paper":"B2-033","stage":"review","reported":"16 items, 11 changes, 21 of 21 pictures, 2034 lines, B2-033.json 16427 bytes","duration_ms":374860,"tokens":183017,"tool_uses":43}
+{"agent":"ae243900a830b51a0","paper":"P009","stage":"review","reported":"6 items, 6 changes, 9 of 9 pictures, 355 lines, P009.json 7730 bytes","duration_ms":204807,"tokens":108760,"tool_uses":26}
+{"agent":"aa6480a4964b47bc1","paper":"P024","stage":"pass","reported":"13 items, 29 of 29 pictures, 6598 lines, P024.json 12218 bytes","duration_ms":139138,"tokens":258573,"tool_uses":50}
+{"agent":"a68b4b7b6da436776","paper":"B2-035","stage":"review","reported":"19 items, 24 changes, 35 of 35 pictures, 3467 lines, B2-035.json 23769 bytes","duration_ms":397052,"tokens":253091,"tool_uses":59}
+{"agent":"a9fd23a515f84b7b9","paper":"P030","stage":"pass","reported":"3 items, 10 of 10 pictures, P030.json 3765 bytes","duration_ms":48668,"tokens":118239,"tool_uses":23}
+{"agent":"a99f2c637c6711006","paper":"P027","stage":"pass","reported":"3 items, 13 of 13 pictures, 1356 lines, P027.json 4198 bytes","duration_ms":51983,"tokens":125645,"tool_uses":26}
+{"agent":"af4463f0689a88466","paper":"B2-067","stage":"review","reported":"14 items, 7 changes, 7 of 7 pictures, 1131 lines, B2-067.json 13976 bytes","duration_ms":265508,"tokens":143277,"tool_uses":25}
+{"agent":"a5592d4cc592b857b","paper":"P001","stage":"review","reported":"9 items, 3 corrections, 13 of 13 pictures, 4445 lines, P001.json 9676 bytes","duration_ms":281831,"tokens":205292,"tool_uses":38}
+{"agent":"af30fbf38009ebe18","paper":"P023","stage":"review","reported":"4 items, 2 changes, 2 of 2 pictures, 420 lines, P023.json 4732 bytes; opened B2-001.meta.json to copy its layout","duration_ms":109433,"tokens":93668,"tool_uses":16}
+{"agent":"ada8a1561151c87ab","paper":"P035","stage":"pass","reported":"20 items, 17 of 17 pictures, P035.json 13948 bytes","duration_ms":129842,"tokens":209288,"tool_uses":35}
+{"agent":"aeed4085842fe5a27","paper":"P016","stage":"review","reported":"6 items, 3 changes, 7 of 7 pictures, 1268 lines, P016.json 6175 bytes","duration_ms":153672,"tokens":128265,"tool_uses":26}
+{"agent":"a29ee266345a99d26","paper":"P003","stage":"review","reported":"15 items, 5 changes, 14 of 14 pictures, P003.json 14982 bytes","duration_ms":361483,"tokens":205047,"tool_uses":39}
+{"agent":"a6ccbb6ccb4937b13","paper":"P019","stage":"review","reported":"9 items, 5 changes, 20 of 20 pictures, 1405 lines, P019.json 9353 bytes","duration_ms":193037,"tokens":149184,"tool_uses":38}
+{"agent":"a3430174594c472e7","paper":"P011","stage":"review","reported":"7 items, 6 changes, 22 of 22 pictures, 2149 lines, P011.json 9881 bytes","duration_ms":236079,"tokens":169704,"tool_uses":41}
+{"agent":"adc92ea644bfc4fd0","paper":"P039","stage":"pass","reported":"7 items, 4 of 4 pictures, P039.json 5112 bytes","duration_ms":42537,"tokens":90147,"tool_uses":13}
+{"agent":"a5b6691c7b1499658","paper":"P018","stage":"review","reported":"19 items, 11 changes, 16 of 16 pictures, P018.json 15899 bytes","duration_ms":281945,"tokens":206942,"tool_uses":40}
+{"agent":"a19412e7132453a1f","paper":"PW14","stage":"pass","reported":"4 items, 2 of 2 pictures, PW14.json 3723 bytes; the notes wrongly say settings were not recorded","duration_ms":33412,"tokens":83285,"tool_uses":12}
+{"agent":"a66eeca2e5f43723a","paper":"PW15","stage":"pass","reported":"7 items, 6 of 6 pictures, PW15.json 4352 bytes","duration_ms":34319,"tokens":89491,"tool_uses":13}
+{"agent":"ae9ac0428d8c60484","paper":"B2-058","stage":"pass","reported":"8 items, 13 of 13 pictures, B2-058.json 6784 bytes (new packet)","duration_ms":65343,"tokens":158192,"tool_uses":26}
+{"agent":"af684607d95e97160","paper":"P042","stage":"pass","reported":"4 items, 12 of 12 pictures, P042.json 4013 bytes","duration_ms":55945,"tokens":132647,"tool_uses":26}
+{"agent":"a3399b3ebb1b6f0e7","paper":"P047","stage":"pass","reported":"5 items, 17 of 17 pictures, P047.json 5630 bytes","duration_ms":72543,"tokens":172936,"tool_uses":33}
+{"agent":"aab5883c29be655aa","paper":"PW11","stage":"pass","reported":"4 items, 10 of 10 pictures, PW11.json 3964 bytes","duration_ms":57777,"tokens":125544,"tool_uses":24}
+{"agent":"ad324f4a95686df08","paper":"P038","stage":"pass","reported":"7 items, 16 of 16 pictures, P038.json 5189 bytes","duration_ms":74664,"tokens":124897,"tool_uses":32}
+{"agent":"ae327b800d4484c82","paper":"PW02","stage":"pass","reported":"10 items, 7 of 7 pictures, PW02.json 8260 bytes","duration_ms":88004,"tokens":144139,"tool_uses":23}
+{"agent":"ab5061b91246f683a","paper":"P026","stage":"pass","reported":"29 items, 12 of 12 pictures, P026.json 15949 bytes (new packet)","duration_ms":126109,"tokens":200762,"tool_uses":30}
+{"agent":"a5a80f49571f0d4c8","paper":"PW08","stage":"pass","reported":"13 items, 17 of 17 pictures, PW08.json 10105 bytes","duration_ms":134766,"tokens":208084,"tool_uses":32}
+{"agent":"a4ed065bc5de7ee61","paper":"P036","stage":"pass","reported":"19 items, 33 of 33 pictures, P036.json 13138 bytes","duration_ms":173475,"tokens":265338,"tool_uses":51}
+{"agent":"a5bb2da8917e301ac","paper":"P027","stage":"review","reported":"3 items, 1 change, 13 of 13 pictures, 1356 lines, P027.json 4957 bytes","duration_ms":179713,"tokens":136774,"tool_uses":27}
+{"agent":"a1ef9115668a0368d","paper":"PW14","stage":"review","reported":"5 items, 4 changes, 2 of 2 pictures, 511 lines, PW14.json 5990 bytes","duration_ms":150421,"tokens":97400,"tool_uses":16}
+{"agent":"a9782ae9314b2ab0d","paper":"P030","stage":"review","reported":"5 items, 3 changes, 10 of 10 pictures, 1314 lines, P030.json 6342 bytes","duration_ms":190336,"tokens":137376,"tool_uses":30}
+{"agent":"a4329eb42ac643414","paper":"P039","stage":"review","reported":"7 items, 2 corrections, 4 of 4 pictures, 810 lines, P039.json 6280 bytes","duration_ms":160090,"tokens":108077,"tool_uses":18}
+{"agent":"a76ec63cf1a6877ea","paper":"P020","stage":"review","reported":"22 items, 13 of 13 pictures, 4084 lines, P020.json 22308 bytes","duration_ms":462084,"tokens":250251,"tool_uses":43}
+{"agent":"ac676ff10d974180a","paper":"PW11","stage":"review","reported":"5 items, 4 changes, 10 of 10 pictures, 1583 lines, PW11.json 6561 bytes","duration_ms":204171,"tokens":142799,"tool_uses":27}
+{"agent":"a7e2d08149f233aa5","paper":"P042","stage":"review","reported":"7 items, 6 changes, 12 of 12 pictures, 1885 lines, P042.json 8592 bytes","duration_ms":232175,"tokens":153004,"tool_uses":28}
+{"agent":"a8558d370fb1f8695","paper":"P038","stage":"review","reported":"7 items, 4 changes, 16 of 16 pictures, P038.json 6944 bytes","duration_ms":225013,"tokens":137767,"tool_uses":33}
+{"agent":"a9a8c433e094ba7ab","paper":"P047","stage":"review","reported":"7 items, 5 changes, 17 of 17 pictures, 3154 lines, P047.json 8461 bytes","duration_ms":247684,"tokens":189645,"tool_uses":35}
+{"agent":"a2e8c804ca5213275","paper":"P035","stage":"review","reported":"22 items, 5 changes, 17 of 17 pictures, 4661 lines, P035.json 17926 bytes","duration_ms":327484,"tokens":239595,"tool_uses":42}
+{"agent":"a94edb6598ce08669","paper":"PW15","stage":"review","reported":"15 items, 12 changes, 6 of 6 pictures, 381 lines, PW15.json 12372 bytes","duration_ms":291909,"tokens":122636,"tool_uses":27}
+{"agent":"adddf6ad94f25f2ff","paper":"P024","stage":"review","reported":"19 items, 9 changes, 29 of 29 pictures, P024.json 19966 bytes; one evidence note is 352 characters, over the 300 limit","duration_ms":364414,"tokens":285255,"tool_uses":55}
+{"agent":"a8f8bce6de5cf3b6b","paper":"PW02","stage":"review","reported":"12 items, 3 changes, 7 of 7 pictures, 2880 lines, PW02.json 11290 bytes","duration_ms":281240,"tokens":167558,"tool_uses":29}
+{"agent":"a3e088c452113d39e","paper":"B2-058","stage":"review","reported":"13 items, 10 changes, 13 of 13 pictures, 2537 lines, B2-058.json 13045 bytes (new packet)","duration_ms":332710,"tokens":187645,"tool_uses":35}
+{"agent":"a920f55c8903461de","paper":"PW08","stage":"review","reported":"15 items, 8 changes, 17 of 17 pictures, 4245 lines, PW08.json 13738 bytes","duration_ms":295359,"tokens":230145,"tool_uses":38}
+{"agent":"af6340fa10a1f74b1","paper":"P026","stage":"review","reported":"39 items, 19 changes, 12 of 12 pictures, 4413 lines, P026.json 25920 bytes","duration_ms":511230,"tokens":249351,"tool_uses":39}
+{"agent":"addecee29bc50f8e2","paper":"P036","stage":"review","reported":"23 items, 10 changes, 33 of 33 pictures, P036.json 21839 bytes","duration_ms":467909,"tokens":302596,"tool_uses":58}
+{"agent":"refresh-2026-11-16-pass-B2-004","paper":"B2-004","stage":"pass","reported":"4 items, 14 of 14 pictures, B2-004.json 4976 bytes; supplement spreadsheets read by structure and headers, not row by row","duration_ms":83071,"tokens":158891,"tool_uses":29}
+{"agent":"refresh-2026-11-16-pass-B2-026","paper":"B2-026","stage":"pass","reported":"12 items, 11 of 11 pictures, B2-026.json 8741 bytes","duration_ms":85066,"tokens":137001,"tool_uses":28}
+{"agent":"refresh-2026-11-16-pass-B2-067","paper":"B2-067","stage":"pass","reported":"22 items, 10 of 10 pictures, B2-067.json 14522 bytes; model tokenizer files skimmed, said in notes","duration_ms":110164,"tokens":205969,"tool_uses":27}
+{"agent":"refresh-2026-11-16-pass-P001","paper":"P001","stage":"pass","reported":"11 items, 30 of 30 pictures, P001.json 9853 bytes","duration_ms":131598,"tokens":227205,"tool_uses":52}
+{"agent":"refresh-2026-11-16-pass-B2-033","paper":"B2-033","stage":"pass","reported":"18 items, 24 of 24 pictures, B2-033.json 13854 bytes","duration_ms":165018,"tokens":270841,"tool_uses":45}
+{"agent":"refresh-2026-11-16-review-B2-004","paper":"B2-004","stage":"review","reported":"5 items, 4 changes, 14 of 14 pictures, B2-004.json 7008 bytes","duration_ms":179599,"tokens":207106,"tool_uses":31}
+{"agent":"refresh-2026-11-16-review-P001","paper":"P001","stage":"review","reported":"12 items, 5 changes, 30 of 30 pictures, P001.json 12535 bytes","duration_ms":265645,"tokens":245901,"tool_uses":55}
+{"agent":"refresh-2026-11-16-review-B2-067","paper":"B2-067","stage":"review","reported":"32 items, 14 changes, 10 of 10 pictures, B2-067.json 23748 bytes; ChatEnv.json (533 MB, listed not downloaded) judged text, being public and retrievable; model weight index and tokenizer files checked by content, said in notes","duration_ms":299224,"tokens":252087,"tool_uses":37}
+{"agent":"refresh-2026-11-16-review-B2-026","paper":"B2-026","stage":"review","reported":"15 items, 8 changes, 11 of 11 pictures, B2-026.json 12979 bytes","duration_ms":311642,"tokens":209339,"tool_uses":35}
+{"agent":"refresh-2026-11-16-review-B2-033","paper":"B2-033","stage":"review","reported":"22 items, 14 changes, 24 of 24 pictures, B2-033.json 21396 bytes","duration_ms":366997,"tokens":296358,"tool_uses":55}
+{"agent":"refresh-2026-11-16-pass-PW11","paper":"PW11","stage":"pass","reported":"7 items, 10 of 10 pictures, PW11.json 6096 bytes","duration_ms":73096,"tokens":217264,"tool_uses":28}
+{"agent":"refresh-2026-11-16-review-PW11","paper":"PW11","stage":"review","reported":"9 items, 6 changes, 10 of 10 pictures, PW11.json 9656 bytes","duration_ms":272182,"tokens":234062,"tool_uses":41}

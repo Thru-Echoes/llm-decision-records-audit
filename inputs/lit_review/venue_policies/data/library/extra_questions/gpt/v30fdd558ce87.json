@@ -1,0 +1,66 @@
+{
+ "form": {
+  "version_id": "v30fdd558ce87",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "These guidelines are in accordance with those of COPE , as well as organizations such as the World Association of Medical Editors (WAME) and the JAMA Network .",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE",
+    "World Association of Medical Editors",
+    "JAMA Network"
+   ]
+  },
+  "notes": "Authors must disclose tools used to produce text or images, but are not asked to identify particular outputs or manuscript sections. Discussion of risks and bias does not require authors to report limitations. The COPE investigation concerns paper mills and subpar publications, not a named venue action for violating AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.3,
+ "usage": {
+  "input": 3467,
+  "cached_input": 2270,
+  "output": 579,
+  "reasoning": 203
+ }
+}

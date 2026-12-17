@@ -1,0 +1,179 @@
+{
+ "form": {
+  "final": {
+   "paper_key": "B2-029",
+   "received_date": "",
+   "revised_date": "",
+   "accepted_date": "",
+   "published_date": "2025-05-23",
+   "use_writing_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_translation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_data_processing": {
+    "value": "yes",
+    "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+   },
+   "use_content_generation_as_data": {
+    "value": "yes",
+    "quote": "For policy analysis report \ud835\udc45\ud835\udc5d, we have: \ud835\udc45\ud835\udc5d= \ud835\udc53GPT4(D\ud835\udc5a\u2295\ud835\udc45\ud835\udc50\u2295\ud835\udc5d\ud835\udc5d) (3)"
+   },
+   "use_code_generation": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_images_figures": {
+    "value": "unclear",
+    "quote": ""
+   },
+   "use_llm_object_of_study": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_llm_in_built_system": {
+    "value": "yes",
+    "quote": "To bridge this dual communication challenge, we present CLEAR (Climate PoLicy rEtrieval and summARization), a system powered by Large Language Models (LLMs) which can analyze resident queries and provide customized responses addressing their climate concerns based on relevant local government policy documents."
+   },
+   "use_literature_search_review": {
+    "value": "no",
+    "quote": ""
+   },
+   "use_other": "Generating community-context and climate-policy reports and structured feedback emails to local governments.",
+   "tools": [
+    {
+     "name": "Llama-3.2-3B",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+    },
+    {
+     "name": "GPT4",
+     "version_given": "yes",
+     "provider_given": "no",
+     "date_of_use_given": "no",
+     "quote": "First, CLEAR retrieves location-specific data and generates \ud835\udc45\ud835\udc50through: \ud835\udc45\ud835\udc50= \ud835\udc53GPT4(S\ud835\udc3f\u2295\ud835\udc5d\ud835\udc50) (2)"
+    }
+   ],
+   "all_tools_named": {
+    "value": "full",
+    "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+   },
+   "versions_given": {
+    "value": "full",
+    "quote": "First, CLEAR retrieves location-specific data and generates \ud835\udc45\ud835\udc50through: \ud835\udc45\ud835\udc50= \ud835\udc53GPT4(S\ud835\udc3f\u2295\ud835\udc5d\ud835\udc50) (2)"
+   },
+   "provider_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "date_of_use_given": {
+    "value": "none",
+    "quote": ""
+   },
+   "parameters_given": {
+    "value": "partial",
+    "quote": "Training on an NVIDIA A100 GPU used batch size 6, sequence length 1024, AdamW optimizer (weight decay 0.05), cosine scheduler (learning rate 5 \u00d7 10\u22125), and ran for 10 epochs."
+   },
+   "prompts_disclosed": {
+    "value": "partial",
+    "quote": "Consider the query: \u201cI live in Burwood (i.e., a suburb in either Vic. or NSW) and want details on renewable energy initiatives. Are solar farms planned?\u201d"
+   },
+   "purpose_described": {
+    "value": "full",
+    "quote": "The action delivery module processes decomposed resident queries (i.e., \ud835\udc3f, \ud835\udc3c,\ud835\udc47) to generate tailored reports and actionable feedback."
+   },
+   "verification_described": {
+    "value": "none",
+    "quote": ""
+   },
+   "sections_affected_described": {
+    "value": "full",
+    "quote": "The action delivery module processes decomposed resident queries (i.e., \ud835\udc3f, \ud835\udc3c,\ud835\udc47) to generate tailored reports and actionable feedback."
+   },
+   "in_methods": {
+    "value": "yes",
+    "section_heading": "2 CLEAR System Design",
+    "quote": "To enhance query interpretation, we fine-\ntuned a Llama-3.2-3B model on 330 manually annotated queries, each mapped to (\ud835\udc3f, \ud835\udc3c,\ud835\udc47) by four Australia-based annotators with media communication backgrounds, chosen for their familiarity with local climate policy discourse."
+   },
+   "in_acknowledgments": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_declaration_section": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_references": {
+    "value": "no",
+    "section_heading": "",
+    "quote": ""
+   },
+   "in_figure_caption": {
+    "value": "yes",
+    "section_heading": "Figure 4",
+    "quote": "Figure 4: Automated Policy Feedback Email Generation"
+   },
+   "in_other_place": {
+    "value": "yes",
+    "section_heading": "Abstract",
+    "quote": "Our system leverages a fine-tuned Llama-3.2-3B to decompose natural queries into structured components to enable precise information retrieval and summarization."
+   },
+   "ai_listed_as_author": "no",
+   "ai_generated_images": "unclear",
+   "supplement_referenced_not_in_text": "yes",
+   "notes": "GPT4 is named in report-generation equations, without a snapshot or explicitly associated provider. OpenAI is named only for text-embedding-3, which is reported as a similarity-retrieval model and is excluded from the generative-AI tool inventory. Example input queries are printed, but the community-analysis and policy-analysis prompt templates are not supplied. The generated community-context report is used as input to subsequent policy-report generation. The source-code repository is referenced but its contents are not provided. The text does not establish whether language models generate the visual elements themselves. The policy-document collection period is not a stated AI-use period."
+  },
+  "resolutions": [
+   {
+    "slot": "prompts_disclosed",
+    "coder1": "none",
+    "coder2": "partial",
+    "final": "partial",
+    "status": "coder2 correct",
+    "reason": "Section 2.1 prints an actual example input beginning \u201cI live in Burwood,\u201d and the demonstration supplies another query. These disclose some prompt text, although the report-generation templates are only represented symbolically."
+   },
+   {
+    "slot": "provider_given",
+    "coder1": "none",
+    "coder2": "partial",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "The paper names OpenAI only in \u201cusing OpenAI text-embedding-3 model,\u201d which describes embedding-based similarity retrieval rather than a qualifying generative-AI use. No provider is explicitly given for Llama-3.2-3B or GPT4."
+   },
+   {
+    "slot": "tools",
+    "coder1": "gpt4,llama3.23b",
+    "coder2": "gpt4,llama3.23b,textembedding3",
+    "final": "gpt4,llama3.23b",
+    "status": "coder1 correct",
+    "reason": "Llama-3.2-3B performs query interpretation, and GPT4 generates reports. The text describes text-embedding-3 only as computing embeddings for cosine-similarity retrieval, so it is outside the specified generative-AI tool inventory."
+   },
+   {
+    "slot": "use_content_generation_as_data",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "Section 2.3.1 generates the community-context report \ud835\udc45\ud835\udc50 and then includes \ud835\udc45\ud835\udc50 as an input in the GPT4 equation for policy report \ud835\udc45\ud835\udc5d. Thus generated text is reused as data for a subsequent generation step, rather than serving only as a final output."
+   }
+  ],
+  "notes": "Started from coder 1 and changed prompts_disclosed and use_content_generation_as_data. No other agreed categorical values were changed. Expanded the equation-only quotations for GPT4 and versions_given to meet the minimum quote length, and preserved the source's printed line-break hyphenation in the methods quotation."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 70.4,
+ "usage": {
+  "input": 11459,
+  "cached_input": 2473,
+  "output": 4411,
+  "reasoning": 2421
+ }
+}

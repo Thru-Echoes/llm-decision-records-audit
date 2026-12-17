@@ -1,0 +1,27 @@
+Selection Process
+Refereed
+Update July 26, 2023
+We recommend that authors read the following two policies before submitting:
+The April 2023
+ACM Policy on Authorship
+and use of large language models (LLMs), and the
+SIGCHI blog post
+about it.
+The 2021 ACM Publications policy on
+research involving humans
+.
+Introduction
+[...]
+. No changes to metadata after the submission deadline will be allowed.
+Preparing and Submitting Your Paper
+Step 1. Write Your Paper
+Your submission must be original; it cannot be published or under concurrent review elsewhere. If you make multiple submissions to CHI 2024 Papers, they must be distinct from each other. Please refer to the
+Guide to a Successful Paper Submission
+.
+Text generated from a large-scale language model (LLM) such as ChatGPT must be clearly marked where such tools are used for purposes beyond editing the author’s own text. While we will not be using tools to detect LLM-generated text, we will investigate submissions brought to our attention and will desk reject papers where LLM use is not clearly marked.
+If you have any concurrent submissions to CHI that are closely related – i.e., are based on the same study, artefact, or dataset – you must include an anonymized version of that submission to the concurrent submissions field.
+The same rule applies if your submission is built directly on work currently under review at other venues. Please see
+ACM guide on prior and simultaneous submissions
+.
+Please ensure that you use the correct
+template

@@ -1,0 +1,191 @@
+{
+ "paper_key": "P008",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 5, Section 3.1.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "inserted into a RAG_PROMPT_TEMPLATE, which constrains the LLM to generate\nanswers strictly within the provided context.",
+   "evidence_note": "Describes the RAG and fallback templates and how retrieved context is used, without giving their full wording.",
+   "coverage": "description_only",
+   "coverage_reason": "The instructions and context insertion are described rather than reproduced."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 15, Appendix A",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "System: “You are a biodiversity expert AI assistant using verified NIBR data.”",
+   "evidence_note": "Provides system and question-placeholder templates for RAG and fallback, plus example questions.",
+   "coverage": "partial",
+   "coverage_reason": "The RAG template has no context placeholder or context-only instruction, although page 5 describes both; the full evaluation questions are unavailable."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 15, Appendix A",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "The full set of 400 evaluation queries is available upon request from the correspond-\ning author.",
+   "evidence_note": "The full query set is available only by request.",
+   "coverage": "description_only",
+   "coverage_reason": "Only a few example questions are printed; the full set cannot be retrieved from the packet."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The application screenshot shows a user asking for the scientific name of the Suwon treefrog.",
+   "coverage": "example_only",
+   "coverage_reason": "The screenshot shows one illustrative user query, not the complete prompts or question set."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 13, Section 5.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "“What is the capital city of the Republic of Korea?,”",
+   "evidence_note": "Reports a general-knowledge question used in a qualitative observation.",
+   "coverage": "partial",
+   "coverage_reason": "One question is reported, while the full evaluation set is on request."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 6, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The BioChat screenshot shows a generated fallback answer identifying the Suwon treefrog as Hyla japonica.",
+   "coverage": "example_only",
+   "coverage_reason": "One displayed answer illustrates the interface; it is not the complete collection of experimental outputs."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 13, Section 5.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "all models correctly\nanswered “Seoul” through appropriate fallback routing.",
+   "evidence_note": "Reports the answer to one general-knowledge question across the models.",
+   "coverage": "partial",
+   "coverage_reason": "Only a short answer is given; the many generated answers underlying the study are not reproduced."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 8, Section 3.3",
+   "form": "not_retrievable",
+   "own_material": true,
+   "evidence_quote": "the full project repository URL will be provided\nin the final version of the manuscript upon acceptance.",
+   "evidence_note": "Evaluation scripts are said to be prepared, but no project repository URL or runnable listing is supplied.",
+   "coverage": "description_only",
+   "coverage_reason": "The paper describes the implemented pipeline and scripts but does not provide retrievable code."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5, Section 3.1.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "(RERANK_THRESHOLD = 0.02)",
+   "evidence_note": "Specifies retrieval k, reranker, routing threshold, and number of documents passed as context.",
+   "coverage": "partial",
+   "coverage_reason": "Pipeline parameters are given, but generation parameters such as temperature are not specified."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, Section 3.2.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "(L2_THRESHOLD = 110.0)",
+   "evidence_note": "Gives the baseline model and embedding model, the L2 threshold, and the proposed reranker threshold.",
+   "coverage": "partial",
+   "coverage_reason": "Baseline routing and model choices are stated, but the full inference configuration is absent."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Table 3. Specifications and configurations of the evaluated Large Language Models (LLMs).",
+   "evidence_note": "Lists the six model names, parameter sizes, tuning languages, and 4-bit BnB quantization.",
+   "coverage": "partial",
+   "coverage_reason": "Model specifications and quantization are given, but decoding settings are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Section 3.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Models were loaded and\nexecuted using Hugging Face Transformers (v4.57.1; Hugging Face Inc., New York, NY,\nUSA), sentence-transformers (v2.7.0), bitsandbytes (v0.48.1), and langchain-huggingface\n(v1.0.0).",
+   "evidence_note": "Gives library versions, operating system, GPU, and pipeline parameters.",
+   "coverage": "partial",
+   "coverage_reason": "The software and hardware setup is detailed, but model decoding parameters are not provided."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 6, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The screenshot header identifies the LLM, 4-bit quantization, retriever, and reranker used in the illustrated application.",
+   "coverage": "partial",
+   "coverage_reason": "The header shows only selected configuration details for the illustrated run."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 2 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section has no entries. Figure 1 is a workflow diagram, not runnable code. The on-request annotation dataset is described as human annotations, not explicitly as a collection of model answers. The paper names Qwen2.5 in Table 3 but Qwen2 in its results.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Appendix A gives short RAG and fallback templates and example queries, but the RAG context insertion and context-only instruction are not shown; the 400 queries are on request.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "One answer appears in the interface screenshot and the paper reports the answer “Seoul” for a qualitative example; the full generated answers underlying the results are not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "The pipeline and evaluation scripts are described, but no runnable listing or project repository URL is supplied.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Model names, quantization, retrieval and routing parameters, libraries, and hardware are reported; decoding settings such as temperature are missing.",
+   "form": "text"
+  }
+ ]
+}

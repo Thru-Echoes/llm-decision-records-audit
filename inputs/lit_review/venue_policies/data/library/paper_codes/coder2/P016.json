@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P016",
+  "received_date": "2025-09-19",
+  "revised_date": "2025-11-10",
+  "accepted_date": "2025-11-11",
+  "published_date": "2025-11-14",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Unlike a general chatbot system, ACQUIRE is enhanced using RAG to mine knowledge specifically from regulatory reports, steered by focused prompts and offering trustworthy, sector-aligned decision support for critical water quality events."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Empirical feedback further confirmed that, while the basic response plan was \u201cgood,\u201d it lacked value for experienced individuals whose actions were already planned or underway."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Three months of feedback collected from a control room yielded specific insights into its unique benefits in a local operational context."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "Operational decision support, including generating incident response plans and suggesting actions to water-company personnel.",
+  "tools": [
+   {
+    "name": "ACQUIRE AI Assistant for Response Plans",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The implementation of the ACQUIRE AI Assistant for Response Plans"
+   }
+  ],
+  "all_tools_named": {
+   "value": "partial",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "versions_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Generic response plans are assembled by retrieving previously effective interventions and mapping them to current context, thereby accelerating safe and consistent decision-making."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "Conversely, experienced incident response managers utilised the tool in an augmentation capacity, running \u201cin the background\u201d to double-check potential actions and compare them against their own initial responses."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "Methodologically, ACQUIRE proved valuable in streamlining the maintenance of physical documents, specifically feeding its recommendations into the revision of incident response plans (which are kept as hard copies). It was used to update generic response plans for incidents like a \u201cburst drinking water main\u201d and \u201cwater treatment works incident response plans\u201d."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "4.3. RAG for Generic Response Plan",
+   "quote": "A number of open source and rapidly developing GenAI delivery platforms and LLMs were used to build and deploy AI Assistant bots with the RAG concept of tuning on appropriate documents (see Figure 4)."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 5",
+   "quote": "Figure 5. Using the AI assistant to generate a response plan."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "4.4. Results and Findings",
+   "quote": "The ACQUIRE tool was used to immediately put high-level initial actions on the manager\u2019s radar, facilitating the incident management team\u2019s discussion on mitigation strategies, including alternative water, communications strategy and water quality testing."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "The paper names the ACQUIRE application but does not identify the underlying LLMs or delivery platforms actually used. The model/version/provider list in Section 4.3 is explicitly illustrative, not a record of selected models. Three months of control-room feedback is reported without calendar dates. Generated response plans are evaluated through operational feedback; no manuscript-writing use is reported. Figure 5 illustrates an assistant-generated response plan, not an image said to have been generated by AI. Verification is described for the deployed ACQUIRE tool, but not separately for all mentioned bots or platforms."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 59.8,
+ "usage": {
+  "input": 42927,
+  "cached_input": 41512,
+  "output": 3083,
+  "reasoning": 435
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "form": {
+  "version_id": "v6636f57ee1b7",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Please refer to the\nCOPE\nwebsite where they present an overview of the current debates.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "COPE additionally has published a\nposition statement\nwhich in summary states:\nCOPE, along with other organizations, state that AI tools cannot be listed as author of a paper.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "As a member of COPE, EDP Sciences is aligned with the above position on authorship and AI tools but we acknowledge that our current position is subject to change as AI tools and practices continue to evolve.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE"
+   ]
+  },
+  "notes": "Disclosing how AI tools were used does not require identifying specific outputs or manuscript parts. Responsibility for AI-produced content does not require describing human involvement or the fate of outputs. Liability for breaches of publication ethics names no action the venue will take."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.1,
+ "usage": {
+  "input": 2526,
+  "cached_input": 2270,
+  "output": 636,
+  "reasoning": 181
+ }
+}

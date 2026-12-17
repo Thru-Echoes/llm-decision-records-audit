@@ -1,0 +1,123 @@
+{
+ "paper_key": "P001",
+ "received_date": "2025-11-06",
+ "revised_date": "",
+ "accepted_date": "2025-12-31",
+ "published_date": "2026-01-19",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "Following OCR processing, the recognition results were passed to the DeepSeek LLM API through a carefully designed prompt template for structured parsing."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Instead, it reveals that the LLM acts as a compensatory module, effectively mitigating upstream OCR errors through contextual understanding and semantic reasoning."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The automated pipeline integrates PaddleOCR for text recognition and DeepSeek for structured extraction (Fig. 2), processing specimens through the following stages:"
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "DeepSeek",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Text detection and recognition were performed using PaddleOCR with the PP-OCRv3 framework, while structured field extraction was handled through the DeepSeek LLM API."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "Text detection and recognition were performed using PaddleOCR with the PP-OCRv3 framework, while structured field extraction was handled through the DeepSeek LLM API."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "The large language model API used in this work is provided by DeepSeek and is accessible via: https://www.deepseek.com/"
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Following OCR processing, the recognition results were passed to the DeepSeek LLM API through a carefully designed prompt template for structured parsing."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Field-level Accuracy Assessment: Extraction results for the control dataset are compared against manual annotations with each field scored as 1 (correct), 0.5 (partially correct), or 0 (incorrect) for fine-grained accuracy evaluation."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "LLM-based Structured Extraction: All text lines from an image are concatenated and submitted to the DeepSeek API with domain-specific prompts, returning structured data in JSON format."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "Materials and Methods",
+  "quote": "Text detection and recognition were performed using PaddleOCR with the PP-OCRv3 framework, while structured field extraction was handled through the DeepSeek LLM API."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "Conclusion",
+  "quote": "This study presents a robust, automated pipeline that synergistically combines PaddleOCR for text recognition and a Large Language Model (DeepSeek) for structured information extraction from herbarium labels."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "PaddleOCR and its component models are conventional OCR methods and are not counted as generative AI tools. The paper describes prompt-design principles and examples of transformations, but does not reproduce actual prompts. DeepSeek's extraction performance and compensatory role are studied within the pipeline. The referenced GitHub repository contains pipeline code, and supplementary material 3 contains per-image outputs; their contents are not included in the supplied text."
+}

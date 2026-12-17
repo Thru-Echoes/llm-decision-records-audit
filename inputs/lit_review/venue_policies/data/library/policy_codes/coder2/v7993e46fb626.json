@@ -1,0 +1,169 @@
+{
+ "form": {
+  "version_id": "v7993e46fb626",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should exhibit transparency in their utilization of LLMs and uphold ethical responsibility",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their utilization of LLMs",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "ChatGPT can assist in academic writing but should not be relied on as the only source of information in hydrology and Earth Science studies",
+      "operative_phrase": "should not be relied on",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in hydrology and Earth Science studies",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors should exhibit transparency in their utilization of LLMs and uphold ethical responsibility",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their utilization of LLMs",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt is an article listing with article Key Points, not an explicit publisher or journal policy. Two Key Points nevertheless give author-facing instructions. The transparency recommendation is coded as disclose_use, although no explicit disclosure procedure is specified; its ethical-responsibility component is also coded as other_instruction. The warning against relying on ChatGPT as the only information source is coded as other_instruction, not no_ai_as_cited_source, because it does not explicitly address citations or references. General ethical responsibility does not explicitly establish responsibility for AI output. Naming ChatGPT as an example of an LLM is not treated as defining AI. The remaining AI and deep-learning statements describe scientific capabilities or opportunities rather than instructing authors."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 25.3,
+ "usage": {
+  "input": 3468,
+  "cached_input": 3465,
+  "output": 1439,
+  "reasoning": 317
+ }
+}

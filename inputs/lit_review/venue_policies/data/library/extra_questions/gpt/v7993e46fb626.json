@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v7993e46fb626",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt contains article listings and key points rather than a detailed venue policy. It tells authors to be transparent about LLM use and uphold ethical responsibility, but requests none of the specific disclosures or records assessed here. The warning against relying on ChatGPT as the only information source does not ask authors to discuss limitations."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.2,
+ "usage": {
+  "input": 2563,
+  "cached_input": 2270,
+  "output": 342,
+  "reasoning": 51
+ }
+}

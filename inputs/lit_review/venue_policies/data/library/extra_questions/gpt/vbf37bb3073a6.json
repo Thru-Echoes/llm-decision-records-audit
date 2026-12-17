@@ -1,0 +1,63 @@
+{
+ "form": {
+  "version_id": "vbf37bb3073a6",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The current standard in the scholarly publishing community is that authors may use generative AI (genAI) in preparing submissions, (with some caveats; see this\nCOPE position statement\nand the\nPLOS policy\n).",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE position statement"
+   ]
+  },
+  "notes": "The excerpt permits authors to use genAI in preparing submissions and points to caveats elsewhere, but states no author reporting requirements. Most discussion concerns peer review. Its proposed AI-assisted checks concern references, statistics and policy compliance, not detection of authors\u2019 AI use. The COPE position statement is cited for caveats to author use; the linked policies\u2019 contents are not included."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.0,
+ "usage": {
+  "input": 3404,
+  "cached_input": 2270,
+  "output": 550,
+  "reasoning": 159
+ }
+}

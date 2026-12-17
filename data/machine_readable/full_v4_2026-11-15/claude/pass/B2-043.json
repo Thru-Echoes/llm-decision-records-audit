@@ -1,0 +1,278 @@
+{
+ "paper_key": "B2-043",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 3-5, Box S1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are a chemical engineer with exceptional mathematical calculation skills.",
+   "evidence_note": "Prompt for DSTWU input generation, verbatim, with placeholders for learning examples.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template with every instruction; example file contents are placeholders."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 15-17, Box S4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Utilize maximum model capacity to execute the following tasks based on provided input files.",
+   "evidence_note": "RadFrac generation prompt, verbatim, with placeholders for guide, report and examples.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template for this step."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 80-83, Box S7",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Please analyze the following Aspen Plus sensitivity analysis report and extract data for chart",
+   "evidence_note": "Prompt for extracting minimum reflux ratio data for charting.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole template given with placeholder for report."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 83-86, Box S8",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Extract the RADFRAC unit name from the simulation report:",
+   "evidence_note": "Four step prompts selecting the optimal condition.",
+   "coverage": "likely_complete",
+   "coverage_reason": "All four step prompts given."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 93-98, Box S11",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are an expert in Aspen Plus simulation and Chemical Engineering.",
+   "evidence_note": "Heat pump input generation prompt with placeholders.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template with placeholders."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 124-127, Box S14",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are a senior chemical process engineer. Utilize maximum model capacity to execute the",
+   "evidence_note": "Carbon accounting prompt for traditional distillation, with placeholders for tables and factors.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template; placeholder contents not shown here."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 131-134, Box S16",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Calculate carbon emissions for heat pump design and provide the complete detailed",
+   "evidence_note": "Carbon accounting prompt for heat pump process.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Full template with placeholders."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:TSH-AI/Aspen-AI file tree/AI-automated-Aspen-main/src/data_collection_github_agent/prompt.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "- full_file_list_{page_number}.txt: a list of all the files you found, with their github url, separated by new lines.",
+   "evidence_note": "Prompt for the agent that searches GitHub for .bkp files.",
+   "coverage": "partial",
+   "coverage_reason": "One of several prompt sets; the paper describes more prompts (RAG, .bkp conversion, figure generation) not seen."
+  },
+  {
+   "part": "prompt",
+   "source": "repository",
+   "where": "repository github:TSH-AI/Aspen-AI file tree/AI-automated-Aspen-main/src/flow_analysis_agent/prompt.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Your task is to analyze the flow diagram and convert it into a mermaid flowchart in markdown format.",
+   "evidence_note": "Image-to-flowchart prompt in the repository; the paper does not describe this step.",
+   "coverage": "partial",
+   "coverage_reason": "Short repository prompt; its use in the study is not stated."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 11",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "we developed targeted prompts that guided the agent to .bkp files.",
+   "evidence_note": "Paper describes the retrieval prompts in words.",
+   "coverage": "description_only",
+   "coverage_reason": "Describes content (extensions, naming, hosting sites) without wording."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 5-7, Box S2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The generated .inp file shown in Box S2 according to the prompts could be executed",
+   "evidence_note": "LLM generated DSTWU .inp file in full.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole file shown."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 17-20, Box S5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "According to the prompt, the .inp file for RadFrac model was generated (Box S5) by",
+   "evidence_note": "LLM generated RadFrac .inp file in full.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole file shown."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 98-101, Box S12",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Box S12 included the specific content of heat pump-assisted distillation process.",
+   "evidence_note": "LLM generated heat pump .inp file in full.",
+   "coverage": "likely_complete",
+   "coverage_reason": "Whole file shown."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 127-131, Box S15",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Carbon Emissions Analysis Report",
+   "evidence_note": "LLM carbon report for traditional distillation.",
+   "coverage": "partial",
+   "coverage_reason": "Shows one report; the paper says each run took about 4 h and results come from the agent, other runs not shown."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf pp. 134-137, Box S17",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Carbon Emissions Analysis Report for Heat Pump Design",
+   "evidence_note": "LLM carbon report for heat pump process.",
+   "coverage": "partial",
+   "coverage_reason": "One report shown; RAG responses and other agent outputs not shown."
+  },
+  {
+   "part": "code",
+   "source": "supplement",
+   "where": "supplement supplement record_3443_supp1.pdf p. 86, Box S9",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "aspen.Tree.FindNode(nstage_path).Value = optimal_stages",
+   "evidence_note": "Short snippet calling Aspen from Python.",
+   "coverage": "partial",
+   "coverage_reason": "Only two commands; not the whole script."
+  },
+  {
+   "part": "code",
+   "source": "repository",
+   "where": "repository github:TSH-AI/Aspen-AI file tree/AI-automated-Aspen-main/src/data_collection_github_agent/graph.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "agent = create_react_agent(model, client.get_tools())",
+   "evidence_note": "LangGraph agent script for the retrieval step.",
+   "coverage": "partial",
+   "coverage_reason": "Covers retrieval only; model name, URL and key are placeholders; no code for simulation, RAG or carbon steps seen."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 22, Fig. 2 and Fig. 3 legends",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Figure 2b &c were drawn by the code generated by the agent according to the results.",
+   "evidence_note": "Plotting code mentioned, not given.",
+   "coverage": "description_only",
+   "coverage_reason": "Code only mentioned."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "combining a LLM, Grok 3",
+   "evidence_note": "Model named in the text; no temperature or other parameters.",
+   "coverage": "partial",
+   "coverage_reason": "Model name given; sampling parameters and version not given."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 17",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "using the bge-base-en-v1.5 embedding model",
+   "evidence_note": "Embedding model for the RAG system stated.",
+   "coverage": "partial",
+   "coverage_reason": "Embedding model and Qdrant named; chunk size and retrieval settings not given."
+  },
+  {
+   "part": "settings",
+   "source": "repository",
+   "where": "repository github:TSH-AI/Aspen-AI file tree/rag_modular/config.py",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "LLM_MODEL = os.getenv(\"LLM_MODEL\", \"<your model>\")",
+   "evidence_note": "Config with placeholders; its default embedding model differs from the paper's.",
+   "coverage": "partial",
+   "coverage_reason": "Model fields are placeholders; embedding default is all-MiniLM-L6-v2, not bge-base-en-v1.5."
+  }
+ ],
+ "links": [
+  {
+   "link": "github:TSH-AI/Aspen-AI",
+   "own_material": true,
+   "reason": "Code Availability Statement gives this link for the study's code, stated as available upon request."
+  }
+ ],
+ "images_viewed": [
+  "main p. 24 (whole page rendered)",
+  "main p. 25 (whole page rendered)",
+  "main p. 26 (whole page rendered)",
+  "main p. 27 (whole page rendered)",
+  "supplement record_3443_supp1.pdf p. 83 (whole page rendered)"
+ ],
+ "packet_read": "1-7450 read; 7451-9156 not read line by line",
+ "notes": "Only 5 of 137 listed pictures were viewed (main pp. 24-27, supplement p. 83). Lines 7451-9156 are vendored pip library files from a repository .venv, checked by file header only. Repository listing was cut by the packet.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Seven supplement prompt templates and a retrieval prompt in the repository are given; prompts for RAG, .bkp to .inp conversion, cooling tower selection and figure generation are not.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Three generated .inp files and one carbon report per process are given; the agent's many other responses (RAG answers, retrieval lists, figures code) are not.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "partial",
+   "reason": "A retrieval agent script and a short Aspen snippet are given; code for simulation control, RAG and carbon steps, and figure code, are not seen (statement says upon request).",
+   "form": "text"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Grok 3, LangChain, bge-base-en-v1.5 and Qdrant are named; temperature, versions and other parameters are not; repository config uses placeholders.",
+   "form": "text"
+  }
+ ]
+}

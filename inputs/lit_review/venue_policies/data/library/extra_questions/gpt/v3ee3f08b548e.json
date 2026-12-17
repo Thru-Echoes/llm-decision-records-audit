@@ -1,0 +1,82 @@
+{
+ "form": {
+  "version_id": "v3ee3f08b548e",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Acknowledge the limitations of language models in the manuscript,\nincluding the potential for bias, errors, and gaps in knowledge.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ]
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We will take appropriate corrective action where we identify published articles with undisclosed use of such tools.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Please see the\nWorld Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts\nand the\nCommittee on Publication Ethics (COPE)\u2019s position statement on Authorship and AI tools\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "World Association of Medical Editors (WAME) recommendations on chat bots, ChatGPT and scholarly manuscripts",
+    "Committee on Publication Ethics (COPE)\u2019s position statement on Authorship and AI tools"
+   ]
+  },
+  "notes": "Disclosure of the model and its purpose does not identify particular outputs or manuscript parts. Authors must verify and correct content, but need not report those changes or describe human oversight. The source-list requirement concerns sources and citations, not records of AI interactions. Editorial evaluation of appropriateness and accuracy does not explicitly promise detection of AI use. 'Appropriate corrective action' is counted as other because no specific remedy is named. The outside recommendations and position statement are expressly signposted as further guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.6,
+ "usage": {
+  "input": 3296,
+  "cached_input": 2270,
+  "output": 845,
+  "reasoning": 285
+ }
+}

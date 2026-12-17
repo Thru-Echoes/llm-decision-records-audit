@@ -1,0 +1,105 @@
+{
+ "paper_key": "P015",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main pp. 6–7, Section 4.1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are a guide for emergency situations.",
+   "evidence_note": "The general prompt specifies the assistant's role, limitations, response style, information use, and closing.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The paper presents the general prompt as a continuous set of instructions, although it also uses dynamically constructed prompts."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 6, Section 4",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "These instructions include key variables such",
+   "evidence_note": "The paper describes dynamically incorporated geographic context but does not give a general template here.",
+   "coverage": "description_only",
+   "coverage_reason": "The dynamic instructions are described by their variables rather than reproduced as a reusable template."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10, Section 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "How can we help the user? What is the closest shelter?",
+   "evidence_note": "The case-specific input and three supplementary flood-response instructions are printed as text.",
+   "coverage": "partial",
+   "coverage_reason": "This provides the input for the reported scenario and its enrichment, but not the dynamic prompting templates for other situations."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Figure 2",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The figure shows an assistant response with flood guidance, a shelter recommendation, and numbered route instructions; its text is absent from the packet text.",
+   "coverage": "partial",
+   "coverage_reason": "It shows a response for the case study, not a complete record of all assistant interactions or generated responses."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 11, Figure 3",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The map-viewer screenshot contains a chatbot response about a flood warning and a nearby shelter. The response is not in the packet text.",
+   "coverage": "partial",
+   "coverage_reason": "The screenshot shows one response in the interface, not all model outputs or the complete interaction record."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 4.2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "ChatGPT-4o model through the OpenAI API",
+   "evidence_note": "The paper identifies the model and API used by the custom actions server.",
+   "coverage": "partial",
+   "coverage_reason": "The model and API are identified, but generation parameters such as temperature and a precise model snapshot are not specified."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. Figure 1 and the methodology describe the workflow but do not provide runnable code. Figures 2 and 3 contain model responses that are not extracted in the packet text.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "The general prompt and one scenario-specific input with enrichment are given, but the reusable dynamic prompting mechanism and prompts for other situations are not fully specified.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Figures 2 and 3 show case-study assistant responses, but the complete interaction and all generated responses are not supplied.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper describes and diagrams the system workflow but does not provide or point to runnable AI-step code.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "ChatGPT-4o and the OpenAI API are identified; generation parameters and a precise model snapshot are not reported.",
+   "form": "text"
+  }
+ ]
+}

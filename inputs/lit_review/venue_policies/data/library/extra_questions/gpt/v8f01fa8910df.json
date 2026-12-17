@@ -1,0 +1,73 @@
+{
+ "form": {
+  "version_id": "v8f01fa8910df",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Generative AI tools may not be listed as authors, and their use must be fully disclosed in the work according to the policy. Papers found in violation of this policy may be rejected.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "We will be following the ACM Policy on Authorship , which states that Authors must be the \u201ccreator or originator of an idea\u201d and/or Work; Authors must make a substantial contribution to the Work; and Authors must be accountable for the work that was done and its presentation in a publication.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "ACM Policy on Authorship"
+   ]
+  },
+  "notes": "Full disclosure is required, but the excerpt does not specify identifying particular outputs, describing human roles or output handling, providing records, or discussing AI limitations. Accountability alone does not require a description of the human role. The final-change checks concern ordinary acceptance requirements, not AI screening."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 8.7,
+ "usage": {
+  "input": 3024,
+  "cached_input": 2270,
+  "output": 560,
+  "reasoning": 96
+ }
+}

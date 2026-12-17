@@ -1,0 +1,621 @@
+{
+ "form": {
+  "version_id": "vfe912072df01",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must declare the use of generative AI in scientific writing upon submission of the paper.",
+      "operative_phrase": "must declare",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The use of generative AI and AI-assisted technologies in scientific writing must be declared by adding a statement at the end of the manuscript when the paper is first submitted.",
+      "operative_phrase": "must be declared",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "when the paper is first submitted"
+     },
+     {
+      "quote": "Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+      "operative_phrase": "used",
+      "phrase_form": "declarative",
+      "scope_quote": "During the preparation of this work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration does not apply to the use of basic tools, such as tools used to check grammar, spelling and references.",
+      "operative_phrase": "does not apply",
+      "phrase_form": "declarative",
+      "scope_quote": "the use of basic tools, such as tools used to check grammar, spelling and references",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "the use of basic tools, such as tools used to check grammar, spelling and references"
+     },
+     {
+      "quote": "If you have nothing to disclose, you do not need to add a statement.",
+      "operative_phrase": "do not need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If you have nothing to disclose"
+     },
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+      "operative_phrase": "used",
+      "phrase_form": "declarative",
+      "scope_quote": "During the preparation of this work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON].",
+      "operative_phrase": "used",
+      "phrase_form": "declarative",
+      "scope_quote": "During the preparation of this work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.",
+      "operative_phrase": "reviewed and edited",
+      "phrase_form": "declarative",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "as needed"
+     }
+    ]
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must declare the use of generative AI in scientific writing upon submission of the paper.",
+      "operative_phrase": "must declare",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The use of generative AI and AI-assisted technologies in scientific writing must be declared by adding a statement at the end of the manuscript when the paper is first submitted.",
+      "operative_phrase": "must be declared",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "when the paper is first submitted"
+     },
+     {
+      "quote": "The statement will appear in the published work and should be placed in a new section before the references list.",
+      "operative_phrase": "should be placed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods"
+      ],
+      "place_logic": "any of",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of generative AI and AI-assisted technologies in scientific writing must be declared by adding a statement at the end of the manuscript when the paper is first submitted.",
+      "operative_phrase": "must be declared",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": "when the paper is first submitted"
+     },
+     {
+      "quote": "The statement will appear in the published work and should be placed in a new section before the references list.",
+      "operative_phrase": "should be placed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "declaration_section"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The declaration does not apply to the use of basic tools, such as tools used to check grammar, spelling and references.",
+      "operative_phrase": "does not apply",
+      "phrase_form": "declarative",
+      "scope_quote": "the use of basic tools, such as tools used to check grammar, spelling and references",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "the use of basic tools, such as tools used to check grammar, spelling and references"
+     },
+     {
+      "quote": "If you have nothing to disclose, you do not need to add a statement.",
+      "operative_phrase": "do not need to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If you have nothing to disclose"
+     }
+    ]
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must not list or cite AI and AI-assisted technologies as an author or co-author on the manuscript since authorship implies responsibilities and tasks that can only be attributed to and performed by humans.",
+      "operative_phrase": "must not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on the manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "We do not permit the use of Generative AI or AI-assisted tools to create or alter images in submitted manuscripts.",
+      "operative_phrase": "do not permit",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create or alter images in submitted manuscripts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging).",
+      "operative_phrase": "The only exception is",
+      "phrase_form": "declarative",
+      "scope_quote": "the use of AI or AI-assisted tools is part of the research design or methods",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging)"
+     },
+     {
+      "quote": "The use of generative AI or AI-assisted tools in the production of artwork such as for graphical abstracts is not permitted.",
+      "operative_phrase": "is not permitted",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the production of artwork such as for graphical abstracts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The use of generative AI in the production of cover art may in some cases be allowed, if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution.",
+      "operative_phrase": "may in some cases be allowed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the production of cover art",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution"
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Generative AI and AI-assisted technologies should only be used in the writing process to improve the readability and language of the manuscript.",
+      "operative_phrase": "should only be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The technology must be applied with human oversight and control and authors should carefully review and edit the result, as AI can generate authoritative-sounding output that can be incorrect, incomplete or biased.",
+      "operative_phrase": "must be applied",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors are ultimately responsible and accountable for the contents of the work.",
+      "operative_phrase": "are ultimately responsible and accountable",
+      "phrase_form": "declarative",
+      "scope_quote": "in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.",
+      "operative_phrase": "take(s) full responsibility",
+      "phrase_form": "declarative",
+      "scope_quote": "in scientific writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Please read Elsevier\u2019s author policy on the use of generative AI and AI-assisted technologies, which can be found in our GenAI Policies for journals .",
+      "operative_phrase": "Please read",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Please read our policy on the use of generative AI and AI-assisted tools in figures, images and artwork, which can be found in Elsevier\u2019s GenAI Policies for Journals .",
+      "operative_phrase": "Please read",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in figures, images and artwork",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "The use of generative AI in the production of cover art may in some cases be allowed, if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "Please note: to protect authors\u2019 rights and the confidentiality of their research, this journal does not currently allow the use of generative AI or AI-assisted technologies such as ChatGPT or similar services by reviewers or editors in the peer review and manuscript evaluation process, as is stated in our GenAI Policies for journals ."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Please note: to protect authors\u2019 rights and the confidentiality of their research, this journal does not currently allow the use of generative AI or AI-assisted technologies such as ChatGPT or similar services by reviewers or editors in the peer review and manuscript evaluation process, as is stated in our GenAI Policies for journals ."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors are ultimately responsible and accountable for the contents of the work."
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "The declaration does not apply to the use of basic tools, such as tools used to check grammar, spelling and references."
+   },
+   "template_wording_given": {
+    "value": "yes",
+    "quote": "Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article."
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Please read Elsevier\u2019s author policy on the use of generative AI and AI-assisted technologies, which can be found in our GenAI Policies for journals ."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The writing guidance explicitly excludes AI used to analyse and draw insights from research data; its writing scope is not treated as a general research-use policy. The separate image policy covers research-method uses of AI for images. Its exception and following disclosure sentence are quoted together where needed to preserve the condition. Manufacturer is coded as provider, and reproducible description of use as disclosure of how AI was used. The example declaration is coded for tool name, purpose and verification; its review statement is not a separate instruction to report a verification method. The basic-tool exemption is narrower than all language editing: the writing entry in excludes represents only the grammar, spelling and reference-checking tools expressly identified. 'Cite ... as an author or co-author' concerns authorship, not citing AI as a source. 'Upon submission' is coded as submission location, although it also specifies timing. The new section before the references is a declaration section, not a reference citation. The human-oversight sentence also says authors 'should carefully review and edit'; both instructions remain in one clause. The reviewer/editor confidentiality prohibition is not author-facing. The copyright footer's AI-training reservation is not an instruction about authors' AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 92.0,
+ "usage": {
+  "input": 4536,
+  "cached_input": 4533,
+  "output": 6000,
+  "reasoning": 431
+ }
+}

@@ -1,0 +1,11 @@
+# The papers' own files (publisher text, page images, supplements, repository snapshots) are not shared.
+data/machine_readable/bundles/
+inputs/lit_review/papers/fulltext/
+# Reports of chapter1.checks.draft_numbers hold a copy of the checked text.
+data/checks/
+.env
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

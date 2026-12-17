@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vd1ebd8e0ab9f",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt requires disclosure of AI use for text or image generation, but not identification of particular outputs or manuscript sections. Advice to check plagiarism and verify citations does not request reporting human roles or treatment of outputs. AI limitations are discussed without requiring authors to discuss them. GPT detectors are mentioned for educators, not venue screening. The cited best-practice article is from ACS itself; no outside source is named as the basis of the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.5,
+ "usage": {
+  "input": 3969,
+  "cached_input": 2270,
+  "output": 375,
+  "reasoning": 56
+ }
+}

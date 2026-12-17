@@ -1,0 +1,66 @@
+{
+ "form": {
+  "version_id": "v626a9d4901da",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "These guidelines are in accordance with those of\nCOPE\n, as well as organizations such as the\nWorld Association of Medical Editors\n(WAME) and the\nJAMA Network\n.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE",
+    "World Association of Medical Editors (WAME)",
+    "JAMA Network"
+   ]
+  },
+  "notes": "The excerpt requires disclosure of tools used to produce text or images, not identification of particular outputs or manuscript sections. Its discussion of bias and training-set limitations does not ask authors to report limitations. COPE's investigation of paper mills is background, not a stated venue action for violating AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 10.3,
+ "usage": {
+  "input": 3473,
+  "cached_input": 2270,
+  "output": 605,
+  "reasoning": 222
+ }
+}

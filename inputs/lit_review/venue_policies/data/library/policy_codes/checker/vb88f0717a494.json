@@ -1,0 +1,241 @@
+{
+ "form": {
+  "final": {
+   "version_id": "vb88f0717a494",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.",
+       "operative_phrase": "may be subject to",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Please note that Taylor & Francis does not permit the use of Generative AI in the creation and manipulation of images and figures.",
+       "operative_phrase": "does not permit",
+       "phrase_form": "declarative",
+       "scope_quote": "in the creation and manipulation of images and figures",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "However, you should be aware of the limits of its permitted use.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Please bookmark our\nAI policy\nto keep up to date.",
+       "operative_phrase": "Please bookmark",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "You should not submit manuscripts where generative AI tools have been used in ways that replace core researcher and author responsibilities, for example:\nText or code generation without rigorous revision.\nSynthetic data generation to substitute missing data without robust methodology.\nGeneration of any types of content which is inaccurate including abstracts or supplemental materials.",
+       "operative_phrase": "should not",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "Text or code generation without rigorous revision.\nSynthetic data generation to substitute missing data without robust methodology.\nGeneration of any types of content which is inaccurate including abstracts or supplemental materials.",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "writing",
+        "code",
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "where generative AI tools have been used in ways that replace core researcher and author responsibilities"
+      },
+      {
+       "quote": "Please see our\nguidance on images and figures\nfor more details.",
+       "operative_phrase": "Please see",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "in the creation and manipulation of images and figures",
+       "scope_names_uses": "yes",
+       "applies_to": [
+        "images"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation.",
+       "operative_phrase": "may be subject to",
+       "phrase_form": "modal or directive word",
+       "scope_quote": "",
+       "scope_names_uses": "no scope wording",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI"
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "yes",
+     "quote": "If you use AI tools in ways that are not permitted, or if you do not disclose the use of AI, this may be subject to editorial investigation."
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Please bookmark our\nAI policy\nto keep up to date."
+    },
+    "covers_all_publisher_journals": {
+     "value": "no",
+     "quote": ""
+    }
+   },
+   "notes": "Disclosure is addressed through the warning about investigation for nondisclosure; no disclosure details or location are specified. The submission prohibition and its dependent examples are grouped together. Rigorous revision and robust methodology concern how AI is used, not disclosure of verification. The reference to core researcher and author responsibilities does not explicitly assign responsibility for AI output. General authorship criteria are not explicitly linked to AI authorship. Descriptions of publisher integrity-screening tools are informational, not author-facing AI-use instructions or rules for editors."
+  },
+  "resolutions": [
+   {
+    "slot": "markers.editor_discretion",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The words \u201cmay be subject to editorial investigation\u201d state a possible consequence of prohibited use or nondisclosure. They do not assign a decision to editors or the journal."
+   }
+  ],
+  "notes": "Started from coder 2's form. Outside the listed difference, added the exact condition beginning \u201cwhere generative AI tools have been used\u201d to the submission prohibition, as recorded by coder 1. In both occurrences of the investigation clause, cleared the generic AI-use scope quote and changed scope_names_uses to \u201cno scope wording\u201d: \u201cthe use of AI\u201d does not delimit uses or identify a manuscript-level scope, so applies_to remains \u201cunspecified.\u201d"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 70.1,
+ "usage": {
+  "input": 7354,
+  "cached_input": 3672,
+  "output": 3473,
+  "reasoning": 1552
+ }
+}

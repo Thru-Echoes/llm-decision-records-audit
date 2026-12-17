@@ -1,0 +1,13 @@
+and
+guidelines
+.
+BIO Web of Conferences Publishing Ethics Guidelines (PDF)
+Furthermore, Web of Conferences adheres to EDP Sciences' general
+Publishing Policies & Ethics
+and follows the same editorial guideline regarding the use of AI tools.
+Serious misconduct (for example, data fabrication, falsification or plagiarism) is taken seriously into consideration and is further investigated. When a suspicion of misconduct turns out to be confirmed, the available sanction is applied.
+Before publication,
+Web of Conferences
+will randomly review papers from each scientific conference using the powerful text comparison tool: iThenticate. This procedure aims to prevent scholarly and professional plagiarism.
+Post-publication article corrections
+After publication, it is not possible to replace a PDF file by another one, or to add a correction directly in the published PDF file. Any correction requires to publish a “Publisher note” or a “Corrigendum”. If you want to declare a correction, fill in and return the

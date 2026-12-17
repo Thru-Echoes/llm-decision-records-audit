@@ -1,0 +1,47 @@
+Publishing
+ACS Publications Pilots Free Manuscript Language Editing
+Catherine Goodman
+Mar 8, 2024
+5
+min read
+Authors submitting manuscripts to a subset of journals will have the opportunity to get free copy-editing suggestions from a scientifically-trained language model prior to submission.
+Sharing your scientific findings with your community is one of the most exciting parts of the scientific endeavor. ACS Publications is piloting a new option that can help make that process easier.
+Starting in March 2024, authors submitting their manuscript to a subset of ACS journals will have the option to receive free automated copy-editing suggestions from Writefull’s scientifically trained language model system, which has been thoroughly vetted and refined by our journal production team. The system’s suggestions will be focused on clarifying meaning, improving grammar, and strengthening phrasing to enhance a manuscript — all at no cost to authors.
+Find out more about this pilot below.
+Why is ACS Publications piloting this service?
+As a trusted partner to the scientific community, ACS Publications consistently invests in initiatives like this pilot program that can improve our service to researchers.
+ACS is committed to cultivating global equity in scientific communication, and we expect that offering this scientifically trained language tool for free to authors will reduce language barriers to publication, helping authors everywhere tell their stories with confidence and clarity.
+What is Writefull and what is its relationship with the ACS Publications?
+Writefull
+is an AI-based academic language service owned by Digital Science and built to assist users with all aspects of their scholarly writing. ACS Publications has partnered with Writefull to empower its production teams and this pilot is an extension of the existing partnership to offer these powerful tools to authors.
+Which journals are involved in the pilot?
+This pilot program is offered to authors who submit a manuscript to the following journals:
+ACS Sensors
+ACS Photonics
+Analytical Chemistry
+Chemistry of Materials
+[...]
+How long will the pilot last?
+We anticipate that it will take several months to collect sufficient data to evaluate the effectiveness of the program. We may pause or end the pilot without notice.
+How do I get to the Writefull site?
+Authors will be provided a link during the submission process that directs them to an external website hosted by Writefull.
+Is there a fee for the service?
+No. This program is offered at no cost to authors submitting to ACS journals included in the pilot.
+Does Writefull’s system use generative AI?
+No. Writefull’s language model is trained using artificial intelligence, but it does not create content. Instead, it draws from a scientifically trained model to offer superior versions of the same grammatical suggestions that your word-processor might make.
+Am I required to acknowledge use of Writefull in my manuscript?
+No. ACS Publications’ policies regarding AI tools focus on situations in which text or imagery is being created, which is not the case with Writefull’s model. For more information, navigate to the authorship section of the
+author guidelines
+at your preferred ACS journal.
+Do I have to create an account with Writefull? What are their terms?
+No, you don’t. Registration with Writefull is not required and the full terms and privacy notice are available at the link provided during submission.
+Will Writefull own or be able to reuse my content if I upload the manuscript?
+No. Writefull does not own your manuscript. It doesn’t store or ingest your document in any permanent way, and the connection with the server is encrypted end-to-end.
+Once my manuscript is uploaded to Writefull’s site, can I recall it?
+No. The process cannot be stopped once you have successfully uploaded the paper. Writefull’s AI tool will immediately start to work on copy-editing the text. The manuscript file is not stored or ingested, so there is nothing left behind to recall.
+Can I use this service if I want to submit my manuscript to a different journal?
+Not yet. Initial data gathered during the pilot will determine whether this service is expanded to other ACS journals.
+Want the latest stories delivered to your inbox each month?
+Sign up to Axial newsletter
+More Axial articles on
+Publishing

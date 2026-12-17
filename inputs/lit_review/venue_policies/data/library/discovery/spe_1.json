@@ -1,0 +1,122 @@
+{
+ "form": {
+  "setter": "SPE",
+  "pages": [
+   {
+    "url": "https://www.spe.org/en/authors/policies/",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "SPE's central publication-policy page. SPE's AI-policy announcement and subsequent society communications link here as the policy source for authors."
+   },
+   {
+    "url": "https://jpt.spe.org/spe-policy-on-ai-generated-content-in-publications",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "SPE's March 27, 2023 announcement reproduces the Board-approved AI-generated-content policy addressed to authors of SPE publications."
+   },
+   {
+    "url": "https://jpt.spe.org/role-of-spe-members-and-the-industry-in-the-energy-transition",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The Artificial Intelligence section announces SPE's policy and gives author-facing guidance on AI tools in manuscripts."
+   },
+   {
+    "url": "https://jpt.spe.org/spes-uses-of-artificial-intelligence-and-board-meeting-update",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official SPE Board update announces approval of the AI-generated-content publication policy and links to its details."
+   },
+   {
+    "url": "https://jpt.spe.org/energizing-tomorrow-spes-scholarly-publishing",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Official SPE president's column discusses author use of AI and the society-wide publication policy, explicitly covering conference papers as well as journals."
+   },
+   {
+    "url": "https://jpt.spe.org/energizing-tomorrow-spe-and-ai",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The AI and SPE Publications section provides author-facing guidance and links to SPE's central publication policy."
+   },
+   {
+    "url": "https://www.spe-london.org/wp-content/uploads/2023/05/SPE-Review-London-April-2023_final.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "SPE London newsletter reproduces the society-wide AI-generated-content policy for authors; the filename says April 2023, while the indexed policy page is labelled May 2023."
+   },
+   {
+    "url": "https://www.spe-london.org/wp-content/uploads/2024/02/SPE-Review-London-January-2024_amend.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "January 2024 SPE London newsletter reproduces SPE's AI-generated-content publication policy addressed to authors."
+   },
+   {
+    "url": "https://www.spe-london.org/wp-content/uploads/2024/06/SPE-Review-London-May-2024.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "May 2024 SPE London newsletter reproduces SPE's author-facing AI policy on page 32."
+   },
+   {
+    "url": "https://www.spe-london.org/wp-content/uploads/2024/09/SPE-Review-London-August-2024.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "August 2024 SPE London newsletter reproduces SPE's author-facing AI policy on page 38."
+   },
+   {
+    "url": "https://www.spe-london.org/wp-content/uploads/2025/06/SPE-Review-May-2025.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "May 2025 SPE London newsletter includes the society-wide AI-generated-content policy for authors on page 29."
+   },
+   {
+    "url": "https://www.adipec.com/spe-author-kit/",
+    "level": "conference",
+    "applies_to": [
+     "society-of-petroleum-engineers-adipec-2024"
+    ],
+    "reason": "ADIPEC's recurring Technical Conference author-instructions address, retained for historical archive examination. It currently serves the 2026 author kit rather than the 2024 edition; the linked current kit explicitly directs authors to SPE's AI-generated-content policy."
+   },
+   {
+    "url": "https://www.adipec.com/media/me4hgifa/author-kit-page-content.pdf",
+    "level": "conference",
+    "applies_to": [
+     "society-of-petroleum-engineers-adipec-2024"
+    ],
+    "reason": "Identified author kit specifically for ADIPEC, November 4\u20137, 2024. Included as the requested venue-specific instructions document; its retrieved text links to SPE conference-paper policies but contains no explicit AI wording."
+   }
+  ],
+  "notes": "Searched SPE and JPT for AI publication policies, authorship guidance, author resources, policy announcements and Board updates; searched ADIPEC for 2024 submission guidance and author kits; and checked OnePetro for platform-level AI rules. SPE's central author-policy page repeatedly returned HTTP 502, but multiple official SPE pages identify it as the AI-policy source. The recurring ADIPEC author-kit page now concerns 2026; a separate 2024 PDF remains accessible. The 2024 PDF is retained as venue-specific instructions, not as confirmed explicit AI-policy text. SPE London newsletters reproduce the general SPE policy rather than establish venue-specific rules. No separate hosting or co-publishing company's author-facing AI policy was identified. OnePetro's general website terms mention AI but were excluded because they are not addressed specifically to authors. No policy-setter mismatch was found."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 59.7,
+ "usage": {
+  "input": 57430,
+  "cached_input": 5044,
+  "output": 2167,
+  "reasoning": 897
+ }
+}

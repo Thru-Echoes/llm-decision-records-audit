@@ -1,0 +1,17 @@
+in the study.
+IN
+Author Contributions
+This section detailing each author's specific role (e.g., conceptualization, data analysis, writing) in the research,
+promoting transparency and clarifying who did what. It ensures credit is accurately assigned and distinguishes
+contributors from non-authors, requiring agreement from all authors for accuracy.
+Declaration of Generative AI Usage
+The declaration of AI use aims to ensure transparency, research integrity, and accountability in scholarly publishing.
+Authors must clearly disclose whether and how AI-based tools were used during the research and manuscript
+preparation processes. This declaration does not imply misconduct but allows editors and readers to assess the role of
+AI in the study. If no AI tools were used, a clear statement confirming this is still recommended.
+Acknowledgements (optional)
+Acknowledgements of support for the project/paper/author are welcome
+References
+In-text citation should be numbered in the list they should be cited by the same number in the manuscript. The citation
+numbers start at [1] and continue in ascending order throughout the manuscript. Each in-text citation number should
+be enclosed by square brackets and appear on the text line. For example, the in-text citation should be numbered as

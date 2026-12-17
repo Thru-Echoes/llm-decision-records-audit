@@ -1,0 +1,268 @@
+{
+ "form": {
+  "version_id": "v5a54f8493c50",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described in detail in the Methods section or the Acknowledgements section.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to develop any portion of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described in detail in the Methods section or the Acknowledgements section.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to develop any portion of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If an author has used a GenAI tool to develop any portion of a manuscript, its use must be described in detail in the Methods section or the Acknowledgements section.",
+      "operative_phrase": "must be described",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to develop any portion of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If an author has used a GenAI tool to develop any portion of a manuscript"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "GenAI tools cannot be considered capable of initiating an original piece of research without direction by humans.",
+      "operative_phrase": "cannot be considered",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "initiating an original piece of research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "without direction by humans"
+     },
+     {
+      "quote": "Tools cannot be accountable for a published work or for research design, which is a generally held requirement of authorship, nor does it have legal standing or the ability to hold or assign copyright.",
+      "operative_phrase": "cannot be accountable",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for a published work or for research design",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "unspecified",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Therefore, these tools cannot fulfil the role of nor be listed as an author of an article.",
+      "operative_phrase": "cannot fulfil the role of nor be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends.",
+      "operative_phrase": "is fully responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "to develop any portion of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "GenAI tools must not be used to create, alter, or manipulate original research data and results.",
+      "operative_phrase": "must not be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to create, alter, or manipulate original research data and results",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these guidelines.",
+      "operative_phrase": "are not included",
+      "phrase_form": "declarative",
+      "scope_quote": "to improve spelling, grammar, and general editing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [
+       "writing"
+      ],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "that are used to improve spelling, grammar, and general editing"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "Generative Artificial Intelligence tools (GenAI)\u2014such as ChatGPT and others based on large language models (LLMs)\u2014can increase productivity and foster innovation if used appropriately in a safe, ethical, and secure manner."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The author is fully responsible for the accuracy of any information provided by the tool and for correctly referencing any supporting work on which that information depends."
+   },
+   "exempts_language_editing": {
+    "value": "yes",
+    "quote": "Tools that are used to improve spelling, grammar, and general editing are not included in the scope of these guidelines."
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "Interpreted describing use 'in detail' as requesting how AI was used, so coded disclose_purpose as well as disclose_use; it does not explicitly request tool identification or affected sections. The responsibility sentence does not require reporting verification. The two authorship-rationale sentences are included under no_ai_author because they explain inability to meet authorship requirements. The editing exemption is recorded separately; its writing exclusion concerns spelling, grammar, and general editing, not all writing. The opening identification of GenAI through ChatGPT and LLM-based tools is treated as defining what counts as GenAI. The data/results prohibition does not explicitly mention images and is coded only as other_instruction."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 39.6,
+ "usage": {
+  "input": 3482,
+  "cached_input": 3175,
+  "output": 2355,
+  "reasoning": 308
+ }
+}

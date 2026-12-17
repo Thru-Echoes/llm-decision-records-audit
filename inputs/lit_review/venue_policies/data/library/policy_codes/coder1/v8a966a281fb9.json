@@ -1,0 +1,280 @@
+{
+ "form": {
+  "version_id": "v8a966a281fb9",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For authors, the policy requires that any use of AI tools in the writing process be fully disclosed at submission, including the tool and its purpose, to support openness and trust.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The policy also makes clear that AI-generated or modified images and figures are not permitted, except when AI forms part of the research methodology and is described transparently.",
+      "operative_phrase": "is described",
+      "phrase_form": "declarative",
+      "scope_quote": "AI-generated or modified images and figures",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "except when AI forms part of the research methodology and is described transparently"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For authors, the policy requires that any use of AI tools in the writing process be fully disclosed at submission, including the tool and its purpose, to support openness and trust.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For authors, the policy requires that any use of AI tools in the writing process be fully disclosed at submission, including the tool and its purpose, to support openness and trust.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "For authors, the policy requires that any use of AI tools in the writing process be fully disclosed at submission, including the tool and its purpose, to support openness and trust.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any use of AI tools in the writing process",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "AI tools cannot be credited as authors, and authors remain solely responsible for the content of their work.",
+      "operative_phrase": "cannot be credited",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "It distinguishes between acceptable uses of AI, for example, language editing under human supervision, and those that are prohibited, such as the use of generative AI for creating images or conducting confidential peer reviews.",
+      "operative_phrase": "are prohibited",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of generative AI for creating images",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The policy also makes clear that AI-generated or modified images and figures are not permitted, except when AI forms part of the research methodology and is described transparently.",
+      "operative_phrase": "are not permitted",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated or modified images and figures",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "except when AI forms part of the research methodology and is described transparently"
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "It distinguishes between acceptable uses of AI, for example, language editing under human supervision, and those that are prohibited, such as the use of generative AI for creating images or conducting confidential peer reviews.",
+      "operative_phrase": "acceptable uses of AI",
+      "phrase_form": "other",
+      "scope_quote": "language editing under human supervision",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "under human supervision"
+     },
+     {
+      "quote": "AI tools cannot be credited as authors, and authors remain solely responsible for the content of their work.",
+      "operative_phrase": "remain solely responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of their work",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "For reviewers and editors, the policy states the importance of confidentiality and expert human judgement. Manuscripts and review reports must never be uploaded to generative AI tools, and peer review remains a human-led process grounded in trust and rigour."
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "For reviewers and editors, the policy states the importance of confidentiality and expert human judgement. Manuscripts and review reports must never be uploaded to generative AI tools, and peer review remains a human-led process grounded in trust and rigour."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "AI tools cannot be credited as authors, and authors remain solely responsible for the content of their work."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "The updated policy, now part of EDP Sciences\u2019 Publishing Policies & Ethics , provides practical guidance for authors, reviewers, and editors while reinforcing the publisher\u2019s commitment to integrity, transparency, and human accountability in scientific publishing."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a news announcement summarizing a policy, not the full policy page. The introductory acceptable/prohibited-use sentence is coded for supervised language editing and the image prohibition; its peer-review restriction is not treated as author-facing. The later image sentence supplies a research-methodology exception and requires transparent description, coded also as disclosure of use; it does not specify a manuscript location. The upload prohibition is expressly in the reviewers-and-editors paragraph, so no author-facing confidential-upload clause is coded. Acceptable language editing is not an exemption from disclosure. The reference to Publishing Policies & Ethics is treated as pointing to another policy page; surrounding line breaks have been normalized."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 55.2,
+ "usage": {
+  "input": 3632,
+  "cached_input": 3175,
+  "output": 2897,
+  "reasoning": 693
+ }
+}

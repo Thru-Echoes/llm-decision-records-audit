@@ -1,0 +1,67 @@
+{
+ "form": {
+  "version_id": "vead229b61b41",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "SciOpen follows the COPE position statement when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation. TUP is a member of STM, so we also encourage journals on SciOpen follow the Ethical and Practical Guidelines released by STM Generative AI in Scholarly Communications .",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "COPE",
+    "position statement",
+    "STM",
+    "Ethical and Practical Guidelines",
+    "Generative AI in Scholarly Communications"
+   ]
+  },
+  "notes": "Disclosure of sufficient details and how the tool was used does not expressly require identifying particular outputs or manuscript parts. Authors must review and edit AI-generated materials, but need not report those edits or describe human oversight. No AI-use records are requested. Plagiarism consequences are not linked to AI. Monitoring developments to refine the policy is not checking submissions for AI use."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.8,
+ "usage": {
+  "input": 3937,
+  "cached_input": 2270,
+  "output": 661,
+  "reasoning": 234
+ }
+}

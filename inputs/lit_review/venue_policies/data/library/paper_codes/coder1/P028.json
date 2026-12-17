@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P028",
+  "received_date": "2024-12-21",
+  "revised_date": "",
+  "accepted_date": "2025-10-01",
+  "published_date": "2025-10-15",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "This study examined ChatGPT's capabilities in planning artificial reef (AR) projects by asking 50 questions and evaluating the answers from five experts."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "This study examined ChatGPT's capabilities in planning artificial reef (AR) projects by asking 50 questions and evaluating the answers from five experts."
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "yes",
+   "quote": "In prompt 8, we asked ChatGPT to suggest a valid source for artificial reef planning, but the literature it gave us was a complete fabrication."
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ChatGPT-3.5",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "yes",
+    "quote": "ChatGPT-3.5 (accessed March 20\u201321, 2024) responded to these requests."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "Specifically, we employed ChatGPT 3.5 (https://chat.openai.com/), developed by OpenAI, to efficiently and accurately access information from the vast repository of knowledge on AR applications accumulated by scientists over decades."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "ChatGPT-3.5 (accessed March 20\u201321, 2024) responded to these requests."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "Specifically, we employed ChatGPT 3.5 (https://chat.openai.com/), developed by OpenAI, to efficiently and accurately access information from the vast repository of knowledge on AR applications accumulated by scientists over decades."
+  },
+  "date_of_use_given": {
+   "value": "full",
+   "quote": "ChatGPT-3.5 (accessed March 20\u201321, 2024) responded to these requests."
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Prompt 13: \u201cIf a hollow cube reef model with a side length of 1 m has a 60 cm wide square window on each surface, what will be the solid volume of the reef?\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "By posing a total of 50 distinct questions, the significant advantages and limitations of employing ChatGPT for planning an AR project are summarized and critically examined."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Responses from ChatGPT were evaluated using a seven-point Likert scale across three dimensions: agreement with established scientific knowledge, contextual appropriateness, and overall quality (Table 2)."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The requests cover two different topics: the fundamental aspects of ARs, consisting of fundamental questions (Table 1), and the specific phases of project planning (Figure 2)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "Materials and Methods",
+   "quote": "ChatGPT-3.5 (accessed March 20\u201321, 2024) responded to these requests."
+  },
+  "in_acknowledgments": {
+   "value": "yes",
+   "section_heading": "Acknowledgements",
+   "quote": "We would like to thank the anonymous experts who evaluated the questions posed to the AI about artificial reefs from different perspectives."
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 1.",
+   "quote": "Table 1. Fundamental questions asked to ChatGPT"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Abstract",
+   "quote": "This study examined ChatGPT's capabilities in planning artificial reef (AR) projects by asking 50 questions and evaluating the answers from five experts."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "S1\u2013S5 Appendices containing detailed ChatGPT answers are referenced but not supplied. Some actual prompts and outputs appear in the main text. Reference recommendation was part of the model evaluation, not reported as assistance with the manuscript's literature review. The reference list includes a different paper with ChatGPT as a coauthor; ChatGPT is not an author of this paper."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 22.3,
+ "usage": {
+  "input": 21862,
+  "cached_input": 1977,
+  "output": 1430,
+  "reasoning": 139
+ }
+}

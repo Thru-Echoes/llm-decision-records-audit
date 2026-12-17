@@ -1,0 +1,144 @@
+{
+ "paper_key": "B2-004",
+ "received_date": "2025-07-18",
+ "revised_date": "2025-09-27",
+ "accepted_date": "2025-09-28",
+ "published_date": "2025-10-01",
+ "use_writing_editing": {
+  "value": "yes",
+  "quote": "During the preparation of this manuscript/study, the authors used ChatGPT-4o for the purposes of grammar editing and spelling."
+ },
+ "use_translation": {
+  "value": "yes",
+  "quote": "In Section 3.2, ChatGPT-4o was used to translate Italian data sources."
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "SOFIA responds through a modular AI-based workflow that interprets GeoJSON outputs from ABS and GIS platforms and generates context-aware, narrative planning recommendations."
+ },
+ "use_content_generation_as_data": {
+  "value": "yes",
+  "quote": "Table 4 presents a comparative analysis of research interpretations by traditional urban planning, the SOFIA agent, and a general-purpose LLM (ChatGPT 4)."
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "Table 4 presents a comparative analysis of research interpretations by traditional urban planning, the SOFIA agent, and a general-purpose LLM (ChatGPT 4)."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The input module parses these features and attributes and then followed by a retrieval-augmented generation (RAG) module, where DeepSeek LLM is paired with a Pinecone-based local vector database to retrieve the design literature and case precedents as a local knowledge base."
+ },
+ "use_literature_search_review": {
+  "value": "yes",
+  "quote": "The input module parses these features and attributes and then followed by a retrieval-augmented generation (RAG) module, where DeepSeek LLM is paired with a Pinecone-based local vector database to retrieve the design literature and case precedents as a local knowledge base."
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT-4o",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "During the preparation of this manuscript/study, the authors used ChatGPT-4o for the purposes of grammar editing and spelling."
+  },
+  {
+   "name": "SOFIA",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "AI agentic workflow \u201cSOFIA\u201d, developed by IMM Design Lab, Politecnico di Milano, and compared using manual analysis as well as mainstream large language models (ChatGPT 4.0 Web)."
+  },
+  {
+   "name": "DeepSeek LLM",
+   "version_given": "no",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "The input module parses these features and attributes and then followed by a retrieval-augmented generation (RAG) module, where DeepSeek LLM is paired with a Pinecone-based local vector database to retrieve the design literature and case precedents as a local knowledge base."
+  },
+  {
+   "name": "OpenAI\u2019s API",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The interpretive reasoning engine implemented via OpenAI\u2019s API serves as the cogni-\ntive core, integrating spatial attributes and retrieved references to construct semantically grounded spatial judgments."
+  }
+ ],
+ "all_tools_named": {
+  "value": "partial",
+  "quote": "The interpretive reasoning engine implemented via OpenAI\u2019s API serves as the cogni-\ntive core, integrating spatial attributes and retrieved references to construct semantically grounded spatial judgments."
+ },
+ "versions_given": {
+  "value": "partial",
+  "quote": "During the preparation of this manuscript/study, the authors used ChatGPT-4o for the purposes of grammar editing and spelling."
+ },
+ "provider_given": {
+  "value": "partial",
+  "quote": "The interpretive reasoning engine implemented via OpenAI\u2019s API serves as the cogni-\ntive core, integrating spatial attributes and retrieved references to construct semantically grounded spatial judgments."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "During the preparation of this manuscript/study, the authors used ChatGPT-4o for the purposes of grammar editing and spelling. In Section 3.2, ChatGPT-4o was used to translate Italian data sources. In Section 4.5 the authors compared manual analysis, SOFIA (with DeepSeek API), and ChatGPT-4o Web, and all uses of GenAI in this study are explicitly indicated in the manuscript."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "The authors have reviewed and edited all outputs and take full responsibility for the content of this publication."
+ },
+ "sections_affected_described": {
+  "value": "partial",
+  "quote": "In Section 3.2, ChatGPT-4o was used to translate Italian data sources. In Section 4.5 the authors compared manual analysis, SOFIA (with DeepSeek API), and ChatGPT-4o Web, and all uses of GenAI in this study are explicitly indicated in the manuscript."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3.6. AI-Augmented Diagnosis: Interpreting Spatial Agency Through the SOFIA Agentic Workflow",
+  "quote": "SOFIA responds through a modular AI-based workflow that interprets GeoJSON outputs from ABS and GIS platforms and generates context-aware, narrative planning recommendations."
+ },
+ "in_acknowledgments": {
+  "value": "yes",
+  "section_heading": "Acknowledgments:",
+  "quote": "During the preparation of this manuscript/study, the authors used ChatGPT-4o for the purposes of grammar editing and spelling."
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 2.",
+  "quote": "Figure 2. Modular architecture of SOFIA: conceptual AI workflow for spatial design intelligence."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.5. Evaluating Urban Diagnostic Interpretations: Traditional Expertise, SOFIA Agent, and General-Purpose Large Language Model",
+  "quote": "Table 4 presents a comparative analysis of research interpretations by traditional urban planning, the SOFIA agent, and a general-purpose LLM (ChatGPT 4)."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "ChatGPT is variously called ChatGPT 4.0 Web, ChatGPT 4, ChatGPT-4o, and ChatGPT-4o Web; these are grouped as one tool. Methods describe DeepSeek for retrieval and an unspecified model accessed through OpenAI\u2019s API for reasoning, whereas the acknowledgments describe SOFIA as using DeepSeek API without mentioning its OpenAI component. No underlying OpenAI API model is identified. Grammar editing is not localized to particular manuscript sections. The paper links a supplementary collection of data, tables, and maps, but does not specifically identify supplementary AI prompts, logs, or other AI-use documentation. ABS parameters and April/November 2024 environmental observations are not generative-AI settings or dates of AI use."
+}

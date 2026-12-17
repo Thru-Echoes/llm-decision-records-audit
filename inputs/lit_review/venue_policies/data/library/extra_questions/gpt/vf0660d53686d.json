@@ -1,0 +1,64 @@
+{
+ "form": {
+  "version_id": "vf0660d53686d",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "If AI language tools are used in a manuscript, SPE requires authors to clearly explain the use within the methodology or acknowledgement section of the paper. Failure to do so could result in the rejection of the work and a possible code of conduct review.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "reject or return",
+    "COPE or misconduct procedure"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The requirement that AI-generated content be disclosed is a close call for which_outputs: the text requires disclosure and an explanation of use, but does not explicitly require identification of particular outputs or manuscript portions. Vetting, fact-checking, and author responsibility do not require authors to report their human role, output changes, or AI limitations. The possible code of conduct review is classified as a misconduct procedure."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 14.6,
+ "usage": {
+  "input": 3832,
+  "cached_input": 2270,
+  "output": 778,
+  "reasoning": 376
+ }
+}

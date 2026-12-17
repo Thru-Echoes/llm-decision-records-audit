@@ -1,0 +1,65 @@
+Confidentiality
+The editor must protect the confidentiality of all material submitted to the journal and all communications with reviewers, unless otherwise agreed with the relevant authors and reviewers. In exceptional circumstances and in consultation with the publisher, the editor may share limited information with editors of other journals, institutions, and other organizations that investigate cases of research misconduct where deemed necessary to investigate suspected ethical breaches
+9
+.
+Unless the journal is operating an open peer-review system and/or reviewers have agreed to disclose their names, the editor must protect reviewers’ identities.
+Unpublished materials disclosed in a submitted manuscript must not be used in an editor's own research without the express written consent of the author. Privileged information or ideas obtained through peer review must be kept confidential and not used for personal advantage.
+The use of generative AI and AI-assisted technologies in the journal editorial process
+Visit the
+generative AI policies for journals page
+to review our generative AI policy for editors.
+Declaration of competing interests
+Any potential editorial conflicts of interest should be declared to the publisher in writing prior to the appointment of the editor, and then updated if and when new conflicts arise. The publisher may publish such declarations in the journal.
+The editor must not be involved in decisions about papers which s/he has written him/herself or have been written by family members or colleagues or which relate to products or services in which the editor has an interest. Further, any such submission must be subject to all of the journal’s usual procedures, peer review must be handled independently of the relevant author/editor and their research groups, and there should be a clear statement to this effect on any such paper that is published
+10
+.
+The editor shall apply Elsevier’s policy relating to the disclosure of potential conflicts of interest by authors and reviewers, e.g. the ICMJE guidelines
+[...]
+Reviews should be conducted objectively. Personal criticism of the author is inappropriate, and reviewers should express their views clearly with supporting arguments.
+Reviewers should declare potential conflicts of interest to the editor before agreeing to review a manuscript and should discuss with the editor whether they need to recuse themselves because there may be a concern of potential bias. Examples of potential conflicts of interest include (but are not limited to) collaborations between the reviewer and author(s) in the previous three years, reviewers and author(s) who are based in the same institution, and reviewers and authors who have close personal relationships or associations.
+Citations
+Reviewers should not suggest citations to the reviewer’s (or their associates’) work unless the suggested citations are for genuine scientific reasons. Citation recommendations should not be made with the intention of increasing the reviewer’s citation count or enhancing the visibility of their work (or that of their associates). Requests for such citations can raise ethical concerns and may be seen as a conflict of interest or a source of bias.
+To ensure transparency and enable editorial oversight, reviewers who suggest citations must provide complete bibliographic details and a clear justification for each recommended reference. Editors may remove citations that, in their view, are inappropriate from reviewer comments.
+Confidentiality
+Any manuscript received for review must be treated as a confidential document. Reviewers must not share the review or information about the paper with anyone or contact the authors directly without permission from the editor. Reviewers must also respect the confidentiality of the peer review process by complying with Elsevier’s policy on the use of generative AI and AI assisted technologies in the peer review process.
+Some editors encourage discussion with colleagues or co-reviewing exercises, but reviewers should first discuss this with the editor in order to ensure that confidentiality is observed and that participants receive suitable credit.
+Unpublished materials disclosed in a submitted manuscript must not be used in a reviewer’s own research without the express written consent of the author. Privileged information or ideas obtained through peer review must be kept confidential and not used for personal advantage.
+The use of generative AI and AI-assisted technologies in the journal peer review process
+Visit the
+generative AI policies for journals page
+to review our generative AI policy for reviewers.
+Further resources
+Duties of Authors
+Reporting standards
+Authors of reports of original research should present an accurate account of the work performed as well as an objective discussion of its significance. Underlying data should be represented accurately in the paper. A paper should contain sufficient detail and references to permit others to replicate the work. Fraudulent or knowingly inaccurate statements constitute unethical behaviour and are unacceptable.
+Review and professional publication articles should also be accurate and objective, and editorial ‘opinion’ works should be clearly identified as such.
+Data access and retention
+[...]
+The corresponding author should ensure that all appropriate co-authors and no inappropriate co-authors are included on the paper, and that all co-authors have seen and approved the final version of the paper and have agreed to its submission for publication.
+Authors are expected to consider carefully the list and order of authors before submitting their manuscript and provide the definitive list of authors at the time of the original submission. Only in exceptional circumstances will the Editor consider (at their discretion) the addition, deletion or rearrangement of authors after the manuscript has been submitted and the author must clearly flag any such request to the Editor. All authors must agree with any such addition, removal or rearrangement.
+Authors take collective responsibility for the work. Each individual author is accountable for ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+Individual journals may have particular definitions of authorship (e.g. medical journals may follow the ICMJE definition of authorship
+1
+, and authors should ensure that they comply with the policies of the relevant journal.
+The use of generative AI and AI-assisted technologies in scientific writing and in figures, images and artwork
+Visit the
+generative AI policies for journals page
+to review our generative AI policies for authors.
+Jurisdictional claims
+Elsevier respects the decisions taken by its authors as to how they choose to designate territories and identify their affiliations in their published content. Elsevier’s policy is to take a neutral position with respect to territorial disputes or jurisdictional claims, including, but not limited to, maps and institutional affiliations. For journals that Elsevier publishes on behalf of a third party owner, the owner may set its own policy on these issues.
+Maps: Readers should be able to locate any study areas shown within maps using common mapping platforms. Maps should only show the area actually studied and authors should not include a location map which displays a larger area than the bounding box of the study area. Authors should add a note clearly stating that "map lines delineate study areas and do not necessarily depict accepted national boundaries”. During the review process, Elsevier’s editors may request authors to change maps if these guidelines are not followed.
+Institutional affiliations: Authors should use either the full, standard title of their institution or the standard abbreviation of the institutional name so that the institutional name can be independently verified for research integrity purposes.
+Hazards and human or animal subjects
+If the work involves chemicals, procedures or equipment that have any unusual hazards inherent in their use, the author must clearly identify these in the manuscript.
+[...]
+Advertising, reprints & supplements
+Modern slavery act statement
+Support
+Customer support
+Resource center
+Global | English
+Copyright © 2025 Elsevier, its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+Terms & Conditions
+Privacy policy
+Accessibility
+Cookie settings

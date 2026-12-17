@@ -1,0 +1,42 @@
+Guide for authors
+Types of paper
+Submission checklist
+Before you begin
+Ethics in publishing
+Declaration of competing interest
+Declaration of generative AI in scientific writing
+Submission declaration and verification
+Preprint posting on SSRN
+Use of inclusive language
+Reporting sex- and gender-based analyses
+Author contributions
+Changes to authorship
+[...]
+Corresponding authors, on behalf of all the authors of a submission, must disclose any financial and personal relationships with other people or organizations that could inappropriately influence (bias) their work. Examples of potential conflicts of interest include employment, consultancies, stock ownership, honoraria, paid expert testimony, patent applications/registrations, and grants or other funding. All authors, including those
+without
+competing interests to declare, should provide the relevant information to the corresponding author (which, where relevant, may specify they have nothing to declare). Corresponding authors should then use
+this tool
+to create a shared statement and upload to the submission system at the Attach Files step.
+Please do not convert the .docx template to another file type. Author signatures are not required.
+Declaration of generative AI in scientific writing
+The below guidance only refers to the writing process, and not to the use of AI tools to analyse and draw insights from data as part of the research process.
+Where authors use generative artificial intelligence (AI) and AI-assisted technologies in the writing process, authors should only use these technologies to improve readability and language. Applying the technology should be done with human oversight and control, and authors should carefully review and edit the result, as AI can generate authoritative-sounding output that can be incorrect, incomplete or biased. AI and AI-assisted technologies should not be listed as an author or co-author, or be cited as an author. Authorship implies responsibilities and tasks that can only be attributed to and performed by humans, as outlined in Elsevier’s
+AI policy for authors
+.
+Authors should disclose in their manuscript the use of AI and AI-assisted technologies in the writing process by following the instructions below. A statement will appear in the published work. Please note that authors are ultimately responsible and accountable for the contents of the work.
+Disclosure instructions
+Authors must disclose the use of generative AI and AI-assisted technologies in the writing process by adding a statement at the end of their manuscript in the core manuscript file, before the References list. The statement should be placed in a new section entitled ‘Declaration of Generative AI and AI-assisted technologies in the writing process’.
+Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.
+This declaration does not apply to the use of basic tools for checking grammar, spelling, references etc. If there is nothing to disclose, there is no need to add a statement.
+Submission declaration and verification
+Submission of an article implies that the work described has not been published previously (except in the form of an abstract, a published lecture or academic thesis, see
+'Multiple, redundant or concurrent publication'
+for more information), that it is not under consideration for publication elsewhere, that its publication is approved by all authors and tacitly or explicitly by the responsible authorities where the work was carried out, and that, if accepted, it will not be published elsewhere in the same form, in English or in any other language, including electronically without the written consent of the copyright-holder. To verify compliance, your article may be checked by
+[...]
+Terms and conditions
+Privacy policy
+Cookies are used by this site.
+Cookie Settings
+All content on this site: Copyright ©
+2024
+Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the Creative Commons licensing terms apply.

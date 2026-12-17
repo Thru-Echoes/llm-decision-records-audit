@@ -1,0 +1,140 @@
+{
+ "settled": {
+  "paper_key": "B2-013",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "can query the model and receive answers",
+    "evidence_note": "The paper describes users querying the application but does not give an actual query or the application's instructions to the model.",
+    "coverage": "description_only",
+    "coverage_reason": "The topic of a possible user query is described, not its wording or any prompt template used by the system."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "extraction of pertinent data",
+    "evidence_note": "The abstract describes extracting groundwater data and organizing it into spreadsheets, but does not show the extracted records.",
+    "coverage": "description_only",
+    "coverage_reason": "The types of extracted data are described without the contents of the records."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "generate Excel summary tables",
+    "evidence_note": "The paper describes generated tables and manual verification but does not supply extracted records or tables.",
+    "coverage": "description_only",
+    "coverage_reason": "The outputs are described without their contents."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "answers synthesized from thousands of documents",
+    "evidence_note": "The application is described as returning synthesized answers, but no answer is shown.",
+    "coverage": "description_only",
+    "coverage_reason": "No actual model answer is provided."
+   },
+   {
+    "part": "code",
+    "source": "main",
+    "where": "main p. 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "developed a Python script with",
+    "evidence_note": "The paper describes a Python script using Gemini for semantic interpretation, but provides no code listing.",
+    "coverage": "description_only",
+    "coverage_reason": "The script's function is described, not its source code."
+   },
+   {
+    "part": "code",
+    "source": "main",
+    "where": "main p. 4",
+    "form": "not_retrievable",
+    "own_material": true,
+    "evidence_quote": "the Python scripts developed for the Gemini-based",
+    "evidence_note": "The scripts are described as available through forthcoming publications or upon request; no retrievable code is supplied.",
+    "coverage": "description_only",
+    "coverage_reason": "The paper identifies the scripts but does not provide their contents."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ﬁne-tuning based on our Arequipa groundwater corpus",
+    "evidence_note": "The paper identifies Gemini and local Ollama hosting, mentions Gemma and compatible models, and describes corpus-based fine-tuning.",
+    "coverage": "partial",
+    "coverage_reason": "Model and hosting details are given, but exact model versions, fine-tuning configuration and inference parameters are not."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 3, Figure 1",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The workflow diagram on page 3 identifies LLM analysis with Gemini and fine-tuning with Ollama.",
+    "coverage": "partial",
+    "coverage_reason": "The diagram names the platform and model analysis but omits detailed configuration."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 3 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The links found section contains no entries. Figure 1 is a workflow diagram, not code. The data availability statement says no datasets were generated or analysed, although the narrative describes extraction and summary tables.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "description_only",
+    "reason": "The application accepts user queries, but neither actual queries nor prompts or instructions for the extraction steps are given.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "Extracted data, Excel summaries and synthesized answers are described, but their contents are not provided.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "description_only",
+    "reason": "Gemini analysis scripts are described and promised in future publications or upon request, but no code is provided.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Gemini, local Ollama hosting, Gemma and corpus-based fine-tuning are described; exact versions and inference and fine-tuning parameters are missing.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "output, main, main p. 1",
+   "reason": "The abstract separately describes extracted data: “extraction of pertinent data”. It does not provide the records themselves."
+  },
+  {
+   "action": "added",
+   "item": "code, main, main p. 3",
+   "reason": "The methods describe the Gemini analysis script: “developed a Python script with”. No source code is printed there."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-EkghRgccDnLhzReu04ZBlrExn5p2I",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\n  \"paper_key\": \"P015\",\n  \"items\": [\n    {\n      \"part\": \"prompt\",\n      \"source\": \"main\",\n      \"where\": \"main pp. 6–7, Section 4.1\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"You are a guide for emergency situations.\",\n      \"evidence_note\": \"The general prompt specifies the assistant's role, limitations, response style, information use, and closing.\",\n      \"coverage\": \"likely_complete\",\n      \"coverage_reason\": \"The paper presents the general prompt as a continuous set of instructions, although it also uses dynamically constructed prompts.\"\n    },\n    {\n      \"part\": \"prompt\",\n      \"source\": \"main\",\n      \"where\": \"main p. 6, Section 4\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"These instructions include key variables such\",\n      \"evidence_note\": \"The paper describes dynamically incorporated geographic context but does not give a general template here.\",\n      \"coverage\": \"description_only\",\n      \"coverage_reason\": \"The dynamic instructions are described by their variables rather than reproduced as a reusable template.\"\n    },\n    {\n      \"part\": \"prompt\",\n      \"source\": \"main\",\n      \"where\": \"main p. 10, Section 5\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"How can we help the user? What is the closest shelter?\",\n      \"evidence_note\": \"The case-specific input and three supplementary flood-response instructions are printed as text.\",\n      \"coverage\": \"partial\",\n      \"coverage_reason\": \"This provides the input for the reported scenario and its enrichment, but not the dynamic prompting templates for other situations.\"\n    },\n    {\n      \"part\": \"output\",\n      \"source\": \"main\",\n      \"where\": \"main p. 11, Figure 2\",\n      \"form\": \"image\",\n      \"own_material\": true,\n      \"evidence_quote\": \"\",\n      \"evidence_note\": \"The figure shows an assistant response with flood guidance, a shelter recommendation, and numbered route instructions; its text is absent from the packet text.\",\n      \"coverage\": \"partial\",\n      \"coverage_reason\": \"It shows a response for the case study, not a complete record of all assistant interactions or generated responses.\"\n    },\n    {\n      \"part\": \"output\",\n      \"source\": \"main\",\n      \"where\": \"main p. 11, Figure 3\",\n      \"form\": \"image\",\n      \"own_material\": true,\n      \"evidence_quote\": \"\",\n      \"evidence_note\": \"The map-viewer screenshot contains a chatbot response about a flood warning and a nearby shelter. The response is not in the packet text.\",\n      \"coverage\": \"partial\",\n      \"coverage_reason\": \"The screenshot shows one response in the interface, not all model outputs or the complete interaction record.\"\n    },\n    {\n      \"part\": \"settings\",\n      \"source\": \"main\",\n      \"where\": \"main p. 7, Section 4.2\",\n      \"form\": \"text\",\n      \"own_material\": true,\n      \"evidence_quote\": \"ChatGPT-4o model through the OpenAI API\",\n      \"evidence_note\": \"The paper identifies the model and API used by the custom actions server.\",\n      \"coverage\": \"partial\",\n      \"coverage_reason\": \"The model and API are identified, but generation parameters such as temperature and a precise model snapshot are not specified.\"\n    }\n  ],\n  \"links\": [],\n  \"images_viewed\": [\n    \"Picture: main p. 1 (whole page rendered)\",\n    \"Picture: main p. 5 (whole page rendered)\",\n    \"Picture: main p. 11 (whole page rendered)\"\n  ],\n  \"packet_read\": \"all\",\n  \"notes\": \"The links-found section lists no links. Figure 1 and the methodology describe the workflow but do not provide runnable code. Figures 2 and 3 contain model responses that are not extracted in the packet text.\",\n  \"parts\": [\n    {\n      \"part\": \"prompt\",\n      \"coverage\": \"partial\",\n      \"reason\": \"The general prompt and one scenario-specific input with enrichment are given, but the reusable dynamic prompting mechanism and prompts for other situations are not fully specified.\",\n      \"form\": \"text\"\n    },\n    {\n      \"part\": \"output\",\n      \"coverage\": \"partial\",\n      \"reason\": \"Figures 2 and 3 show case-study assistant responses, but the complete interaction and all generated responses are not supplied.\",\n      \"form\": \"image\"\n    },\n    {\n      \"part\": \"code\",\n      \"coverage\": \"none\",\n      \"reason\": \"The paper describes and diagrams the system workflow but does not provide or point to runnable AI-step code.\",\n      \"form\": \"not_given\"\n    },\n    {\n      \"part\": \"settings\",\n      \"coverage\": \"partial\",\n      \"reason\": \"ChatGPT-4o and the OpenAI API are identified; generation parameters and a precise model snapshot are not reported.\",\n      \"form\": \"text\"\n    }\n  ]\n}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794795933,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 2011,
+  "prompt_tokens": 13161,
+  "total_tokens": 15172,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 903,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

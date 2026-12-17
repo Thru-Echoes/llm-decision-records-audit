@@ -1,0 +1,123 @@
+{
+ "paper_key": "P009",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "The system employs ChatGPT to analyze the collected data."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The system is integrated with Gradio, allowing seamless connection with Google Cloud and ChatGPT."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The system employs ChatGPT to analyze the collected data."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The system employs ChatGPT to analyze the collected data."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "Build a talking ChatGPT Bot in any language with Google Text-to-speech (TTS) and OpenAI."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Ultimately, this data is utilized as a database for ChatGPT. As a result, dolphin caretakers can use ChatGPT to acquire information about the dolphins\u2019 conditions and behaviors."
+ },
+ "verification_described": {
+  "value": "none",
+  "quote": ""
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "We extracted the timestamps of these behaviors and exported them to text \ufb01les. Then, we inputted text \ufb01les into our ChatGPT UI web system. This allows us to access the timestamps of abnormal behaviors at any time, as shown in Fig. 4.11."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "4.3.4 ChatGPT UI Web",
+  "quote": "This data is then utilized as a database for ChatGPT. The system is integrated with Gradio, allowing seamless connection with Google Cloud and ChatGPT."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "Build a talking ChatGPT Bot in any language with Google Text-to-speech (TTS) and OpenAI."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Fig. 4.12",
+  "quote": "Fig. 4.12 The behavior result and ChatGPT result"
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.5 Conclusion",
+  "quote": "Finally, the obtained results were input into ChatGPT\u2019s database. Caregivers can access this information by using the ChatGPT UI web interface to inquire about the current status of the dolphins."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "The publication year is printed in the copyright notice. DeepLabCut and ResNet are ordinary pose-estimation models and are excluded from the generative-AI tool inventory. OpenAI is identified in the ChatGPT related-work subsection and reference 9. The reported accuracy and other evaluation measures concern skeleton and behavior detection; no specific verification of ChatGPT answers is described. Although the conclusion says ChatGPT analyzes collected data, the detailed pipeline describes rule-based behavior classification followed by ChatGPT-based querying of timestamped records."
+}

@@ -1,0 +1,137 @@
+{
+ "paper_key": "B2-045",
+ "received_date": "",
+ "revised_date": "",
+ "accepted_date": "",
+ "published_date": "2025-07-18",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "We used the native user interface to demonstrate the LLM capacity for context-aware data fixing capacity."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "For data cleaning, the agent incorporates RetClean, a validated, LLM-powered tool [1]."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "OpenAI API",
+   "version_given": "no",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+  },
+  {
+   "name": "LangChain",
+   "version_given": "no",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+  },
+  {
+   "name": "RetClean",
+   "version_given": "no",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "For data cleaning, the agent incorporates RetClean, a validated, LLM-powered tool [1]."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+ },
+ "versions_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "provider_given": {
+  "value": "partial",
+  "quote": "[31] OpenAI. 2023. OpenAI API. https://openai.com/api/."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+ },
+ "verification_described": {
+  "value": "partial",
+  "quote": "A salinity reading of 0 ppt in an estuarine region is highly unlikely. RetClean correctly recognized this as an invalid input and estimated the salinity to be 30 ppt, considering the inland location and typical freshwater-seawater mixing conditions."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The smart data pipeline in this case uses OpenAI API, LangChain, and Python scripts to clean the data, format the data, and generate metadata."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "4.1 AI Data Agent and Automated Workflow",
+  "quote": "For data cleaning, the agent incorporates RetClean, a validated, LLM-powered tool [1]."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "[31] OpenAI. 2023. OpenAI API. https://openai.com/api/."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 3: Retclean Data cleaning",
+  "quote": "Figure 3: Retclean Data cleaning"
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "6 Conclusion and Future Plan",
+  "quote": "We successfully integrated the RetClean tool for buoy data cleaning, showcasing the framework\u2019s modular design and its readiness to incorporate other advanced AI tools."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "LangChain is reported as an orchestration framework, not a language model. The underlying OpenAI model is not identified. Verification reporting is limited to qualitative assessments of cleaning examples; no systematic accuracy evaluation or checking of generated metadata is described. A comprehensive performance evaluation is proposed as future work. The October 2018\u2013May 2024 period describes sensor-data collection, not AI use."
+}

@@ -1,0 +1,84 @@
+{
+ "form": {
+  "version_id": "v3ab394664975",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In this context, genAI presents a major risk to the integrity of the scholarly record, and undisclosed genAI use can lead readers, editors and reviewers to question the reliability, integrity and provenance of articles and peer review reports. This in turn can trigger integrity investigations at the journal or institutional level, and may prompt interventions that delay or impede the publication of legitimate research.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "investigate",
+    "other"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The current standards for AI use in scholarly communications reflect position statements issued by the Committee on Publication Ethics and World Association of Medical Editors in 2023 [ 7 , 8 ]. They did not forbid AI use, but they noted that AI tools should not be listed as authors and called for transparent disclosure, ethical use and author accountability. Many journals and publisher policies followed suit (see Fig 1 for a summary of PLOS\u2019s policies on AI use).",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "More detailed guidance on ethical and responsible AI use was issued in 2023 by the International Association of Scientific, Technical and Medical Publishers [ 9 ] and in 2025 by Wiley [ 10 ].",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "Committee on Publication Ethics",
+    "World Association of Medical Editors",
+    "International Association of Scientific, Technical and Medical Publishers",
+    "Wiley"
+   ]
+  },
+  "notes": "The excerpt requires transparent disclosure but does not specify identifying particular outputs or sections. It requires human oversight and evaluation/editing of outputs, not reporting those activities. It discusses AI risks without asking authors to discuss them in their work. Integrity investigations and publication-delaying interventions are explicitly linked to undisclosed AI use, but no checks specifically to detect AI use are described. Figure 1's policy contents are not reproduced in the excerpt."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 13.7,
+ "usage": {
+  "input": 4985,
+  "cached_input": 2270,
+  "output": 912,
+  "reasoning": 252
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "paper_key": "P019",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 21-22, Section 3.5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Classify the symptoms in the text into:",
+   "evidence_note": "Prompt given to the base LLaMA 3 8B for the comparison: Text placeholder, instruction, the ten labels, and Answer placeholder. Runs across a page break but is intact in the packet text.",
+   "coverage": "likely_complete",
+   "coverage_reason": "A full template with its placeholders, the instruction and the complete label list, introduced as 'The prompt used was the following'."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 23, Table 5",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Despite these variations, the model was able to correctly classify the symptoms as",
+   "evidence_note": "One symptom description with the model's classification (EPOC, i.e. COPD) and a manual word-correction analysis. A single illustrative case.",
+   "coverage": "example_only",
+   "coverage_reason": "Only one input and its label are shown, as an example of colloquial language; the labels for the test set are not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 24, Figure 14",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of the Tkinter GUI on p. 24: a Spanish/English symptom text and the shown 'Label prediction: Respiratory allergies/Alergia respiratoria'. Only in the picture.",
+   "coverage": "example_only",
+   "coverage_reason": "One screenshot of one inference used to illustrate the interface, not the outputs the results rest on."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 24-25, Section 3.8 Qualitative Error Analysis",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Model Prediction:",
+   "evidence_note": "One user text and the model's two predicted labels (Chronic bronchitis, COPD) with the authors' commentary on the confusion.",
+   "coverage": "example_only",
+   "coverage_reason": "A single illustrative error case; no other model predictions are reproduced."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 18, Figure 12 (confusion matrix)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Confusion matrix picture of the test-set predictions over 10 classes. Aggregated counts, not the outputs; recorded only because it is the sole trace of the per-item classifications.",
+   "coverage": "description_only",
+   "coverage_reason": "Only aggregate counts (and Tables 3-4 metrics) are given; the predicted label for each test record is not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 11, Table 2 Hyperparameters",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "per_device_train_batch_size",
+   "evidence_note": "Table of learning rate, batch sizes, LoRA rank 16, alpha 8, dropout 0.05 and Max_LEN 512 for the QLoRA fine-tuning of LLaMA 3 8B.",
+   "coverage": "partial",
+   "coverage_reason": "Key hyperparameters given, but no epochs or step count, optimizer, target modules, exact model checkpoint, or generation settings for the base-model prompt."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 11, Section 2.4 implementation and hardware list",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Python 3.12.9 was used as the main programming language",
+   "evidence_note": "Software and hardware setup: Python 3.12.9, PyTorch 2.5.1, Intel Core i5 12th Gen CPU, RTX 4060 Ti GPU, Windows 10 Pro. Library versions for quantization and LoRA are not named.",
+   "coverage": "partial",
+   "coverage_reason": "Language, framework and hardware named; the fine-tuning and quantization libraries and their versions are not."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 3 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 6 (whole page rendered)",
+  "main p. 7 (whole page rendered)",
+  "main p. 9 (whole page rendered)",
+  "main p. 10 (whole page rendered)",
+  "main p. 11 (whole page rendered)",
+  "main p. 12 (whole page rendered)",
+  "main p. 14 (whole page rendered)",
+  "main p. 15 (whole page rendered)",
+  "main p. 16 (whole page rendered)",
+  "main p. 17 (whole page rendered)",
+  "main p. 18 (whole page rendered)",
+  "main p. 19 (whole page rendered)",
+  "main p. 20 (whole page rendered)",
+  "main p. 21 (whole page rendered)",
+  "main p. 22 (whole page rendered)",
+  "main p. 23 (whole page rendered)",
+  "main p. 24 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's 'links found' section is empty; the data availability statement points to no repository. Algorithm 1 (p. 12) is pseudocode shown as a picture and its body is absent from the packet text; it is a workflow description, not runnable code, so no code item. Tables 3-4 and Figures 10-11, 13 are aggregated metrics, not outputs.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "The full base-model comparison prompt is given verbatim; the input format used to fine-tune and run the fine-tuned model, and any prompts behind data augmentation, are not given.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Two single worked examples and a GUI screenshot are shown; the model's classifications of the test records behind the metrics appear only as aggregates (confusion matrix, tables).",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "Only Algorithm 1 pseudocode and prose descriptions of the training pipeline and Tkinter GUI are given; no source code or repository.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Hyperparameters (Table 2), Python/PyTorch versions, hardware and model size are given; epochs, optimizer, checkpoint, quantization library details and base-model generation settings are missing.",
+   "form": "text"
+  }
+ ]
+}

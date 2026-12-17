@@ -1,0 +1,225 @@
+{
+ "form": {
+  "version_id": "vfa74ca43ab50",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+      "operative_phrase": "shall be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical.",
+      "operative_phrase": "shall be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "artificial intelligence (AI)\u2013generated text in an article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The sections of the paper that use AI-generated text shall have a citation to the AI system used to generate the text.",
+      "operative_phrase": "shall have",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated text",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "no",
+    "clauses": []
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "yes",
+    "quote": "The use of artificial intelligence (AI)\u2013generated text in an article shall be disclosed in the acknowledgements section of any paper submitted to an IEEE Conference or Periodical."
+   }
+  },
+  "notes": "The citation requirement is coded as identifying the AI system, disclosing use, and marking affected sections. Its location is coded as other because citations must appear in the affected sections; the excerpt does not explicitly require a bibliography entry. It requires citation rather than prohibiting AI as a cited source. The broad reference to any paper submitted to an IEEE Conference or Periodical is treated as covering all IEEE journals. The formatting link is not presented as another AI policy page. The heading 'Update on Authorship' does not itself prohibit AI authorship."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 33.1,
+ "usage": {
+  "input": 3444,
+  "cached_input": 3441,
+  "output": 1905,
+  "reasoning": 402
+ }
+}

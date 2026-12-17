@@ -1,0 +1,135 @@
+{
+ "settled": {
+  "paper_key": "B2-004",
+  "items": [
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 23-24, Table 4",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Action 5.3—Develop a green infrastructure",
+    "evidence_note": "Table 4 lists, for six hexagon cells, the SOFIA and ChatGPT 4.0 Web outputs as short fields (catalyst, design principle, action, case reference, academic support, stakeholders). Text in the packet, order intact (checked against the p. 23 and p. 24 pictures).",
+    "coverage": "partial",
+    "coverage_reason": "Verbatim but condensed fields for only 6 cells; the paper says SOFIA generates narrative recommendations per cell and that only six typical points were compared, so full outputs are not given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 12-13, Section 3.6; p. 22 and p. 25, Section 4.5 prose",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "It proposed vertical ecological interventions through rooftop greening",
+    "evidence_note": "SOFIA's per-hexagon narrative outputs (suggestions, cited sources, case analogies) are described in Section 3.6 and paraphrased for cells 1528 (p. 22) and 1192 (p. 25), not reproduced.",
+    "coverage": "description_only",
+    "coverage_reason": "The prose reports what SOFIA identified and proposed for cells 1528 and 1192 in the authors' words; the generated narratives themselves are not given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 27, Acknowledgments",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ChatGPT-4o was used to translate",
+    "evidence_note": "ChatGPT-4o translated the Italian data sources used in Section 3.2 (data preparation), so its translations fed the study data. Separate from the grammar and spelling editing in the same sentence.",
+    "coverage": "description_only",
+    "coverage_reason": "The paper says the translation was done but gives none of the translated text."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 12-13, Section 3.6 and p. 22 Section 4.5",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "workflow that interprets GeoJSON outputs from ABS and GIS platforms",
+    "evidence_note": "SOFIA's input module and the ChatGPT 4.0 Web comparison are described, but no system prompt, instruction template or user prompt is given for either.",
+    "coverage": "description_only",
+    "coverage_reason": "The inputs are described as GeoJSON attributes parsed by an input module; no prompt wording for SOFIA or for ChatGPT appears in the main text or the supplement."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 12-13, Section 3.6; p. 27 Acknowledgments",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "the authors compared manual analysis, SOFIA (with DeepSeek",
+    "evidence_note": "Models named: DeepSeek LLM with a Pinecone vector database (RAG), OpenAI's API as reasoning engine, ChatGPT-4o Web. No version strings for DeepSeek or the OpenAI model, no temperature or other parameters.",
+    "coverage": "partial",
+    "coverage_reason": "Platform and model families are named verbatim; model versions, parameters and the system configuration are not. Text is also inconsistent about DeepSeek vs OpenAI API as the core."
+   }
+  ],
+  "links": [
+   {
+    "link": "google:drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf?usp=sharing",
+    "own_material": true,
+    "reason": "Supplementary Materials: 'complete set of data, tables, and maps'; snapshot returned HTTP 200 but 0 files, so its contents cannot be seen."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 14 (whole page rendered)",
+   "main p. 16 (whole page rendered)",
+   "main p. 17 (whole page rendered)",
+   "main p. 18 (whole page rendered)",
+   "main p. 19 (whole page rendered)",
+   "main p. 20 (whole page rendered)",
+   "main p. 21 (whole page rendered)",
+   "main p. 23 (whole page rendered)",
+   "main p. 24 (whole page rendered)",
+   "main p. 32 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Supplement spreadsheets (Hexagon Result.xlsx, Integration and Connectivity.xlsx) are numeric ABS/DepthMapX outputs, not AI records; the packet cut both at 40000 characters. Figure 2 (p. 12) and Figure 1a (p. 9) are workflow diagrams, not code. The n8n workflow is described in prose only. ChatGPT-4o grammar editing is writing help, not a record; its translation of Italian data sources is a data step.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "description_only",
+    "reason": "SOFIA and ChatGPT 4.0 Web were prompted, but no prompt, system prompt or template wording is given anywhere in the main text or supplement; the translation prompts are not mentioned.",
+    "form": "not_given"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Condensed SOFIA and ChatGPT outputs for 6 cells are in Table 4; the full narrative outputs for those cells and the ChatGPT-4o translations of the Italian data sources are not given.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "No code for the SOFIA n8n workflow, RAG setup or ChatGPT use is given; Figure 2 is a conceptual diagram and the workflow is described in prose only.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model families named (DeepSeek, OpenAI API, ChatGPT-4o Web, Pinecone, n8n) but no versions, temperature or parameters.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "corrected",
+   "item": "output, main, p. 22-25 Section 4.5 prose",
+   "reason": "Quote 'context-aware, narrative planning recommendations' is on p. 12 (Section 3.6), not the named p. 22-25. Where now names both places; quote replaced with the p. 22 paraphrase of SOFIA's proposal for cell 1528."
+  },
+  {
+   "action": "added",
+   "item": "output, main, p. 27 Acknowledgments",
+   "reason": "'In Section 3.2, ChatGPT-4o was used to translate Italian data sources': translations fed the study data, so this is an output, given only as a description. The pass had called it writing assistance."
+  },
+  {
+   "action": "corrected",
+   "item": "link google:drive.google.com/drive/folders/1hVL9z5wC3rSyxvOBGs5YYrlcj1C3DCUf",
+   "reason": "Link name restored exactly as the packet lists it, with '?usp=sharing'; the reason no longer suggests the folder holds SOFIA or ChatGPT records, which the paper does not say."
+  },
+  {
+   "action": "corrected",
+   "item": "output verdict",
+   "reason": "Coverage stays partial and form text; the reason now names the missing translations and drops 'Drive folder not retrievable', since the paper does not say the folder holds AI outputs."
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "form": {
+  "version_id": "v33c433eb70f6",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Transparently disclosing the use of these tools and adhering strictly to academic standards is key to avoiding ethical risks and ensuring publication quality.",
+      "operative_phrase": "is key",
+      "phrase_form": "declarative",
+      "scope_quote": "academic research and paper writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors using GenAI tools in manuscript writing, image or graphic element creation, data collection, and analysis must ensure content accuracy and meanwhile disclose the specific usage of these tools in the Methodology or Acknowledgement sections of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The disclosure should specify the tool\u2019s name, version, functionality, and specific application in the manuscript.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The disclosure should specify the tool\u2019s name, version, functionality, and specific application in the manuscript.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors using GenAI tools in manuscript writing, image or graphic element creation, data collection, and analysis must ensure content accuracy and meanwhile disclose the specific usage of these tools in the Methodology or Acknowledgement sections of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "The disclosure should specify the tool\u2019s name, version, functionality, and specific application in the manuscript.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For example, authors should clearly state how the tool has contributed to spelling correction, data analysis, or image processing.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "spelling correction, data analysis, or image processing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors using GenAI tools in manuscript writing, image or graphic element creation, data collection, and analysis must ensure content accuracy and meanwhile disclose the specific usage of these tools in the Methodology or Acknowledgement sections of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Additionally, GenAI tools cannot be listed as authors of the paper, as they do not possess the capability to create knowledge or assume academic responsibility.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors using GenAI tools to generate charts or other scientific artwork must ensure that the visualized presentation of data accurately reflects the real data provided in the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to generate charts or other scientific artwork",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI-generated artwork may present risks such as unclear data labelling, misleading design, or data manipulation; therefore, manual review of AI-generated artwork is required.",
+      "operative_phrase": "is required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated artwork",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "GenAI tools must not be used to synthesize data to make up for missing data, alter or manipulate original images, charts, or other data in a way that affects the presentation of the original data and research results.",
+      "operative_phrase": "must not be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to synthesize data to make up for missing data, alter or manipulate original images, charts, or other data",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in a way that affects the presentation of the original data and research results"
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, while enjoying the benefits of technology, authors must assume corresponding ethical responsibilities to ensure the authenticity, accuracy, and originality of the generated content.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "academic research and paper writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Transparently disclosing the use of these tools and adhering strictly to academic standards is key to avoiding ethical risks and ensuring publication quality.",
+      "operative_phrase": "is key",
+      "phrase_form": "declarative",
+      "scope_quote": "academic research and paper writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors should be fully responsible for the content in their manuscripts.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the content in their manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "If the manuscript contains content generated by AI tools, the author must be held accountable for any violations of publishing ethics arising therefrom.",
+      "operative_phrase": "must be held accountable",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the manuscript contains content generated by AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If the manuscript contains content generated by AI tools"
+     },
+     {
+      "quote": "Authors are allowed to use GenAI tools (such as GPT and Grammarly) to improve the spelling, grammar, and general formatting of manuscripts.",
+      "operative_phrase": "are allowed to",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to improve the spelling, grammar, and general formatting of manuscripts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Therefore, after using these tools, authors must carefully review and edit the generated content to ensure accuracy and consistency.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to improve the spelling, grammar, and general formatting of manuscripts",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "after using these tools"
+     },
+     {
+      "quote": "For content generated with the assistance of GenAI tools (such as paragraphs, citations, and abstracts), authors must carefully check the accuracy of the generated content, including the authenticity of references, correctness of formatting, and consistency of data.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "content generated with the assistance of GenAI tools (such as paragraphs, citations, and abstracts)",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Additionally, authors must confirm that the generated content does not incur plagiarism issues to avoid copyright infringement, and plagiarism detection tools should be used to further verify the originality of any AI-generated content.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI-generated content",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors using GenAI tools in manuscript writing, image or graphic element creation, data collection, and analysis must ensure content accuracy and meanwhile disclose the specific usage of these tools in the Methodology or Acknowledgement sections of the manuscript.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in manuscript writing, image or graphic element creation, data collection, and analysis",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images",
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "GenAI tools must not be used to synthesize data to make up for missing data, alter or manipulate original images, charts, or other data in a way that affects the presentation of the original data and research results.",
+      "operative_phrase": "must not be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to synthesize data to make up for missing data, alter or manipulate original images, charts, or other data",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "in a way that affects the presentation of the original data and research results"
+     },
+     {
+      "quote": "Any behavior involving the manipulation or fabrication of data generated by AI violates academic integrity and may lead to serious ethical issues.",
+      "operative_phrase": "violates academic integrity",
+      "phrase_form": "declarative",
+      "scope_quote": "the manipulation or fabrication of data generated by AI",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "GenAI tools cannot be used to initiate an original research project without human guidance, nor can they be used to complete the entire research process of writing a paper.",
+      "operative_phrase": "cannot be used",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to initiate an original research project without human guidance, nor can they be used to complete the entire research process of writing a paper",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "without human guidance"
+     },
+     {
+      "quote": "GenAI tools should only serve as auxiliary tools and cannot replace the author in conducting independent academic research.",
+      "operative_phrase": "should only",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in conducting independent academic research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "If the manuscript contains content generated by AI tools, the author must be held accountable for any violations of publishing ethics arising therefrom."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "COPE has already provided detailed guidance on this matter, which is available here: [COPE Position Statement on AI and Authorship] (\nhttps://publicationethics.org/cope-position-statements/ai-author\n)."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt is a conference AI-guidelines page. The opening statement that disclosure and adherence to standards are key is treated as declarative guidance. Requirements to check, edit, or verify output do not require authors to disclose that checking, so disclose_verification is not addressed. Image accuracy and manual-review requirements are coded as limits on AI images; the data-manipulation prohibition also appears under other_instruction because it separately covers data. 'Specific application in the manuscript' is treated as purpose, not an explicit request to identify affected sections. The plagiarism sentence contains both 'must' and 'should be used'; the first operative phrase is recorded. Several other sentences likewise contain more than one directive. The human-guidance exception applies to initiating a project, not to the separate prohibition on completing the entire research process. Accountability and possible serious ethical issues do not specify a concrete noncompliance outcome for the manuscript or authors, so consequence_stated is no. GPT and Grammarly are examples, not a definition of AI. The disclosure example lists what authors should describe but supplies no example declaration wording. Permission for language editing is not an exemption from disclosure."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 73.8,
+ "usage": {
+  "input": 4037,
+  "cached_input": 3175,
+  "output": 4785,
+  "reasoning": 617
+ }
+}

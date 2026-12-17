@@ -1,0 +1,39 @@
+{
+ "id": "chatcmpl-Ekgk9e1tTIbakKU0iqPqKL2cj60Jh",
+ "choices": [
+  {
+   "finish_reason": "stop",
+   "index": 0,
+   "logprobs": null,
+   "message": {
+    "content": "{\n  \"settled\": {\n    \"paper_key\": \"B2-022\",\n    \"items\": [\n      {\n        \"part\": \"prompt\",\n        \"source\": \"main\",\n        \"where\": \"main p. 3, Methods\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"The instruction ‘Precis’ was then used to summarise\",\n        \"evidence_note\": \"The methods give four instructions for summarising conclusions and extracting themes, with descriptions of the text supplied.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The instructions for the conclusion-synthesis workflow are quoted, but the wording used to summarise special issues is not given.\"\n      },\n      {\n        \"part\": \"output\",\n        \"source\": \"main\",\n        \"where\": \"main p. 3, Methods\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"The summaries of all conclusions were compiled into a single document.\",\n        \"evidence_note\": \"The paper describes individual summaries, special-issue summaries and generated meta-themes, but does not provide identifiable verbatim model responses.\",\n        \"coverage\": \"description_only\",\n        \"coverage_reason\": \"The compiled summaries and original model-generated themes are described; the published synthesis was subsequently reviewed and revised.\"\n      },\n      {\n        \"part\": \"output\",\n        \"source\": \"main\",\n        \"where\": \"main p. 7–9, The contribution of journal special issues and Qualitative thematic review\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"The final synthesis is of key themes and insights that\",\n        \"evidence_note\": \"The published special-issue assessments and thematic synthesis are traces of the outputs, but the methods say they were reviewed and revised; original model wording cannot be identified.\",\n        \"coverage\": \"description_only\",\n        \"coverage_reason\": \"The results report a human-refined synthesis rather than identifiable raw model outputs.\"\n      },\n      {\n        \"part\": \"settings\",\n        \"source\": \"main\",\n        \"where\": \"main p. 3, Methods\",\n        \"form\": \"text\",\n        \"own_material\": true,\n        \"evidence_quote\": \"were assessed qualitatively with the help of ChatGPT-4\",\n        \"evidence_note\": \"The paper names ChatGPT-4 and the chatpro.ai-pro.org interface.\",\n        \"coverage\": \"partial\",\n        \"coverage_reason\": \"The model name and interface are given, but no model snapshot, temperature or other generation parameters are specified.\"\n      }\n    ],\n    \"links\": [],\n    \"images_viewed\": [\n      \"Picture: main p. 1 (whole page rendered)\",\n      \"Picture: main p. 2 (whole page rendered)\",\n      \"Picture: main p. 3 (whole page rendered)\",\n      \"Picture: main p. 4 (whole page rendered)\",\n      \"Picture: main p. 5 (whole page rendered)\",\n      \"Picture: main p. 6 (whole page rendered)\",\n      \"Picture: main p. 7 (whole page rendered)\",\n      \"Picture: main p. 8 (whole page rendered)\",\n      \"Picture: main p. 9 (whole page rendered)\",\n      \"Picture: main p. 10 (whole page rendered)\",\n      \"Picture: main p. 11 (whole page rendered)\",\n      \"Picture: main p. 12 (whole page rendered)\"\n    ],\n    \"packet_read\": \"all\",\n    \"notes\": \"The packet's links found section contains no link entries. The AI interface URL appears in the main text. The described manual workflow is not runnable code; no AI-step code is mentioned.\",\n    \"parts\": [\n      {\n        \"part\": \"prompt\",\n        \"coverage\": \"partial\",\n        \"reason\": \"Four instructions for the conclusion-synthesis workflow are quoted, but the special-issue summarisation prompt is not supplied.\",\n        \"form\": \"text\"\n      },\n      {\n        \"part\": \"output\",\n        \"coverage\": \"description_only\",\n        \"reason\": \"Individual and combined summaries are described, and the paper reports a reviewed and revised synthesis; identifiable raw model outputs are not provided.\",\n        \"form\": \"not_given\"\n      },\n      {\n        \"part\": \"code\",\n        \"coverage\": \"none\",\n        \"reason\": \"No AI-step code or scripts are mentioned; the methods describe a manual workflow.\",\n        \"form\": \"not_given\"\n      },\n      {\n        \"part\": \"settings\",\n        \"coverage\": \"partial\",\n        \"reason\": \"ChatGPT-4 and its interface are named, but the model snapshot and generation parameters are not specified.\",\n        \"form\": \"text\"\n      }\n    ]\n  },\n  \"changes\": []\n}",
+    "refusal": null,
+    "role": "assistant",
+    "annotations": [],
+    "audio": null,
+    "function_call": null,
+    "tool_calls": null
+   }
+  }
+ ],
+ "created": 1794796101,
+ "model": "gpt-6.1-terra",
+ "object": "chat.completion",
+ "service_tier": "default",
+ "system_fingerprint": null,
+ "usage": {
+  "completion_tokens": 1321,
+  "prompt_tokens": 32778,
+  "total_tokens": 34099,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 303,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cached_tokens": 0
+  }
+ }
+}

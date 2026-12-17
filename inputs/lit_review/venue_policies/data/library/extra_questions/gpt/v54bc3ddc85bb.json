@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v54bc3ddc85bb",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The author-facing AI instruction concerns alternative text created by a production-stage AI-supported tool. Authors must edit or approve that text, but are not asked to report their edits, approval decisions, or human role. This is not a venue check for AI use. The Poet Tool is named for general alt-text advice, not as a basis for AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.9,
+ "usage": {
+  "input": 2898,
+  "cached_input": 2270,
+  "output": 515,
+  "reasoning": 215
+ }
+}

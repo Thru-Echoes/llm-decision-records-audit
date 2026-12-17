@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vf5090117f982",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use, but the excerpt does not require identifying particular outputs, describing human contributions, or supplying AI-use records. Discussion of opacity and errors does not ask authors to report limitations. Refusing LLM authorship names no action against a manuscript or author for noncompliance. Springer Nature is developing detection technologies, but the excerpt does not say the venue will or may screen submissions. Its existing guide to authors is internal, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.4,
+ "usage": {
+  "input": 3757,
+  "cached_input": 2270,
+  "output": 377,
+  "reasoning": 57
+ }
+}

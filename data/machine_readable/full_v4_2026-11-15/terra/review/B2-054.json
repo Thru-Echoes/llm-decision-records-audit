@@ -1,0 +1,385 @@
+{
+ "settled": {
+  "paper_key": "B2-054",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 5, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The figure shows the two preliminary extraction instructions, one step-by-step and one direct, with the same input text.",
+    "coverage": "partial",
+    "coverage_reason": "These are the preliminary comparison queries, not the prompts for all experiments."
+   },
+   {
+    "part": "prompt",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 5, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The duplicated figure shows the preliminary step-by-step and direct extraction instructions.",
+    "coverage": "partial",
+    "coverage_reason": "The figure gives preliminary queries only."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-evolution-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "You are an expert in disaster knowledge graph construction. Your task is to generate a Chain of Thought (CoT) reasoning process to explain how to transform the given input into the output.",
+    "evidence_note": "The script contains the evolution CoT system prompt, a worked demonstration, and the input/output user-message template.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The script supplies the fixed system prompt and constructs the complete user message for each record."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-impact-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Now, follow the same structured reasoning process for the given input and output. Provide the Chain of Thought (CoT) reasoning process in your response.",
+    "evidence_note": "The script contains the impact CoT system prompt, a worked demonstration, and the input/output user-message template.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The complete fixed prompt and constructed user message for this generation step are visible."
+   },
+   {
+    "part": "prompt",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/finetuning.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "formatted_input = train_prompt_style.format(input_text, \"\", \"\")",
+    "evidence_note": "The training format is also used with empty reasoning and response placeholders for test inference.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The script gives the complete formatting template and how it is filled for this inference step."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 5, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The figure displays triple extraction results for both preliminary queries.",
+    "coverage": "partial",
+    "coverage_reason": "Only the preliminary comparison on one input is shown."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 5, Figure 4",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The duplicated figure displays extracted triples from the two preliminary queries.",
+    "coverage": "partial",
+    "coverage_reason": "Only one preliminary input and its results are shown."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 5, Table 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "OK, as a meteorological \nknowledge graph expert, my task \nis to extract structured typhoon \nknowledge from unstructured \ntext.",
+    "evidence_note": "The table presents a Saola reasoning-process illustration across the CoT tasks.",
+    "coverage": "example_only",
+    "coverage_reason": "It illustrates one reasoning process; it does not provide the generated CoT dataset."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 5, Table 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "OK, as a meteorological \nknowledge graph expert, my task \nis to extract structured typhoon \nknowledge from unstructured \ntext.",
+    "evidence_note": "This duplicates the Saola CoT illustration in the main paper.",
+    "coverage": "example_only",
+    "coverage_reason": "One illustrative reasoning process is shown."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 9, Figure 8",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The figure shows extraction results for a Khanun input from baseline models and TyphoonKGent, including marked errors.",
+    "coverage": "partial",
+    "coverage_reason": "One qualitative comparison is shown, not all evaluation outputs."
+   },
+   {
+    "part": "output",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 9, Figure 8",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "The duplicated figure shows baseline and TyphoonKGent extraction results for one Khanun input.",
+    "coverage": "partial",
+    "coverage_reason": "The figure shows one qualitative comparison."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/evolution-with-cot.json",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "好的，现在需要处理2006年台风“艾云尼”的演化数据。",
+    "evidence_note": "Response fields contain generated reasoning, sometimes followed by triples; Complex_CoT fields contain structured triples.",
+    "coverage": "partial",
+    "coverage_reason": "The repository text snapshot is cut within this file; it does not establish that all study outputs are present."
+   },
+   {
+    "part": "output",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/impact-with-cot.json",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "我需要将台风“艾云尼”的灾害影响转化为台风知识图谱的三元组结构",
+    "evidence_note": "Response fields contain generated reasoning and sometimes structured triples for impact records.",
+    "coverage": "partial",
+    "coverage_reason": "The snapshot shows only the beginning of this file, and evaluation outputs across conditions are not established."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-evolution-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "response = client.chat.completions.create(",
+    "evidence_note": "Python script reads evolution spreadsheets, calls the DeepSeek API, and saves CoT responses.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full script for the evolution CoT generation step is shown, with an API key placeholder."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-impact-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "df['CoT_Response'] = cot_responses",
+    "evidence_note": "Python script calls DeepSeek for impact CoTs and saves responses to spreadsheets.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The full script for the impact CoT generation step is shown, with an API key placeholder."
+   },
+   {
+    "part": "code",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/finetuning.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "trainer_stats = trainer.train()",
+    "evidence_note": "The script formats data, fine-tunes Qwen with LoRA, performs test inference, and saves results.",
+    "coverage": "likely_complete",
+    "coverage_reason": "A full training and test-inference script is shown, though its configuration differs from the paper."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 5, Section 3.3.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "3.3.1. Deepseek-R1-distill-LLaMA and deepseek-R1-distill-Qwen",
+    "evidence_note": "The paper names the distilled model families and links to 7B Qwen and 8B Llama models.",
+    "coverage": "partial",
+    "coverage_reason": "Model identities are given, but inference configuration is not fully specified."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 6, Section 4.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The batch size is set to 8, with the learning rate as 5 × 10−5.",
+    "evidence_note": "The paper reports hardware, LoRA rank, alpha and dropout, precision, epochs, batch size, learning rate and scheduler.",
+    "coverage": "partial",
+    "coverage_reason": "Training settings are detailed, but generation settings and configurations for all comparison conditions are not."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 5, Section 3.3.1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "3.3.1. Deepseek-R1-distill-LLaMA and deepseek-R1-distill-Qwen",
+    "evidence_note": "This duplicates the model-family identification and links in the main paper.",
+    "coverage": "partial",
+    "coverage_reason": "Model identities do not supply all generation settings."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 6, Section 4.2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The batch size is set to 8, with the learning rate as 5 × 10−5.",
+    "evidence_note": "This duplicates the reported experimental platform and fine-tuning settings.",
+    "coverage": "partial",
+    "coverage_reason": "The paper does not fully specify settings for every generation and comparison."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 8, Section 4.4.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Seek-R1 (671B parameters) for comparison",
+    "evidence_note": "The full-scale DeepSeek-R1 comparison model is identified as having 671B parameters.",
+    "coverage": "partial",
+    "coverage_reason": "The model size is specified, but its full inference configuration is not."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 8, Section 4.4.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Seek-R1 (671B parameters) for comparison",
+    "evidence_note": "The duplicated paper identifies the 671B full-scale DeepSeek-R1 comparison model.",
+    "coverage": "partial",
+    "coverage_reason": "The model size is specified, but its full inference configuration is not."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 9, Table 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ICL\n1-shot",
+    "evidence_note": "The table identifies zero-shot, 1-shot and 3-shot comparison conditions for the models.",
+    "coverage": "partial",
+    "coverage_reason": "Shot counts are given, but other generation settings and the full demonstrations are not."
+   },
+   {
+    "part": "settings",
+    "source": "supplement",
+    "where": "supplement record_3437_supp_info.pdf p. 9, Table 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ICL\n1-shot",
+    "evidence_note": "The duplicated table identifies zero-shot, 1-shot and 3-shot comparison conditions.",
+    "coverage": "partial",
+    "coverage_reason": "Shot counts are given, but other generation settings and the full demonstrations are not."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-evolution-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "model=\"deepseek-reasoner\"",
+    "evidence_note": "The API call specifies the model and streaming mode but does not explicitly set temperature.",
+    "coverage": "partial",
+    "coverage_reason": "Only some API call settings are explicit."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/CoT-impact-generation.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "model=\"deepseek-reasoner\"",
+    "evidence_note": "The impact-generation API call specifies the model and streaming mode.",
+    "coverage": "partial",
+    "coverage_reason": "Other generation parameters are not explicitly set."
+   },
+   {
+    "part": "settings",
+    "source": "repository",
+    "where": "repository github:2BAIHAO/LLM4TyphoonKG file tree/finetuning.py",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "load_in_4bit = True # Use 4bit quantization to reduce memory usage. Can be False.",
+    "evidence_note": "The script specifies model path, quantization, LoRA, training and inference parameters.",
+    "coverage": "partial",
+    "coverage_reason": "It covers the shown Qwen script, not every model and condition, and differs from the paper's reported settings."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:2BAIHAO/LLM4TyphoonKG",
+    "own_material": true,
+    "reason": "The software and data availability statement identifies it as the authors' source-code and experimental-data repository."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 2 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 5 (whole page rendered)",
+   "main p. 7 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 9 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 11 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 1 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 2 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 3 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 4 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 5 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 7 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 8 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 9 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 10 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 11 (whole page rendered)",
+   "supplement record_3437_supp_info.pdf p. 12 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The supplement duplicates the main paper. Repository listing and text are cut; the JSON files are only partially shown. The paper reports LoRA rank 8 and dropout 0.1, whereas finetuning.py specifies rank 16 and dropout 0. Figure 5 is a workflow diagram, not code. The JSON Response and Complex_CoT field contents do not consistently match the field names described by the training script.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "partial",
+    "reason": "Both CoT-generation prompts and the Qwen inference template are text; preliminary queries are pictured. The zero-shot and one-/three-shot baseline prompts and demonstrations are not fully given.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "Repository JSON gives generated CoTs in text, and figures show preliminary and qualitative extraction results. The snapshot is cut and does not establish all outputs underlying comparisons or the graph.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "partial",
+    "reason": "Scripts for both CoT-generation steps and Qwen fine-tuning/test inference are available. Code for all baseline comparisons and the full reported experimental setup is not established.",
+    "form": "text"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model identities, training settings and some API and inference settings are given. Other generation and baseline settings are missing, and the script's training settings conflict with the paper.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "added",
+   "item": "settings, main, main p. 8, Section 4.4.3",
+   "reason": "The comparison model's size is separately reported: “Seek-R1 (671B parameters) for comparison”."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, supplement record_3437_supp_info.pdf p. 8, Section 4.4.3",
+   "reason": "The duplicated paper also reports “Seek-R1 (671B parameters) for comparison”."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 9, Table 2",
+   "reason": "The table records zero-, one- and three-shot comparison conditions; it includes “ICL” and “1-shot”."
+  },
+  {
+   "action": "added",
+   "item": "settings, supplement, supplement record_3437_supp_info.pdf p. 9, Table 2",
+   "reason": "The duplicated table records zero-, one- and three-shot conditions; it includes “ICL” and “1-shot”."
+  }
+ ]
+}

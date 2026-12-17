@@ -1,0 +1,17 @@
+{
+ "form": {
+  "setter": "ISEC Press",
+  "pages": [],
+  "notes": "Searched ISEC Press and isec-society.org for AI, artificial intelligence, generative AI, ChatGPT, author guidelines, publication ethics, authorship, and plagiarism policies. Inspected the publisher's Instructions to Authors, Originality and Plagiarism, and General Policies pages, plus the 2025 proceedings' Publication Ethics document, manuscript-submission page, and six-page author-guidelines PDF. No explicit guidance addressing authors' use of AI tools was found in the inspected text; this does not establish that archived versions contain none. ([isec-society.org](https://isec-society.org/author_instructions.php)) The supplied publisher matches the proceedings, whose 2025 issue is ISEC-2025/ASEA-SEC-7, volume 12(1). ([isec-society.org](https://isec-society.org/proceed.php)) Search results for International Sustainable Energy Conference proceedings, software-engineering ISEC, and International Security concern different venues and were excluded."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 28.3,
+ "usage": {
+  "input": 54581,
+  "cached_input": 5044,
+  "output": 830,
+  "reasoning": 570
+ }
+}

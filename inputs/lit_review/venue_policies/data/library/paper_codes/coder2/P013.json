@@ -1,0 +1,149 @@
+{
+ "form": {
+  "paper_key": "P013",
+  "received_date": "2025-12-30",
+  "revised_date": "2026-02-06",
+  "accepted_date": "2026-02-11",
+  "published_date": "2026-02-13",
+  "use_writing_editing": {
+   "value": "yes",
+   "quote": "Microsoft Word Copilot was used solely for language polishing and grammar refinement."
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Each Device Agent invokes the LLM to interpret the unified system state, persistent knowledge, and learned preference distributions, and to propose device-specific state adjustments together with a short justification."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "To assess the impact of automated control on AC energy efficiency, we extracted input AC settings and the corresponding LangGraph outputs from the results file generated during the previous evaluation of the engines\u2019 common-sense reasoning abilities."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "yes",
+   "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design"
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "Within SmartHouseOperator, LLM is used as high-level reasoning components rather than direct controllers of device actuation."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "ClickUp AI",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "yes",
+    "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design"
+   },
+   {
+    "name": "Microsoft Word Copilot",
+    "version_given": "no",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Microsoft Word Copilot was used solely for language polishing and grammar refinement."
+   },
+   {
+    "name": "gpt-oss:20b",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "yes",
+    "quote": "Although the framework is compatible with any language model supported by Ollama, all experiments in this study were conducted using the gpt-oss:20b model [28], configured with a temperature of 0.2 and a fixed random seed to ensure deterministic and reproducible outputs."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design, and Microsoft Word Copilot was used solely for language polishing and grammar refinement."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "Although the framework is compatible with any language model supported by Ollama, all experiments in this study were conducted using the gpt-oss:20b model [28], configured with a temperature of 0.2 and a fixed random seed to ensure deterministic and reproducible outputs."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "OpenAI. Introducing GPT-OSS. Available online: https://openai.com/index/introducing-gpt-oss (accessed on 18 December 2025)."
+  },
+  "date_of_use_given": {
+   "value": "partial",
+   "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design"
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Although the framework is compatible with any language model supported by Ollama, all experiments in this study were conducted using the gpt-oss:20b model [28], configured with a temperature of 0.2 and a fixed random seed to ensure deterministic and reproducible outputs."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design, and Microsoft Word Copilot was used solely for language polishing and grammar refinement."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "In this way, the LLM supports collaborative reasoning and coordination across agents, while final decision execution remains governed by explicit orchestration logic and device-level validation."
+  },
+  "sections_affected_described": {
+   "value": "partial",
+   "quote": "architecture figure was created with assistance from an AI-based diagramming tool (ClickUp AI, version 4.0, https://app.clickup.com, accessed on 8 December 2025) based on a human-defined conceptual design"
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2. Materials and Methods",
+   "quote": "Microsoft Word Copilot was used solely for language polishing and grammar refinement."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI. Introducing GPT-OSS. Available online: https://openai.com/index/introducing-gpt-oss (accessed on 18 December 2025)."
+  },
+  "in_figure_caption": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "5. Experiment Setup",
+   "quote": "Although the framework is compatible with any language model supported by Ollama, all experiments in this study were conducted using the gpt-oss:20b model [28], configured with a temperature of 0.2 and a fixed random seed to ensure deterministic and reproducible outputs."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "yes",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "The Methods disclosure states that no AI system generated technical content, experimental data, analysis, or conclusions, although the experimental system uses an LLM to interpret contextual inputs and generate decisions and explanations whose outputs are evaluated. This may distinguish manuscript preparation from the research method, but the scope is not explicit. The study evaluates the LLM-based system and orchestration engines rather than the language model itself. Ollama is reported as the model server; LangGraph, CrewAI, and Agno are orchestration frameworks, not additional generative models. The repository and evaluation folder are referenced for configurations, datasets, scoring rubrics, and implementation details, but their contents are not supplied. The GPT-OSS access date and provider come from reference 28; no experimental usage period is printed. ClickUp is named only as part of the tool name and URL, not separately identified as provider. Verification is described for system outputs, but not for Copilot polishing or the AI-assisted diagram."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 79.5,
+ "usage": {
+  "input": 33266,
+  "cached_input": 30976,
+  "output": 4274,
+  "reasoning": 632
+ }
+}

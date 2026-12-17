@@ -1,0 +1,3758 @@
+{
+ "v00a0f82ec0e8": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": "any"
+  }
+ ],
+ "v00c080899383": [],
+ "v01b897227598": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "unclassified"
+  }
+ ],
+ "v02291149a248": [],
+ "v02e09a7e27cc": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v02fbfb9bfe26": [],
+ "v049d96e6ddfd": [],
+ "v04f44030218b": [],
+ "v0538f3b9eec5": [],
+ "v068343c36af6": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v0709fa2a6ef9": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:methods",
+   "coder2": "any of:methods,other"
+  }
+ ],
+ "v07272ec25ab0": [],
+ "v088b5b748de3": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.authors_responsible",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v09aa6c1aa535": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v0b0640c64e65": [
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  }
+ ],
+ "v0b70587e4acc": [],
+ "v0bf8c8aa2ab9": [],
+ "v0c11ce968be9": [
+  {
+   "slot": "markers.authors_responsible",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v0c3bda8da3e3": [],
+ "v0ce3518a9a61": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v0f24e216d823": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v0f35ba974d2c": [],
+ "v0f562ab28280": [],
+ "v0f88286de596": [],
+ "v0fbc7892df95": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_verification.applies_to",
+   "coder1": "unspecified",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "no_confidential_upload.applies_to",
+   "coder1": "research,unspecified",
+   "coder2": "any,research,unspecified"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  }
+ ],
+ "v1064e20220c2": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v12dd34a504b4": [],
+ "v147c60da4f01": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "v1515a5242bdd": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  }
+ ],
+ "v15902d5cad0a": [
+  {
+   "slot": "declaration_statement.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "v179782caa6c8": [
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v18bd68864671": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "unclassified"
+  }
+ ],
+ "v192fd7baf0a8": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,research,writing",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "v19730dbdd791": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  }
+ ],
+ "v1cd535d73edd": [
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v1f2c3fea220c": [],
+ "v1f8b7a7f038c": [],
+ "v1f8f5ba0cdb8": [
+  {
+   "slot": "no_confidential_upload.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_confidential_upload.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "no_confidential_upload.strength_max",
+   "coder1": "3",
+   "coder2": "none"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "v20392eefac02": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_images.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,writing",
+   "coder2": "writing"
+  }
+ ],
+ "v20511647f822": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "unspecified",
+   "coder2": "writing"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  }
+ ],
+ "v209e6911771e": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v20ca28c05015": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v20d1d07571a2": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "markers.exempts_language_editing",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v20f6661d3a24": [
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v216e90102dbf": [],
+ "v229502417f58": [],
+ "v235e73ab6bbc": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "research,unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "v24ef84971d8b": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "v25b50c7ffd07": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "v2617cfb4d116": [
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v270ae6b67762": [],
+ "v27231c5ab9db": [],
+ "v27f5960a3663": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "v286f60eea420": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,code,images,research,unspecified,writing",
+   "coder2": "code,images,research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "v28e9cafd46dd": [
+  {
+   "slot": "declaration_statement.applies_to",
+   "coder1": "images,translation,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "declaration_statement.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "images,translation,unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "images,translation,writing",
+   "coder2": "images,translation,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,translation,unspecified,writing",
+   "coder2": "images,research,unspecified,writing"
+  }
+ ],
+ "v2cb7f36710f0": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "v2d0de45a441d": [
+  {
+   "slot": "disclose_prompts.applies_to",
+   "coder1": "research",
+   "coder2": "code,research"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "code,images,research,unspecified,writing",
+   "coder2": "code,images,research,translation,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:methods,other;any of:acknowledgments;any of:cover_letter_or_submission;any of:figure_caption;any of:methods;any of:other",
+   "coder2": "all of:acknowledgments,figure_caption,methods;all of:methods,other;any of:acknowledgments;any of:cover_letter_or_submission;any of:figure_caption;any of:methods;any of:other"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "unspecified",
+   "coder2": "research,unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "no_confidential_upload.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "v2f0f9de10b7c": [
+  {
+   "slot": "declaration_statement.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "research,unspecified"
+  },
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "declaration_statement.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research,writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:cover_letter_or_submission,declaration_section;any of:cover_letter_or_submission;any of:declaration_section;any of:methods;any of:methods,other",
+   "coder2": "all of:cover_letter_or_submission,declaration_section;any of:cover_letter_or_submission;any of:declaration_section;any of:declaration_section,methods;any of:methods"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "3",
+   "coder2": "2"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "v30702742e6b7": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  }
+ ],
+ "v30afed5ab012": [],
+ "v30fdd558ce87": [],
+ "v31c352f20247": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "unspecified",
+   "coder2": "research,unspecified,writing"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "v32f9aa5f6cab": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v33c433eb70f6": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "images,research,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "v34c6d7d30997": [],
+ "v35975d8ed588": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,writing",
+   "coder2": "research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "v36e581c7c9e1": [],
+ "v38c4a6bffd17": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "v398206446210": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments,methods,other",
+   "coder2": "any of:acknowledgments,methods"
+  }
+ ],
+ "v3ab394664975": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,research,unspecified,writing",
+   "coder2": "research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "v3b99d120042b": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "v3be08324ee69": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v3cd88e7fd005": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,unspecified",
+   "coder2": "any,unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no"
+  }
+ ],
+ "v3ee1e842da6c": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "v3ee3f08b548e": [],
+ "v3f4da9ce77a4": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_purpose.strength_max",
+   "coder1": "3",
+   "coder2": "2"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "1",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "v40d028c0636c": [
+  {
+   "slot": "disclose_tool_name.strength_max",
+   "coder1": "unclassified",
+   "coder2": "3"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "v424160f02731": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "unspecified",
+   "coder2": "research,unspecified,writing"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "v4255cd2f8941": [],
+ "v429e4108d01a": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "unspecified",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "2",
+   "coder2": "none"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": ""
+  }
+ ],
+ "v43a09d4a742b": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "v43d28685cdd7": [],
+ "v44185b9413b8": [
+  {
+   "slot": "disclose_sections_affected.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_sections_affected.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_sections_affected.strength_max",
+   "coder1": "3",
+   "coder2": "none"
+  }
+ ],
+ "v45cdde4add16": [
+  {
+   "slot": "disclose_sections_affected.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_sections_affected.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "translation,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "translation,writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "",
+   "coder2": "translation,writing"
+  }
+ ],
+ "v460bbdb86bd1": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "3",
+   "coder2": "2"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research,writing",
+   "coder2": "research"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "v460d4a640b42": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:cover_letter_or_submission,other;any of:acknowledgments,methods;any of:other",
+   "coder2": "any of:acknowledgments,methods;any of:other"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "v469467acb21c": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "v472004615cf3": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "0",
+   "coder2": "none"
+  }
+ ],
+ "v47bb89fba8a0": [],
+ "v492cdab27ffc": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments;any of:references_citation",
+   "coder2": "all of:other,references_citation;any of:acknowledgments"
+  }
+ ],
+ "v4a67ddd547ba": [],
+ "v4a7e35b75201": [],
+ "v4aec969c4d35": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,unspecified"
+  }
+ ],
+ "v4bd21060a530": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,unspecified,writing",
+   "coder2": "any,images,research,unspecified,writing"
+  }
+ ],
+ "v4be8e5531493": [],
+ "v4d484f31958a": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:other;any of:references_citation",
+   "coder2": "any of:other"
+  },
+  {
+   "slot": "disclosure_location.strength_max",
+   "coder1": "1",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "v4d9e84ea3bfc": [],
+ "v4e92303cd329": [
+  {
+   "slot": "disclose_sections_affected.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.strength_max",
+   "coder1": "none",
+   "coder2": "3"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments;any of:other",
+   "coder2": "any of:acknowledgments;any of:references_citation"
+  }
+ ],
+ "v4faa92e3b0fc": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  }
+ ],
+ "v504d9a71fafd": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": "translation,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "v5063d6b57c31": [],
+ "v5190e3a73160": [
+  {
+   "slot": "disclose_purpose.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v52c64859a303": [],
+ "v539f8fff8286": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "v5432e9df5b9e": [],
+ "v54bc3ddc85bb": [],
+ "v55a06436b8da": [],
+ "v567fc7005b8b": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "v56a3b0bc7eb1": [],
+ "v576d535ef72a": [
+  {
+   "slot": "no_confidential_upload.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_confidential_upload.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "no_confidential_upload.strength_max",
+   "coder1": "3",
+   "coder2": "none"
+  }
+ ],
+ "v57fd19bc16ce": [
+  {
+   "slot": "no_confidential_upload.applies_to",
+   "coder1": "unspecified",
+   "coder2": "research"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "yes"
+  }
+ ],
+ "v58bb0bc70872": [],
+ "v59b4776cb342": [],
+ "v5a54f8493c50": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "research,unspecified",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v5a7e50e56baa": [],
+ "v5baa6352fb34": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "v5bad3dfead08": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "no_ai_images.applies_to",
+   "coder1": "images",
+   "coder2": "images,writing"
+  }
+ ],
+ "v5d34f7dd7393": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "v5e2d92226ef2": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v5ea72fd80feb": [],
+ "v5f17289fcd71": [],
+ "v5ffbc61571c6": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "v60a6a26a113b": [],
+ "v61b99f1cbbca": [
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  }
+ ],
+ "v626a9d4901da": [],
+ "v62df3b858c23": [],
+ "v64a9429d3561": [],
+ "v6633ec435b7a": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments,methods;any of:cover_letter_or_submission;any of:other",
+   "coder2": "any of:acknowledgments,methods;any of:other"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "code,images,research,unspecified,writing",
+   "coder2": "any,code,images,research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "v6636f57ee1b7": [
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  }
+ ],
+ "v672d1a15cedb": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "3",
+   "coder2": "2"
+  }
+ ],
+ "v677e337059da": [],
+ "v68b20bd9488a": [],
+ "v690fe4c11b93": [],
+ "v6a88699736d0": [],
+ "v6b261a438ff9": [
+  {
+   "slot": "disclose_sections_affected.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "",
+   "coder2": "code,images,research,writing"
+  },
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "translation,writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "translation,writing",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "code,images,research,translation,writing",
+   "coder2": "translation,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "translation,writing",
+   "coder2": ""
+  }
+ ],
+ "v6d29663c2628": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v6d5c84fe270b": [
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "unclassified",
+   "coder2": "3"
+  }
+ ],
+ "v6e924ce524fd": [],
+ "v6fdf87fd0cc3": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "images,writing",
+   "coder2": "any,images,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "images,writing",
+   "coder2": "any,images,writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,unspecified",
+   "coder2": "any,images,unspecified"
+  }
+ ],
+ "v718678dbf357": [],
+ "v719aabda8959": [
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "v732d5bd1b1d8": [],
+ "v7411b8411a9f": [],
+ "v745e61b922f2": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "images,writing",
+   "coder2": "images,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "v75d976e92887": [],
+ "v760f7080a9e2": [],
+ "v764eda999b1b": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "v7668701f5069": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "unspecified",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "2",
+   "coder2": "none"
+  },
+  {
+   "slot": "no_ai_images.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "no_confidential_upload.applies_to",
+   "coder1": "research,unspecified",
+   "coder2": "any,research"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "",
+   "coder2": "research,writing"
+  }
+ ],
+ "v77018e05b842": [],
+ "v7739489a986c": [
+  {
+   "slot": "declaration_statement.applies_to",
+   "coder1": "any,unspecified,writing",
+   "coder2": "research,unspecified"
+  },
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_purpose.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,unspecified"
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_tool_name.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,unspecified"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "any,research,unspecified,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research,writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "any,images,research,unspecified,writing",
+   "coder2": "images,research,unspecified"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:cover_letter_or_submission,declaration_section;any of:cover_letter_or_submission;any of:declaration_section;any of:methods;any of:methods,other",
+   "coder2": "all of:cover_letter_or_submission,declaration_section;any of:cover_letter_or_submission;any of:declaration_section;any of:declaration_section,methods;any of:methods"
+  },
+  {
+   "slot": "no_ai_images.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,images,research,unspecified,writing",
+   "coder2": "any,images,research,unspecified"
+  }
+ ],
+ "v7814f834daf8": [],
+ "v794b27eecd62": [],
+ "v7972743182bf": [],
+ "v79761a514439": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_images.applies_to",
+   "coder1": "images,research",
+   "coder2": "images"
+  },
+  {
+   "slot": "no_ai_images.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_images.strength_max",
+   "coder1": "2",
+   "coder2": "0"
+  }
+ ],
+ "v7993e46fb626": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,unspecified",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no"
+  }
+ ],
+ "v7b68ab7e7b03": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v7cb6ccdda770": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "any,images,unspecified,writing",
+   "coder2": "images,unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  }
+ ],
+ "v7d860530d83b": [],
+ "v81bac6ae47e4": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  }
+ ],
+ "v825e39da3a0e": [
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "markers.exempts_language_editing",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v84f3dff11195": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:cover_letter_or_submission,declaration_section;all of:declaration_section,other;any of:cover_letter_or_submission;any of:declaration_section;any of:methods",
+   "coder2": "all of:cover_letter_or_submission,declaration_section;any of:cover_letter_or_submission;any of:declaration_section;any of:methods"
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research,writing",
+   "coder2": ""
+  }
+ ],
+ "v864195568b40": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "1",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "v87e7977d422a": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  }
+ ],
+ "v88c85e187eba": [
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v89fd4274016c": [],
+ "v8a966a281fb9": [],
+ "v8ab2bbe6cae3": [],
+ "v8bb91cc45b74": [],
+ "v8d75f1c99698": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "v8f01fa8910df": [],
+ "v8fd356bd97de": [
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  }
+ ],
+ "v92c4df12fb24": [],
+ "v92f0db1f0e60": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,writing",
+   "coder2": "unspecified,writing"
+  }
+ ],
+ "v933e55ab7fbb": [],
+ "v9459024b3087": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v95b699368528": [],
+ "v96cda68a7471": [
+  {
+   "slot": "disclose_sections_affected.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_sections_affected.strength_max",
+   "coder1": "none",
+   "coder2": "3"
+  },
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "3",
+   "coder2": "none"
+  }
+ ],
+ "v97120cbb3e04": [],
+ "v9b23d4ae5a73": [],
+ "v9c8e021a5df7": [],
+ "v9db439f629f0": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "v9ea472af11f4": [
+  {
+   "slot": "disclose_prompts.applies_to",
+   "coder1": "unspecified",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclose_prompts.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "images,unspecified,writing",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_images.applies_to",
+   "coder1": "images,writing",
+   "coder2": "images"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,unspecified,writing",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "va0121937bac8": [],
+ "va1fc0e2ecd77": [
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "va213d9914a6a": [],
+ "va2c214cf6ec8": [
+  {
+   "slot": "disclose_prompts.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_provider.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_version.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "code,research",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "code,research",
+   "coder2": "research"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "va35c6a865826": [],
+ "va361d36a70d2": [],
+ "va95000114d06": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,images,unspecified",
+   "coder2": "images,unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "vaa751bc2d7e4": [],
+ "vaa84c4ab6a5c": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,research,unspecified,writing",
+   "coder2": "research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "vab36a4bd5b07": [],
+ "vac20ad64e612": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:methods",
+   "coder2": "any of:methods,other"
+  }
+ ],
+ "vad1116f313e1": [],
+ "vadd620e2ecc3": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "vae73a4251b59": [
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_images.strength_max",
+   "coder1": "2",
+   "coder2": "0"
+  }
+ ],
+ "vaeedd21ba520": [],
+ "vb062551c81e4": [],
+ "vb11ef369e70d": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,writing",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "vb20385ba624d": [
+  {
+   "slot": "disclose_sections_affected.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "vb27a9990aa0e": [],
+ "vb3f47999eeec": [],
+ "vb663a5ba13b3": [
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vb716fd41839c": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "vb88f0717a494": [
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vb973d8c2f3bb": [],
+ "vb9e463f8e385": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "1",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research,writing",
+   "coder2": "research"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "vba1a8b6056d1": [],
+ "vba9ffcce2fb2": [
+  {
+   "slot": "disclose_use.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "disclose_verification.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_verification.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_verification.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "has_author_ai_text",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.addresses_editors",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.exempts_language_editing",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  }
+ ],
+ "vbb3cb06e0455": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_images.applies_to",
+   "coder1": "images",
+   "coder2": "images,research"
+  },
+  {
+   "slot": "no_ai_images.excludes",
+   "coder1": "images",
+   "coder2": "research"
+  }
+ ],
+ "vbb7b1400bb56": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "all of:acknowledgments,methods",
+   "coder2": "all of:acknowledgments,methods;any of:cover_letter_or_submission"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vbb92f915568a": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "vbc3baf1cb106": [
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": "research,writing"
+  }
+ ],
+ "vbe28febab3bf": [
+  {
+   "slot": "disclose_prompts.applies_to",
+   "coder1": "unspecified",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclose_prompts.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "images,unspecified,writing",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_images.applies_to",
+   "coder1": "images",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "vbf37bb3073a6": [],
+ "vbfd50c1dd230": [],
+ "vc08a4041a59b": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "writing",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": "research,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "no_ai_author.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "vc146c580f60b": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "vc3d808e41057": [
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,writing",
+   "coder2": "images,research,unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "vc4bb4c77a604": [
+  {
+   "slot": "declaration_statement.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_tool_name.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_version.scope_names_uses",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments,methods;any of:other",
+   "coder2": "any of:acknowledgments,methods;any of:cover_letter_or_submission;any of:other"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "3",
+   "coder2": "2"
+  }
+ ],
+ "vc5ed0a2eb4eb": [],
+ "vc6ce501865ec": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,unspecified"
+  }
+ ],
+ "vc70514929951": [
+  {
+   "slot": "markers.authors_responsible",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "vc9774a35d62c": [
+  {
+   "slot": "declaration_statement.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "vcbf2ac14ee5c": [],
+ "vccbe39c395f3": [],
+ "vcd34ee232216": [
+  {
+   "slot": "no_ai_author.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "vd026e6498e09": [],
+ "vd160cfb0c8fe": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "any,unspecified,writing",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,unspecified",
+   "coder2": "research,unspecified,writing"
+  }
+ ],
+ "vd1ebd8e0ab9f": [],
+ "vd4647632fd44": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording"
+  }
+ ],
+ "vd4929244ab6d": [
+  {
+   "slot": "disclose_purpose.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  },
+  {
+   "slot": "disclose_tool_name.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  },
+  {
+   "slot": "disclose_verification.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  },
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": ""
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "none"
+  }
+ ],
+ "vd514f8dda941": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "code,images,research",
+   "coder2": "code,images,research,unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "0",
+   "coder2": "2"
+  }
+ ],
+ "vd6923be83bd1": [
+  {
+   "slot": "disclose_prompts.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:other;any of:references_citation",
+   "coder2": "any of:other"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.strength_max",
+   "coder1": "1",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "vd79a4eb80abd": [],
+ "vd7a959d5299d": [],
+ "vd86b540ce78b": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "unclassified",
+   "coder2": "2"
+  }
+ ],
+ "vd97713bd494b": [
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "3",
+   "coder2": "unclassified"
+  },
+  {
+   "slot": "no_ai_author.strength_max",
+   "coder1": "3",
+   "coder2": "unclassified"
+  }
+ ],
+ "vdab70c4b4b0c": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "vdb1e5d8fee1b": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:cover_letter_or_submission;any of:methods;any of:other",
+   "coder2": "any of:cover_letter_or_submission;any of:methods"
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "3"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "vdc7d802d69df": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "research,unspecified,writing"
+  }
+ ],
+ "vde56e1a5b1a0": [
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "vde8a5578bc9b": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,writing",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no,yes"
+  }
+ ],
+ "vde932b40efc1": [
+  {
+   "slot": "markers.authors_responsible",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.defines_ai",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "vdf67dc5a413e": [],
+ "vdfadf177e2b5": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:cover_letter_or_submission;any of:declaration_section",
+   "coder2": "any of:cover_letter_or_submission;any of:declaration_section;any of:other"
+  }
+ ],
+ "ve0c1e9adc9db": [],
+ "ve14a59aeefe7": [
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "ve23bc2915482": [],
+ "ve3a739e2da9b": [
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,code,images,research,translation,writing",
+   "coder2": "any,code,images,research,translation,unspecified,writing"
+  }
+ ],
+ "ve3b0c44298fc": [],
+ "ve48df8bcb6ab": [],
+ "ve4ecd931316a": [
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "ve7dc3f97a88a": [
+  {
+   "slot": "disclose_prompts.applies_to",
+   "coder1": "unspecified",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclose_prompts.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "yes"
+  },
+  {
+   "slot": "disclosure_location.applies_to",
+   "coder1": "images,unspecified,writing",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "yes"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "images,research,unspecified,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "yes"
+  }
+ ],
+ "vea376fc41caf": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "",
+   "coder2": "research"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording,yes"
+  }
+ ],
+ "vea3f8bdec62e": [
+  {
+   "slot": "markers.covers_all_publisher_journals",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vea590d337055": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments,methods,other;any of:cover_letter_or_submission",
+   "coder2": "any of:acknowledgments,declaration_section,methods;any of:cover_letter_or_submission"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording,yes",
+   "coder2": "no,yes"
+  },
+  {
+   "slot": "no_confidential_upload.scope_names_uses",
+   "coder1": "no,no scope wording",
+   "coder2": "no scope wording,yes"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "",
+   "coder2": "writing"
+  }
+ ],
+ "vead229b61b41": [],
+ "veb3871aaf64a": [
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  }
+ ],
+ "vebb7c7c05d82": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "no",
+   "coder2": "yes"
+  }
+ ],
+ "vecad0eff33c9": [],
+ "ved63d8114d9f": [],
+ "vedca6cd8b2bf": [
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  }
+ ],
+ "vee0d39f0fab4": [],
+ "vee8c9c7d7ad5": [],
+ "veeaf72a2dea4": [],
+ "veeea7eb0bbf3": [],
+ "vf0614fb79d4c": [],
+ "vf0660d53686d": [
+  {
+   "slot": "disclose_purpose.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "disclosure_location.scope_names_uses",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vf14edc4003a7": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "images,unspecified,writing",
+   "coder2": "images,writing"
+  },
+  {
+   "slot": "disclose_use.scope_names_uses",
+   "coder1": "no,yes",
+   "coder2": "yes"
+  }
+ ],
+ "vf1a310cad559": [
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  }
+ ],
+ "vf312188bbf4a": [
+  {
+   "slot": "markers.points_to_other_page",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ],
+ "vf35f8a3740cd": [],
+ "vf4e529f4e58e": [
+  {
+   "slot": "disclose_purpose.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "no_ai_as_cited_source.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "no_ai_as_cited_source.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "no_ai_as_cited_source.strength_max",
+   "coder1": "none",
+   "coder2": "2"
+  }
+ ],
+ "vf5090117f982": [
+  {
+   "slot": "markers.authors_responsible",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  }
+ ],
+ "vf5b6269cb422": [
+  {
+   "slot": "other_instruction.addressed",
+   "coder1": "no",
+   "coder2": "yes"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "",
+   "coder2": "unspecified"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "",
+   "coder2": "no scope wording"
+  },
+  {
+   "slot": "other_instruction.strength_max",
+   "coder1": "none",
+   "coder2": "unclassified"
+  }
+ ],
+ "vf7067b62e5e5": [],
+ "vf81b9401a3fb": [],
+ "vf9e8ad6b9852": [],
+ "vfa74ca43ab50": [
+  {
+   "slot": "disclosure_location.places",
+   "coder1": "any of:acknowledgments;any of:references_citation",
+   "coder2": "any of:acknowledgments;any of:other"
+  }
+ ],
+ "vfaf64e87d609": [],
+ "vfc477c980785": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "unspecified,writing",
+   "coder2": "writing"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "unspecified",
+   "coder2": "writing"
+  }
+ ],
+ "vfc8776dffb54": [],
+ "vfe3fdc7e2f64": [
+  {
+   "slot": "disclose_prompts.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "disclose_purpose.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "disclose_sections_affected.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "disclose_tool_name.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "code,images,research,unspecified,writing",
+   "coder2": "code,images,research,writing"
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "writing",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_version.applies_to",
+   "coder1": "code,images,research,writing",
+   "coder2": "images,research,writing"
+  },
+  {
+   "slot": "markers.consequence_stated",
+   "coder1": "yes",
+   "coder2": "no"
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no,no scope wording"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "any,unspecified,writing",
+   "coder2": "any,images,research,unspecified,writing"
+  }
+ ],
+ "vfe5163dcbc39": [],
+ "vfe912072df01": [
+  {
+   "slot": "declaration_statement.excludes",
+   "coder1": "research",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_purpose.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_tool_name.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclose_use.excludes",
+   "coder1": "research",
+   "coder2": "writing"
+  },
+  {
+   "slot": "disclose_verification.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "disclosure_location.excludes",
+   "coder1": "research",
+   "coder2": ""
+  },
+  {
+   "slot": "no_ai_author.scope_names_uses",
+   "coder1": "no scope wording",
+   "coder2": "no"
+  },
+  {
+   "slot": "other_instruction.excludes",
+   "coder1": "research",
+   "coder2": ""
+  }
+ ],
+ "vff63a7fea6b9": [
+  {
+   "slot": "disclose_use.applies_to",
+   "coder1": "any,unspecified,writing",
+   "coder2": "images,unspecified,writing"
+  },
+  {
+   "slot": "no_ai_as_cited_source.applies_to",
+   "coder1": "research",
+   "coder2": "writing"
+  },
+  {
+   "slot": "other_instruction.applies_to",
+   "coder1": "research,unspecified,writing",
+   "coder2": "unspecified,writing"
+  },
+  {
+   "slot": "other_instruction.scope_names_uses",
+   "coder1": "no,no scope wording,yes",
+   "coder2": "no scope wording,yes"
+  }
+ ],
+ "vffa3fb5bce58": [
+  {
+   "slot": "disclose_purpose.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "disclose_tool_name.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "disclose_use.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "disclosure_location.strength_max",
+   "coder1": "2",
+   "coder2": "3"
+  },
+  {
+   "slot": "markers.editor_discretion",
+   "coder1": "yes",
+   "coder2": "no"
+  }
+ ]
+}

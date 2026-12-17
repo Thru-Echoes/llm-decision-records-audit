@@ -1,0 +1,122 @@
+{
+ "form": {
+  "setter": "National Inquiry Services Center (NISC)",
+  "pages": [
+   {
+    "url": "https://nisc.com/media/docs/168120427311.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "NISC's Ethical Considerations in Research Publication contains author-facing guidance on AI tools. The journal's instructions explicitly require compliance with this document and link to this PDF."
+   },
+   {
+    "url": "https://www.nisc.co.za/media/docs/168120410511.pdf",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "A separately indexed NISC copy of Ethical Considerations in Research Publication containing author-facing AI guidance; retained as a distinct archival address."
+   },
+   {
+    "url": "https://nisc.com/products/4/journals/african-journal-of-range-and-forage-science",
+    "level": "journal",
+    "applies_to": [
+     "african-journal-of-range-and-forage-science"
+    ],
+    "reason": "The journal's NISC page contains its Instructions for Authors and editorial policy, which incorporates the linked Ethical Considerations in Research Publication document."
+   },
+   {
+    "url": "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tarf20",
+    "level": "journal",
+    "applies_to": [
+     "african-journal-of-range-and-forage-science"
+    ],
+    "reason": "The journal-specific Instructions for Authors address on co-publisher Taylor & Francis Online; included for archival examination. Current access returned HTTP 403, preventing direct verification of its AI wording."
+   },
+   {
+    "url": "https://taylorandfrancis.com/our-policies/ai-policy/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Taylor & Francis co-publishes this journal. Its AI policy includes guidance addressed to authors and researchers, alongside material for other publishing participants."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's editorial policies explicitly apply to all Taylor & Francis Group journals and include author-facing guidance on AI use in research."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-paper/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's authorship policy explicitly applies to its journals and addresses authors' use and acknowledgement of AI tools."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/using-ai-in-your-research-and-manuscript-preparations/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's dedicated author guidance addresses AI use in research, analysis, writing, manuscript preparation, and declarations."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/images-and-figures/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's author-facing image and figure policy includes guidance on generative AI."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/editorial-policies/misconduct/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's misconduct policy addresses authors directly in its section on inappropriate use of artificial intelligence."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/ethics-for-journal-authors/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's ethics guidance for journal authors contains an AI section addressing research, writing, copyright, authorship, and images."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/publishing-your-research/writing-your-paper/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's manuscript-writing guidance includes a substantive section on using AI when writing a paper."
+   },
+   {
+    "url": "https://authorservices.taylorandfrancis.com/blog/research-impact/digital-presence-guide-transform-your-research-visibility-with-ai/",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "The co-publisher's guidance to researchers and authors gives AI-use instructions for disseminating published research and refers to its editorial AI and acknowledgement policies."
+   }
+  ],
+  "notes": "Searched NISC's nisc.co.za and nisc.com domains for AI, generative AI, LLMs, authorship, ethics, and policy announcements; inspected the journal's author instructions and linked ethics PDF; and searched Taylor & Francis author policies and the journal code tarf20. NISC's former journal address redirects to nisc.com. The journal links the ethics document through both a download endpoint, https://nisc.com/dl/234, and the listed view-online PDF. A second indexed PDF address contains the same current text and is retained for archival coverage. The NISC journal instructions' reference to saving graphics in 'AI' format concerns a file format, not artificial intelligence; the relevant AI guidance is in the incorporated ethics document. No separate NISC-wide AI-policy announcement was located. Taylor & Francis is a confirmed co-publisher, so its applicable author guidance is included at platform level. The Taylor & Francis journal-specific instructions could not be fetched because of HTTP 403. AI guidance found for other NISC journals and the African Humanities Series was excluded because its applicability to this journal was not established."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 65.6,
+ "usage": {
+  "input": 51111,
+  "cached_input": 5141,
+  "output": 2052,
+  "reasoning": 763
+ }
+}

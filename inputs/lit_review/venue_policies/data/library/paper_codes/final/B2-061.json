@@ -1,0 +1,123 @@
+{
+ "paper_key": "B2-061",
+ "received_date": "2025-11-10",
+ "revised_date": "2026-01-29",
+ "accepted_date": "2026-01-29",
+ "published_date": "2026-02-09",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "For the remaining scenes, Step 2 conducts analysis on ecology and perception, combining Entropy Weight Method (EWM) and AHP with 50% equal weighting to calculate ecological sensitivity and merging expert scoring with public evaluations derived from LLM analysis."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "Moonshot-v1-128k",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+ },
+ "provider_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "The model was instructed to identify five distinct categories of heritage value\u2014historical, cultural, scientific, social, and artistic\u2014reflected in social media comments related to the CMR. Each category was to be rated on a scale from 1 (lowest) to 5 (highest) according to its significance."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Of these, 115 scenes (80%) were used for model context construction, and 29 scenes (20%) for testing. The LLM predictions showed strong alignment with expert scores, achieving a Pearson correlation of 0.771, recall of 0.976, and precision of 0.825."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.5.3. Heritage value perception",
+  "quote": "Specifically, we utilized the Moonshot-v1-128k version to analyze 59,852 comments from various social media, incorporating structured prompt engineering inputs that included (1) task instructions, (2) definitions of heritage value categories, (3) background information on CMR, and (4) expert scoring examples for 144 scenes (Table 3)."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Table 3",
+  "quote": "The four prompt engineering process of LLM."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "4.5. Limitation",
+  "quote": "We mitigated this by data cleaning and balanced sampling, and cross-validated results with expert scores using kappa statistics and a confusion matrix, which confirmed substantial agreement."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "Table 3 describes prompt components rather than reproducing actual prompt text. Supplementary Data C, referenced for heritage-value definitions and supporting materials, is not supplied. The January 2015\u2013January 2025 period concerns source comments, not model use. GLM and ERNIE appear only in discussion of a cited comparative study, not as tools used in this study. LLM analysis is integrated into the HEPLP decision-support workflow; the paper does not report building or training a new language model."
+}

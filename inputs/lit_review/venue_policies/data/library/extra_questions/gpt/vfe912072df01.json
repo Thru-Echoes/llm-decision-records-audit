@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vfe912072df01",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The disclosure instructions ask for AI use to be declared, not for particular outputs or affected sections to be identified. Review and editing appear in the sample declaration, but no instruction explicitly asks authors to report their handling of outputs or describe their human role. Required oversight and review are not reporting requirements. The reproducible methods description requires tool identification and version information, not prompts, outputs, logs or settings. Possible errors and bias are mentioned without requiring authors to discuss them. Image-use prohibitions name no enforcement action. The policy links are Elsevier's own, not outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 9.4,
+ "usage": {
+  "input": 3631,
+  "cached_input": 2270,
+  "output": 447,
+  "reasoning": 105
+ }
+}

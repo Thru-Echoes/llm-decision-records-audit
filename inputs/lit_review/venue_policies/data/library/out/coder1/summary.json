@@ -1,0 +1,161 @@
+{
+ "source": "coder1",
+ "venues": 78,
+ "papers": 93,
+ "paper_category": {
+  "no disclosure requirement at any strength": 11,
+  "misses an obligation": 37,
+  "meets obligations, misses softer requests": 10,
+  "no policy text": 4,
+  "meets everything asked": 26,
+  "unclear": 3,
+  "unknown": 2
+ },
+ "paper_category_with_platform": {
+  "no disclosure requirement at any strength": 11,
+  "misses an obligation": 39,
+  "meets obligations, misses softer requests": 10,
+  "meets everything asked": 26,
+  "unclear": 2,
+  "no policy text": 3,
+  "unknown": 2
+ },
+ "paper_category_wide_scope": {
+  "no disclosure requirement at any strength": 9,
+  "misses an obligation": 37,
+  "meets everything asked": 28,
+  "meets obligations, misses softer requests": 10,
+  "no policy text": 4,
+  "unclear": 3,
+  "unknown": 2
+ },
+ "paper_category_open_list": {
+  "misses an obligation": 44,
+  "meets everything asked": 27,
+  "meets obligations, misses softer requests": 10,
+  "no policy text": 4,
+  "unclear": 3,
+  "unknown": 2,
+  "no disclosure requirement at any strength": 3
+ },
+ "paper_category_liberal": {
+  "no disclosure requirement at any strength": 11,
+  "meets everything asked": 52,
+  "unclear": 8,
+  "no policy text": 4,
+  "misses an obligation": 11,
+  "unknown": 2,
+  "meets obligations, misses softer requests": 5
+ },
+ "paper_category_liberal_narrow_scope": {
+  "no disclosure requirement at any strength": 23,
+  "meets everything asked": 42,
+  "unclear": 7,
+  "no policy text": 4,
+  "misses an obligation": 10,
+  "unknown": 2,
+  "meets obligations, misses softer requests": 5
+ },
+ "paper_category_liberal_open_list": {
+  "misses an obligation": 13,
+  "meets everything asked": 58,
+  "unclear": 8,
+  "no policy text": 4,
+  "unknown": 2,
+  "no disclosure requirement at any strength": 3,
+  "meets obligations, misses softer requests": 5
+ },
+ "paper_category_any_disclosure": {
+  "no disclosure requirement at any strength": 11,
+  "meets everything asked": 76,
+  "no policy text": 4,
+  "unknown": 2
+ },
+ "paper_category_narrow_scope": {
+  "no disclosure requirement at any strength": 23,
+  "misses an obligation": 26,
+  "unclear": 8,
+  "no policy text": 4,
+  "meets everything asked": 22,
+  "meets obligations, misses softer requests": 8,
+  "unknown": 2
+ },
+ "paper_category_own_pages": {
+  "no disclosure requirement at any strength": 11,
+  "misses an obligation": 37,
+  "meets obligations, misses softer requests": 10,
+  "no policy text": 5,
+  "meets everything asked": 27,
+  "unclear": 1,
+  "unknown": 2
+ },
+ "paper_category_name_plus_version": {
+  "no disclosure requirement at any strength": 11,
+  "misses an obligation": 38,
+  "meets obligations, misses softer requests": 10,
+  "no policy text": 4,
+  "meets everything asked": 25,
+  "unclear": 3,
+  "unknown": 2
+ },
+ "g4b_strict": {
+  "1": 7,
+  "2": 41,
+  "0": 37,
+  "NA": 4,
+  "unknown": 3,
+  "": 1
+ },
+ "g4b_broad": {
+  "1": 6,
+  "2": 31,
+  "0": 47,
+  "NA": 4,
+  "unknown": 4,
+  "": 1
+ },
+ "R2025_venues_policy_status": {
+  "policy text found": 71,
+  "no policy text": 5,
+  "unknown": 1
+ },
+ "R2025_disclosure_clause_wording": {
+  "obligation": 777,
+  "unclassified": 386,
+  "request (after exemption)": 22,
+  "request": 124,
+  "expectation": 463,
+  "exemption": 42,
+  "imperative": 19,
+  "permission": 30,
+  "polite directive": 51,
+  "contingent request": 5
+ },
+ "R2025_venues_with_pages_disagreeing": 65,
+ "R2025_venues_consequence_stated": 53,
+ "R2025_venues_defines_ai": 38,
+ "R2025_disclose_use_strength": {
+  "obligation": 70,
+  "none": 6,
+  "expectation": 1
+ },
+ "R2025_disclosure_location_strength": {
+  "obligation": 69,
+  "none": 7,
+  "expectation": 1
+ },
+ "review_items": {
+  "unclassified wording": 112,
+  "exemption in a disclosure topic": 27,
+  "mixed wording": 1,
+  "obligation (prohibition) in a disclosure topic": 1,
+  "unclear status": 11
+ },
+ "conduct_topics": [
+  "no_ai_author",
+  "no_ai_images",
+  "no_confidential_upload",
+  "no_ai_as_cited_source",
+  "other_instruction"
+ ]
+}

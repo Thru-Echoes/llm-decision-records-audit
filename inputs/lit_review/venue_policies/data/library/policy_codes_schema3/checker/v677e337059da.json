@@ -1,0 +1,230 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v677e337059da",
+   "has_author_ai_text": "no",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "no",
+     "clauses": []
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "MDPI\u2019s policies regarding artificial intelligence cover use during manuscript preparation by authors, by reviewers, and in editorial decision-making."
+    }
+   },
+   "notes": "The excerpt reports industry discussions, editorial tools, and forthcoming requirements for journals' policy coverage. The DOAJ list is governed by the requirement for journals to have policies addressing listed subjects; it is not presented as instructions to authors or editors. Consequently, its references to disclosure, validation, authorship, and grammar or spellcheck use are not coded as author-facing clauses or an operative disclosure exemption. This judgment rests on the wording and audience of the passage, not merely on its being a blog post. The excerpt points to MDPI's AI policies but does not reproduce their instructions."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_use.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The governing wording is \u201cThey will require journals to have clear policies on AI use to address the following points\u201d. The disclosure bullet identifies required policy coverage for journals rather than giving authors a disclosure instruction."
+   },
+   {
+    "slot": "disclose_use.applies_to",
+    "coder1": "",
+    "coder2": "unspecified",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "\u201cDisclosure by authors of use beyond grammar or spellcheck use;\u201d is a subject that journal policies must address, not an author-facing clause here. With no qualifying disclosure clause, there is no applies_to value."
+   },
+   {
+    "slot": "disclose_use.excludes",
+    "coder1": "",
+    "coder2": "writing",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "\u201cbeyond grammar or spellcheck use\u201d appears within the list of subjects for journal policies. Because the excerpt does not give authors an operative disclosure instruction, no clause-level exclusion is recorded."
+   },
+   {
+    "slot": "disclose_use.strength_max",
+    "coder1": "none",
+    "coder2": "unclassified",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "The disclosure bullet belongs to the requirement that journals have policies addressing specified points, not to an instruction addressed to authors. There is therefore no qualifying clause from which to derive a strength value."
+   },
+   {
+    "slot": "disclose_verification.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "\u201cConfirmation by authors of output validation;\u201d names a point that journal policies must address. It does not itself instruct authors to report verification."
+   },
+   {
+    "slot": "disclose_verification.applies_to",
+    "coder1": "",
+    "coder2": "unspecified",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "The output-validation fragment is governed by the journal-policy coverage requirement. Since it is not coded as an author-facing clause, no applies_to value is recorded."
+   },
+   {
+    "slot": "disclose_verification.strength_max",
+    "coder1": "none",
+    "coder2": "unclassified",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "\u201cConfirmation by authors of output validation;\u201d is a listed policy subject rather than an instruction to authors in this excerpt. No qualifying clause remains for a derived strength value."
+   },
+   {
+    "slot": "has_author_ai_text",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The excerpt discusses authors' AI use but directs the relevant requirement to journals developing policies. Under the rule that only author-addressed clauses count, no author topic is addressed."
+   },
+   {
+    "slot": "markers.addresses_editors",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "\u201cDisclosure by the journal regarding AI tools and human validation of results.\u201d is another subject for journal policies, not an instruction to editors. Descriptions of editorial activities and policy scope elsewhere also do not give editors rules."
+   },
+   {
+    "slot": "markers.exempts_language_editing",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "\u201cDisclosure by authors of use beyond grammar or spellcheck use;\u201d describes the intended coverage of journal policies. The excerpt does not itself establish an author-facing disclosure requirement with a language-editing exemption."
+   },
+   {
+    "slot": "no_ai_author.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "\u201cAuthorship requirements and not including tools as authors;\u201d is embedded in the list of points that journals' policies must address. It is not presented here as an instruction addressed to authors."
+   },
+   {
+    "slot": "no_ai_author.applies_to",
+    "coder1": "",
+    "coder2": "unspecified",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "The authorship fragment identifies required journal-policy coverage rather than supplying a qualifying author-facing clause. Accordingly, no applies_to value is recorded."
+   },
+   {
+    "slot": "no_ai_author.strength_max",
+    "coder1": "none",
+    "coder2": "unclassified",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "The phrase \u201cnot including tools as authors\u201d occurs within a list governed by the requirement for journals to have policies addressing those points. Without an author-facing clause, the derived strength slot is none."
+   }
+  ],
+  "notes": "Coder 1's substantive coding is retained; no agreed slot was changed. The decisive distinction is between required journal-policy coverage and instructions addressed to authors, not between a blog and a policy page or between present and future requirements. The listed strength_max differences are resolved as none because there are no qualifying clauses; strength_max is not included in the final form's schema."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 62.2,
+ "usage": {
+  "input": 6443,
+  "cached_input": 3204,
+  "output": 3039,
+  "reasoning": 1034
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "form": {
+  "version_id": "v25b50c7ffd07",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and Terms and Conditions.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In order to provide transparency to the academic community, MDPI has developed the following policies based on the general guidance provided by STM and the Committee on Publication Ethics (COPE) position statement .",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "STM",
+    "Committee on Publication Ethics (COPE) position statement"
+   ]
+  },
+  "notes": "Disclosing details of how GenAI was used does not explicitly require identifying particular outputs or sections, reporting their disposition, or describing human contributions. The right to request further information appears in the author-facing AI section and supports venue_checks, but specifies no records. The general editorial-decisions statement names no consequence for author misuse or noncompliance. Discarding a review report concerns reviewer misuse, not author misuse."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 12.0,
+ "usage": {
+  "input": 2994,
+  "cached_input": 2270,
+  "output": 744,
+  "reasoning": 283
+ }
+}

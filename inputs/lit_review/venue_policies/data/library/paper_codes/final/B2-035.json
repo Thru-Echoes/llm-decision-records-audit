@@ -1,0 +1,137 @@
+{
+ "paper_key": "B2-035",
+ "received_date": "2024-11-01",
+ "revised_date": "",
+ "accepted_date": "2025-10-14",
+ "published_date": "2025-11-03",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "yes",
+  "quote": "The first set of experiments evaluated the performance of the proposed Geo-CLASS framework against baseline LLMs in entity recognition and relation extraction tasks."
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "Meta-Llama-3-70B",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens."
+  },
+  {
+   "name": "GPT-3.5-turbo",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "GPT-3.5-turbo: An LLM from OpenAI, capable of understanding and generating both natural language and code, with a context window of 16,385 tokens."
+  },
+  {
+   "name": "GPT-4o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "GPT-4o: A frontier model from OpenAI with a context window of 128,000 tokens."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens. Experiments were conducted via API rather than local deployment. \u000f GPT-3.5-turbo: An LLM from OpenAI, capable of understanding and generating both natural language and code, with a context window of 16,385 tokens. Experiments were conducted using OpenAI\u2019s API. \u000f GPT-4o: A frontier model from OpenAI with a context window of 128,000 tokens. Experiments were conducted through OpenAI\u2019s API."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens. Experiments were conducted via API rather than local deployment. \u000f GPT-3.5-turbo: An LLM from OpenAI, capable of understanding and generating both natural language and code, with a context window of 16,385 tokens. Experiments were conducted using OpenAI\u2019s API. \u000f GPT-4o: A frontier model from OpenAI with a context window of 128,000 tokens. Experiments were conducted through OpenAI\u2019s API."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "Meta-Llama-3-70B: An open-source LLM developed by Meta, featuring a parameter size of 70B and a context window of 8,000 tokens. Experiments were conducted via API rather than local deployment. \u000f GPT-3.5-turbo: An LLM from OpenAI, capable of understanding and generating both natural language and code, with a context window of 16,385 tokens. Experiments were conducted using OpenAI\u2019s API. \u000f GPT-4o: A frontier model from OpenAI with a context window of 128,000 tokens. Experiments were conducted through OpenAI\u2019s API."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "full",
+  "quote": "Furthermore, to ensure stable results in logical reasoning and text generation, the temperature for all LLMs was set to 0.2."
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "In the first stage, schema-aware prompts are designed to elicit LLM capabilities. Based on the CoT principle, the task is decomposed into two sequential subtasks: (i) geoprocessing modeling entities and generating their descriptions, and (ii) extracting relations among entities from context."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Different model configurations were evaluated on a fixed dataset of 237 scripts, using Lin similarity for matching."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The first set of experiments evaluated the performance of the proposed Geo-CLASS framework against baseline LLMs in entity recognition and relation extraction tasks."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3. Methodology",
+  "quote": "The process consists of two stages: (1) Semantic Understanding and Relation Extraction by LLMs, and (2) Embedding-Based Ontology Mapping by SLMs."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "Dubey, A., et al., 2024. The llama 3 herd of models. arXiv preprint arXiv:2407.21783."
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Figure 2.",
+  "quote": "Figure 2. An overview of the Geo-CLASS framework. Given a script as input, an LLM with a schema-aware prompt extracts entities and relations, and an SLM then standardizes the entity descriptions by mapping them to a geoscience knowledge base."
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "1. Introduction",
+  "quote": "The evaluation compared different configurations of LLMs and SLMs against LLM baselines."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "yes",
+ "notes": "The paper additionally applies bge-m3 and sentence-t5-large as sentence-embedding models for ontology mapping; these non-generative embedding uses are excluded from the tool inventory. Script generation and RAG are proposed applications or future work, not reported code-generation uses. Prompt construction is described and Figures 4 and 5 are captioned as example guidance, but actual prompt text is not present in the supplied extraction. The data and code repository is referenced but its contents are not supplied. Publication date uses the explicit online publication date rather than the 2026 issue year."
+}

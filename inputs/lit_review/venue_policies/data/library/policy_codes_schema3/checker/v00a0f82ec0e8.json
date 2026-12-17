@@ -1,0 +1,275 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v00a0f82ec0e8",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details at submission via the cover letter.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript"
+      },
+      {
+       "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript, this must be appropriately declared with sufficient details at submission via the cover letter.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission"
+       ],
+       "place_logic": "any of",
+       "condition": "In situations where AI or AI-assisted tools have been used in the preparation of a manuscript"
+      },
+      {
+       "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Tools such as ChatGPT and other large language models (LLMs) do not meet authorship criteria and thus cannot be listed as authors on manuscripts.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Furthermore, authors are required to be transparent about the use of these tools and disclose details of how the AI tool was used within the \u201cMaterials and Methods\u201d section, in addition to providing the AI tool\u2019s product details within the \u201cAcknowledgments\u201d section.",
+       "operative_phrase": "are required to",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": ""
+      },
+      {
+       "quote": "Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "MDPI reserves the right to request further information, and editorial decisions will be made in line with MDPI\u2019s Editorial Process and our Terms and Conditions ."
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript, including any material contributed by AI or AI-assisted tools, and must ensure, through carefully review, that this content complies with all MDPI\u2019s publication ethics policies."
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "MDPI follows the Committee on Publication Ethics (COPE) position statement when it comes to the use of Artificial Intelligence (AI) and AI-assisted technology in manuscript preparation."
+    }
+   },
+   "notes": "Manuscript preparation is coded as writing, including the following sentence referring to these tools. The unspecified requirement for \u201cproduct details\u201d is retained under other_instruction; the text does not specify a tool name, version, or provider. Requiring review of content is not a requirement to disclose that review. Declaring use in a cover letter does not establish a dedicated AI declaration section or form. Examples of tools and expansion of the AI acronym are not treated as a definition. The editorial-rights sentence states no specific consequence for noncompliance and gives no instruction to editors. The COPE position statement is treated as a reference to another policy page. The wording \u201cthrough carefully review\u201d is reproduced as supplied."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_tool_name.addressed",
+    "coder1": "yes",
+    "coder2": "no",
+    "final": "no",
+    "status": "coder2 correct",
+    "reason": "The text requests the AI tool\u2019s \u201cproduct details\u201d but does not specify that authors must name the tool or model. Coding this as a tool-name requirement would infer a particular detail that the text does not identify."
+   },
+   {
+    "slot": "disclose_tool_name.applies_to",
+    "coder1": "writing",
+    "coder2": "",
+    "final": "",
+    "status": "coder2 correct",
+    "reason": "Because \u201cproduct details\u201d does not establish a tool-name disclosure clause, disclose_tool_name has no clause and therefore no applies_to value."
+   },
+   {
+    "slot": "disclose_tool_name.strength_max",
+    "coder1": "3",
+    "coder2": "none",
+    "final": "none",
+    "status": "coder2 correct",
+    "reason": "The requirement to provide \u201cproduct details\u201d is not coded as a tool-name requirement, so there is no operative phrase in this topic to score. No numerical strength is inferred."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "unspecified",
+    "coder2": "unspecified,writing",
+    "final": "unspecified,writing",
+    "status": "coder2 correct",
+    "reason": "The request for the AI tool\u2019s \u201cproduct details\u201d belongs under other_instruction and refers back to tools used in manuscript preparation, coded as writing. The separate responsibility and review sentence retains unspecified."
+   }
+  ],
+  "notes": "Coder 2\u2019s form is retained. No slots on which the coders agreed were changed. The listed strength_max difference is resolved for completeness, but no strength field is added to the final form because the required schema records operative wording rather than bindingness scores."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 48.7,
+ "usage": {
+  "input": 7148,
+  "cached_input": 0,
+  "output": 2779,
+  "reasoning": 514
+ }
+}

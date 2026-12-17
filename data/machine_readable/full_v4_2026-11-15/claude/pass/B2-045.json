@@ -1,0 +1,129 @@
+{
+ "paper_key": "B2-045",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 9, Figure 3 (RetClean data cleaning screenshot)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot of the RetClean interface with the entity description and target-column context text given to the model (salinity value is influenced by time, temperature, air pressure, GPS; goal is to detect and repair anomalous readings). Text is only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "The context text entered in the RetClean interface is shown for one column, but RetClean's underlying prompt template and any metadata-generation prompts are not given."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, section 4.1 AI Data Agent and Automated Workflow",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "automates critical tasks including data cleaning, cataloging, for-",
+   "evidence_note": "The AI data agent is said to clean, catalog, format and create metadata, but no prompt or instruction wording is given for the cataloging or metadata-creation steps.",
+   "coverage": "description_only",
+   "coverage_reason": "Tasks are described only in prose; no prompt wording for the agent or metadata generation appears anywhere in the text."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, Figure 3 (GPT Response boxes and RetClean Results column)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "Screenshot shows a table with a RetClean Results column of repaired salinity values and two GPT Response text boxes (Inland Area, Bay Area) giving the model's reasoning. Text only in the picture.",
+   "coverage": "example_only",
+   "coverage_reason": "Only a few rows and two model responses are shown to illustrate cleaning; the outputs for the 496,292-row buoy data are not given."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 9, section 5.2 bullets (Inland Area, Bay Area)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "correctly recognized this as an invalid input and estimated",
+   "evidence_note": "Prose reports two RetClean repairs (0 ppt estimated 30 ppt; missing value inferred 35 ppt) as illustrations of model output.",
+   "coverage": "example_only",
+   "coverage_reason": "Two highlighted examples ('we highlight two examples'); other repairs and the metadata outputs are not reported."
+  },
+  {
+   "part": "output",
+   "source": "main",
+   "where": "main p. 8, section 5.1.2 and 5.1.3 (generated metadata)",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The pipeline also generates metadata and URLs",
+   "evidence_note": "The pipeline's GenAI-generated metadata is described, but no generated metadata record is shown.",
+   "coverage": "description_only",
+   "coverage_reason": "Metadata generation is claimed in prose; no metadata content is given."
+  },
+  {
+   "part": "code",
+   "source": "main",
+   "where": "main p. 7, section 5.1 Buoy Data Workflow",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "in this case uses OpenAI API,",
+   "evidence_note": "Text states the pipeline uses OpenAI API, LangChain and Python scripts for cleaning, formatting and metadata; no script, listing or repository link is provided. Figure 2 on p. 8 is a workflow diagram, not code.",
+   "coverage": "description_only",
+   "coverage_reason": "Scripts are named but none is shown or linked; the packet lists no links."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 9, Figure 3 (RetClean model dropdown)",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The RetClean interface screenshot shows the model selector set to GPT-4, with target column SAL-ppt and 6 pivot columns selected. Visible only in the picture.",
+   "coverage": "partial",
+   "coverage_reason": "Model name appears in the screenshot; no temperature, parameters or API model version for the OpenAI-based pipeline are given."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, section 5.1.5 AI and Computational Resources",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "aging Python scripts, OpenAI API, and LangChain, automates the",
+   "evidence_note": "Names OpenAI API and LangChain only; no model version or configuration.",
+   "coverage": "description_only",
+   "coverage_reason": "Tools are named without model version, parameters or system setup."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "main p. 1 (whole page rendered)",
+  "main p. 4 (whole page rendered)",
+  "main p. 5 (whole page rendered)",
+  "main p. 8 (whole page rendered)",
+  "main p. 9 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet's 'links found' section is empty, so links is empty. Figure 3's GPT response box for the Inland Area reads about 35 ppt while the text says 30 ppt, and the Results column shows 25 and 30; reported as seen, not reconciled.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Only the column/context description typed into RetClean is visible, in a screenshot; no prompt template or wording for the agent and metadata-generation steps is given.",
+   "form": "image"
+  },
+  {
+   "part": "output",
+   "coverage": "example_only",
+   "reason": "Two example repairs with model reasoning in Figure 3 and the text; outputs for the full buoy dataset and generated metadata are not given.",
+   "form": "image"
+  },
+  {
+   "part": "code",
+   "coverage": "description_only",
+   "reason": "Python scripts, LangChain and OpenAI API are named; no code or repository is provided.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-4 shown in the RetClean screenshot only; no version, temperature or parameters for the pipeline's OpenAI calls.",
+   "form": "image"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v192fd7baf0a8",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors who use artificial intelligence (AI) for assistance with writing must also declare it within the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "who use artificial intelligence (AI) for assistance with writing"
+      },
+      {
+       "quote": "According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.",
+       "operative_phrase": "does not need to be declared",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [
+        "writing"
+       ],
+       "places": [
+        "cover_letter_or_submission",
+        "methods"
+       ],
+       "place_logic": "all of",
+       "condition": "Uses beyond these cases"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Details of the tools used and how they were used should be included.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [
+        "writing"
+       ],
+       "places": [
+        "cover_letter_or_submission",
+        "methods"
+       ],
+       "place_logic": "all of",
+       "condition": "Uses beyond these cases"
+      }
+     ]
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Authors who use artificial intelligence (AI) for assistance with writing must also declare it within the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments"
+       ],
+       "place_logic": "any of",
+       "condition": "who use artificial intelligence (AI) for assistance with writing"
+      },
+      {
+       "quote": "Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [
+        "writing"
+       ],
+       "places": [
+        "cover_letter_or_submission",
+        "methods"
+       ],
+       "place_logic": "all of",
+       "condition": "Uses beyond these cases"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.",
+       "operative_phrase": "is permissible",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Creating, altering or manipulating original data using GenAI tools is not permitted.",
+       "operative_phrase": "is not permitted",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "research"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      },
+      {
+       "quote": "Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI.",
+       "operative_phrase": "should",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "yes",
+     "quote": "The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis."
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis."
+    },
+    "addresses_editors": {
+     "value": "yes",
+     "quote": "The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis."
+    },
+    "authors_responsible": {
+     "value": "yes",
+     "quote": "Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI."
+    },
+    "exempts_language_editing": {
+     "value": "yes",
+     "quote": "According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared."
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "COPE has also published a position statement stressing the need for transparent reporting on the use of GenAI tools."
+    }
+   },
+   "notes": "This is an authorship guidance article, not solely an AI policy. Its broad requirement to acknowledge AI writing assistance overlaps with the later exemption for formatting, refining and editing texts; both are retained. The writing exclusion on the 'Uses beyond these cases' clause denotes only those exempted activities, not all writing uses. 'Details of the tools used' does not explicitly request a tool name, version or provider, so those topics are not coded. The detailed-procedure requirement is treated as disclosure of how AI was used. Checking parts of the manuscript produced or edited by GenAI is coded as writing; the text does not require authors to report those checks. The medical-writing acknowledgment template is not an AI disclosure template. The statement assigning case-by-case assessment to editorial teams and reviewers is counted in both role markers. General discussion of transparency and best practices is not treated as an additional specific instruction. The excerpt ends mid-sentence."
+  },
+  "resolutions": [
+   {
+    "slot": "disclose_tool_name.addressed",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "no",
+    "status": "coder1 correct",
+    "reason": "The sentence requests 'Details of the tools used and how they were used' but does not specifically request the tool's name or model. Coding a name requirement would infer a particular detail that the text does not identify."
+   },
+   {
+    "slot": "disclose_tool_name.applies_to",
+    "coder1": "",
+    "coder2": "writing",
+    "final": "",
+    "status": "coder1 correct",
+    "reason": "Although the surrounding passage concerns writing assistance, 'Details of the tools used' is not coded as a tool-name instruction. Consequently, there is no clause in this topic to receive an applies_to value."
+   },
+   {
+    "slot": "disclose_tool_name.strength_max",
+    "coder1": "none",
+    "coder2": "2",
+    "final": "none",
+    "status": "coder1 correct",
+    "reason": "No tool-name clause is supported by the wording 'Details of the tools used', so this topic has no operative phrase from which to derive a strength value."
+   },
+   {
+    "slot": "other_instruction.applies_to",
+    "coder1": "research,unspecified,writing",
+    "coder2": "research,writing",
+    "final": "research,writing",
+    "status": "coder2 correct",
+    "reason": "The checking instruction concerns 'the content of their manuscript' and 'parts produced or edited by GenAI', which identifies writing and editing rather than an unspecified use. The separate prohibition on manipulating original data supplies the research classification."
+   }
+  ],
+  "notes": "Started from coder 1's form and changed the responsibility/checking clause's applies_to value from unspecified to writing. No agreed-on field was changed. The listed strength_max difference is resolved by the absence of a tool-name clause; strength_max is not a field in the required final form, and no binding-strength assessment was made."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 63.4,
+ "usage": {
+  "input": 7467,
+  "cached_input": 3204,
+  "output": 3401,
+  "reasoning": 1012
+ }
+}

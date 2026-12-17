@@ -1,0 +1,287 @@
+{
+ "form": {
+  "version_id": "vbb7b1400bb56",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, this must be appropriately declared when submitting a paper to an MDPI journal.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "when submitting a paper to an MDPI journal"
+     },
+     {
+      "quote": "In such cases, authors are required to be fully transparent, within the \u201cAcknowledgments\u201d section, about which tools were used, and to describe in detail how the tools were used, in the \u201cMaterials and Methods\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "In such cases"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In such cases, authors are required to be fully transparent, within the \u201cAcknowledgments\u201d section, about which tools were used, and to describe in detail how the tools were used, in the \u201cMaterials and Methods\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "In such cases"
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "In such cases, authors are required to be fully transparent, within the \u201cAcknowledgments\u201d section, about which tools were used, and to describe in detail how the tools were used, in the \u201cMaterials and Methods\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "In such cases"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "However, this must be appropriately declared when submitting a paper to an MDPI journal.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "cover_letter_or_submission"
+      ],
+      "place_logic": "any of",
+      "condition": "when submitting a paper to an MDPI journal"
+     },
+     {
+      "quote": "In such cases, authors are required to be fully transparent, within the \u201cAcknowledgments\u201d section, about which tools were used, and to describe in detail how the tools were used, in the \u201cMaterials and Methods\u201d section.",
+      "operative_phrase": "are required",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "In such cases"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Our updated guidelines on Authorship recognize that tools such as the AI chatbot ChatGPT and other large language models (LLMs) do not meet authorship criteria and thus cannot be listed as authors on manuscripts.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "on manuscripts",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors are fully responsible for the originality, validity, and integrity of the content of their manuscript and must ensure that it complies with all of MDPI\u2019s publication ethics policies.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the content of their manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI technology can still be used when writing academic papers.",
+      "operative_phrase": "can",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "when writing academic papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "It holds that \"authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus liable for any breach of publication ethics.\"",
+      "operative_phrase": "are fully responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of their manuscript, even those parts produced by an AI tool",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "It holds that \"authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus liable for any breach of publication ethics.\""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Our updated guidelines on Authorship recognize that tools such as the AI chatbot ChatGPT and other large language models (LLMs) do not meet authorship criteria and thus cannot be listed as authors on manuscripts."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is a dated news announcement describing updated authorship guidelines, rather than the guidelines page itself. The disclosure sentences refer back to AI used when writing academic papers. The combined disclosure sentence requires tool identification in Acknowledgments and an account of how tools were used in Materials and Methods; both locations are retained in each copy of that sentence. 'When submitting' is coded as a submission location, without inferring a particular submission field or cover letter. The acknowledgment disclosure is not described as a dedicated AI declaration section. Examples of AI tools are not treated as a definition of AI. Liability for publication-ethics breaches states responsibility but does not specify a noncompliance outcome."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 37.4,
+ "usage": {
+  "input": 3574,
+  "cached_input": 3571,
+  "output": 2471,
+  "reasoning": 327
+ }
+}

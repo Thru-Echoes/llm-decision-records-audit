@@ -1,0 +1,27 @@
+{
+ "paper_key": "P023",
+ "items": [
+  {"part":"prompt","source":"main","where":"main p. 5, section 3.2 (ChatGPT-3.5-turbo)","form":"text","own_material":true,
+   "evidence_quote":"The model was prompted with relevant context and questions to generate insights",
+   "evidence_note":"Prompting is described in one sentence; no prompt wording, template or example is given.",
+   "coverage":"description_only","coverage_reason":"Says the model was prompted with context and questions; gives no wording."},
+  {"part":"output","source":"main","where":"main p. 6, Section 4 and Table 2","form":"text","own_material":true,
+   "evidence_quote":"The GPT-3.5-turbo-instruct model has the best R2 score (0.9829)",
+   "evidence_note":"Only aggregate metrics (cross-validation score, R2, MSE) of the model's predictions are reported; no predictions or generated text.",
+   "coverage":"description_only","coverage_reason":"Metrics summarise the outputs; the model's predictions themselves are not shown anywhere."},
+  {"part":"settings","source":"main","where":"main p. 1, Abstract","form":"text","own_material":true,
+   "evidence_quote":"GPT-3.5-turbo-instruct, is fine-tuned on historical AQI data",
+   "evidence_note":"Names the model and says it was fine-tuned; no fine-tuning parameters, temperature or setup. Text also calls it ChatGPT-3.5-turbo on p. 5.",
+   "coverage":"partial","coverage_reason":"Model name and fine-tuning stated; no hyperparameters, sampling settings or training format; model naming is inconsistent."}
+ ],
+ "links": [],
+ "images_viewed": ["main p. 5 (whole page rendered)","main p. 7 (whole page rendered)"],
+ "packet_read": "all",
+ "notes": "Packet has no links found. Page 5 image is a flow diagram (Figure 1) and page 7 is bar charts of metrics (Figure 2); neither shows prompts, outputs or code. No code is mentioned.",
+ "parts": [
+  {"part":"prompt","coverage":"description_only","reason":"One sentence says the model was prompted with context and questions; no prompt wording given.","form":"not_given"},
+  {"part":"output","coverage":"description_only","reason":"Only aggregate metrics (R2, MSE, cross-validation) are reported; no predictions or generated text given.","form":"not_given"},
+  {"part":"code","coverage":"none","reason":"No code, script or repository is mentioned or linked.","form":"not_given"},
+  {"part":"settings","coverage":"partial","reason":"Model (GPT-3.5-turbo-instruct) and fine-tuning on AQI data stated; no parameters, temperature or training setup.","form":"text"}
+ ]
+}

@@ -1,0 +1,339 @@
+{
+  "settled": {
+    "paper_key": "P024",
+    "items": [
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 15, A.4 GPT-based analysis (boxed prompt template)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Boxed full prompt template (Imagine you are a political scientist..., article title/text placeholders, JSON answer instructions, placeholder for the numbered question list). Packet text for p. 15 has the heading only; wording visible in the page picture.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Whole template with placeholders and all instructions is shown; the question list is a placeholder filled by the per-question boxes. A footnote says 20 questions were asked but only 18 are listed."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main pp. 16-26, Appendix A.4.1 to A.4.17 (boxed question wordings)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Seventeen boxed question wordings (proper article, type, content, broadly/mainly activism, broadly/mainly climate change, threat, risks, solutions, disruption, peaceful vs violent, helpful, polarising, quoted actors, motivation vs disruption, focus group). Packet text says 'The exact wording of the prompt was:' then nothing; wording only in pictures.",
+        "coverage": "partial",
+        "coverage_reason": "Each of the 17 boxes is given as the exact wording, but the p. 15 footnote says 20 questions were sent and the two dropped variants are not shown; 2_Process_JSON.R parses question_1 to question_20 from every response."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 4, Section 2.3 GPT-based analyses",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "Imagine you are a political scientist studying",
+        "evidence_note": "Opening words of the prompt template quoted in running text as the framing technique, followed by a paraphrased list of the 18 questions. The full template is only in the p. 15 picture.",
+        "coverage": "partial",
+        "coverage_reason": "Only the opening words of the template are given verbatim, cut off with an ellipsis; the questions are paraphrased, not quoted."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 27, A.4.18 100 word summary (boxed prompt)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Boxed prompt 'Summarize the article in at most 100 words.' Wording appears only in the page picture, not in the packet text.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Single short instruction given as the exact wording; nothing else appears to be needed for this question."
+      },
+      {
+        "part": "prompt",
+        "source": "main",
+        "where": "main p. 32, A.8 Scraping press releases for actions (boxed full prompt)",
+        "form": "image",
+        "own_material": true,
+        "evidence_quote": "",
+        "evidence_note": "Boxed full prompt used on activist press releases (type, number, date, location questions with JSON response). Packet text has the lead-in sentence but not the box contents.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Introduced as 'the text of the full prompt we used', with placeholder for the press release text and all four questions."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Data_from_SQL/results_GPT.RDS",
+        "form": "text_not_extractable",
+        "own_material": true,
+        "evidence_quote": "tree/Data_from_SQL/results_GPT.RDS (other, 1878502 bytes)",
+        "evidence_note": "Binary R serialisation file holding GPT-4 raw JSON responses per article (1_GetData_from_SQL.R saves url, response, keyword, newspaper). Listed only; contents not in packet and not plain text. Processed versions: Data/results_GPT_processed.RDS, data_GPT_analysis.RDS.",
+        "coverage": "likely_complete",
+        "coverage_reason": "Scripts save the response column for all ai_responses rows of the study version, and the paper says all data except article texts are shared; I could not inspect the file and cannot tell whether the summaries are included."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/human_validation_full_with_AI.csv",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/Validation/human_validation_full_with_AI.csv (text, 373819 bytes)",
+        "evidence_note": "Text CSV pairing GPT-4 responses (response column parsed in validation.ipynb) with three human raters for 60 articles. File content not shown in the packet (repository text cut).",
+        "coverage": "partial",
+        "coverage_reason": "Covers only the 60-article validation sample, not all analysed articles."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/human_validation_filter_with_AI.csv",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/Validation/human_validation_filter_with_AI.csv (text, 102103 bytes)",
+        "evidence_note": "Text CSV for the first validation step (filter questions). The validation notebook runs on either validation file and parses its GPT 'response' column. File content not shown in the packet (repository text cut).",
+        "coverage": "partial",
+        "coverage_reason": "Covers only the 32-article sample of the filter validation, not all analysed articles."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Data_Actions/responses_1.json",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/Data_Actions/responses_1.json (text, 22129 bytes)",
+        "evidence_note": "JSON file of GPT answers on Last Generation press releases (action type, ai_date), read by 3_Process_Actions.R and combined with responses_2_3.json. Contents not shown in packet, inferred from the script.",
+        "coverage": "partial",
+        "coverage_reason": "One of two files that 3_Process_Actions.R combines (rbind) into the full set of press-release answers, so on its own it holds only part of them."
+      },
+      {
+        "part": "output",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Data_Actions/responses_2_3.json",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/Data_Actions/responses_2_3.json (text, 123354 bytes)",
+        "evidence_note": "Second JSON file of GPT answers on Last Generation press releases, read by 3_Process_Actions.R and combined with responses_1.json. Contents not shown in packet, inferred from the script.",
+        "coverage": "partial",
+        "coverage_reason": "One of two files combined by 3_Process_Actions.R; together they appear to cover the press releases used for the action markers (almost 400 LG releases)."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main pp. 16-26, Appendix A.4 (per-question descriptions of GPT-4 answers)",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "the question descriptions were sampled using a single seed to avoid cherry-picking",
+        "evidence_note": "For each question the paper gives answer distributions and a few example articles (linked in footnotes) with the label GPT-4 gave them. Tables and figures show only aggregated proportions.",
+        "coverage": "example_only",
+        "coverage_reason": "Per-article labels are given only for a few randomly sampled example articles per question, to illustrate the answers; the full set of outputs is not printed."
+      },
+      {
+        "part": "output",
+        "source": "main",
+        "where": "main p. 27, A.4.18 100 word summary",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "article, which we can share. The exact wording of the prompt was:",
+        "evidence_note": "Paper says the 100-word GPT-4 summaries can be shared, but none are printed and no location is stated.",
+        "coverage": "description_only",
+        "coverage_reason": "Summaries are mentioned as shareable; no content or link is given in the text."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/2_Process_JSON.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "for(i in 1:N) l_data_from_JSON[[i]] <- fromJSON(txt=as.character(results_cmb$response[i]))",
+        "evidence_note": "R script that parses the raw GPT-4 JSON responses into question columns and repairs a shifted row. It handles the outputs; no script that calls the GPT-4 API appears in the listing.",
+        "coverage": "partial",
+        "coverage_reason": "Complete script for processing outputs, but the code that sends articles to the model is not among the 75 listed files."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/1_GetData_from_SQL.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "SELECT * FROM ai_responses WHERE version LIKE '1.5.0%'",
+        "evidence_note": "R script querying the project database table of AI responses; credentials removed, database itself not shared. Part of the AI-output pipeline, not the model call.",
+        "coverage": "partial",
+        "coverage_reason": "Runs only against a private database; shows how responses were pulled, not how they were generated."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/3_Process_Actions.R",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "part1 <- fromJSON(txt=as.character(json_file1_cmb))",
+        "evidence_note": "R script that parses the GPT JSON answers on LG press releases, filters them by the AI-assigned action type and parses ai_date into the action dates shown in Fig. 1. It handles outputs; it does not call the model.",
+        "coverage": "partial",
+        "coverage_reason": "Whole script for processing the press-release outputs, but the code that sent the press releases to the model is not in the listing."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/helpers.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "def process_ai_responses(version, db_conn, filename=None, if_exists='append'):",
+        "evidence_note": "Python helpers that pull AI responses from the project database, recode GPT answers (clean_response) and compute GPT-human agreement for the validation. Shown in the packet through get_mean.",
+        "coverage": "partial",
+        "coverage_reason": "Covers retrieval, recoding and validation of outputs; it needs the private database, and no code that calls the model is given."
+      },
+      {
+        "part": "code",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/validation.ipynb",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "tree/Validation/validation.ipynb (text, 75524 bytes)",
+        "evidence_note": "Validation notebook (text). Not shown in the packet (repository text cut); its checkpoint copy, shown in part, reads the GPT response column, recodes it and computes agreement with the three human raters (Table 1).",
+        "coverage": "partial",
+        "coverage_reason": "Validation code only; the code that sends articles to GPT-4 is not in the listing."
+      },
+      {
+        "part": "settings",
+        "source": "main",
+        "where": "main p. 4, Section 2.3 GPT-based analyses",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "GPT-4 Turbo (gpt-4-1106-preview)",
+        "evidence_note": "Model name and version given, with zero-shot use and an enforced JSON answer format. No temperature, token limit or other parameters stated.",
+        "coverage": "partial",
+        "coverage_reason": "Model identifier is exact, but sampling parameters and API configuration are not reported."
+      },
+      {
+        "part": "settings",
+        "source": "repository",
+        "where": "repository github:jmbh/ClimateActivistCoverage file tree/Validation/helpers.py",
+        "form": "text",
+        "own_material": true,
+        "evidence_quote": "where t2.version like '1.5.0-gpt-4-turbo'",
+        "evidence_note": "SQL filter in helpers.py selects responses by version tag '1.5.0-gpt-4-turbo', i.e. the prompt/model version label; no parameters.",
+        "coverage": "partial",
+        "coverage_reason": "Only a version label of the run, not the model settings themselves."
+      }
+    ],
+    "links": [
+      {
+        "link": "github:jmbh/ClimateActivistCoverage",
+        "own_material": true,
+        "reason": "Data and Materials availability statements: code to reproduce all results and all data except full article texts."
+      },
+      {
+        "link": "osf:m6dpg",
+        "own_material": false,
+        "reason": "DOI in the reference list for Valentim (2023), a cited paper; the repository fetch also failed (not found)."
+      },
+      {
+        "link": "osf:r2qhn",
+        "own_material": false,
+        "reason": "Reference list entry for Davis et al. (2023) public opinion on climate protest, a cited third-party dataset on UK protest polls."
+      }
+    ],
+    "images_viewed": [
+      "main p. 1 (whole page rendered)",
+      "main p. 6 (whole page rendered)",
+      "main p. 8 (whole page rendered)",
+      "main p. 9 (whole page rendered)",
+      "main p. 15 (whole page rendered)",
+      "main p. 16 (whole page rendered)",
+      "main p. 17 (whole page rendered)",
+      "main p. 18 (whole page rendered)",
+      "main p. 19 (whole page rendered)",
+      "main p. 20 (whole page rendered)",
+      "main p. 21 (whole page rendered)",
+      "main p. 22 (whole page rendered)",
+      "main p. 24 (whole page rendered)",
+      "main p. 25 (whole page rendered)",
+      "main p. 26 (whole page rendered)",
+      "main p. 27 (whole page rendered)",
+      "main p. 29 (whole page rendered)",
+      "main p. 32 (whole page rendered)",
+      "main p. 33 (whole page rendered)",
+      "main p. 34 (whole page rendered)",
+      "main p. 35 (whole page rendered)",
+      "main p. 36 (whole page rendered)",
+      "main p. 37 (whole page rendered)",
+      "main p. 38 (whole page rendered)",
+      "main p. 39 (whole page rendered)",
+      "main p. 40 (whole page rendered)",
+      "main p. 41 (whole page rendered)",
+      "main p. 42 (whole page rendered)",
+      "main p. 43 (whole page rendered)"
+    ],
+    "packet_read": "all",
+    "notes": "Repository text cut at 80000 characters: README, SQL_query_keywords.txt, config.ini, both validation CSVs and validation.ipynb not shown; 7_Analysis_GPT.R, 8_Analysis_Additional.R and the notebook checkpoint are cut mid-file. RDS form text_not_extractable is a judgment (binary R files). Scripts 5, 7 and 8 analyse parsed labels and are not counted as AI-step code. The p. 15 regex is not an AI part. osf:r2qhn files are a cited third-party dataset, not AI material.",
+    "parts": [
+      {
+        "part": "prompt",
+        "coverage": "partial",
+        "reason": "Full template (p. 15), 17 question wordings (pp. 16-26), summary prompt (p. 27) and press-release prompt (p. 32) given verbatim, all in images; two dropped question variants are not shown.",
+        "form": "image"
+      },
+      {
+        "part": "output",
+        "coverage": "likely_complete",
+        "reason": "Raw GPT-4 responses per article appear to be shared as RDS files plus press-release JSON and a 60-article validation CSV; contents not inspected and the RDS format is not plain text; summaries' location unclear.",
+        "form": "text_not_extractable"
+      },
+      {
+        "part": "code",
+        "coverage": "partial",
+        "reason": "R scripts for pulling, parsing and analysing responses and a validation notebook are given as text; the code that sends articles to GPT-4 and the scraper are not in the listing.",
+        "form": "text"
+      },
+      {
+        "part": "settings",
+        "coverage": "partial",
+        "reason": "Model gpt-4-1106-preview named, zero-shot and enforced JSON output stated; temperature and other parameters not given.",
+        "form": "text"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "action": "corrected",
+      "item": "prompt, main, pp. 16-26 Appendix A.4.1 to A.4.17 (boxed question wordings)",
+      "reason": "Coverage likely_complete to partial: the p. 15 footnote says 20 questions were used and the two dropped variants are not shown; 2_Process_JSON.R parses question_1 to question_20."
+    },
+    {
+      "action": "added",
+      "item": "prompt, main, p. 4 Section 2.3 GPT-based analyses",
+      "reason": "The template's opening words are quoted in text ('Imagine you are a political scientist studying...'): a verbatim excerpt in text form at a separate place from the p. 15 picture."
+    },
+    {
+      "action": "added",
+      "item": "output, repository, tree/Validation/human_validation_filter_with_AI.csv",
+      "reason": "Listed text file for the 32-article filter validation; the notebook runs on either validation file and parses its GPT response column, as for the full-validation CSV the pass kept."
+    },
+    {
+      "action": "corrected",
+      "item": "output, repository, tree/Data_Actions/responses_1.json",
+      "reason": "Coverage likely_complete to partial and note narrowed: the item bundled responses_2_3.json, but 3_Process_Actions.R rbinds the two files, so each holds only part of the press-release answers."
+    },
+    {
+      "action": "added",
+      "item": "output, repository, tree/Data_Actions/responses_2_3.json",
+      "reason": "Separate listed file (text, 123354 bytes) read by 3_Process_Actions.R together with responses_1.json; one item per place."
+    },
+    {
+      "action": "corrected",
+      "item": "output, main, pp. 16-26 Appendix A.4 (per-question descriptions of GPT-4 answers)",
+      "reason": "Coverage description_only to example_only: per question, sampled example articles are linked with the label GPT-4 gave them (examples 'sampled using a single seed'), i.e. illustrative outputs, not only descriptions."
+    },
+    {
+      "action": "added",
+      "item": "code, repository, tree/3_Process_Actions.R",
+      "reason": "Parses the GPT press-release JSON (fromJSON on responses_1.json and responses_2_3.json) and filters on the AI-assigned type and ai_date; same role as 2_Process_JSON.R, which the pass kept."
+    },
+    {
+      "action": "added",
+      "item": "code, repository, tree/Validation/helpers.py",
+      "reason": "Contains process_ai_responses and clean_response, which retrieve and recode GPT answers for the validation; the pass listed this file only as a settings item."
+    },
+    {
+      "action": "added",
+      "item": "code, repository, tree/Validation/validation.ipynb",
+      "reason": "Validation notebook comparing GPT answers with the human raters (Table 1); the pass's code verdict names a validation notebook but no item recorded it."
+    }
+  ]
+}

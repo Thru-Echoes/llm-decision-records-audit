@@ -1,0 +1,37 @@
+{
+ "settled": {
+  "paper_key": "B2-034",
+  "items": [
+   {"part":"prompt","source":"main","where":"main p. 3, section 2.4 AI Model Architecture","form":"text","own_material":true,
+    "evidence_quote":"image content based on prompts provided by the",
+    "evidence_note":"The paper says the researcher prompted ChatGPT-4o in natural language but never gives the wording of any prompt.",
+    "coverage":"description_only","coverage_reason":"Prompts are mentioned (also in the abstract, 'natural language prompts') but no prompt text, template or example appears anywhere in the packet."},
+   {"part":"output","source":"main","where":"main p. 4, sections 3.1 and 3.2","form":"text","own_material":true,
+    "evidence_quote":"grid was interpreted independently by ChatGPT-4o, and",
+    "evidence_note":"The paper says ChatGPT-4o interpreted each 50 x 50 m grid cell for 2018 and 2025 and reports only aggregates (agroforestry 32.3% to 4.8%, secondary forest 19.4% to 9.7%). Fig. 2 is a class map drawn from the reconciled interpretations, not the model's own output.",
+    "coverage":"description_only","coverage_reason":"No per-cell descriptive response or confidence rating from the model is given; only aggregate percentages in the text and the Fig. 2 class map drawn from the outputs after manual reconciliation."},
+   {"part":"settings","source":"main","where":"main p. 3, section 2.4 AI Model Architecture","form":"text","own_material":true,
+    "evidence_quote":"capabilities, specifically the latest ChatGPT-4o model as",
+    "evidence_note":"Names the model, 'the latest ChatGPT-4o model', used through the ChatGPT interface, with the orthomosaics input as JPEG. The 1600 x 1200 resize in 2.3 applied to the raw photos before orthomosaic generation, not to the model input.",
+    "coverage":"partial","coverage_reason":"Model name and input format are given; no model snapshot or date, no parameters, no conversation or system setup, and no record of how each grid cell was given to the model."}
+  ],
+  "links": [],
+  "images_viewed": ["main p. 2 (whole page rendered)","main p. 4 (whole page rendered)","main p. 5 (whole page rendered)"],
+  "packet_read": "all",
+  "notes": "The packet's 'links found in the paper' section is empty, so no links are listed and there is no repository. No supplements are in the packet. Fig. 2 (p. 4) is a class map drawn from the reconciled interpretations; the text also gives aggregates, so it is not recorded as an image-form output. Fig. 1, 3 and 4 (pp. 2, 5) show the study area, GSV verification points and UAV/GSV photo pairs, with no prompt or model text.",
+  "parts": [
+   {"part":"prompt","coverage":"description_only","reason":"Researcher prompts to ChatGPT-4o are mentioned but no wording or example is given.","form":"not_given"},
+   {"part":"output","coverage":"description_only","reason":"Only a land use map (Fig. 2) and summary percentages from the outputs appear; the model's responses per grid cell are not given.","form":"not_given"},
+   {"part":"code","coverage":"none","reason":"No code or script for the AI step is mentioned; the model was used through a chat interface.","form":"not_given"},
+   {"part":"settings","coverage":"partial","reason":"Model name (the latest ChatGPT-4o, through the ChatGPT interface) and JPEG orthomosaic input are given; no version date, parameters or conversation setup.","form":"text"}
+  ]
+ },
+ "changes": [
+  {"action":"corrected","item":"output, main, main p. 4, Figure 2 (a) and (b)",
+   "reason":"Fig. 2 is a class map drawn from the outputs; the rules bar recording such a map as an image-form output unless it is the sole trace, and p. 4 text also reports aggregates ('agroforestry declined from 32.3%'). Re-recorded as a text description at sections 3.1 and 3.2."},
+  {"action":"corrected","item":"settings, main, main p. 3, section 2.4 AI Model Architecture",
+   "reason":"The note said the model input was resized to 1600 x 1200; section 2.3 applies that resize to 'The raw aerial photographs' before Metashape orthomosaic generation, so it is not a model input setting. Note and coverage reason fixed; form and coverage kept."},
+  {"action":"corrected","item":"settings, part verdict",
+   "reason":"The reason named input image size as a model setting; that resize applied to the raw photos before orthomosaic generation. Reason now names the model and JPEG input only; coverage partial and form text kept."}
+ ]
+}

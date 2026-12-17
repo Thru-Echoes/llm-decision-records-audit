@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v92c4df12fb24",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "This newsroom announcement summarizes and links to an AI policy without supplying its detailed requirements. It mentions acknowledgement of AI use but does not ask authors to identify particular outputs or sections. Author accountability does not require a description of the human role, and the discussion of AI risks does not ask authors to report limitations. No consequences, venue checks, or outside guidance sources are named."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.8,
+ "usage": {
+  "input": 2906,
+  "cached_input": 2270,
+  "output": 301,
+  "reasoning": 0
+ }
+}

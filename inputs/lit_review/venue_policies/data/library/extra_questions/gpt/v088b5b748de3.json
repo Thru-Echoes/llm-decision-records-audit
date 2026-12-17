@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v088b5b748de3",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must document LLM use, but the excerpt does not require identifying affected content, describing human contributions or output handling, or retaining records. Discussion of AI errors and transparency does not ask authors to report limitations. The prohibition on LLM authorship names no consequence for noncompliance. Springer Nature is developing detection technologies, but the excerpt does not say the venue will or may use them to check submissions. The linked guide to authors is the publisher's own guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 7.7,
+ "usage": {
+  "input": 3934,
+  "cached_input": 2270,
+  "output": 425,
+  "reasoning": 102
+ }
+}

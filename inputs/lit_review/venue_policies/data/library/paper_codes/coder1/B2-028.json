@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "B2-028",
+  "received_date": "2024-06-13",
+  "revised_date": "",
+  "accepted_date": "2025-01-23",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "Each Advocate examines the claim against a curated corpus of texts."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "The Advocates aim to produce an array AC comprising their verdict, the rationale, and the relevant references."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Table 1 compares CLIMINATOR and GPT- 4o across multiple levels of classi\ufb01cation details, revealing several striking patterns."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "In addition to these advocates, GPT-4o acts as a general-purpose advocate."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "OpenAI. GPT-4 technical report, 2023."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "full",
+   "quote": "You are an AI Advocate , responsible for fact -checking user claims about climate change."
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "Each Advocate examines the claim against a curated corpus of texts."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "Lastly, our study uses Climate Feedback annotations as the ground truth, relying on the expertise of climate scientists to provide accurate classi\ufb01cations."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "The arrays AC, re\ufb02ecting the different perspectives inherent to each Advocate\u2019s text corpus, are consolidated by the Mediator LLM, synthesizing these \ufb01ndings into a \ufb01nal judgment."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "Methods",
+   "quote": "The general GPT-4o model21 serves as one Advocate, while other Advocates consist of retrieval-augmented generation (RAG) systems22\u201324 with GPT-4o as the underlying LLM."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI. GPT-4 technical report, 2023."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 1",
+   "quote": "The CLIMINATOR (CLIM) systems incorporate a blend of RAG Advocates (IPCC, WMO, AbsCC, and 1000S) and GPT-4o as non-RAG Advocates."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "Results",
+   "quote": "In addition to these advocates, GPT-4o acts as a general-purpose advocate."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "no",
+  "notes": "CLIMINATOR is the authors\u2019 GPT-based Mediator\u2013Advocate framework, rather than an additional underlying model. The main text identifies GPT-4o, whereas Algorithm 1 and the supplement also use GPT-4/GPT4 terminology; these are treated as naming variations, not clearly reported separate experiments with another model. Generated verdicts and rationales form the evaluated outputs. Verification describes comparison with expert annotations, not a separate human audit of every generated rationale or citation. Prompt templates are included in the supplied supplement, although they contain variable placeholders. No generation settings or dates of model use are reported. Code release on Github is promised without a repository address."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 49.1,
+ "usage": {
+  "input": 85086,
+  "cached_input": 43771,
+  "output": 2881,
+  "reasoning": 576
+ }
+}

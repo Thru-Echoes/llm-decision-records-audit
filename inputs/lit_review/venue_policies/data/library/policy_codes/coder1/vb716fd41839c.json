@@ -1,0 +1,213 @@
+{
+ "form": {
+  "version_id": "vb716fd41839c",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in their paper",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "COPE, along with other organizations, state that AI tools cannot be listed as author of a paper.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "AI tools cannot meet the requirements for authorship and cannot take responsibility for the submitted work, assert conflicts of interest, or manage copyright and license agreements.",
+      "operative_phrase": "cannot meet",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please refer to the COPE website where they present an overview of the current debates.",
+      "operative_phrase": "Please refer",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "the use of AI in writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics.",
+      "operative_phrase": "are fully responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "the content of their manuscript, even parts produced by an AI tool",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "Editors reserve the right to reject any article that appears to be generated by artificial intelligence (AI) tools, whether identified by AI detection software or exhibiting characteristics commonly associated with AI-generated content, including but not limited to lack of original insights, and unnatural tone or style."
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "yes",
+    "quote": "Editors reserve the right to reject any article that appears to be generated by artificial intelligence (AI) tools, whether identified by AI detection software or exhibiting characteristics commonly associated with AI-generated content, including but not limited to lack of original insights, and unnatural tone or style."
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Authors must be transparent in disclosing how AI tools were used in their paper, and are fully responsible for the content of their manuscript, even parts produced by an AI tool, and are thus liable for any breach of publication ethics."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Please refer to the COPE website where they present an overview of the current debates."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The author rules are presented as a summary of COPE's position, with which EDP Sciences explicitly states alignment. 'How AI tools were used' is coded as disclosure of use and purpose, not tool identity or affected sections. 'In their paper' describes scope, not a disclosure location. The referral to COPE is coded as an other instruction. Editorial rejection discretion is recorded in markers rather than author-facing topics. The consequence marker reflects explicit liability for breaches of publication ethics; the excerpt also permits rejection of apparently AI-generated articles, without tying rejection specifically to nondisclosure. No publisher-wide journal coverage is explicitly stated."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 38.9,
+ "usage": {
+  "input": 3559,
+  "cached_input": 3175,
+  "output": 2129,
+  "reasoning": 413
+ }
+}

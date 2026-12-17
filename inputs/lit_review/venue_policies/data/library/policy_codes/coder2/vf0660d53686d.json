@@ -1,0 +1,265 @@
+{
+ "form": {
+  "version_id": "vf0660d53686d",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Additionally, any AI-generated content used within a manuscript must be thoroughly vetted, fact-checked, and disclosed.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI-generated content used within a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "If AI language tools are used in a manuscript, SPE requires authors to clearly explain the use within the methodology or acknowledgement section of the paper.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI language tools are used in a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI language tools are used in a manuscript"
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI language tools are used in a manuscript, SPE requires authors to clearly explain the use within the methodology or acknowledgement section of the paper.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI language tools are used in a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI language tools are used in a manuscript"
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If AI language tools are used in a manuscript, SPE requires authors to clearly explain the use within the methodology or acknowledgement section of the paper.",
+      "operative_phrase": "requires",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI language tools are used in a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If AI language tools are used in a manuscript"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The most important condition is that AI language tools should never be listed as an author.",
+      "operative_phrase": "should never be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "to generate content for their papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Second, the widespread attention ChatGPT recently gained for its capability to assist in drafting scientific papers has the potential to enhance the efficiency and speed of academic and technical writing, and the SPE Board believes it is crucial to use it responsibly and with proper citation and attribution.",
+      "operative_phrase": "is crucial",
+      "phrase_form": "declarative",
+      "scope_quote": "drafting scientific papers",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The policy stipulates that AI-generated content may be used within SPE publications, but under very specific conditions.",
+      "operative_phrase": "may",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI-generated content may be used within SPE publications",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "but under very specific conditions"
+     },
+     {
+      "quote": "Additionally, any AI-generated content used within a manuscript must be thoroughly vetted, fact-checked, and disclosed.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any AI-generated content used within a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references, plagiarism, or misleading content included from AI tools.",
+      "operative_phrase": "will be held responsible",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "content included from AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "Failure to do so could result in the rejection of the work and a possible code of conduct review."
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The authors of the manuscript will be held responsible for any errors, inconsistencies, incorrect references, plagiarism, or misleading content included from AI tools."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is an article about SPE and the energy transition containing a summary of an author AI policy, rather than a standalone policy page. Most AI mentions concern SPE services or events and are not author instructions. The author-policy passage is scoped to AI language tools generating paper content, so its clauses are coded as writing. 'Clearly explain the use' is coded as disclosure of use and purpose/how. Vetting and fact-checking are required, but authors are not explicitly asked to disclose how they checked output. Proper citation and attribution are general instructions, not a prohibition on citing AI as a source. The sentence explaining that tools cannot sign agreements or be held responsible is treated as rationale for the authorship prohibition, not a separate author instruction. ChatGPT is identified and GPT technology discussed, but the text does not define what counts as AI. The excerpt mentions an implemented policy without explicitly directing authors to another policy page. 'Within SPE publications' does not explicitly establish coverage of every publisher journal."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 41.1,
+ "usage": {
+  "input": 4737,
+  "cached_input": 4734,
+  "output": 2343,
+  "reasoning": 347
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "paper_key": "P039",
+ "items": [
+  {"part":"prompt","source":"main","where":"main p. 3, section 3.2 Results (prompt statement)","form":"text","own_material":true,
+   "evidence_quote":"The prompt statement we used is “Canada Goldenrod is a",
+   "evidence_note":"Full prompt for the text classification and report generation step, with placeholders {user name}+{date}+{IP}+{content}, quoted in the paragraph below Table 3.",
+   "coverage":"likely_complete","coverage_reason":"One prompt template given in full with placeholders and instructions; but it is the only prompt shown, and later multimodal prompts are not given."},
+  {"part":"prompt","source":"main","where":"main p. 2, Figure 1","form":"image","own_material":true,
+   "evidence_quote":"","evidence_note":"Framework diagram shows small yellow boxes labelled Prompt with fields (user name, post date, ip, blog content, image results) and Prompt/Response pair examples; field lists only, not wording.",
+   "coverage":"example_only","coverage_reason":"Schematic of prompt fields inside a diagram; no instruction wording, only illustrative boxes."},
+  {"part":"prompt","source":"main","where":"main p. 3, section 3.2 Results (multimodal prompts)","form":"text","own_material":true,
+   "evidence_quote":"New prompts were used to fine-tune the ERNIE-",
+   "evidence_note":"Multimodal prompts combine the ViT image classification results (noted in text form) with the earlier reports; their wording is not given.",
+   "coverage":"description_only","coverage_reason":"The paper says how the new prompts were formed but gives no wording or example."},
+  {"part":"output","source":"main","where":"main p. 3, section 3.2 Results","form":"text","own_material":true,
+   "evidence_quote":"generating an online report, which encompasses five categories of",
+   "evidence_note":"The LLM generates a report with name, date, post type, found or not, location; the paper describes the fields and reports only aggregate metrics (Tables 4, 5, 6), no generated report text.",
+   "coverage":"description_only","coverage_reason":"Output structure is described; no actual model outputs are shown; tables and figures are aggregates."},
+  {"part":"settings","source":"main","where":"main p. 3, Table 3 (main hyper-parameters)","form":"text","own_material":true,
+   "evidence_quote":"main hyper-parameter are presented in Table 3.",
+   "evidence_note":"Table 3 lists fine-tuning method, epochs, learning rate, batch size, seed per model; extracted one cell per line with some cells split (3*10- / 4), so row alignment is partly ambiguous.",
+   "coverage":"partial","coverage_reason":"Main hyper-parameters given, but no model versions, temperature or decoding settings, and platform defaults are not stated."},
+  {"part":"settings","source":"main","where":"main p. 3, section 3.2 Results (multimodal fine-tuning parameters)","form":"text","own_material":true,
+   "evidence_quote":"epochs, with a learning rate of 0.00003 and a batch size of 1. For",
+   "evidence_note":"Fine-tuning parameters for the full update of ChatGLM2 and ERNIE-Lite in the multimodal step, and the LoRA learning rate 0.0008.",
+   "coverage":"partial","coverage_reason":"Stated in prose for the multimodal step; other settings not given."},
+  {"part":"settings","source":"main","where":"main p. 3, section 3.2 Results (platforms)","form":"text","own_material":true,
+   "evidence_quote":"LLMs used in this experiment were fine-tuned",
+   "evidence_note":"Models (Spark-Lite, ERNIE-Lite, ChatGLM2, Llama3) fine-tuned on the iFLYTEK Spark and Baidu Qianfan platforms; no model version strings.",
+   "coverage":"partial","coverage_reason":"Model families and platforms named, without versions or system setup."}
+ ],
+ "links": [
+  {"link":"huggingface:google-bert/bert-base-chinese","own_material":false,"reason":"Footnote 6 cites the public bert-base-chinese baseline model; not the paper's own record. Snapshot has 0 files."}
+ ],
+ "images_viewed": ["main p. 1 (whole page rendered)","main p. 2 (whole page rendered)","main p. 3 (whole page rendered)","main p. 4 (whole page rendered)"],
+ "packet_read": "all",
+ "notes": "No code is mentioned or linked. Platform links (xfyun, Baidu Qianfan) appear only as footnote URLs and are not in the links list. Packet lines 1-810 read; tables extract one cell per line.",
+ "parts": [
+  {"part":"prompt","coverage":"partial","reason":"The text classification and report prompt is given in full; the multimodal prompts are described only, and prompts for other tested models are not stated.","form":"text"},
+  {"part":"output","coverage":"description_only","reason":"The report fields are described; no generated reports or labels are given, only aggregate tables and charts.","form":"not_given"},
+  {"part":"code","coverage":"none","reason":"No code, scripts or repository of the paper's own are mentioned; only a cited public model link.","form":"not_given"},
+  {"part":"settings","coverage":"partial","reason":"Epochs, learning rates, batch sizes and seeds given in Table 3 and prose; no model versions, decoding settings or platform defaults.","form":"text"}
+ ]
+}

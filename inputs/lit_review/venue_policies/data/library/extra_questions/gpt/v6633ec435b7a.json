@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "v6633ec435b7a",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly. Taylor & Francis will retain its discretion over publication of the work, to ensure that integrity and guidelines have been upheld.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    },
+    {
+     "quote": "Authors should not submit manuscripts where Generative AI tools have been used in ways that replace core researcher and author responsibilities, for example: text or code generation without rigorous revision synthetic data generation to substitute missing data without robust methodology generation of any types of content which is inaccurate including abstracts or supplemental materials These types of cases may be subject to editorial investigation.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "code",
+      "research"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides",
+    "investigate"
+   ]
+  },
+  "venue_checks": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "This level of transparency ensures that editors can assess whether Generative AI tools have been used and whether they have been used responsibly.",
+     "kind": "instruction",
+     "applies_to": [
+      "any"
+     ]
+    }
+   ]
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The disclosure requires the tool name, version, how it was used, and the reason, but not identification of particular outputs or manuscript parts. Reviewing, revising, and human oversight are required without requiring authors to describe those activities. Tool version is not a request for settings or usage records. Risks are discussed, but authors are not asked to discuss them. Venue checks is yes based on the stated editorial assessment of disclosed use; no detection tools or requests for records are named. Research ethics guidelines are mentioned generically, without naming an outside source."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 14.4,
+ "usage": {
+  "input": 3827,
+  "cached_input": 2270,
+  "output": 841,
+  "reasoning": 250
+ }
+}

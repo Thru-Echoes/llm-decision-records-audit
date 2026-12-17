@@ -1,0 +1,48 @@
+AGU Advances
+(see below), AGU journals follow a single anonymized peer review model where the names of the authors are visible to the editors and reviewers, but the names of the reviewers are kept confidential. At their discretion reviewers may disclose their name to the authors during the peer review process. AGU will never release the names of reviewers to authors or outside parties without their explicit permission.
+AGU Advances
+follows a single anonymized and transparent peer review model. Author names and affiliations are not revealed to reviewers until they have accepted the request to review, and the reviewer names are never revealed to the authors. When
+AGU Advances
+publishes a paper, we will also make available online the history of the review process, including reviewer comments (anonymous or self-identified) but not reviewer names. Thus, reviewers and authors need to know that their comments may be published on the web, though only in the case of papers that are ultimately accepted for publication.
+Reviewing and AI Tools
+Large Language Models (LLMs) and other generative Artificial Intelligence (AI) tools cannot be used to review a manuscript on behalf of the invited reviewer. All insights and opinions in a review submitted to AGU journals must be those of the invited reviewer or acknowledged co-reviewer. Manuscripts sent to a reviewer are confidential, and there is no guarantee of how LLMs and other generative AI tools send, save, view or use manuscripts shared on their platforms. Uploading manuscripts or the intellectual property of those under review to LLMs and other generative AI tools violates the confidentiality of the peer review process and is not permitted. Any use of LLMs and other generative AI tools to smooth language or check references should be reviewed by the human reviewer and be limited to the reviewer’s own text, not the text of the manuscript to maintain confidentiality. This use should also be disclosed to the editor upon submission of the review.
+Co-Reviewer Program
+All AGU journals also participate in co-review. In an official co-review one or two junior scientists, research assistants, postdocs or similar assist in all stages of the review as a learning experience and are given credit via the reviewer form in the submission system.
+Data and Software Policy
+AGU requires that the underlying data needed to understand, evaluate, and build upon the reported research be available at the time of peer review and publication. For more information and guidance, visit the
+Data and Software for Authors page
+.
+[...]
+taxonomy. This is used to describe the specific contributions of each coauthor to the paper, to learn more please visit
+https://credit.niso.org/
+. A CRediT Taxonomy is required for the following journals:
+AGU Advances, Earth and Space Science,
+and
+JGR- Solid Earth.
+Authorship and AI Tools
+According to the
+Committee on Publication Ethics
+(COPE), and endorsed by AGU Publications, Artificial Intelligence (AI) tools, such as ChatGPT, are not permitted as authors as they cannot take responsibility for submitted works, however their use should be fully transparent. As non-legal entities AI tools cannot assert the presence or absence of conflicts of interest nor manage copyright and license agreements. Authors who use AI tools in the writing of a manuscript, production of images or graphical elements of the paper, or in the collection and analysis of data, must be transparent by disclosing details of use, including which AI tool was used and how it was used, in the Materials and Methods (or similar section) of the paper. Authors are fully responsible for the content of their manuscript, even those parts produced by an AI tool, and are thus responsible for any breach of publication ethics.
+For more general guidance and best practices on AI technology use in scholarly publishing, please visit
+Wiley’s Best Practice Guidelines on Research Integrity and Publishing Ethics
+.
+Group Authorship Policy
+A group or team of authors should only be listed as a coauthor if they meet the criteria above. The group must have contributed significantly to research and preparation of the paper. Otherwise, the group should be appropriately acknowledged in the Acknowledgements Section.
+If the group meets the co-author criteria, add a list of each person in the group and institutional affiliations as an appendix at the end of the manuscript. A copy of an email sent to all individuals in the group notifying them of co-authorship status must also be submitted.
+Authorship: Inclusion in Global Research
+[...]
+Inflammatory
+These comments do not provide feedback authors can use to revise their work. Review comments should give the authors actionable feedback. Review comments should avoid inflammatory and personal attacks.
+Bringing personal issues into a review: e.g., “These authors have a history of doing X, this study is useless just like their previous study on Y.”
+Personal attacks should always be withheld. Reviews must be objective and unbiased. If a reviewer cannot ensure this, then they should recuse themselves from the review. If any conflicts of interest are present that could impact a review, reviewers must disclose this to the Editor prior to accepting a review invitation.
+Personal attack
+Reviews should be unbiased, respectful, and constructive. Personal attacks that call an author’s character into question should never be included in a peer review.
+Reviewing and AI Tools
+Large Language Models (LLMs) and other generative Artificial Intelligence (AI) tools cannot be used to review a manuscript on behalf of the invited reviewer. All insights and opinions in a review submitted to AGU journals must be those of the invited reviewer or acknowledged co-reviewer. Manuscripts sent to a reviewer are confidential, and there is no guarantee of how LLMs and other generative AI tools send, save, view or use manuscripts shared on their platforms. Uploading manuscripts or the intellectual property of those under review to LLMs and other generative AI tools violates the confidentiality of the peer review process and is not permitted. Any use of LLMs and other generative AI tools to smooth language or check references should be reviewed by the human reviewer and be limited to the reviewer’s own text, not the text of the manuscript to maintain confidentiality. This use should also be disclosed to the editor upon submission of the review.
+For more general guidance and best practices on AI technology use in scholarly publishing, please visit
+Wiley’s Best Practice Guidelines on Research Integrity and Publishing Ethics
+.
+Inclusive Practices
+AGU is committed to reducing bias in peer review, and we ask our reviewers to minimize the influence that their unconscious biases have on their recommendations by:
+Focusing on the research in the article, not the author’s attributes such as their name, language, institutional affiliation, nationality, and gender
+Being aware of potential unconscious biases that you may have

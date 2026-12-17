@@ -1,0 +1,10 @@
+or the acquisition, analysis, or interpretation of data for the work and who have been involved in drafting the
+work or revising it critically for important intellectual content. All authors take individual and joint
+responsibility for the integrity and accuracy of the work.
+Individuals who contributed to the paper in another manner, for instance by securing funding, making
+facilities or other resources available, etc., may be recognised by way of mention in the acknowledgements
+section, but are not ordinarily included amongst the authors.
+Large-Language Models (LLMs), generative AI, and chatbots must not be listed as an author. Authors must,
+however, acknowledge all sources and contributors included in their work. Where AI tools are used, such use
+must be justified, acknowledged and documented appropriately.
+Page 2 of 2

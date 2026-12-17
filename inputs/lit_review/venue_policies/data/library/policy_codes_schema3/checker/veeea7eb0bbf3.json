@@ -1,0 +1,147 @@
+{
+ "form": {
+  "final": {
+   "version_id": "veeea7eb0bbf3",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Generative artificial intelligence (GenAI) tools and other large language models (LLMs) cannot be listed as authors as these tools do not meet MDPI\u2019s requirements for authorship .",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "no",
+     "clauses": []
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "no",
+     "quote": ""
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Please read the criteria to qualify for authorship."
+    }
+   },
+   "notes": "The authorship-criteria referral is counted as a policy-page pointer; the marker does not require an AI-specific policy page. The referral is general authorship guidance, not a separate AI instruction. Expanding GenAI and LLM abbreviations is not treated as defining AI. Line breaks in the AI-authorship quote have been normalized to spaces."
+  },
+  "resolutions": [
+   {
+    "slot": "markers.points_to_other_page",
+    "coder1": "no",
+    "coder2": "yes",
+    "final": "yes",
+    "status": "coder2 correct",
+    "reason": "\u201cPlease read the criteria to qualify for authorship.\u201d directs authors to the authorship criteria immediately after the AI-authorship prohibition. The marker covers referrals to another policy page, not only an AI-specific policy page."
+   }
+  ],
+  "notes": "Used coder 2's form as the starting point. No agreed topic or marker values were changed."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 24.7,
+ "usage": {
+  "input": 4986,
+  "cached_input": 3204,
+  "output": 1284,
+  "reasoning": 331
+ }
+}

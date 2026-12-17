@@ -1,0 +1,307 @@
+{
+ "form": {
+  "version_id": "v235e73ab6bbc",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "To ensure that AI is used appropriately, researchers need be proactive in mitigating risks to research integrity by: \u2022 critically evaluating AI tools to understand the data that they\u2019ve been trained on \u2022 ensuring appropriate data handling \u2022 being transparent about when and how AI has been used",
+      "operative_phrase": "need be proactive",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "If you have used AI responsibly as part of your research you should detail this in the methods or acknowledgements section.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "as part of your research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If you have used AI responsibly as part of your research"
+     },
+     {
+      "quote": "The key principle is to be transparent about the use of AI tools in your research or article writing.",
+      "operative_phrase": "is to be transparent",
+      "phrase_form": "declarative",
+      "scope_quote": "in your research or article writing",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research",
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "To ensure that AI is used appropriately, researchers need be proactive in mitigating risks to research integrity by: \u2022 critically evaluating AI tools to understand the data that they\u2019ve been trained on \u2022 ensuring appropriate data handling \u2022 being transparent about when and how AI has been used",
+      "operative_phrase": "need be proactive",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "To ensure that AI is used appropriately, researchers need be proactive in mitigating risks to research integrity by: \u2022 critically evaluating AI tools to understand the data that they\u2019ve been trained on \u2022 ensuring appropriate data handling \u2022 being transparent about when and how AI has been used",
+      "operative_phrase": "need be proactive",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If you have used AI responsibly as part of your research you should detail this in the methods or acknowledgements section.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "as part of your research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": "If you have used AI responsibly as part of your research"
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Please also note that AI does not meet the criteria for authorship, so cannot be listed as a co-author of your article.",
+      "operative_phrase": "cannot be listed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "While most publishers will allow you to use AI for tasks like language polishing, including AIgenerated images in your article may not be permitted.",
+      "operative_phrase": "may not be permitted",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "including AIgenerated images in your article",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Given the fast-moving and technologically complex nature of this field, you should seek advice from your institution on how best to approach these issues.",
+      "operative_phrase": "should",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "To ensure that AI is used appropriately, researchers need be proactive in mitigating risks to research integrity by: \u2022 critically evaluating AI tools to understand the data that they\u2019ve been trained on \u2022 ensuring appropriate data handling \u2022 being transparent about when and how AI has been used",
+      "operative_phrase": "need be proactive",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "in research",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Particular care should be taken with research that relies on data from past studies where this may be the case \u2013 for example building a machine learning model from it.",
+      "operative_phrase": "should be taken",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "research that relies on data from past studies",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "research"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "where this may be the case"
+     },
+     {
+      "quote": "AI: This is a fast-moving area, so check the latest guidance on the appropriate use of AI before submitting your article.",
+      "operative_phrase": "check",
+      "phrase_form": "imperative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "before submitting your article"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "yes",
+    "quote": "This includes software to spot plagiarism, image manipulation and the undeclared use of AI. A manuscript will most likely be rejected before publication if an ethical problem is identified."
+   },
+   "editor_discretion": {
+    "value": "yes",
+    "quote": "If concerns are raised about an article after publication, the publisher may launch an investigation in line with their policies and COPE guidelines."
+   },
+   "addresses_reviewers": {
+    "value": "yes",
+    "quote": "AI in Peer Review: Reviewers must not upload text or images from an unpublished manuscript into a generative AI tool, as this may infringe upon intellectual property rights. Generative AI may only be used to improve the language of a peer review report."
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "no",
+    "quote": ""
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "Taylor & Francis AI Policy"
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "This is an early-career researcher toolkit, not a publisher's own journal policy. Researcher-facing AI guidance is treated as applicable to authors conducting research. The proactive-risk-mitigation lead-in and its three bullets are retained together because the bullets depend on the lead-in; its evaluation and data-handling requirements also go under other_instruction. 'When and how AI has been used' is coded as timing and purpose disclosure, although 'when' does not explicitly demand a calendar date. The later instruction to 'detail this' is coded as disclosure of use and location without inferring additional required details. The image sentence reports a possible publisher restriction, not a universal ban; the extracted spelling 'AIgenerated' is retained. Permission for language polishing is not an exemption from disclosure. The past-study-data passage begins after omitted context, so the full antecedent of 'where this may be the case' is unavailable. The rejection and investigation passages concern ethical problems generally, with undeclared AI explicitly included in the detection context; the publisher's optional investigation is coded as discretion. General authorship accountability is not specifically accountability for AI output. Reviewer-only upload and language-use restrictions are recorded only in the reviewer marker. The high-stakes research passage mentions AI as a research area, not as a tool-use instruction."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 54453.1,
+ "usage": {
+  "input": 4566,
+  "cached_input": 4563,
+  "output": 2901,
+  "reasoning": 384
+ }
+}

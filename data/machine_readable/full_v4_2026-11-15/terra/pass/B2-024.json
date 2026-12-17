@@ -1,0 +1,181 @@
+{
+ "paper_key": "B2-024",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 10, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "You are a qualitative coder who is annotating news articles from agricultural news",
+   "evidence_note": "The zero-shot prompt template includes placeholders for article content and the coding question.",
+   "coverage": "likely_complete",
+   "coverage_reason": "The displayed template has opening and closing delimiters, instructions, and both placeholders."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 7, Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Does this text explicitly reference the negative impacts of climate change on human health?",
+   "evidence_note": "Final codebook questions and instructions for threat and efficacy classifications.",
+   "coverage": "partial",
+   "coverage_reason": "The final codebook continues on page 8."
+  },
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Does this text explicitly reference any mitigation strategies?",
+   "evidence_note": "Continuation of final codebook questions for action and psychological-distance classifications.",
+   "coverage": "partial",
+   "coverage_reason": "This is the continuation of the codebook begun on page 7."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement table 1.docx, S-Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Does the text explicitly reference the negative impacts of climate change on the economy?",
+   "evidence_note": "Initial and final coding-question wording is provided alongside selected revision examples.",
+   "coverage": "partial",
+   "coverage_reason": "The table documents revisions and selected initial versions, not necessarily every pilot prompt version."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement data sheet 1.csv",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "climate change.\",803,0,0,0,0,0,0,1,0,1,0",
+   "evidence_note": "Article-level binary coding results accompany the AgriNews sample.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the CSV after 40,000 characters; generated coding reasons are not shown in the displayed columns."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement data sheet 2.csv",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "https://www.context.news/)\",1076,0,0,0,0,0,0,1,1,1,0",
+   "evidence_note": "Article-level binary coding results accompany the AGweek sample.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the CSV after 40,000 characters; generated coding reasons are not shown in the displayed columns."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement data sheet 3.csv",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Get local news delivered to your inbox!\",495,0,1,0,0,0,0,0,0,0,0",
+   "evidence_note": "Article-level binary coding results accompany the AgUpdate sample.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the CSV after 40,000 characters; generated coding reasons are not shown in the displayed columns."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement data sheet 5.xlsx, Sheet1",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Hike now for exercise and observations. Enjoy winter outdoors, but with caution.\t0\t0\t0\t1",
+   "evidence_note": "The spreadsheet contains pilot LLM classifications for individual articles.",
+   "coverage": "partial",
+   "coverage_reason": "The packet cuts the spreadsheet text after 40,000 characters; it covers the pilot rather than all final-dataset outputs."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement table 1.docx, S-Table 2",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The article links climate change driven drought to severe corn yield losses (up to 90% during flowering), indicating a direct negative economic impact on agriculture.",
+   "evidence_note": "Selected LLM decisions and their generated coding reasons illustrate codebook revisions.",
+   "coverage": "partial",
+   "coverage_reason": "These are selected decisions and reasons from the refinement process."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement table 1.docx, S-Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The article mentions climate change causing extreme weather and risks to farms, but it does not explicitly state economic impacts (e.g., reduced yields, prices, revenues) caused by climate change.",
+   "evidence_note": "Selected incorrect LLM coding decisions and their generated reasons are reproduced.",
+   "coverage": "partial",
+   "coverage_reason": "The table contains selected errors, not the full set of coding decisions and reasons."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 9, Data analysis",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "We utilized GPT-5 to perform the analysis in this study.",
+   "evidence_note": "The model family is named.",
+   "coverage": "partial",
+   "coverage_reason": "The model name is given, but the exact snapshot and generation parameters are not."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 9, Data collection",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "the LLM used in this study had a maximum context window of 4,097 tokens.",
+   "evidence_note": "The paper reports a context-window constraint used to exclude long articles.",
+   "coverage": "partial",
+   "coverage_reason": "This provides one claimed technical constraint, not the full model configuration."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 4 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)",
+  "Picture: main p. 16 (whole page rendered)",
+  "Picture: main p. 17 (whole page rendered)"
+ ],
+ "packet_read": "all",
+ "notes": "The packet truncates the displayed CSV and spreadsheet extracts. The supplement contains human pilot codes as well as LLM codes; the former are not model outputs. Figure 1 is a workflow diagram, not runnable code. The links-found section lists no links. The paper reports a 4,097-token context window for GPT-5; this is recorded as its claim.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "The template and final codebook questions are readable, with selected initial and revised questions. The complete sequence of pilot versions is not established.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "partial",
+   "reason": "Article-level binary classifications and selected pilot decisions and reasons are readable. The packet truncates the data sheets, and the generated reasons for all classifications are not provided.",
+   "form": "text"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "The paper describes the coding workflow but provides no identifiable runnable AI-step script or listing.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "GPT-5 and a claimed context-window limit are stated; the exact model snapshot, temperature and other generation settings are missing.",
+   "form": "text"
+  }
+ ]
+}

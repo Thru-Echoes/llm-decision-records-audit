@@ -1,0 +1,156 @@
+{
+ "form": {
+  "paper_key": "P005",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025-07-21",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "We also used the LLM on a subset of the dataset to enhance its ability to detect and classify wildlife products based on their intended use."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "Another ablation study was conducted to evaluate the impact of different prompting strategies on the performance of LLM variants for classifying product types and species."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "An important part of the method was to keep the VLM and the LLM independent so that any of those could be swapped out in the future when better models are available."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "BLIP-2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "For image understanding tasks, we used the Visual Language Model (VLM) BLIP-2 paired with the OPT 2.7B variant."
+   },
+   {
+    "name": "Llama 3.1 8B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "In zero-shot settings, Llama 3.1 8B shows decent performance."
+   },
+   {
+    "name": "Llama 3.2 1B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The results indicate that larger models, such as Llama 3.1 8B, consistently outperform their smaller counterparts, Llama 3.2 1B, across all configurations."
+   },
+   {
+    "name": "FLAN T5",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "For image understanding tasks, we used the Visual Language Model (VLM) BLIP-2 paired with the OPT 2.7B variant."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "The models tested include Llama 3 [9] (3.1 8B and 3.2 1B variants), and FLAN T5 [4] (XL)."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "It achieves a score of 0.69 without any fine-tuning, which increases to 90% with just the addition of 5% finetuning labeled data."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "For image understanding tasks, we used the Visual Language Model (VLM) BLIP-2 paired with the OPT 2.7B variant."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "For the wildlife name identification, we use a multi-step process to evaluate the predicted wildlife names against the ground truth."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We were able to showcase the capability of our method in predicting the product types and wildlife species names, and then using them to identify the IUCN and CITES status."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "3.2 Step 1: Image Description Generation.",
+   "quote": "Each advertisement image I is input into the Vision Language Model (VLM) BLIP-2 [17], specifically chosen for its advanced capabilities in generating detailed captions from visual data."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex Vaughan, et al. 2024. The llama 3 herd of models. arXiv preprint arXiv:2407.21783 (2024)."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Figure 3",
+   "quote": "The BLIP 2 Q-Former generates a textual description from the image of a silky shark jaw to add additional context to the listing title."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "1 Introduction",
+   "quote": "We also used the LLM on a subset of the dataset to enhance its ability to detect and classify wildlife products based on their intended use."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "BLIP-2 is reported with its OPT 2.7B backbone as one tool entry. RoBERTa, ResNet and ViT are supervised classifier baselines, not generative-AI uses under the coding definition. Generated image captions serve as downstream model inputs; the paper does not report generating images. Fine-tuning proportions and prompting conditions are reported, but actual prompt text and generation settings are absent. End-task outputs are tested against ground truth, but separate verification of BLIP-2 captions is not described. The code/data repository https://github.com/kinshuk1207/wildlifevlm is referenced but its contents are not supplied. The prompting discussion contains an apparent model-name inconsistency, referring once to Llama 3.2 8B rather than the otherwise reported Llama 3.1 8B."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 78.2,
+ "usage": {
+  "input": 34990,
+  "cached_input": 32964,
+  "output": 4735,
+  "reasoning": 1306
+ }
+}

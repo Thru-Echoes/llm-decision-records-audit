@@ -1,0 +1,211 @@
+{
+ "form": {
+  "final": {
+   "version_id": "v40d028c0636c",
+   "has_author_ai_text": "yes",
+   "topics": {
+    "disclose_use": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Publishers permit the use of generative AI at varying degrees, provided it is noted in the Acknowledgements or Materials and Methods sections.",
+       "operative_phrase": "permit",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments",
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "provided it is noted in the Acknowledgements or Materials and Methods sections"
+      },
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used, this must be declared with sufficient details via the cover letter, with transparency about their use in the Materials and Methods section and product details provided in the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission",
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": "In situations where AI or AI-assisted tools have been used"
+      }
+     ]
+    },
+    "disclose_tool_name": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_version": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_provider": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_purpose": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_prompts": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_date_of_use": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_sections_affected": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclose_verification": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "disclosure_location": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Publishers permit the use of generative AI at varying degrees, provided it is noted in the Acknowledgements or Materials and Methods sections.",
+       "operative_phrase": "permit",
+       "phrase_form": "declarative",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "acknowledgments",
+        "methods"
+       ],
+       "place_logic": "any of",
+       "condition": "provided it is noted in the Acknowledgements or Materials and Methods sections"
+      },
+      {
+       "quote": "In situations where AI or AI-assisted tools have been used, this must be declared with sufficient details via the cover letter, with transparency about their use in the Materials and Methods section and product details provided in the Acknowledgements section.",
+       "operative_phrase": "must",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "unspecified"
+       ],
+       "excludes": [],
+       "places": [
+        "cover_letter_or_submission",
+        "methods",
+        "acknowledgments"
+       ],
+       "place_logic": "all of",
+       "condition": "In situations where AI or AI-assisted tools have been used"
+      }
+     ]
+    },
+    "declaration_statement": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_author": {
+     "addressed": "yes",
+     "clauses": [
+      {
+       "quote": "Tools such as ChatGPT and other large language models do not meet authorship criteria, primarily because they cannot be held accountable for what they write, and thus cannot be listed as authors on manuscripts.",
+       "operative_phrase": "cannot be listed",
+       "phrase_form": "modal or directive word",
+       "applies_to": [
+        "writing"
+       ],
+       "excludes": [],
+       "places": [],
+       "place_logic": "not applicable",
+       "condition": ""
+      }
+     ]
+    },
+    "no_ai_images": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_confidential_upload": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "no_ai_as_cited_source": {
+     "addressed": "no",
+     "clauses": []
+    },
+    "other_instruction": {
+     "addressed": "no",
+     "clauses": []
+    }
+   },
+   "markers": {
+    "defines_ai": {
+     "value": "yes",
+     "quote": "Put simply, AI is a field that applies computer science to robust datasets for problem solving. This can come in the form of organising and sorting data, generating new data, and recognising patterns, among many other things."
+    },
+    "consequence_stated": {
+     "value": "no",
+     "quote": ""
+    },
+    "editor_discretion": {
+     "value": "no",
+     "quote": ""
+    },
+    "addresses_reviewers": {
+     "value": "yes",
+     "quote": "For review reports, the use of AI tools is generally not permitted."
+    },
+    "addresses_editors": {
+     "value": "no",
+     "quote": ""
+    },
+    "authors_responsible": {
+     "value": "no",
+     "quote": ""
+    },
+    "exempts_language_editing": {
+     "value": "no",
+     "quote": ""
+    },
+    "template_wording_given": {
+     "value": "no",
+     "quote": ""
+    },
+    "points_to_other_page": {
+     "value": "yes",
+     "quote": "Regarding AI tools in manuscript preparation, MDPI follows the Committee on Publications Ethics (COPE) position statement."
+    }
+   },
+   "notes": "This is an explanatory blog article, not a standalone policy page. The general statement about publishers is retained separately from the MDPI-specific disclosure requirement; the former offers alternative locations, while the latter names three locations together. 'Sufficient details', 'transparency about their use', and 'product details' do not explicitly specify a tool name, version, provider, purpose, or other particular disclosure item, so none is inferred. Declaring use in a cover letter does not explicitly require a dedicated AI declaration section or form. Descriptions of AI capabilities and benefits are treated as informational rather than author instructions. The confidentiality restriction concerns reviewers, not authors. The inability of AI to be accountable does not explicitly establish author responsibility. The authorship clause is coded as covering writing because it expressly mentions 'what they write'; this does not imply an exception allowing AI authorship for other uses."
+  },
+  "resolutions": [
+   {
+    "slot": "no_ai_author.applies_to",
+    "coder1": "unspecified",
+    "coder2": "writing",
+    "final": "writing",
+    "status": "coder2 correct",
+    "reason": "The clause explicitly identifies writing through 'what they write' as the activity underlying the authorship restriction. Because the sentence names this use, 'writing' is better supported than 'unspecified'."
+   }
+  ],
+  "notes": "Used coder 2 as the base; no agreed-on slots were changed. The forms also differ outside the supplied difference list in their coding of 'permit' and the length of the reviewer-marker quote; coder 2's source-supported versions are retained."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 47.2,
+ "usage": {
+  "input": 7861,
+  "cached_input": 3204,
+  "output": 2509,
+  "reasoning": 859
+ }
+}

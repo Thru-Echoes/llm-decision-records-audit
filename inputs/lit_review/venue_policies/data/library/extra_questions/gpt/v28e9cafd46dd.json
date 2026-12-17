@@ -1,0 +1,117 @@
+{
+ "form": {
+  "version_id": "v28e9cafd46dd",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "parts or sections only",
+   "quotes": [
+    {
+     "quote": "You are required to inform us of any AI-generated content appearing in your work (including text, images, or translations) when you submit any form of content to Sage or Corwin, including journal articles, manuscripts and book proposals.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images",
+      "translation"
+     ]
+    },
+    {
+     "quote": "As outlined above you must clearly reveal any AI-generated content within your submission. Detail where the AI-generated content appears, using the disclosure template found at the end of these guidelines and provide this disclosure along with your submission.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing",
+      "images",
+      "translation"
+     ]
+    },
+    {
+     "quote": "Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Final prompt given: Final response generated:",
+     "kind": "example",
+     "applies_to": [
+      "unspecified"
+     ]
+    },
+    {
+     "quote": "Please include all of the prompts & responses used in your submission and indicate where in your submission the AI generated content appears.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "records_what": [
+    "prompts",
+    "outputs"
+   ],
+   "records_how": [
+    "unspecified"
+   ]
+  },
+  "limitations": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "In your submission, if you have included AI-generated content, you should appropriately acknowledge the constraints of LLMs, including the potential for bias, inaccuracies, and knowledge gaps.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ]
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Where we identify published articles or content with undisclosed use of generative AI tools for content generation, we will take appropriate corrective action.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "correct"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The disclosure rules request locations of AI-generated content without specifying a finer reporting grain. Human review is required, but authors need not describe that review or report how outputs were changed. Records accompany the disclosure; their storage location is not specified. Corrective action is promised without specifying its form. Identifying undisclosed use does not expressly establish a checking procedure. WAME, COPE and STM resources appear under Further information, but are not expressly identified as the source or basis of these rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 27.1,
+ "usage": {
+  "input": 3965,
+  "cached_input": 2270,
+  "output": 1518,
+  "reasoning": 770
+ }
+}

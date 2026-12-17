@@ -1,0 +1,12 @@
+{
+ "paper_key": "B2-032",
+ "task": "pass",
+ "model": "sonnet",
+ "started": "2026-11-16T02:21:45Z",
+ "finished": "2026-11-16T02:22:19Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 39134,
+ "subagent_tokens": 100151,
+ "tool_uses": 19,
+ "notice_matches_file": true
+}

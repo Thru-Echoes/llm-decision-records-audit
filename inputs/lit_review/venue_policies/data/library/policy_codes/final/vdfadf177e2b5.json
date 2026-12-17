@@ -1,0 +1,316 @@
+{
+ "version_id": "vdfadf177e2b5",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We request that authors who have used AI or AI-assisted tools include a declaration statement at the end of their manuscript where they specify the tool and the reason for using it.",
+     "operative_phrase": "request",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "their manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": "who have used AI or AI-assisted tools"
+    },
+    {
+     "quote": "Moreover, we require authors to keep us informed and acknowledge the use of AI-assisted writing during the submission process.",
+     "operative_phrase": "require",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-assisted writing",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We request that authors who have used AI or AI-assisted tools include a declaration statement at the end of their manuscript where they specify the tool and the reason for using it.",
+     "operative_phrase": "request",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "their manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": "who have used AI or AI-assisted tools"
+    }
+   ]
+  },
+  "disclose_version": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_provider": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We request that authors who have used AI or AI-assisted tools include a declaration statement at the end of their manuscript where they specify the tool and the reason for using it.",
+     "operative_phrase": "request",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "their manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": "who have used AI or AI-assisted tools"
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We request that authors who have used AI or AI-assisted tools include a declaration statement at the end of their manuscript where they specify the tool and the reason for using it.",
+     "operative_phrase": "request",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "their manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": "who have used AI or AI-assisted tools"
+    },
+    {
+     "quote": "Moreover, we require authors to keep us informed and acknowledge the use of AI-assisted writing during the submission process.",
+     "operative_phrase": "require",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI-assisted writing",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We request that authors who have used AI or AI-assisted tools include a declaration statement at the end of their manuscript where they specify the tool and the reason for using it.",
+     "operative_phrase": "request",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "their manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [
+      "declaration_section"
+     ],
+     "place_logic": "any of",
+     "condition": "who have used AI or AI-assisted tools"
+    }
+   ]
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "We must know that AI programs are not considered authors of a manuscript, and since they do not receive the credit, they also do not bear responsibility.",
+     "operative_phrase": "are not considered",
+     "phrase_form": "declarative",
+     "scope_quote": "of a manuscript",
+     "scope_names_uses": "no",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "This is why we need humans to supervise AI bots and verify the accuracy of all information submitted for publication.",
+     "operative_phrase": "need",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when writing manuscripts",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Most publishers allow the use of AI writing tools during manuscript preparation as long as it is used to improve, and not wholly generate, sentences.",
+     "operative_phrase": "allow",
+     "phrase_form": "declarative",
+     "scope_quote": "AI writing tools during manuscript preparation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "as long as it is used to improve, and not wholly generate, sentences"
+    },
+    {
+     "quote": "Elsevier\u2019s policy also allows authors to use AI tools to improve the readability and language of their submissions but emphasises that the generated output is ultimately reviewed by the author(s) to avoid mistakes.",
+     "operative_phrase": "allows",
+     "phrase_form": "declarative",
+     "scope_quote": "to improve the readability and language of their submissions",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors are solely responsible for any mistakes in AI-assisted writing that find their way into manuscripts.",
+     "operative_phrase": "are solely responsible",
+     "phrase_form": "declarative",
+     "scope_quote": "AI-assisted writing",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "While it is advisable to familiarise oneself with AI writing technology, it is equally advisable to be aware of its risks and limitations.",
+     "operative_phrase": "is advisable",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "AI writing technology",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "yes",
+   "quote": "In recent years, there has also been an increase in the use of \u201cGenerative AI,\u201d which can produce write-ups that appear to have been drafted by humans."
+  },
+  "consequence_stated": {
+   "value": "no",
+   "quote": ""
+  },
+  "editor_discretion": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_reviewers": {
+   "value": "no",
+   "quote": ""
+  },
+  "addresses_editors": {
+   "value": "no",
+   "quote": ""
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "Authors are solely responsible for any mistakes in AI-assisted writing that find their way into manuscripts."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "yes",
+   "quote": "Visit this resource for more details."
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "This is an explanatory article containing policy statements rather than a standalone policy page. The statement about what most publishers allow is retained as author-facing guidance, not evidence of publisher-wide coverage. The declaration request names no particular kind of AI use, so applies_to is unspecified; the declaration section is explicitly placed at the end of the manuscript. Verification instructions concern performing checks, not disclosing those checks. The sentence about information appearing in the published article describes publication practice rather than an additional author instruction. Data leakage and impaired scientific credibility are described as risks, not upload prohibitions or consequences of policy noncompliance. Mentioning reviewers and editors as beneficiaries of guidance does not give them rules. The human- and AI-generated summaries are not disclosure templates. The no-authorship clause uses its operative declarative wording rather than the introductory wording about what readers must know."
+}

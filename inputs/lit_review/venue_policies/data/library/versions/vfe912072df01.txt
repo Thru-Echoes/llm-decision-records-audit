@@ -1,0 +1,83 @@
+Ethics in publishing
+Submission declaration
+Authorship
+Changes to authorship
+Declaration of competing interests
+Funding sources
+Declaration of generative AI in scientific writing
+Preprints
+Use of inclusive language
+Reporting sex- and gender-based analyses
+Jurisdictional claims
+Writing and formatting
+File format
+[...]
+Keywords
+Highlights
+Graphical abstract
+Math formulae
+Tables
+Figures, images and artwork
+Generative AI and Figures, images and artwork
+Supplementary material
+Video
+Research data
+Data statement
+Data linking
+Co-submission of related data, methods or protocols
+[...]
+Authors must disclose any funding sources who provided financial support for the conduct of the research and/or preparation of the article. The role of sponsors, if any, should be declared in relation to the study design, collection, analysis and interpretation of data, writing of the report and decision to submit the article for publication. If funding sources had no such involvement this should be stated in your submission.
+List funding sources in this standard way to facilitate compliance to funder's requirements:
+Funding: This work was supported by the National Institutes of Health [grant numbers xxxx, yyyy]; the Bill & Melinda Gates Foundation, Seattle, WA [grant number zzzz]; and the United States Institutes of Peace [grant number aaaa].
+It is not necessary to include detailed descriptions on the program or type of grants, scholarships and awards. When funding is from a block grant or other resources available to a university, college, or other research institution, submit the name of the institute or organization that provided the funding.
+If no funding has been provided for the research, it is recommended to include the following sentence:
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+Declaration of generative AI in scientific writing
+Authors must declare the use of generative AI in scientific writing upon submission of the paper. The following guidance refers only to the writing process, and not to the use of AI tools to analyse and draw insights from data as part of the research process:
+Generative AI and AI-assisted technologies should only be used in the writing process to improve the readability and language of the manuscript.
+The technology must be applied with human oversight and control and authors should carefully review and edit the result, as AI can generate authoritative-sounding output that can be incorrect, incomplete or biased. Authors are ultimately responsible and accountable for the contents of the work.
+Authors must not list or cite AI and AI-assisted technologies as an author or co-author on the manuscript since authorship implies responsibilities and tasks that can only be attributed to and performed by humans.
+The use of generative AI and AI-assisted technologies in scientific writing must be declared by adding a statement at the end of the manuscript when the paper is first submitted. The statement will appear in the published work and should be placed in a new section before the references list. An example:
+Title of new section: Declaration of generative AI and AI-assisted technologies in the writing process.
+Statement: During the preparation of this work the author(s) used [NAME TOOL / SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.
+The declaration does not apply to the use of basic tools, such as tools used to check grammar, spelling and references. If you have nothing to disclose, you do not need to add a statement.
+Please read Elsevier’s author policy on the use of generative AI and AI-assisted technologies, which can be found in our
+GenAI Policies for journals
+.
+Please note: to protect authors’ rights and the confidentiality of their research, this journal does not currently allow the use of generative AI or AI-assisted technologies such as ChatGPT or similar services by reviewers or editors in the peer review and manuscript evaluation process, as is stated in our
+GenAI Policies for journals
+. We are actively evaluating compliant AI tools and may revise this policy in the future.
+Preprints
+Preprint sharing
+Authors may share preprints in line with Elsevier's
+article sharing policy
+. Sharing preprints, such as on a preprint server, will not count as prior publication.
+We advise you to read our policy on
+[...]
+Provide captions in a separate file.
+Color artwork
+If you submit usable color figures with your accepted article, we will ensure that they appear in color online.
+Please ensure that color images are accessible to all, including those with impaired color vision. Learn more about
+color and web accessibility
+.
+Generative AI and Figures, images and artwork
+Please read our policy on the use of generative AI and AI-assisted tools in figures, images and artwork, which can be found in Elsevier’s
+GenAI Policies for Journals
+. This policy states:
+We do not permit the use of Generative AI or AI-assisted tools to create or alter images in submitted manuscripts.
+The only exception is if the use of AI or AI-assisted tools is part of the research design or methods (for example, in the field of biomedical imaging). If this is the case, such use must be described in a reproducible manner in the methods section, including the name of the model or tool, version and extension numbers, and manufacturer.
+The use of generative AI or AI-assisted tools in the production of artwork such as for graphical abstracts is not permitted. The use of generative AI in the production of cover art may in some cases be allowed, if the author obtains prior permission from the journal editor and publisher, can demonstrate that all necessary rights have been cleared for the use of the relevant material, and ensures that there is correct content attribution.
+Supplementary material
+We encourage the use of supplementary materials such as applications, images and sound clips to enhance research. Some guidelines:
+Supplementary material should be accurate and relevant to the research.
+Cite all supplementary files in the manuscript text.
+Submit supplementary materials at the same time as your article. Be aware that all supplementary materials provided will appear online in the exact same file type as received. These files will not be formatted or typeset by the production team.
+Include a concise, descriptive caption for each supplementary file describing its content.
+[...]
+Terms and conditions
+Privacy policy
+Cookies are used by this site.
+Cookie Settings
+All content on this site: Copyright ©
+2025
+Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply.

@@ -1,0 +1,76 @@
+{
+ "settled": {
+  "paper_key": "P050",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 2, Table 1",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Table 1. Prompts used for NER and RE tasks",
+    "evidence_note": "The table gives NER and RE instructions, output-format templates, and a placeholder for NER results in the RE prompt.",
+    "coverage": "likely_complete",
+    "coverage_reason": "The table presents the prompts for both primary extraction tasks, including their instructions and expected formats."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 3, section 2.3",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "“USE_IN”, “USED”, and “USED_FOR”",
+    "evidence_note": "The paper gives examples of relationship and node tags in its discussion of merging variations in ChatGPT-generated tags.",
+    "coverage": "partial",
+    "coverage_reason": "Only a few tags are given verbatim; the underlying extracted entities, properties, and relationships are not provided in full."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 2",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "ChatGPT (gpt-3.5-turbo)",
+    "evidence_note": "The paper names the model used for information extraction.",
+    "coverage": "partial",
+    "coverage_reason": "The model identifier is provided, but generation parameters and system configuration are not reported."
+   }
+  ],
+  "links": [],
+  "images_viewed": [
+   "Picture: main p. 1 (whole page rendered)",
+   "Picture: main p. 2 (whole page rendered)",
+   "Picture: main p. 3 (whole page rendered)",
+   "Picture: main p. 4 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "The links found section has no entries. The workflow figure and prose are not runnable code. The word cloud and graph summarize or visualize derived results rather than supplying raw model outputs.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "likely_complete",
+    "reason": "Table 1 supplies templates for both primary tasks, NER and RE, including the NER-output placeholder and expected formats.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "partial",
+    "reason": "A few generated tag variants are quoted, but the complete extracted entities, properties, and relationships underlying the graph are not supplied.",
+    "form": "text"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "The paper describes and diagrams the workflow but does not mention or provide runnable AI-step code.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "The model is identified as gpt-3.5-turbo, but generation parameters and system configuration are not given.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": []
+}

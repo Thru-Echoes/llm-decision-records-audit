@@ -1,0 +1,521 @@
+{
+ "version_id": "v02291149a248",
+ "has_author_ai_text": "yes",
+ "topics": {
+  "disclose_use": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "Any use or proposed use of AI in the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "disclose_tool_name": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "Any use or proposed use of AI in the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "disclose_version": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "Any use or proposed use of AI in the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "disclose_provider": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "disclose_purpose": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "Any use or proposed use of AI in the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "disclose_prompts": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_date_of_use": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_sections_affected": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclose_verification": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "disclosure_location": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "Any use or proposed use of AI in the writing process must be disclosed at submission, specifying the tool, version, and its role.",
+     "operative_phrase": "must be disclosed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "Any use or proposed use of AI in the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [
+      "cover_letter_or_submission"
+     ],
+     "place_logic": "any of",
+     "condition": ""
+    },
+    {
+     "quote": "In such cases, authors must provide a reproducible description in the methods section, including the tool\u2019s name, version, provider, and purpose.",
+     "operative_phrase": "must provide",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [
+      "methods"
+     ],
+     "place_logic": "any of",
+     "condition": "In such cases"
+    }
+   ]
+  },
+  "declaration_statement": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_author": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "AI tools cannot be credited as authors or cited as sources, as authorship requires human responsibility, consent, and accountability.",
+     "operative_phrase": "cannot be credited",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "no_ai_images": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "The use of generative AI or AI-assisted tools to create or modify images, figures, or visual data in submitted manuscripts is not permitted.",
+     "operative_phrase": "is not permitted",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to create or modify images, figures, or visual data in submitted manuscripts",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "This includes enhancing, obscuring, moving, removing, or introducing features within a visual element.",
+     "operative_phrase": "includes",
+     "phrase_form": "declarative",
+     "scope_quote": "enhancing, obscuring, moving, removing, or introducing features within a visual element",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Basic adjustments to brightness, contrast, or color balance are acceptable only if they do not alter or obscure original information.",
+     "operative_phrase": "are acceptable",
+     "phrase_form": "declarative",
+     "scope_quote": "Basic adjustments to brightness, contrast, or color balance",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "only if they do not alter or obscure original information"
+    },
+    {
+     "quote": "Exceptions are allowed only when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation.",
+     "operative_phrase": "are allowed",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "only when AI tools are part of the research methodology"
+    },
+    {
+     "quote": "The use of generative AI in graphical abstracts is not permitted.",
+     "operative_phrase": "is not permitted",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "in graphical abstracts",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "For cover illustrations, exceptions may be considered with prior approval from the journal editor and publisher, provided that all necessary rights have been secured and appropriate attribution is ensured.",
+     "operative_phrase": "may be considered",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "For cover illustrations",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "with prior approval from the journal editor and publisher, provided that all necessary rights have been secured and appropriate attribution is ensured"
+    }
+   ]
+  },
+  "no_confidential_upload": {
+   "addressed": "no",
+   "clauses": []
+  },
+  "no_ai_as_cited_source": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "AI tools cannot be credited as authors or cited as sources, as authorship requires human responsibility, consent, and accountability.",
+     "operative_phrase": "cannot be credited as authors or cited as sources",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  },
+  "other_instruction": {
+   "addressed": "yes",
+   "clauses": [
+    {
+     "quote": "This policy applies solely to the writing process, not to the use of AI tools for data analysis or research activities.",
+     "operative_phrase": "applies solely",
+     "phrase_form": "declarative",
+     "scope_quote": "to the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors may use generative AI or AI-assisted tools to improve language, grammar, or clarity, but only under human oversight.",
+     "operative_phrase": "may use",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to improve language, grammar, or clarity",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": "but only under human oversight"
+    },
+    {
+     "quote": "Authors must thoroughly review all AI-assisted content, as AI-generated outputs may be inaccurate, incomplete, distorted, out-of-context or biased.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "to the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors are ultimately responsible and accountable for the content of the work.",
+     "operative_phrase": "are ultimately responsible and accountable",
+     "phrase_form": "declarative",
+     "scope_quote": "to the writing process",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "writing"
+     ],
+     "excludes": [
+      "research"
+     ],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "All authors must meet standard authorship criteria and ensure the work respects third-party rights and publishing ethics.",
+     "operative_phrase": "must",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "",
+     "scope_names_uses": "no scope wording",
+     "applies_to": [
+      "unspecified"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    },
+    {
+     "quote": "Authors may be asked to submit original or unprocessed images for verification.",
+     "operative_phrase": "may be asked",
+     "phrase_form": "modal or directive word",
+     "scope_quote": "when AI tools are part of the research methodology; for example, in AI-assisted image generation or interpretation",
+     "scope_names_uses": "yes",
+     "applies_to": [
+      "research",
+      "images"
+     ],
+     "excludes": [],
+     "places": [],
+     "place_logic": "not applicable",
+     "condition": ""
+    }
+   ]
+  }
+ },
+ "markers": {
+  "defines_ai": {
+   "value": "yes",
+   "quote": "A type of artificial intelligence technology that can produce various forms of content, including text, imagery, audio, video, or synthetic data."
+  },
+  "consequence_stated": {
+   "value": "yes",
+   "quote": "The Publisher (EDP Sciences) reserves the right, at its sole discretion, to refuse the publication of any article that is found to contravene EDP Sciences AI policy. Should such misconduct be discovered after the article has been published, the Publisher shall be entitled to retract the article(s) without any obligation to provide reimbursement or compensation to the author(s) or any third party."
+  },
+  "editor_discretion": {
+   "value": "yes",
+   "quote": "For cover illustrations, exceptions may be considered with prior approval from the journal editor and publisher, provided that all necessary rights have been secured and appropriate attribution is ensured."
+  },
+  "addresses_reviewers": {
+   "value": "yes",
+   "quote": "Peer reviewers must not upload submitted manuscripts or any part of their content into generative AI tools, as this may violate confidentiality, data protection regulations, and the proprietary rights of authors."
+  },
+  "addresses_editors": {
+   "value": "yes",
+   "quote": "Editors must not use AI tools to assess manuscripts or support decision-making, as these tools may generate biased, incomplete, or inaccurate conclusions."
+  },
+  "authors_responsible": {
+   "value": "yes",
+   "quote": "Authors are ultimately responsible and accountable for the content of the work."
+  },
+  "exempts_language_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "template_wording_given": {
+   "value": "no",
+   "quote": ""
+  },
+  "points_to_other_page": {
+   "value": "no",
+   "quote": ""
+  },
+  "covers_all_publisher_journals": {
+   "value": "no",
+   "quote": ""
+  }
+ },
+ "notes": "The writing subsection expressly excludes data analysis and research activities, but a separate images subsection regulates AI images and provides a research-methodology exception; that exclusion was not extended to the image clauses. Proposed AI writing use must also be disclosed. The reproducible Methods description was treated as disclosure of use and purpose, not as a requirement to disclose verification. Reviewing AI-assisted content and supplying original images are instructions, not requirements to report how AI output was checked. The graphical-abstract rule was coded as an image rule. No dedicated AI declaration section is specified. The instruction to consult another AI policy page occurs under reviewer guidelines, so it was not treated as an author-facing referral. Confidential-upload prohibitions address reviewers and editors only. The general opening description of journals does not explicitly establish that this AI policy covers every publisher journal. The scope sentence, responsibility sentence, and adjacent authorship/third-party-rights instruction were retained under other_instruction. Screening of images is described as a possible publisher action rather than an author instruction."
+}

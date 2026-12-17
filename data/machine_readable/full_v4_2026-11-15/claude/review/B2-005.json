@@ -1,0 +1,171 @@
+{
+ "settled": {
+  "paper_key": "B2-005",
+  "items": [
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 21, Functionality (chatbot queries)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Where is the skidder demonstration?",
+    "evidence_note": "Two example visitor queries given for the Futa Expo chatbot; not the chatbot's system prompt or its full set of queries.",
+    "coverage": "example_only",
+    "coverage_reason": "Two sample visitor questions ('such as'); the chatbot's own instructions and the visitor query log are not given."
+   },
+   {
+    "part": "prompt",
+    "source": "main",
+    "where": "main p. 24, 6.1 item c (prompt-template tweaks)",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Daily log reviews during the fair allowed rapid prompt-template",
+    "evidence_note": "The paper says the chatbot's prompt template was tweaked daily during the fair but gives no wording of the template or the changes.",
+    "coverage": "description_only",
+    "coverage_reason": "Mentions prompt-template tweaks and refusal behaviour without giving any wording."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 20 (Glide, Chatbase versions) and p. 21, item 7 AI assistant",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Powered by gpt-3.5-mini via Chatbase and",
+    "evidence_note": "Model named as gpt-3.5-mini via Chatbase v2.1 and Glide v3.46.0, trained on about 1 MB of curated data. No temperature, system prompt or other parameters given.",
+    "coverage": "partial",
+    "coverage_reason": "Model and tool versions are given; sampling parameters, instructions and configuration fields of the chatbot are not."
+   },
+   {
+    "part": "settings",
+    "source": "main",
+    "where": "main p. 20, Figure 6 (bottom section, Chatbase Files and Sources panel)",
+    "form": "image",
+    "own_material": true,
+    "evidence_quote": "",
+    "evidence_note": "Screenshot on p. 20 (Figure 6, bottom) of the chatbot's Chatbase setup: Files upload panel with Sources '6 Files, 1 MB', total 1 MB / 33 MB and a Retrain agent button. The file count is visible only in the picture, not in the packet text.",
+    "coverage": "partial",
+    "coverage_reason": "Shows the chatbot's knowledge-source setup (six files, 1 MB) but not the model choice, instructions or parameters, nor the content of the files."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 21, Functionality and Result",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "Beyond orientation it acted as a",
+    "evidence_note": "The chatbot's behaviour and a user-reported outcome are described in prose; no actual chatbot answers or logs are shown.",
+    "coverage": "description_only",
+    "coverage_reason": "Only a prose description of what the chatbot did; no answers, transcripts or logs given."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 24, 6.1 items b and c",
+    "form": "text",
+    "own_material": true,
+    "evidence_quote": "The bot refused out-of-domain questions",
+    "evidence_note": "Describes the chatbot's answers at the fair: field-tested on visitor questions, refused out-of-domain questions and fell back to staff; daily logs were reviewed. No answers or logs are given.",
+    "coverage": "description_only",
+    "coverage_reason": "Prose account of the chatbot's behaviour and of logs that existed; no answer text, transcript or log is reproduced."
+   },
+   {
+    "part": "output",
+    "source": "main",
+    "where": "main p. 27, Data Availability Statement (Chatbase link); p. 20 says chatbot not available online",
+    "form": "not_retrievable",
+    "own_material": true,
+    "evidence_quote": "Everything is available for public use here: https://www.chatbase.co/",
+    "evidence_note": "Link to the live Chatbase chatbot iframe; page 20 says the chatbot was only used during the expo and is not available for online testing. Not in the packet's retrieved links.",
+    "coverage": "description_only",
+    "coverage_reason": "Only a live chatbot is pointed to, which the paper itself says is not available; no stored outputs, prompts or code."
+   }
+  ],
+  "links": [
+   {
+    "link": "github:QwenLM/Qwen3",
+    "own_material": false,
+    "reason": "Cited in Table 2 and references [26] as the Qwen 3 open-weight model family repository; a model the paper only mentions, not used in its study."
+   },
+   {
+    "link": "huggingface:deepseek-ai/DeepSeek-R1",
+    "own_material": false,
+    "reason": "Cited as DeepSeek-R1 model card in references [23]; an outside model the paper only discusses."
+   }
+  ],
+  "images_viewed": [
+   "main p. 1 (whole page rendered)",
+   "main p. 3 (whole page rendered)",
+   "main p. 4 (whole page rendered)",
+   "main p. 6 (whole page rendered)",
+   "main p. 8 (whole page rendered)",
+   "main p. 10 (whole page rendered)",
+   "main p. 12 (whole page rendered)",
+   "main p. 16 (whole page rendered)",
+   "main p. 19 (whole page rendered)",
+   "main p. 20 (whole page rendered)",
+   "main p. 21 (whole page rendered)",
+   "main p. 22 (whole page rendered)",
+   "main p. 25 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Qwen3 repository text cut at 80000 characters; it and the DeepSeek-R1 page are cited models, not the paper's record. No bundled-environment files. The p. 8 RAG template, p. 16 test questions, example questions on p. 7, 17 and 19 and the Figure 4 'USER PROMPT' illustrate the roadmap, not the prototype. The paper calls the prototype a tuned open-weight model (abstract, p. 24, p. 26) but names gpt-3.5-mini via Chatbase (p. 21). LoRA settings (p. 15, Figure 3) are advice.",
+  "parts": [
+   {
+    "part": "prompt",
+    "coverage": "example_only",
+    "reason": "Only two sample visitor questions to the Futa Expo chatbot are given (p. 21). The chatbot's Chatbase instructions or prompt template, and its daily tweaks (p. 24), are never given in wording.",
+    "form": "text"
+   },
+   {
+    "part": "output",
+    "coverage": "description_only",
+    "reason": "Chatbot behaviour and a user-reported outcome are described in prose; no answers or logs are given, and the live chatbot is not available.",
+    "form": "not_given"
+   },
+   {
+    "part": "code",
+    "coverage": "none",
+    "reason": "The paper says the prototype used no-code tools and no code was used; no scripts are given.",
+    "form": "not_given"
+   },
+   {
+    "part": "settings",
+    "coverage": "partial",
+    "reason": "Model (gpt-3.5-mini via Chatbase v2.1), Glide v3.46.0 and a 1 MB, six-file knowledge base are given; temperature, instructions and other configuration are not, and the paper elsewhere calls the model a tuned open-weight checkpoint.",
+    "form": "text"
+   }
+  ]
+ },
+ "changes": [
+  {
+   "action": "removed",
+   "item": "prompt, main, main p. 8, step 4 Context assembly (RAG template)",
+   "reason": "Generic background illustration in section 2.2.1 ('A typical template might read'); RAG is deferred to future work, so it was never given to the model the paper used (gpt-3.5-mini via Chatbase). Not part of the AI-use record."
+  },
+  {
+   "action": "removed",
+   "item": "prompt, main, main p. 16, Step 5 Evaluate on Forestry Tasks (Yield check, Reg-trace, Geo-reason)",
+   "reason": "Proposed test questions in the how-to guide for a reader's own fine-tuned model ('Create a small test set'); no sign they were put to the prototype chatbot. Not part of the AI-use record."
+  },
+  {
+   "action": "added",
+   "item": "settings, main, main p. 20, Figure 6 (bottom section, Chatbase Files and Sources panel)",
+   "reason": "Figure 6 bottom shows the chatbot's Chatbase source setup (Sources 6 Files, 1 MB; Retrain agent); the file count appears only in the picture, not in the packet text."
+  },
+  {
+   "action": "added",
+   "item": "output, main, main p. 24, 6.1 items b and c",
+   "reason": "A second place describing the chatbot's outputs: 'The bot refused out-of-domain questions' and daily log reviews; no answers or logs are given, so description_only."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict: prompt",
+   "reason": "Coverage example_only and form text kept; reason rewritten after removing the p. 8 RAG template and the p. 16 test questions, leaving the p. 21 visitor questions as the only wording given."
+  },
+  {
+   "action": "corrected",
+   "item": "parts verdict: settings",
+   "reason": "Coverage partial and form text kept; reason now adds the six-file knowledge base from Figure 6 and the paper's conflicting description of the model as a tuned open-weight checkpoint (abstract, p. 24, p. 26)."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "vc9774a35d62c",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The required disclosure names the tool and reason for use, not particular AI-produced content. Its stock statement that authors reviewed and edited content as needed does not request an account of what was kept or changed, who supervised or reviewed the AI, or the extent of human contribution."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 11.0,
+ "usage": {
+  "input": 2714,
+  "cached_input": 2270,
+  "output": 530,
+  "reasoning": 246
+ }
+}

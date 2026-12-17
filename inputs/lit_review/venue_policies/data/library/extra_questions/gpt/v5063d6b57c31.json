@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v5063d6b57c31",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "The excerpt advises authors to review AI edits and makes them responsible for AI-contributed content, but does not ask them to report their review, human contribution, or treatment of outputs. It discusses AI limitations without asking authors to discuss them in their work. The advertised editing-service quality checks are not checks for AI use. Links to MDPI\u2019s own policies and articles do not name outside guidance."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 4.4,
+ "usage": {
+  "input": 3680,
+  "cached_input": 2270,
+  "output": 307,
+  "reasoning": 0
+ }
+}

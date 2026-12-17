@@ -1,0 +1,50 @@
+{
+ "form": {
+  "setter": "IOS Press",
+  "pages": [
+   {
+    "url": "https://www.iospress.com/authorship-policy",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Publisher-wide authorship policy expressly covering authors of IOS Press books and journals. Historical references identify this address as containing IOS Press guidance on AI authorship and use; its current text instead adopts Sage\u2019s authorship policy. ([iospress.com](https://www.iospress.com/authorship-policy))"
+   },
+   {
+    "url": "https://www.iospress.com/ethics-policy",
+    "level": "publisher",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "IOS Press\u2019s publication ethics policy adopts Sage\u2019s ethics policy and explicitly directs authors to Sage\u2019s ChatGPT and Generative AI policy. ([iospress.com](https://www.iospress.com/ethics-policy))"
+   },
+   {
+    "url": "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Author-facing AI policy reached through the Sage AI policy address referenced by IOS Press\u2019s ethics policy. The same document also contains reviewer and editor provisions. ([iospress.com](https://www.iospress.com/ethics-policy))"
+   },
+   {
+    "url": "https://www.sagepub.com/about/sage-policies/corporate-policies/ai-author-guidelines",
+    "level": "platform",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Sage\u2019s author-facing generative-AI guidance specifically covers book authors, making it a relevant publishing-partner policy candidate for both listed book/proceedings venues. Its predecessor was titled Assistive and Generative AI Guidelines for Authors. ([group.sagepub.com](https://group.sagepub.com/assistive-and-generative-ai-guidelines-for-authors))"
+   }
+  ],
+  "notes": "Searched IOS Press\u2019s policies, authorship and ethics pages, general book-article instructions, AI-related announcements, the Advances in Transdisciplinary Engineering series page, and JURIX 2025 submission pages; also followed the Sage policy references. No separate venue-specific author AI policy was found. The ATDE catalog page is https://www.iospress.com/catalog/book-series/advances-in-transdisciplinary-engineering; JURIX\u2019s main submission instructions are https://jurix2025.di.unito.it/calls/papers and https://jurix.nl/jurix-2025-call-for-papers/. These were not included as policy pages because the inspected text did not state author AI-use guidance. JURIX directs authors to https://www.iospress.com/book-article-instructions, whose current text provides templates rather than AI guidance. Both inputs are book-series/proceedings publications, not ordinary journals; JURIX 2025 belongs to Frontiers in Artificial Intelligence and Applications. For archive discovery, important predecessor addresses are https://uk.sagepub.com/en-gb/eur/chatgpt-and-generative-ai-0 and https://group.sagepub.com/assistive-and-generative-ai-guidelines-for-authors; these now redirect to the canonical Sage pages listed above. IOS Press currently delegates policies to Sage, so historical applicability should be established from archived copies rather than inferred from current wording. ([iospress.com](https://www.iospress.com/catalog/book-series/advances-in-transdisciplinary-engineering))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 89.9,
+ "usage": {
+  "input": 71044,
+  "cached_input": 5192,
+  "output": 2057,
+  "reasoning": 1274
+ }
+}

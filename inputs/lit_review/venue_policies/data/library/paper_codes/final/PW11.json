@@ -1,0 +1,123 @@
+{
+ "paper_key": "PW11",
+ "received_date": "2024-09-29",
+ "revised_date": "2025-04-17",
+ "accepted_date": "2025-05-01",
+ "published_date": "2025-05-08",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "To craft a coherent dataset, GPT-4o was leveraged for systematically extracting themes from each ecovillage in the CEDD."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_literature_search_review": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "GPT-4o",
+   "version_given": "yes",
+   "provider_given": "yes",
+   "date_of_use_given": "no",
+   "quote": "Using GPT-4o, a generative AI agent (OpenAI, 2024), we semantically extracted five key terms per entry."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "To craft a coherent dataset, GPT-4o was leveraged for systematically extracting themes from each ecovillage in the CEDD."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "Using GPT-4o, a generative AI agent (OpenAI, 2024), we semantically extracted five key terms per entry."
+ },
+ "provider_given": {
+  "value": "full",
+  "quote": "Using GPT-4o, a generative AI agent (OpenAI, 2024), we semantically extracted five key terms per entry."
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "Thus, we prompted GPT-4o with pairs of descriptions and subtitles of ecovillage sequentially and instructed to ignore names, locations and contact details while formulating output."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "We conducted our analysis iteratively in stages, starting with the extraction of one keyword per ecovillage in the first stage, followed by two keywords in the second stage, and pro\u00adgressively increasing to fifteen keywords in subsequent stages. Through this process, we observed that beyond five keywords, the model intro\u00adduced overlapping and generic topics common to almost every socio- environmental system."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "Thus, we decided to extract five keywords using a pair of \u2018subtitle\u2019 and \u2018description\u2019 of each ecovillage in the CEDD."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "3.2. Generative-AI themes extraction and topic modeling",
+  "quote": "To craft a coherent dataset, GPT-4o was leveraged for systematically extracting themes from each ecovillage in the CEDD."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "yes",
+  "section_heading": "References",
+  "quote": "OpenAI, 2024. Hello GPT-4o [WWW Document]."
+ },
+ "in_figure_caption": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "1. Introduction",
+  "quote": "Using GPT-4o, a generative AI agent (OpenAI, 2024), we semantically extracted five key terms per entry."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "Deep Translator is reported for translation, but no generative AI or LLM basis is identified, so it is not counted. BERTopic and its embedding model are not counted as generative AI tools. One methods sentence refers to \u201cGPT-4\u2019s prompting,\u201d although the extraction method is otherwise consistently identified as GPT-4o; this is treated as a naming inconsistency rather than a separate reported tool. Zero-shot prompting and extraction instructions are described, but actual prompt text and inference parameters are absent. Verification consists of iterative inspection of keyword specificity, not a reported systematic accuracy audit. The OpenAI reference gives a webpage access date of 13 February 2025, not a date of model use. A generic supplementary-data link is present, but it is not specifically identified as containing AI-use documentation."
+}

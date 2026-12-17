@@ -1,0 +1,244 @@
+{
+  "paper_key": "B2-027",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/Extract.py (create_prompt)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Your task is to provide a comprehensive, clear, and accurate answer to questions about your paper",
+      "evidence_note": "Base extraction prompt template used for the GPT4-Turbo calls, with response format, NO DATA instruction and a {contents} placeholder; the question plus coding notes are inserted.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Full template with every instruction and placeholder; main p. 5 says GPT4x1 and GPT4x3 use the same base prompt. The file may be a later version than the one run in January 2024."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/Extract.py (synthesis_prompt)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are a formatting and synthesis algorithm and have been given the following Responses from several scientists about a paper",
+      "evidence_note": "Synthesis prompt that merges the three GPT4-Turbo responses (GPT4x3); the same file also holds a short format-repair prompt that inserts a *** delimiter.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole synthesis prompt with its formatting-requirement placeholders is given as code; main p. 5 describes a synthesis step over three calls."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/chatbot.py (format_bot template_format)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are a formatting and synthesis algorithm and have been given the following Responses and Contexts from several scientists about a paper",
+      "evidence_note": "A second synthesis template that keeps Contexts verbatim; Extract.py imports format_bot but builds its own inline synthesis prompt, so which one was run is unclear.",
+      "coverage": "partial",
+      "coverage_reason": "Verbatim template, but an alternative version to the one in Extract.py; the repository does not show which was used for the reported outputs."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/CBFM/AI_widget.py (evaluator prompt)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are a very critical reviewer. You are meticulous and demanding, but fair.",
+      "evidence_note": "Prompt given to GPT4-Turbo as an evaluator: three 1-3 criteria and an output format, run 5 times per answer pair.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole prompt with criteria and output format; main p. 6 says the same evaluation was repeated by GPT4-Turbo five times (the script loops n_agents = 5)."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 4, Table 1",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Which country was the study conducted in?",
+      "evidence_note": "Table 1 lists all 11 extraction questions with their coding notes, stated to be posed to the human and LLM extractors; also the question text given to Elicit.",
+      "coverage": "likely_complete",
+      "coverage_reason": "All eleven questions and coding notes are given verbatim; the table caption says they were posed to the LLM extractors."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 6, Figure 2",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Screenshot of the Elicit column setup on page 6: column list and the Region column's Description and Instructions fields, only legible in the picture. Wording differs slightly from Table 1.",
+      "coverage": "partial",
+      "coverage_reason": "Shows one of the eleven columns only; the text says the unaltered question and explanation were pasted into Description and Instructions, so the rest is recoverable only via Table 1."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 5, LLM extraction procedure",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "API in late January 2024",
+      "evidence_note": "Names GPT4-Turbo via Microsoft Azure (late January 2024), Elicit run on 29 January 2024 with High-accuracy Mode on for all columns, and three independent calls for GPT4x3.",
+      "coverage": "partial",
+      "coverage_reason": "Model family, platform, date and Elicit mode are given; no temperature, token limits or exact model version in the text, and main p. 15 notes temperature settings affect reproducibility."
+    },
+    {
+      "part": "settings",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/chatbot.py (ask_question)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "model = \"gpt-4-0125-preview\"",
+      "evidence_note": "Model id in the API call; a comment beside it mentions gpt-4-1106-preview 'used for extraction'. No temperature in this call; auxiliary.py reads TEMPERATURE from an environment file not in the snapshot.",
+      "coverage": "partial",
+      "coverage_reason": "A model id is given but conflicts with the comment, and temperature and other parameters sit in an .env file that is not in the repository listing."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 6, Figure 2",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "The Elicit screenshot on page 6 shows the High-accuracy mode toggle switched on (about 250 credits per answer).",
+      "coverage": "partial",
+      "coverage_reason": "Shows one Elicit setting only; the same setting is also stated in text on main p. 5."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 12-13, Table 2",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "Examples of extraction questions with human and LLM responses",
+      "evidence_note": "Table 2 prints human, GPT4x3, GPT4x1 and Elicit answers for a few paper-question pairs; the table is rotated but its cell text extracts in readable order.",
+      "coverage": "example_only",
+      "coverage_reason": "Caption calls them representative examples and longer responses are cut with [...]; only a handful of the 363 paper-question pairs appear."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 7, Figure 3",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Blurred screenshot of the evaluation interface on page 7; one LLM response about CBFM benefits is legible in red, the supporting contexts are blurred.",
+      "coverage": "example_only",
+      "coverage_reason": "A single sample response shown to illustrate the interface, with its context deliberately blurred."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/Data/Extraction_ai.xlsx",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Data/Extraction_ai.xlsx (other, 513373 bytes)",
+      "evidence_note": "Spreadsheet with one sheet per implementation (ELICIT, OPENAI, OPENAI_single) holding Response and Context text, read by Analysis.Rmd; binary xlsx, contents not in the packet.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Main p. 9 says the human and LLM extraction outputs are on GitHub and Analysis.Rmd reads every sheet; contents are not shown, so completeness is unverified."
+    },
+    {
+      "part": "output",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/Data/output_assessment_CHATGPT_explanation.xlsx",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "tree/Data/output_assessment_CHATGPT_explanation.xlsx (other, 713716 bytes)",
+      "evidence_note": "Workbook the evaluator script writes: five GPT4-Turbo ratings plus explanations per cell; binary xlsx, contents not in the packet.",
+      "coverage": "likely_complete",
+      "coverage_reason": "AI_widget.py writes every rating and explanation to this file and Analysis.Rmd reads it; contents are not shown, so completeness is unverified."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/Extract.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def create_prompt(question):",
+      "evidence_note": "Main extraction script: loops over papers and questions, calls the model three times per question, verifies context, runs the synthesis call and saves GPT4x1 and GPT4x3 rows.",
+      "coverage": "likely_complete",
+      "coverage_reason": "A whole script that runs the GPT4-Turbo extraction step end to end; it depends on chatbot.py, auxiliary.py and an .env file."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/chatbot.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def ask_question(prompt,contents,identity):",
+      "evidence_note": "Wrapper that calls the OpenAI chat API (and Claude or Google branches) with retries; also holds format_bot and an unused force_format_ask with a mismatched call.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Contains the API-calling function that Extract.py and AI_widget.py import; includes commented-out and unused code."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/CBFM/AI_widget.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "from chatbot import ask_question",
+      "evidence_note": "Script that pairs human and AI answers, builds the evaluator prompt, calls GPT4-Turbo five times per pair and writes ratings to an Excel workbook.",
+      "coverage": "likely_complete",
+      "coverage_reason": "Whole script for the GPT4-Turbo evaluator step; the human-facing tkinter widget (widget.py) was not shown in the packet."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:s-spillias/AI_Extraction file tree/auxiliary.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def full_text(paper):",
+      "evidence_note": "Helpers that clean the PDF text sent to the model (full_text), set up the Azure LLM and verify returned context (text_match). The packet cut this file before its end.",
+      "coverage": "partial",
+      "coverage_reason": "Shown only up to the packet's 80000-character cut, and AI_widget.py imports ask_AI from it, which is not in the shown part."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:s-spillias/AI_Extraction",
+      "own_material": true,
+      "reason": "Text says the scripts used to access GPT4-Turbo, the outputs and 'all of the supporting code and data' are in this repository."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 3 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)",
+    "main p. 9 (whole page rendered)",
+    "main p. 10 (whole page rendered)",
+    "main p. 12 (whole page rendered)",
+    "main p. 13 (whole page rendered)",
+    "main p. 14 (whole page rendered)",
+    "main p. 17 (whole page rendered)",
+    "supplement record_2484_supp1.pdf p. 5 (whole page rendered)",
+    "supplement record_2484_supp1.pdf p. 6 (whole page rendered)",
+    "supplement record_2484_supp2.pdf p. 4 (whole page rendered)",
+    "supplement record_2484_supp2.pdf p. 5 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Repository text was cut at 80000 characters after auxiliary.py: process_ELICIT.py, widget.py, verbosity_check.py, README and others are not shown, and xlsx/csv contents are not in the packet. Supplement R code and plots are statistics, not AI-step code. ask_AI.py (other providers) is not clearly used for the reported runs. Repository scripts may differ from the January 2024 runs.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "likely_complete",
+      "reason": "Extraction and synthesis prompts, the evaluator prompt and all 11 questions with coding notes are given verbatim; the Elicit instruction fields are shown only for one column. Repository code may be a later version.",
+      "form": "text"
+    },
+    {
+      "part": "output",
+      "coverage": "likely_complete",
+      "reason": "Paper gives only excerpted examples (Table 2) and one screenshot; it says all human and LLM outputs are on GitHub, in xlsx workbooks whose contents are not in the packet.",
+      "form": "text"
+    },
+    {
+      "part": "code",
+      "coverage": "likely_complete",
+      "reason": "Extraction (Extract.py, chatbot.py) and evaluator (AI_widget.py) scripts are in the repository as text; the .env file, Elicit processing and some helpers are not shown.",
+      "form": "text"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Model family, Azure, dates, Elicit high-accuracy mode and a model id in code are given; temperature and other parameters are missing and the code comment conflicts on the model version.",
+      "form": "text"
+    }
+  ]
+}

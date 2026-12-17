@@ -1,0 +1,34 @@
+{
+ "form": {
+  "setter": "European Council for Computing in Construction",
+  "pages": [
+   {
+    "url": "https://ec-3.org/publications/conferences/EC3-Ethics-and-Malpractice-Statement.pdf",
+    "level": "society",
+    "applies_to": [
+     "all"
+    ],
+    "reason": "Society-wide publication ethics document linked from the author instructions. Includes duties of authors and authorship/contributorship provisions, alongside reviewer and editor provisions. Candidate for historical archive inspection; AI-specific wording was not confirmed."
+   },
+   {
+    "url": "https://ec-3.org/instructions-and-templates/",
+    "level": "conference",
+    "applies_to": [
+     "proceedings-of-the-european-conference-on-computing-in-const"
+    ],
+    "reason": "Author-instructions address linked directly from the 2025 conference website. Includes submission guidelines, author obligations, templates, and the publication ethics document. Candidate for historical archive inspection; no explicit AI-use instructions were found in the current HTML."
+   }
+  ],
+  "notes": "Searched the setter's website and web indexes for AI policies, generative AI, ChatGPT, AI-assisted writing, authorship, publication ethics, and submission instructions. No page explicitly stating author AI-use rules was confirmed; the two entries are the primary author-policy candidates for archive inspection, not verified AI policies. The 2025 conference links to the unversioned instructions address, whose current template links point to 2026 materials. The ethics PDF was initially retrievable but subsequent requests intermittently returned 404 errors. No applicable external hosting or co-publishing AI policy was found. Elsevier is mentioned only for expanded best-paper submissions to Automation in Construction, not as publisher of these proceedings. ([ec-3.org](https://ec-3.org/conference/c2025/))"
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 57.3,
+ "usage": {
+  "input": 63455,
+  "cached_input": 5044,
+  "output": 1644,
+  "reasoning": 1220
+ }
+}

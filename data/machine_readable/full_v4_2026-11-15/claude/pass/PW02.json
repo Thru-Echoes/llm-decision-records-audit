@@ -1,0 +1,159 @@
+{
+  "paper_key": "PW02",
+  "items": [
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:tyyim/esg-data-analysis-dashboard file tree/prompt/assess_alignment.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "You are a meticulous ESG analyst specializing in Task Force",
+      "evidence_note": "Nine LangChain prompt templates (alignment_prompt_v1 to v9) for assessing a report extract against a TCFD question and returning JSON with score and key points. Packet cuts v9 mid-rubric.",
+      "coverage": "partial",
+      "coverage_reason": "Verbatim templates, but the paper does not say which version was used, v9 is cut by the packet, and the Stage 2 consolidation and Stage 3 factor-judgment prompts are not shown."
+    },
+    {
+      "part": "prompt",
+      "source": "repository",
+      "where": "repository github:tyyim/esg-data-analysis-dashboard file tree/prompt/alignment_guidelines.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "### Knowledge Table: Factors and Alignment Levels",
+      "evidence_note": "Guideline texts (v1 to v3) that are inserted into alignment_prompt_v2 as {guideline}; v3 is cut in the packet and the file is 285610 bytes.",
+      "coverage": "partial",
+      "coverage_reason": "Verbatim guideline text, but only the start of a very large file is shown and it is unclear whether these guidelines were used in the reported experiments."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 3, Section 3.1 (Assessment Generation with Structured Reasoning)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "LLM is prompted to perform three tasks",
+      "evidence_note": "Stage 1 prompt described as three tasks: chain-of-thought analysis, a 0 to 5 alignment score, and key points with evidence. No wording given.",
+      "coverage": "description_only",
+      "coverage_reason": "The paper describes what the model is asked to do without giving the prompt wording."
+    },
+    {
+      "part": "prompt",
+      "source": "main",
+      "where": "main p. 3, Section 3.3 (Stage 3)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "the LLM is prompted to assess whether the retrieved disclosure",
+      "evidence_note": "Stage 3 zero-shot True/False factor classification prompt is described only, not quoted.",
+      "coverage": "description_only",
+      "coverage_reason": "Inputs and the True/False task are named, but no prompt wording is given in the paper."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 3, Section 3.1 (Stage 1 outputs)",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "assign an alignment score ranging from 0 to 5 that reflects the",
+      "evidence_note": "Stage 1 model outputs (chain-of-thought, scores, key points) and the consolidated knowledge table are described, not reproduced.",
+      "coverage": "description_only",
+      "coverage_reason": "Output types are described; the generated reasoning, key points and full knowledge table are not given in the paper text."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 5, Figure 3 (Factors Table, Citigroup 2024)",
+      "form": "image",
+      "own_material": true,
+      "evidence_quote": "",
+      "evidence_note": "Screenshot of the dashboard showing 14 LLM-generated factors for Reduction Targets with Yes/No judgments for one bank report. The table text is not in the packet text, only the caption.",
+      "coverage": "example_only",
+      "coverage_reason": "One report and one TCFD recommendation shown to illustrate the open-box view, out of 335 reports and 11 recommendations."
+    },
+    {
+      "part": "output",
+      "source": "main",
+      "where": "main p. 1, footnote 1 (demo application)",
+      "form": "video_or_app",
+      "own_material": true,
+      "evidence_quote": "constructed demo can be accessed at",
+      "evidence_note": "A hosted interactive demo of the framework; its contents were not inspected and not in the packet.",
+      "coverage": "partial",
+      "coverage_reason": "Interactive application likely shows assessment results, but what it holds cannot be judged from the packet."
+    },
+    {
+      "part": "code",
+      "source": "repository",
+      "where": "repository github:tyyim/esg-data-analysis-dashboard file tree/model/llm.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "def run_gemini(prompt: str, model: str, api_key: str",
+      "evidence_note": "Source code defining the LLM clients and a Gemini call helper used by the pipeline. Packet cuts the file near the end of call_qwen_vl_with_image.",
+      "coverage": "partial",
+      "coverage_reason": "Real code for the LLM calls, but the packet shows only part of the repo: the pipeline files (chain/, application/, s21_factor_assessment.py) are listed but their text is not shown."
+    },
+    {
+      "part": "settings",
+      "source": "main",
+      "where": "main p. 4, Section 4.1.2 Models and Parameters",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "All LLM calls are used a temperature of 0.0 for deterministic",
+      "evidence_note": "Names Gemini 2.5 Flash for Stages 1 and 3, DeepSeek-R1 for Stage 2, batch size 8, temperature 0.0, top-15 retrieval and top-5 rerank.",
+      "coverage": "partial",
+      "coverage_reason": "Models, temperature and retrieval settings are given, but exact model version identifiers and other parameters (max tokens, top_p) are not."
+    },
+    {
+      "part": "settings",
+      "source": "repository",
+      "where": "repository github:tyyim/esg-data-analysis-dashboard file tree/model/llm.py",
+      "form": "text",
+      "own_material": true,
+      "evidence_quote": "model=\"gemini-2.5-flash\",",
+      "evidence_note": "Model configurations with temperature 0 and timeouts for many models, including gemini-2.5-flash and deepseek-reasoner (DeepSeek-R1).",
+      "coverage": "partial",
+      "coverage_reason": "Many model configs are listed, not only those used; the paper does not say which were run, and a preview-dated Gemini 2.5 Flash variant also appears."
+    }
+  ],
+  "links": [
+    {
+      "link": "github:tyyim/esg-data-analysis-dashboard",
+      "own_material": true,
+      "reason": "Footnote 1: \"Our code is available at\" this repository; it holds the authors' own prompts, LLM client code and dashboard."
+    }
+  ],
+  "images_viewed": [
+    "main p. 1 (whole page rendered)",
+    "main p. 2 (whole page rendered)",
+    "main p. 3 (whole page rendered)",
+    "main p. 4 (whole page rendered)",
+    "main p. 5 (whole page rendered)",
+    "main p. 6 (whole page rendered)",
+    "main p. 7 (whole page rendered)"
+  ],
+  "packet_read": "all",
+  "notes": "Packet cuts the repository text at 80000 characters, so many files (chain/*, application/*, s21_factor_assessment.py, prompt/assessment_templates.py) are only listed. Algorithm 1 (p. 3) is pseudocode, not code. The ML model code (model_pred.py, models.py) is not the generative AI step. Figures 2, 4, 5, 6 are charts of aggregated results, not outputs.",
+  "parts": [
+    {
+      "part": "prompt",
+      "coverage": "partial",
+      "reason": "Nine prompt templates and guideline texts are given verbatim in the repo (one cut), but which was used is not stated and the Stage 2 and Stage 3 prompts are not shown.",
+      "form": "text"
+    },
+    {
+      "part": "output",
+      "coverage": "example_only",
+      "reason": "One factor table for a single report is shown, as a screenshot; the Stage 1 outputs and full knowledge table are only described; a demo app is linked.",
+      "form": "image"
+    },
+    {
+      "part": "code",
+      "coverage": "partial",
+      "reason": "Real LLM-call code is given in the repo, but much of the pipeline code is listed in the tree and not shown in the packet.",
+      "form": "text"
+    },
+    {
+      "part": "settings",
+      "coverage": "partial",
+      "reason": "Models, temperature 0.0, batch size and retrieval counts are given in the text and repo config, but exact versions and other parameters are not.",
+      "form": "text"
+    }
+  ]
+}

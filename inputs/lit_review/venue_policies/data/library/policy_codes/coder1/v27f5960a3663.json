@@ -1,0 +1,378 @@
+{
+ "form": {
+  "version_id": "v27f5960a3663",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable.",
+      "operative_phrase": "must be acknowledged",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable."
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "This explanation must list the name, version, model, and source of the generative AI technology.",
+      "operative_phrase": "must list",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_version": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "This explanation must list the name, version, model, and source of the generative AI technology.",
+      "operative_phrase": "must list",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_provider": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "This explanation must list the name, version, model, and source of the generative AI technology.",
+      "operative_phrase": "must list",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_purpose": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_prompts": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+      "operative_phrase": "encourage",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_date_of_use": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable.",
+      "operative_phrase": "must be acknowledged",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments",
+       "methods"
+      ],
+      "place_logic": "all of",
+      "condition": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, such use must be acknowledged in the acknowledgements section of the manuscript and the methods section if applicable."
+     },
+     {
+      "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+      "operative_phrase": "encourage",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Authors should not list a generative AI technology as a co-author or author of any submitted manuscript.",
+      "operative_phrase": "should not",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "of any submitted manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Generative AI technologies cannot be held accountable for all aspects of a manuscript and consequently do not meet the criteria required for authorship.",
+      "operative_phrase": "do not meet",
+      "phrase_form": "declarative",
+      "scope_quote": "all aspects of a manuscript",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Figures produced by or edited using a generative AI technology must be checked to ensure they accurately reflect the data presented in the manuscript.",
+      "operative_phrase": "must be checked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Figures produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology, this use must follow all Frontiers guidelines and policies.",
+      "operative_phrase": "must follow",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "If the author of a submitted manuscript has used written or visual content produced by or edited using a generative AI technology"
+     },
+     {
+      "quote": "Specifically, the author is responsible for checking the factual accuracy of any content created by the generative AI technology.",
+      "operative_phrase": "is responsible for checking",
+      "phrase_form": "declarative",
+      "scope_quote": "written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "This includes, but is not limited to, any quotes, citations or references.",
+      "operative_phrase": "includes",
+      "phrase_form": "declarative",
+      "scope_quote": "any quotes, citations or references",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Figures produced by or edited using a generative AI technology must be checked to ensure they accurately reflect the data presented in the manuscript.",
+      "operative_phrase": "must be checked",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Figures produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Authors must also check that any written or visual content produced by or edited using a generative AI technology is free from plagiarism.",
+      "operative_phrase": "must also check",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "any written or visual content produced by or edited using a generative AI technology",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "We encourage authors to upload all input prompts provided to a generative AI technology and outputs received from a generative AI technology in the supplementary files for the manuscript.",
+      "operative_phrase": "encourage",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "yes",
+    "quote": "These guidelines cover acceptable uses of generative AI technologies such as Large Language Models (ChatGPT, Jasper) and text-to-image generators (DALL-E 2, Midjourney, Stable Diffusion) in the writing or editing of manuscripts submitted to Frontiers."
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "Specifically, the author is responsible for checking the factual accuracy of any content created by the generative AI technology."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "no",
+    "quote": ""
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The definition marker treats the named technology categories and examples as specifying what counts as generative AI. 'Source' is coded as provider. Acknowledgments are required, with Methods additionally required if applicable; the full sentence is retained in condition to preserve both qualifications. Checks of accuracy and plagiarism are instructions to perform verification, not to disclose verification. Figure accuracy checking is coded both as a limit on AI images and as an author checking instruction. The prompts sentence also requests outputs, coded under other_instruction; supplementary files are an 'other' disclosure location. The sentence about quotes, citations and references elaborates the factual-checking duty, not a prohibition on citing AI. The general reference to Frontiers guidelines and policies does not explicitly direct authors to another policy page or state coverage of every publisher journal."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 53.1,
+ "usage": {
+  "input": 3866,
+  "cached_input": 3175,
+  "output": 3283,
+  "reasoning": 336
+ }
+}

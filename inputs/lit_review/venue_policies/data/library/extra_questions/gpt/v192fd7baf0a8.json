@@ -1,0 +1,81 @@
+{
+ "form": {
+  "version_id": "v192fd7baf0a8",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "Uses beyond these cases must be disclosed as part of the submission and a detailed procedure must be included within the Materials and Methods section. The journal editorial teams and reviewers will carefully read and decide whether such use is permissible on a case-by-case basis.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "consequence_actions": [
+    "editor decides"
+   ]
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "yes",
+   "quotes": [
+    {
+     "quote": "The International Association of Scientific, Technical & Medical Publishers (STM) released a white paper that includes ethical and practical guidelines for the use of GenAI. According to this guide, the use of GenAI tools by authors for formatting, refining and editing texts is permissible and does not need to be declared.",
+     "kind": "instruction",
+     "applies_to": [
+      "writing"
+     ]
+    },
+    {
+     "quote": "COPE has also published a position statement stressing the need for transparent reporting on the use of GenAI tools. Both STM and COPE remind authors that they are fully responsible for the content of their manuscript and should carefully check any parts produced or edited by GenAI.",
+     "kind": "instruction",
+     "applies_to": [
+      "unspecified"
+     ]
+    }
+   ],
+   "guidance_names": [
+    "International Association of Scientific, Technical & Medical Publishers (STM)",
+    "COPE"
+   ]
+  },
+  "notes": "Details of how tools were used and a detailed procedure do not explicitly require identifying particular outputs or supplying AI-use records. Responsibility and checking requirements do not ask authors to describe their human role or report changes to outputs. Case-by-case editorial permission is counted as 'editor decides'; reading disclosed procedures is not an explicit check for undisclosed AI use or a request for evidence. The writing-disclosure requirement and later editing exemption differ in scope. The excerpt ends mid-sentence."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 21.8,
+ "usage": {
+  "input": 3034,
+  "cached_input": 2270,
+  "output": 1292,
+  "reasoning": 687
+ }
+}

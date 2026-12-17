@@ -1,0 +1,53 @@
+{
+ "form": {
+  "version_id": "v6d5c84fe270b",
+  "has_author_ai_text": "yes",
+  "which_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "fate_of_outputs": {
+   "answer": "no",
+   "quotes": []
+  },
+  "human_role": {
+   "answer": "no",
+   "quotes": []
+  },
+  "records": {
+   "answer": "no",
+   "quotes": [],
+   "records_what": [],
+   "records_how": []
+  },
+  "limitations": {
+   "answer": "no",
+   "quotes": []
+  },
+  "consequence": {
+   "answer": "no",
+   "quotes": [],
+   "consequence_actions": []
+  },
+  "venue_checks": {
+   "answer": "no",
+   "quotes": []
+  },
+  "guidance": {
+   "answer": "no",
+   "quotes": [],
+   "guidance_names": []
+  },
+  "notes": "Authors must disclose how AI was used, with sufficient details in Materials and Methods, but the excerpt does not specify reporting particular outputs, their disposition, human oversight, records, or limitations. General desk-rejection and editorial-check provisions are not explicitly linked to AI or its rules. CRediT concerns contributor roles and is not named as a basis for the AI rules."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 6.5,
+ "usage": {
+  "input": 3439,
+  "cached_input": 2270,
+  "output": 350,
+  "reasoning": 45
+ }
+}

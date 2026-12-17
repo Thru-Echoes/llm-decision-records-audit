@@ -1,0 +1,12 @@
+{
+ "paper_key": "PW13",
+ "task": "pass",
+ "model": "claude-sonnet (subagent)",
+ "started": "2026-11-16T01:56:43Z",
+ "finished": "2026-11-16T01:57:42Z",
+ "notices_not_matching": 0,
+ "duration_ms_harness": 62812,
+ "subagent_tokens": 129583,
+ "tool_uses": 31,
+ "notice_matches_file": true
+}

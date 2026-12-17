@@ -1,0 +1,339 @@
+{
+ "form": {
+  "version_id": "v6fdf87fd0cc3",
+  "has_author_ai_text": "yes",
+  "topics": {
+   "disclose_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of AI tools for text or image generation should be disclosed in the manuscript within the Acknowledgments section with a description of when and how the tools were used.",
+      "operative_phrase": "should be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For more substantial use cases or descriptions of AI tool use, authors should provide full details within the Methods or other appropriate section of the manuscript.",
+      "operative_phrase": "should provide",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "For more substantial use cases or descriptions of AI tool use"
+     },
+     {
+      "quote": "Any use of AI tools must comply with ACS Artificial Intelligence Best Practices and be disclosed in the cover caption.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Any use of AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_tool_name": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_version": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_provider": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_purpose": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of AI tools for text or image generation should be disclosed in the manuscript within the Acknowledgments section with a description of when and how the tools were used.",
+      "operative_phrase": "should be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_prompts": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_date_of_use": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of AI tools for text or image generation should be disclosed in the manuscript within the Acknowledgments section with a description of when and how the tools were used.",
+      "operative_phrase": "should be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "disclose_sections_affected": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclose_verification": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "disclosure_location": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The use of AI tools for text or image generation should be disclosed in the manuscript within the Acknowledgments section with a description of when and how the tools were used.",
+      "operative_phrase": "should be disclosed",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "acknowledgments"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For more substantial use cases or descriptions of AI tool use, authors should provide full details within the Methods or other appropriate section of the manuscript.",
+      "operative_phrase": "should provide",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "for text or image generation",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "writing",
+       "images"
+      ],
+      "excludes": [],
+      "places": [
+       "methods",
+       "other"
+      ],
+      "place_logic": "any of",
+      "condition": "For more substantial use cases or descriptions of AI tool use"
+     },
+     {
+      "quote": "Any use of AI tools must comply with ACS Artificial Intelligence Best Practices and be disclosed in the cover caption.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Any use of AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     }
+    ]
+   },
+   "declaration_statement": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_author": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "Artificial intelligence (AI) tools do not qualify for authorship.",
+      "operative_phrase": "do not qualify",
+      "phrase_form": "declarative",
+      "scope_quote": "",
+      "scope_names_uses": "no scope wording",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     }
+    ]
+   },
+   "no_ai_images": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_confidential_upload": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "no_ai_as_cited_source": {
+    "addressed": "no",
+    "clauses": []
+   },
+   "other_instruction": {
+    "addressed": "yes",
+    "clauses": [
+     {
+      "quote": "The authors of the work are responsible for all submitted content and agree upon submission that generated content from AI tools is appropriate, both scientifically and based on the Ethical Guidelines to Publication of Chemical Research.",
+      "operative_phrase": "are responsible",
+      "phrase_form": "declarative",
+      "scope_quote": "generated content from AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "For more information on use of AI, please review the ACS AI Best Practices and Policy.",
+      "operative_phrase": "please review",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "use of AI",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "unspecified"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": ""
+     },
+     {
+      "quote": "Any use of AI tools must comply with ACS Artificial Intelligence Best Practices and be disclosed in the cover caption.",
+      "operative_phrase": "must",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "Any use of AI tools",
+      "scope_names_uses": "no",
+      "applies_to": [
+       "any"
+      ],
+      "excludes": [],
+      "places": [
+       "figure_caption"
+      ],
+      "place_logic": "any of",
+      "condition": ""
+     },
+     {
+      "quote": "For any questions about AI use in cover art, please contact ACSPubsMultimedia@acs.org.",
+      "operative_phrase": "please contact",
+      "phrase_form": "modal or directive word",
+      "scope_quote": "AI use in cover art",
+      "scope_names_uses": "yes",
+      "applies_to": [
+       "images"
+      ],
+      "excludes": [],
+      "places": [],
+      "place_logic": "not applicable",
+      "condition": "For any questions about AI use in cover art"
+     }
+    ]
+   }
+  },
+  "markers": {
+   "defines_ai": {
+    "value": "no",
+    "quote": ""
+   },
+   "consequence_stated": {
+    "value": "no",
+    "quote": ""
+   },
+   "editor_discretion": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_reviewers": {
+    "value": "no",
+    "quote": ""
+   },
+   "addresses_editors": {
+    "value": "no",
+    "quote": ""
+   },
+   "authors_responsible": {
+    "value": "yes",
+    "quote": "The authors of the work are responsible for all submitted content and agree upon submission that generated content from AI tools is appropriate, both scientifically and based on the Ethical Guidelines to Publication of Chemical Research."
+   },
+   "exempts_language_editing": {
+    "value": "no",
+    "quote": ""
+   },
+   "template_wording_given": {
+    "value": "no",
+    "quote": ""
+   },
+   "points_to_other_page": {
+    "value": "yes",
+    "quote": "For more information on use of AI, please review the ACS AI Best Practices and Policy."
+   },
+   "covers_all_publisher_journals": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  "notes": "The excerpt is from author guidelines and includes a separate Cover Art section. The substantial-use disclosure sentence is read as continuing the preceding text/image-generation scope; 'full details' of use does not explicitly request a tool name, version, or other specific disclosure item. 'When' is coded as disclosure of date/time of use. The cover-caption rule says 'Any use', coded as any, but occurs specifically in the cover-art context; cover caption is mapped to figure_caption. Compliance with the external AI best practices is coded as other_instruction, not as an explicit image prohibition. The sentence explaining that non-person tools cannot take responsibility or assent to co-authorship is treated as rationale for the authorship exclusion rather than a separate instruction. Editorial approval and rejection language concerns authorship changes generally, not AI-policy noncompliance, so it is not used for the AI markers."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 50.9,
+ "usage": {
+  "input": 4094,
+  "cached_input": 4091,
+  "output": 2879,
+  "reasoning": 444
+ }
+}

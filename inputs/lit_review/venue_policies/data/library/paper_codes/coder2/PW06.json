@@ -1,0 +1,212 @@
+{
+ "form": {
+  "paper_key": "PW06",
+  "received_date": "",
+  "revised_date": "",
+  "accepted_date": "",
+  "published_date": "2025-05-09",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "To quantify model performance, we use GPT to evaluate whether the predicted answers align with ground truth, calculating accuracy as the metric."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "In the first step, we utilize a structured prompt to guide GPT-4o in generating the initial descriptions in a zero- shot manner."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "yes",
+   "quote": "Figure 7 visualizes the segmentation results of GeoPix, LISA, and PixelLM."
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "We compare GeoPix with RRSIS [13], RMSIN [14], LISA-7B [29], and PixelLM-7B [31] on GeoPixIn- struct."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "GeoPix is composed of three primary components: 1) a pre- trained vision encoder, 2) an LLM, and 3) a multiscale mask predictor with CLM."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GeoPix",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "GeoPix is composed of three primary components: 1) a pre- trained vision encoder, 2) an LLM, and 3) a multiscale mask predictor with CLM."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "we designed a two-step description generation pipeline lever- aging GPT-4o."
+   },
+   {
+    "name": "GPT-4",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "ALL ACCURACY SCORES ARE EVALUATED BY GPT-4 AND REPORTED AS PERCENTAGES."
+   },
+   {
+    "name": "LLaVA-1.5",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "The vision encoder, MM Projector, and LLM in our model are initialized using the pretrained LLaVA-1.5 model, while the remaining modules are trained from scratch."
+   },
+   {
+    "name": "LISA-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "We compare GeoPix with RRSIS [13], RMSIN [14], LISA-7B [29], and PixelLM-7B [31] on GeoPixIn- struct."
+   },
+   {
+    "name": "PixelLM-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "We compare GeoPix with RRSIS [13], RMSIN [14], LISA-7B [29], and PixelLM-7B [31] on GeoPixIn- struct."
+   },
+   {
+    "name": "MiniGPT4-v2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "On VRSBench, we compare GeoPix with MiniGPT4-v2 [20], LLaVA-1.5 [17], Mini-Gemini [52], and GeoChat [2], all of which are fine-tuned on VRSBench."
+   },
+   {
+    "name": "Mini-Gemini",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "On VRSBench, we compare GeoPix with MiniGPT4-v2 [20], LLaVA-1.5 [17], Mini-Gemini [52], and GeoChat [2], all of which are fine-tuned on VRSBench."
+   },
+   {
+    "name": "GeoChat",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "On VRSBench, we compare GeoPix with MiniGPT4-v2 [20], LLaVA-1.5 [17], Mini-Gemini [52], and GeoChat [2], all of which are fine-tuned on VRSBench."
+   },
+   {
+    "name": "BLIP2",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "On RSIEval, GeoPix is compared with BLIP2, MiniGPT4 [19], and RSGPT [1], where GeoPix performs predictions in a zero-shot manner."
+   },
+   {
+    "name": "MiniGPT4",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "METHOD BLEU-1 BLEU-2 BLEU-3 BLEU-4 METEOR ROUGE_L CIDEr CLAIR BLIP2 0.15 0.07 0.03 0.01 3.4 11.57 0.09 9.2 MiniGPT4v1"
+   },
+   {
+    "name": "RSGPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "On RSIEval, GeoPix is compared with BLIP2, MiniGPT4 [19], and RSGPT [1], where GeoPix performs predictions in a zero-shot manner."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "On VRSBench, we compare GeoPix with MiniGPT4-v2 [20], LLaVA-1.5 [17], Mini-Gemini [52], and GeoChat [2], all of which are fine-tuned on VRSBench."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "The vision encoder, MM Projector, and LLM in our model are initialized using the pretrained LLaVA-1.5 model, while the remaining modules are trained from scratch."
+  },
+  "provider_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "During stage one of our two-stage training strategy, the LoRA rank r is set to 128."
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "The models are prompted with the instruction \u201cDescribe the image in detail,\u201d"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "We evaluate the VQA performance of GeoPix on VRSBench [15] and RSIEval [1]. On VRSBench, we compare GeoPix with MiniGPT4-v2 [20], LLaVA-1.5 [17], Mini-Gemini [52], and GeoChat [2], all of which are fine-tuned on VRSBench."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "Descriptions exhibiting inconsistencies\u2014par- ticularly for clustered instances\u2014were revised to address noise in the generated outputs."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "To facilitate pixel-level RS MLLM training, we constructed GeoPixInstruct by integrating existing datasets and designing a description generation pipeline powered by GPT-4o to produce instance- level descriptions."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "METHOD",
+   "quote": "GeoPix is composed of three primary components: 1) a pre- trained vision encoder, 2) an LLM, and 3) a multiscale mask predictor with CLM."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "REFERENCES",
+   "quote": "D. Zhu, J. Chen, X. Shen, X. Li, and M. Elhoseiny, \u201cMiniGPT-4: Enhancing vision-language understanding with advanced large language models,\u201d 2023, arXiv:2304.10592."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "FIGURE 3.",
+   "quote": "The left panel displays the instruction used to prompt both GPT-4o and its fine-tuned version within our description generation pipeline."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "CONSTRUCTION OF FAST-T AND SOTA-T",
+   "quote": "we designed a two-step description generation pipeline lever- aging GPT-4o."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "yes",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "AI-generated visual material consists of segmentation masks and related visualizations, not synthetic remote-sensing photographs. Figure 3 is said to show the dataset-generation prompt, but its actual prompt text is absent from the supplied extraction. The captioning prompt is available. The paper links a GitHub repository containing models, dataset and code; repository contents are not supplied. GPT-4v is mentioned as the source of descriptions in the pre-existing VRSBench dataset, rather than as a tool directly used by the authors. Baseline model comparisons are included as reported AI uses, although the text does not always distinguish newly run baselines from previously reported scores. The limitations state that full manual verification of GeoPixInstruct was not possible, despite manual correction of a subset for GPT-4o fine-tuning. No manuscript-writing assistance is reported."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 80.2,
+ "usage": {
+  "input": 43903,
+  "cached_input": 41308,
+  "output": 4912,
+  "reasoning": 555
+ }
+}

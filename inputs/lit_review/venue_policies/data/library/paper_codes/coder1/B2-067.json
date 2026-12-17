@@ -1,0 +1,184 @@
+{
+ "form": {
+  "paper_key": "B2-067",
+  "received_date": "2025-04-07",
+  "revised_date": "2025-07-27",
+  "accepted_date": "2025-07-27",
+  "published_date": "2025",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "We employed GPT-4o to classify each benchmark item by theme, allowing for an LLM performance evaluation within each theme, for which the system-level instructions and code are provided separately (Supplementary Text S3)."
+  },
+  "use_content_generation_as_data": {
+   "value": "yes",
+   "quote": "Different GPT-4o instances are assigned as expert agents in various sub\ufb01el elds of environmental science, such as climatology, ecology, energy science, soil science, and hydrology, with EnvCorpus input into each agent."
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "yes",
+   "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+  },
+  "use_llm_in_built_system": {
+   "value": "yes",
+   "quote": "EnvInstruct utilizes GPT-4 as part of a multi-agent system, rather than as an independent expert, to generate instructions from EnvCorpus under strict system-level guidance."
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "LLM-based judging and rubric scoring of model responses.",
+  "tools": [
+   {
+    "name": "GPT-4",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "EnvInstruct utilizes GPT-4 as part of a multi-agent system, rather than as an independent expert, to generate instructions from EnvCorpus under strict system-level guidance."
+   },
+   {
+    "name": "GPT-4o",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "Different GPT-4o instances are assigned as expert agents in various sub\ufb01el elds of environmental science, such as climatology, ecology, energy science, soil science, and hydrology, with EnvCorpus input into each agent."
+   },
+   {
+    "name": "EnvGPT",
+    "version_given": "no",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "EnvGPT is an LLM \ufb01ne-tuned via LLaMA-3.1\u20138B, which is spe\u00adci\ufb01ca cally designed for tasks in the \ufb01eld of environmental science."
+   },
+   {
+    "name": "LLaMA-2-7B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+   },
+   {
+    "name": "LLaMA-3.1\u20138B",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+   },
+   {
+    "name": "Vicuna-1.5\u20137B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+   },
+   {
+    "name": "GPT-4o-mini",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+   },
+   {
+    "name": "Qwen 2.5\u201372B",
+    "version_given": "yes",
+    "provider_given": "no",
+    "date_of_use_given": "no",
+    "quote": "To contextualize these \ufb01ndings against a substantially larger open-source alternative, we also included Qwen 2.5\u201372B as an upper-bound reference [41]."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+  },
+  "versions_given": {
+   "value": "partial",
+   "quote": "To measure the incremental bene\ufb01t t of our environmental science instruction set under comparable resource budgets, we benchmarked EnvGPT against four models of similar size: LLaMA-2-7B [37], LLaMA-3.1\u20138B [38], Vicuna-1.5\u20137B [39], and GPT-4o-mini [40]."
+  },
+  "provider_given": {
+   "value": "partial",
+   "quote": "OpenAI, GPT-4o Mini: A Small Model by OpenAI with Advanced Text Intel\u00adligence and Multimodal Reasoning Capabilities, 2024."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "partial",
+   "quote": "Based on these results, we selected moderate values of 0.6 for temperature and 0.8 for top p for all subsequent evaluations."
+  },
+  "prompts_disclosed": {
+   "value": "none",
+   "quote": ""
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "EnvInstruct utilizes GPT-4 as part of a multi-agent system, rather than as an independent expert, to generate instructions from EnvCorpus under strict system-level guidance."
+  },
+  "verification_described": {
+   "value": "full",
+   "quote": "In terms of evaluation methods, three approaches were employed: automated evaluation metrics, the LLM-as-a-judge method, and LLM scoring, for a comprehensive assessment of the performance of EnvGPT [42]."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We developed a framework for constructing LLMs in environ\u00admental science, which we used to build EnvGPT. This framework comprises four key components: EnvCorpus, an environmental science corpus; EnvInstruct, an instruction dataset-generation framework; an SFT process for training EnvGPT; and EnvBench, a benchmark for LLMs in environmental science (Fig. 1)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.3. Instruction dataset generation for environmental science",
+   "quote": "EnvInstruct utilizes GPT-4 as part of a multi-agent system, rather than as an independent expert, to generate instructions from EnvCorpus under strict system-level guidance."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI, GPT-4o, OpenAI's New Flagship Model that Can Reason across Audio, Vision, and Text in Real Time, 2024."
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Fig. 6.",
+   "quote": "Large language model scoring evaluation of EnvBench responses across four quality dimensions. Panels show the mean scores assigned by GPT-4o (0\u20135 scale) for relevance (a), factuality (b), completeness (c), and style (d)."
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.5. Independent domain benchmarking and rubric-based evaluation",
+   "quote": "The second evaluation assessed free-form answers from Env\u00adBench using LLM scoring, for which GPT-4o assigned ratings (0\u20135 scale) for relevance, factuality, completeness, and style using a detailed rubric (Supplementary Table S5) [48]."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "Only the main text was supplied. Prompts, agent responsibilities, code, training hyperparameters and additional outputs are referred to supplementary material not supplied. GPT-4 and GPT-4o are both named for EnvInstruct; they are listed separately, although the text may intend the same model. Provider information for GPT-4o, GPT-4o-mini and LLaMA-3.1 is also present in the references. Verification consists of automated metrics, LLM judges, benchmarks and agent-based quality control; explicit human checking of generated training data is not described. Publication year is printed, but no more precise publication date is given."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 1,
+ "seconds": 40.7,
+ "usage": {
+  "input": 18710,
+  "cached_input": 1977,
+  "output": 2687,
+  "reasoning": 243
+ }
+}

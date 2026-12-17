@@ -1,0 +1,135 @@
+{
+ "form": {
+  "paper_key": "P024",
+  "received_date": "2024-05-28",
+  "revised_date": "",
+  "accepted_date": "2025-05-22",
+  "published_date": "2025-07-23",
+  "use_writing_editing": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_translation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_data_processing": {
+   "value": "yes",
+   "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+  },
+  "use_content_generation_as_data": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_code_generation": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_images_figures": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_object_of_study": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_llm_in_built_system": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_literature_search_review": {
+   "value": "no",
+   "quote": ""
+  },
+  "use_other": "",
+  "tools": [
+   {
+    "name": "GPT-4 Turbo (gpt-4-1106-preview)",
+    "version_given": "yes",
+    "provider_given": "yes",
+    "date_of_use_given": "no",
+    "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+   }
+  ],
+  "all_tools_named": {
+   "value": "full",
+   "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+  },
+  "versions_given": {
+   "value": "full",
+   "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+  },
+  "provider_given": {
+   "value": "full",
+   "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+  },
+  "date_of_use_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "parameters_given": {
+   "value": "none",
+   "quote": ""
+  },
+  "prompts_disclosed": {
+   "value": "partial",
+   "quote": "Imagine you are a political scientist studying"
+  },
+  "purpose_described": {
+   "value": "full",
+   "quote": "We used zero-shot learning to infer qualitative properties of the reporting in newspaper articles by asking GPT-4 to read newspaper articles and to answer our questions for each of them."
+  },
+  "verification_described": {
+   "value": "partial",
+   "quote": "We validated the answers by GPT-4 by comparing it to the answers of three humans on 60 randomly sampled articles (see Appendix A.6)."
+  },
+  "sections_affected_described": {
+   "value": "full",
+   "quote": "We begin by describing how we obtained the news articles using a scraping method we developed (Section 2.1) and how we analysed them using both traditional frequency analysis (Section 2.2) and the large language model GPT-4 (Section 2.3)."
+  },
+  "in_methods": {
+   "value": "yes",
+   "section_heading": "2.3\u2002 GPT-based analyses",
+   "quote": "We used OpenAI\u2019s GPT-4 Turbo (gpt-4-1106-preview) (OpenAI 2023), henceforth \u201cGPT-4\u201d, to answer 18 questions about each news article."
+  },
+  "in_acknowledgments": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_declaration_section": {
+   "value": "no",
+   "section_heading": "",
+   "quote": ""
+  },
+  "in_references": {
+   "value": "yes",
+   "section_heading": "References",
+   "quote": "OpenAI (2023) GPT-4 Technical Report. arXiv:2303.08774"
+  },
+  "in_figure_caption": {
+   "value": "yes",
+   "section_heading": "Table 2",
+   "quote": "Energy estimation for GPT-4 Turbo inference"
+  },
+  "in_other_place": {
+   "value": "yes",
+   "section_heading": "3.2\u2002 Portrayal of climate change",
+   "quote": "Using GPT-4 to answer questions about each news article, we assessed whether the articles were broadly about climate change, whether climate change was portrayed as a threat, and whether the risks of and solutions to climate change were mentioned (for details, see Section A.4)."
+  },
+  "ai_listed_as_author": "no",
+  "ai_generated_images": "no",
+  "supplement_referenced_not_in_text": "yes",
+  "notes": "GPT-4 classifies, filters, extracts information from, and summarises news articles; it also identifies actions and extracts metadata from Last Generation press releases. Validation is described for news-article questions, but not explicitly for press-release extraction or summaries. The supplied text repeatedly introduces exact prompts, but their bodies are missing; only a short framing fragment is visible. A GitHub repository is linked for data and code, whose contents are not supplied. Dates of the news articles and the model snapshot are not dates of AI use. GPT-3 and Llama 2 are discussed or cited, not reported as tools used."
+ },
+ "accepted": true,
+ "errors": [],
+ "attempts": 2,
+ "seconds": 43.4,
+ "usage": {
+  "input": 108072,
+  "cached_input": 106706,
+  "output": 2822,
+  "reasoning": 392
+ }
+}

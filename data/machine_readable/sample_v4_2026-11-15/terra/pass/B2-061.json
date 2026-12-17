@@ -1,0 +1,161 @@
+{
+ "paper_key": "B2-061",
+ "items": [
+  {
+   "part": "prompt",
+   "source": "main",
+   "where": "main p. 8, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "The model was instructed to identify five distinct",
+   "evidence_note": "Describes the task instructions, category definitions, background document, and expert-scoring context.",
+   "coverage": "description_only",
+   "coverage_reason": "The table summarizes the prompt components but does not provide the complete instructions, background, or assembled prompt as sent."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, Supplementary Data C",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Historical Value | The Mountain Resort serves as historical evidence of the formation and consolidation of China as a unified multi-ethnic nation.",
+   "evidence_note": "The supplement provides detailed definitions of the five heritage-value categories, which Table 3 identifies as prompt context.",
+   "coverage": "partial",
+   "coverage_reason": "Category definitions are provided, but the exact assembled prompt, background document, and selection and formatting of examples are not."
+  },
+  {
+   "part": "prompt",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, embedded images media/image14.jpeg–media/image32.jpeg",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The images contain average and individual expert scores for scenes and five value categories. Expert scores were used as few-shot context.",
+   "coverage": "partial",
+   "coverage_reason": "Expert scores are visible, but the paper does not identify which 115 scenes were selected or show their exact formatting in the model context."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, embedded images media/image33.jpeg–media/image35.jpeg",
+   "form": "image",
+   "own_material": true,
+   "evidence_quote": "",
+   "evidence_note": "The images show scene-level public scores for five heritage categories and normalized PCA scores, derived from the LLM analysis.",
+   "coverage": "description_only",
+   "coverage_reason": "These are scene-level summaries, not the model's individual comment-level scores or responses."
+  },
+  {
+   "part": "output",
+   "source": "supplement",
+   "where": "supplement record_3387_supp_info.docx, Supplementary Data D",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Scene Number | Ecological Sensitivity | Expert Scores | Public Perception Scores | Clusters",
+   "evidence_note": "The table supplies scene-level composite public-perception scores derived from the model analysis.",
+   "coverage": "description_only",
+   "coverage_reason": "The composite scores are downstream summaries, not the individual model outputs underlying them."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 7, Section 2.5.3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "Specifically, we utilized the Moonshot-v1-128k version",
+   "evidence_note": "Identifies the model version used for comment analysis.",
+   "coverage": "partial",
+   "coverage_reason": "The model version is named, but generation parameters and other configuration details are not reported."
+  },
+  {
+   "part": "settings",
+   "source": "main",
+   "where": "main p. 8, Table 3",
+   "form": "text",
+   "own_material": true,
+   "evidence_quote": "115 scenes (80%) were used for",
+   "evidence_note": "Describes the few-shot context and test-set split.",
+   "coverage": "partial",
+   "coverage_reason": "The context split is specified, but model generation settings such as temperature are missing."
+  }
+ ],
+ "links": [],
+ "images_viewed": [
+  "Picture: main p. 1 (whole page rendered)",
+  "Picture: main p. 3 (whole page rendered)",
+  "Picture: main p. 5 (whole page rendered)",
+  "Picture: main p. 6 (whole page rendered)",
+  "Picture: main p. 7 (whole page rendered)",
+  "Picture: main p. 8 (whole page rendered)",
+  "Picture: main p. 9 (whole page rendered)",
+  "Picture: main p. 10 (whole page rendered)",
+  "Picture: main p. 11 (whole page rendered)",
+  "Picture: main p. 12 (whole page rendered)",
+  "Picture: main p. 13 (whole page rendered)",
+  "Picture: main p. 14 (whole page rendered)",
+  "Picture: main p. 15 (whole page rendered)",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image1.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image2.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image3.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image4.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image5.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image6.png",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image7.png",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image8.png",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image9.png",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image10.png",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image11.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image12.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image13.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image14.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image15.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image16.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image17.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image18.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image19.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image20.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image21.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image22.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image23.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image24.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image25.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image26.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image27.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image28.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image29.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image31.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image32.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image33.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image34.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image35.jpeg",
+  "Picture: supplement record_3387_supp_info.docx, embedded image media/image30.jpeg"
+ ],
+ "packet_read": "all",
+ "notes": "The links-found section lists no links. The paper says data are available on request but does not specify that raw model outputs are included. The workflow diagram and prose are not runnable code. Supplementary public scores are aggregated results rather than individual model responses.",
+ "parts": [
+  {
+   "part": "prompt",
+   "coverage": "partial",
+   "reason": "Category definitions and expert score tables are available, but the exact instructions, 3,000-character background, selected examples, and assembled prompt are missing.",
+   "form": "text"
+  },
+  {
+   "part": "output",
+   "coverage": "description_only",
+   "reason": "Scene-level public scores and PCA summaries are provided, but individual model-generated comment scores and responses are not.",
+   "form": "not_given"
+  },
+  {
+   "part": "code",
+   "coverage": "none",
+   "reason": "No runnable code or script for the AI step is mentioned or supplied; the paper describes the workflow.",
+   "form": "not_given"
+  },
+  {
+   "part": "settings",
+   "coverage": "partial",
+   "reason": "Moonshot-v1-128k and the few-shot context split are reported; temperature and other generation parameters are missing.",
+   "form": "text"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "paper_key": "PW13",
+ "received_date": "2025-01-18",
+ "revised_date": "",
+ "accepted_date": "2025-04-03",
+ "published_date": "2025-05-20",
+ "use_writing_editing": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_translation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_data_processing": {
+  "value": "yes",
+  "quote": "After obtaining the PDFs and extracting text from the literature, this study utilized LLMs for knowledge extraction and systematic analysis."
+ },
+ "use_content_generation_as_data": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_code_generation": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_images_figures": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_object_of_study": {
+  "value": "no",
+  "quote": ""
+ },
+ "use_llm_in_built_system": {
+  "value": "yes",
+  "quote": "First, a Python-based script was developed to extract text segments, followed by systematic questioning of 412 articles using GPT to train the model for systematic comprehension of the literature."
+ },
+ "use_literature_search_review": {
+  "value": "yes",
+  "quote": "This study employs Large Language Models (LLMs), specifically ChatGPT-4O, in combination with traditional review methods to achieve cognition of macro-knowledge structures."
+ },
+ "use_other": "",
+ "tools": [
+  {
+   "name": "ChatGPT-4O",
+   "version_given": "yes",
+   "provider_given": "no",
+   "date_of_use_given": "no",
+   "quote": "This study employs Large Language Models (LLMs), specifically ChatGPT-4O, in combination with traditional review methods to achieve cognition of macro-knowledge structures."
+  }
+ ],
+ "all_tools_named": {
+  "value": "full",
+  "quote": "This study employs Large Language Models (LLMs), specifically ChatGPT-4O, in combination with traditional review methods to achieve cognition of macro-knowledge structures."
+ },
+ "versions_given": {
+  "value": "full",
+  "quote": "This study employs Large Language Models (LLMs), specifically ChatGPT-4O, in combination with traditional review methods to achieve cognition of macro-knowledge structures."
+ },
+ "provider_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "date_of_use_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "parameters_given": {
+  "value": "none",
+  "quote": ""
+ },
+ "prompts_disclosed": {
+  "value": "none",
+  "quote": ""
+ },
+ "purpose_described": {
+  "value": "full",
+  "quote": "After obtaining the PDFs and extracting text from the literature, this study utilized LLMs for knowledge extraction and systematic analysis."
+ },
+ "verification_described": {
+  "value": "full",
+  "quote": "Subsequently, to verify the accuracy of the questioning results, 5% of the 412 articles (approximately 21) were randomly sampled, and GPT-4O\u2019s generated answers were compared with the original literature content on a case-by-case basis."
+ },
+ "sections_affected_described": {
+  "value": "full",
+  "quote": "The main approach in this phase involved employing Large Language Models (LLMs), specifically GPT-4O, to conduct two rounds of systematic questioning on the literature (complete code in Appendix Fig. 10). This enabled a progressive understanding from macro-knowledge structures to specific domains, exploring the commonalities and differences in flood resilience research between cities and urban agglomerations, while identifying gaps and future research opportunities."
+ },
+ "in_methods": {
+  "value": "yes",
+  "section_heading": "2.4\u2002 \u2009LLM\u2011based knowledge extraction and insight identification",
+  "quote": "After obtaining the PDFs and extracting text from the literature, this study utilized LLMs for knowledge extraction and systematic analysis."
+ },
+ "in_acknowledgments": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_declaration_section": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_references": {
+  "value": "no",
+  "section_heading": "",
+  "quote": ""
+ },
+ "in_figure_caption": {
+  "value": "yes",
+  "section_heading": "Fig. 4",
+  "quote": "Dendrogram collection of structured questioning conclusions for 412 articles using LLM API tools"
+ },
+ "in_other_place": {
+  "value": "yes",
+  "section_heading": "6\u2002 \u2009Conclusions",
+  "quote": "It is the first to use large language models and machine learning models to perform a structured review in the field of urban resilience, offering an efficient approach to data analysis and synthesis for future research on disaster prevention and mitigation in built environments."
+ },
+ "ai_listed_as_author": "no",
+ "ai_generated_images": "no",
+ "supplement_referenced_not_in_text": "no",
+ "notes": "ChatGPT-4O, GPT-4O and GPT are treated as names for the same reported model. ASReview's Random Forest screening is ordinary machine learning and is excluded. October 2024 dates the literature search, not LLM use. Actual questions and code are said to appear in Appendix Figs. 10\u201312, but only their captions are present in the supplied text; prompt text and API settings cannot be assessed from those images. The appendix is part of the main paper, not a separately referenced supplement. The claimed 175 billion model parameters describe architecture, not inference settings."
+}
