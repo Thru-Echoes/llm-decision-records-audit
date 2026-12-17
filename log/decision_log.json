@@ -1,0 +1,48 @@
+{
+ "log": "chapter1",
+ "rule": "First release of the decision log: entries selected by hand from the full TRACE log, which is kept privately. Each entry is a decision in its final form, accepted or revised by the author, on a step of the work as the text describes it. Work that was later reversed or set aside is left out. People who are not authors are named by role. Further entries are added as each part of the log is reviewed.",
+ "source_projects": [
+  "trace-research"
+ ],
+ "source_sessions": 151,
+ "source_events": 809,
+ "left_out": {},
+ "steps": [
+  {
+   "step": "Journal AI-use policies",
+   "set_aside": 0,
+   "events": [
+    {
+     "time": "2026-10-21T04:13:10.580336Z",
+     "session": "trace_20261021_fe7045",
+     "event": "evt_001",
+     "role": "decision",
+     "text": "Restructure the venue-policy pipeline into three reusable modules: (1) a policy library coded once per distinct page text (by publisher or society page and content hash), (2) a paper disclosure profile coded once per paper, (3) a rule-based join that scores each paper against the library. Replace agent-judged modality with the verbatim operative verb, classified by a fixed word table into a graded directive-strength scale (obligation, expectation, request, permission). Report outcomes under strict and broad readings, and report the gap as a measured policy-ambiguity result.",
+     "proposed_by": "ai",
+     "resolution": "accepted",
+     "note": "Investigator: \"yes i accept this. go\""
+    },
+    {
+     "time": "2026-11-17T02:01:07.407511Z",
+     "session": "trace_20261117_0d54b1",
+     "event": "evt_001",
+     "role": "decision",
+     "text": "Wiley's 'The author's role in directing or reviewing the work of the AI Technology' does NOT count as a policy text asking which decisions came from AI; the 0-of-288 headline treats it as adjacent (human role), not decisions.",
+     "proposed_by": "human",
+     "resolution": "accepted",
+     "note": ""
+    },
+    {
+     "time": "2026-11-17T02:03:05.571463Z",
+     "session": "trace_20261117_0d54b1",
+     "event": "evt_002",
+     "role": "decision",
+     "text": "Human check of the 79 headline passages (56 which_outputs/fate_of_outputs/human_role rows of for_human_pass.csv + 23 decision-word sentences read as conduct, scope or example): none asks authors which decisions came from AI. The headline 'no archived policy text asks which decisions came from AI (0 of 288)' is human-checked.",
+     "proposed_by": "human",
+     "resolution": "accepted",
+     "note": "The investigator also checked each of the 56 passages against its own question and confirmed the AI readings, so those three questions are human-checked too, not only the headline."
+    }
+   ]
+  }
+ ]
+}
